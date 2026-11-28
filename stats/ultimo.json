@@ -1,6 +1,42 @@
 {
- "generado": "2026-11-28 17:47 UTC",
+ "generado": "2026-11-28 23:59 UTC",
  "facebook": [
+  {
+   "id": "3200305830159336",
+   "tipo": "video_reels",
+   "fecha": "2026-11-28T21:15:48+0000",
+   "duracion": 75.633,
+   "texto": "Google por dentro (1/3): ¿de dónde sale su plata? 💵",
+   "link": "/reel/3200305830159336/",
+   "metricas": {
+    "post_video_avg_time_watched": 8087,
+    "post_video_view_time": 768294,
+    "blue_reels_play_count": 107,
+    "fb_reels_total_plays": 111,
+    "fb_reels_replay_count": 4,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1507517358237141",
+   "tipo": "video_reels",
+   "fecha": "2026-11-28T18:20:49+0000",
+   "duracion": 29.733,
+   "texto": "¿Sentadilla o puente de glúteo: cuál da más cola? 🍑",
+   "link": "/reel/1507517358237141/",
+   "metricas": {
+    "post_video_avg_time_watched": 6294,
+    "post_video_view_time": 1290394,
+    "blue_reels_play_count": 205,
+    "fb_reels_total_plays": 226,
+    "fb_reels_replay_count": 21,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "1751141113387691",
    "tipo": "video_reels",
@@ -9,15 +45,23 @@
    "texto": "¿Qué pasa si caminas 30 minutos al día? 🚶",
    "link": "/reel/1751141113387691/",
    "metricas": {
-    "post_video_avg_time_watched": 6245,
-    "post_video_view_time": 537096,
-    "blue_reels_play_count": 106,
-    "fb_reels_total_plays": 114,
-    "fb_reels_replay_count": 8,
-    "post_video_followers": 0
+    "post_video_avg_time_watched": 7216,
+    "post_video_view_time": 10514617,
+    "blue_reels_play_count": 1726,
+    "fb_reels_total_plays": 1889,
+    "fb_reels_replay_count": 163,
+    "post_video_followers": 4
    },
-   "likes": 1,
-   "comentarios": 0
+   "likes": 18,
+   "comentarios": 1,
+   "lista_comentarios": [
+    {
+     "id": "122099176893565148_1652567029697977",
+     "de": null,
+     "texto": "Este es mi record de pasos de este año",
+     "respuestas": []
+    }
+   ]
   },
   {
    "id": "1180950808235829",
@@ -81,11 +125,11 @@
    "texto": "¿Quieres pararte de manos? Empieza con esta flexión 🤸 (parte 1)",
    "link": "/reel/1662371042032903/",
    "metricas": {
-    "post_video_avg_time_watched": 8829,
-    "post_video_view_time": 14356137,
-    "blue_reels_play_count": 1663,
-    "fb_reels_total_plays": 1815,
-    "fb_reels_replay_count": 152,
+    "post_video_avg_time_watched": 8943,
+    "post_video_view_time": 15552635,
+    "blue_reels_play_count": 1739,
+    "fb_reels_total_plays": 1906,
+    "fb_reels_replay_count": 167,
     "post_video_followers": 3
    },
    "likes": 17,
@@ -135,10 +179,10 @@
    "texto": "Nvidia onda por onda, PARTE 1: ¿la caída respetó a Elliott? 📉",
    "link": "/reel/1329851475933666/",
    "metricas": {
-    "post_video_avg_time_watched": 11207,
-    "post_video_view_time": 14850466,
-    "blue_reels_play_count": 1325,
-    "fb_reels_total_plays": 1440,
+    "post_video_avg_time_watched": 11163,
+    "post_video_view_time": 14858647,
+    "blue_reels_play_count": 1332,
+    "fb_reels_total_plays": 1447,
     "fb_reels_replay_count": 115,
     "post_video_followers": 1
    },
@@ -172,9 +216,9 @@
    "link": "/reel/4690582504555771/",
    "metricas": {
     "post_video_avg_time_watched": 4372,
-    "post_video_view_time": 1447139,
-    "blue_reels_play_count": 331,
-    "fb_reels_total_plays": 351,
+    "post_video_view_time": 1451586,
+    "blue_reels_play_count": 332,
+    "fb_reels_total_plays": 352,
     "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
@@ -207,10 +251,10 @@
    "texto": "Rutina de glúteos en casa, sin pesas 🍑 (guárdala)",
    "link": "/reel/1545576090727892/",
    "metricas": {
-    "post_video_avg_time_watched": 3749,
-    "post_video_view_time": 779840,
-    "blue_reels_play_count": 208,
-    "fb_reels_total_plays": 225,
+    "post_video_avg_time_watched": 3732,
+    "post_video_view_time": 780112,
+    "blue_reels_play_count": 209,
+    "fb_reels_total_plays": 226,
     "fb_reels_replay_count": 17,
     "post_video_followers": 0
    },
@@ -279,10 +323,10 @@
    "texto": "El ejercicio que más trabaja la cola NO es la sentadilla 🍑",
    "link": "/reel/29331672863160829/",
    "metricas": {
-    "post_video_avg_time_watched": 11388,
-    "post_video_view_time": 5807998,
-    "blue_reels_play_count": 510,
-    "fb_reels_total_plays": 622,
+    "post_video_avg_time_watched": 11412,
+    "post_video_view_time": 5831970,
+    "blue_reels_play_count": 511,
+    "fb_reels_total_plays": 623,
     "fb_reels_replay_count": 112,
     "post_video_followers": 1
    },
@@ -351,10 +395,10 @@
    "texto": "Números primos: el misterio de 2.300 años que ahora persigue la IA",
    "link": "/reel/1689056032605401/",
    "metricas": {
-    "post_video_avg_time_watched": 19364,
-    "post_video_view_time": 4860574,
-    "blue_reels_play_count": 251,
-    "fb_reels_total_plays": 267,
+    "post_video_avg_time_watched": 19367,
+    "post_video_view_time": 4880498,
+    "blue_reels_play_count": 252,
+    "fb_reels_total_plays": 268,
     "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
@@ -454,6 +498,40 @@
  ],
  "instagram": [
   {
+   "id": "18125601296069278",
+   "fecha": "2026-11-28T21:17:48+0000",
+   "tipo": "REELS",
+   "texto": "Google por dentro (1/3): ¿de dónde sale su plata? 💵\n\nLas 7 magníficas por dentro · Google, parte 1 de 3: de dónde sale la plata. Datos del i",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgTM17xN5vU/",
+   "metricas": {
+    "views": 46,
+    "reach": 42,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 9557
+   }
+  },
+  {
+   "id": "17982610743160256",
+   "fecha": "2026-11-28T18:21:51+0000",
+   "tipo": "REELS",
+   "texto": "¿Sentadilla o puente de glúteo: cuál da más cola? 🍑\n\nUn estudio de 2023 midió el glúteo con resonancia magnética después de 9 semanas de ent",
+   "likes": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgS4vXjob66/",
+   "metricas": {
+    "views": 118,
+    "reach": 109,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6642
+   }
+  },
+  {
    "id": "17919444531510345",
    "fecha": "2026-11-28T15:16:54+0000",
    "tipo": "REELS",
@@ -462,12 +540,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgSjisqzRlK/",
    "metricas": {
-    "views": 146,
-    "reach": 131,
-    "saved": 0,
+    "views": 185,
+    "reach": 165,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 8802
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 8616
    }
   },
   {
@@ -479,12 +557,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgSQO2ahm57/",
    "metricas": {
-    "views": 11,
-    "reach": 8,
+    "views": 15,
+    "reach": 12,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 36875
+    "ig_reels_avg_watch_time": 29880
    }
   },
   {
@@ -496,8 +574,8 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgQ8cUDvcxJ/",
    "metricas": {
-    "views": 129,
-    "reach": 111,
+    "views": 132,
+    "reach": 114,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -509,16 +587,16 @@
    "fecha": "2026-11-27T21:17:05+0000",
    "tipo": "REELS",
    "texto": "¿Cómo cerró la semana? Bitcoin y Nvidia (+20% en una semana) 🎯\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido ",
-   "likes": 1,
+   "likes": 2,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgQn96Qh3jP/",
    "metricas": {
-    "views": 232,
-    "reach": 200,
+    "views": 240,
+    "reach": 208,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 14855
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 14498
    }
   },
   {
@@ -530,12 +608,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgQUENrSBbH/",
    "metricas": {
-    "views": 128,
-    "reach": 118,
+    "views": 129,
+    "reach": 119,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 8582
+    "ig_reels_avg_watch_time": 8523
    }
   },
   {
@@ -547,12 +625,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgP-fr4A79v/",
    "metricas": {
-    "views": 84,
-    "reach": 74,
+    "views": 88,
+    "reach": 76,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 10379
+    "ig_reels_avg_watch_time": 10533
    }
   },
   {
@@ -560,16 +638,16 @@
    "fecha": "2026-11-27T12:28:26+0000",
    "tipo": "REELS",
    "texto": "Nvidia PARTE 2: ¿hasta dónde subiría si se cumple Elliott? 🎯\n\nAnálisis educativo con precios reales (Yahoo Finance). No es recomendación de ",
-   "likes": 38,
+   "likes": 42,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgPrasivP1v/",
    "metricas": {
-    "views": 2383,
-    "reach": 1930,
-    "saved": 25,
+    "views": 2467,
+    "reach": 1990,
+    "saved": 27,
     "shares": 7,
-    "total_interactions": 73,
-    "ig_reels_avg_watch_time": 29206
+    "total_interactions": 79,
+    "ig_reels_avg_watch_time": 29636
    }
   },
   {
@@ -598,11 +676,11 @@
    "link": "https://www.instagram.com/reel/DgOXb1tyCu2/",
    "metricas": {
     "views": 177,
-    "reach": 143,
+    "reach": 144,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 20818
+    "ig_reels_avg_watch_time": 20692
    }
   },
   {
@@ -894,14 +972,25 @@
  ],
  "youtube": [
   {
+   "id": "J57KmdG3c1M",
+   "titulo": "The Magnificent 7: which one is cheapest right now? 📊 #shorts",
+   "fecha": "2026-11-28T18:19:38Z",
+   "duracion": "PT1M41S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 37,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "_3J3itASuVA",
    "titulo": "AI helped design a new key for a broken insulin receptor 🧬",
    "fecha": "2026-11-28T17:00:36Z",
    "duracion": "PT59S",
    "estado": "public",
    "programado": null,
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 10,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -911,8 +1000,8 @@
    "duracion": "PT1M14S",
    "estado": "public",
    "programado": null,
-   "vistas": 21,
-   "likes": 0,
+   "vistas": 36,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -933,7 +1022,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 1031,
+   "vistas": 1043,
    "likes": 17,
    "comentarios": 1
   },
@@ -944,7 +1033,7 @@
    "duracion": "PT32S",
    "estado": "public",
    "programado": null,
-   "vistas": 106,
+   "vistas": 121,
    "likes": 2,
    "comentarios": 0
   },
@@ -955,9 +1044,9 @@
    "duracion": "PT1M32S",
    "estado": "public",
    "programado": null,
-   "vistas": 161,
+   "vistas": 205,
    "likes": 5,
-   "comentarios": 1
+   "comentarios": 2
   },
   {
    "id": "hnCaJFf-qdc",
@@ -977,7 +1066,7 @@
    "duracion": "PT1M40S",
    "estado": "public",
    "programado": null,
-   "vistas": 125,
+   "vistas": 140,
    "likes": 1,
    "comentarios": 0
   },
@@ -988,7 +1077,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 859,
+   "vistas": 910,
    "likes": 16,
    "comentarios": 0
   },
@@ -999,7 +1088,7 @@
    "duracion": "PT26S",
    "estado": "public",
    "programado": null,
-   "vistas": 996,
+   "vistas": 1054,
    "likes": 14,
    "comentarios": 0
   },
@@ -1010,7 +1099,7 @@
    "duracion": "PT44S",
    "estado": "public",
    "programado": null,
-   "vistas": 194,
+   "vistas": 266,
    "likes": 4,
    "comentarios": 0
   },
@@ -1032,7 +1121,7 @@
    "duracion": "PT47S",
    "estado": "public",
    "programado": null,
-   "vistas": 1051,
+   "vistas": 1053,
    "likes": 18,
    "comentarios": 0
   },
@@ -1054,7 +1143,7 @@
    "duracion": "PT38S",
    "estado": "public",
    "programado": null,
-   "vistas": 1087,
+   "vistas": 1090,
    "likes": 14,
    "comentarios": 3
   },
@@ -1076,7 +1165,7 @@
    "duracion": "PT43S",
    "estado": "public",
    "programado": null,
-   "vistas": 1256,
+   "vistas": 1263,
    "likes": 19,
    "comentarios": 0
   },
@@ -1098,7 +1187,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 1304,
+   "vistas": 1305,
    "likes": 18,
    "comentarios": 2
   },
@@ -1215,18 +1304,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 8,
-  "fan_count": 8
+  "followers_count": 12,
+  "fan_count": 12
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
-  "followers_count": 32,
-  "media_count": 30
+  "followers_count": 34,
+  "media_count": 32
  },
  "youtube_canal": {
   "viewCount": "11276",
-  "subscriberCount": "20",
+  "subscriberCount": "21",
   "hiddenSubscriberCount": false,
-  "videoCount": "28"
+  "videoCount": "29"
  }
 }

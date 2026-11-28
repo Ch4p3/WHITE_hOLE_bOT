@@ -1,0 +1,306 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "titulo": "The Magnificent 7: which one is cheapest right now? 📊 #shorts",
+ "descripcion": "All 7 tech giants compared with real Yahoo Finance data (Nov 27, 2026 close). Educational content, not investment advice.\n\n📉 Drop from 52-week high: Nvidia −38% · Google −33% · Tesla −20% · Meta −19% · Microsoft −12% · Amazon −12% · Apple −1%\n💲 Trailing 12-month P/E: Google 14 · Nvidia 16 · Amazon 21 · Meta 21 · Microsoft 26 · Apple 40 · Tesla 440\n🔮 Forward P/E (analyst estimates, Yahoo): Nvidia ~9–10 · Meta 18 · Google 18 · Microsoft 20 · Amazon 23 · Apple 34 · Tesla 185\n📈 Sales growth, past year: Nvidia +103% · Meta +26% · Google +25% · Microsoft +19% · Amazon +12% · Apple +12% · Tesla 0%\n🏗️ Capex, last quarter: Amazon $77B · Google $51B · Microsoft $39B · Meta $34B\n\nNvidia Elliott waves, parts 1 & 2, on the channel.",
+ "hashtags": "#stocks #nvidia #apple #tesla #investing #magnificent7 #shorts",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/NVDA/key-statistics/"
+ ],
+ "escenas": [
+  {
+   "texto": "Nvidia is down thirty eight percent from its high. What about the other six giants? Here's which one is cheapest, with real numbers.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "THE MAGNIFICENT 7 · NOV 27",
+    "word": "WHICH?",
+    "size": 230,
+    "sync": "cheapest",
+    "sub": "the cheapest of the 7 giants",
+    "color": "green"
+   }
+  },
+  {
+   "texto": "First, how far they've fallen from their one year high. Nvidia, minus thirty eight. Google, minus thirty three. Tesla and Meta, minus twenty. Microsoft and Amazon, minus twelve. And Apple, barely at all.",
+   "visual": {
+    "tipo": "ranking",
+    "items": [
+     {
+      "label": "Nvidia",
+      "value": 38,
+      "value_text": "−38%",
+      "color": "warm",
+      "sync": "Nvidia"
+     },
+     {
+      "label": "Google",
+      "value": 33,
+      "value_text": "−33%",
+      "color": "warm",
+      "sync": "Google"
+     },
+     {
+      "label": "Tesla",
+      "value": 20,
+      "value_text": "−20%",
+      "color": "warm",
+      "sync": "Tesla"
+     },
+     {
+      "label": "Meta",
+      "value": 19,
+      "value_text": "−19%",
+      "color": "warm",
+      "sync": "Meta"
+     },
+     {
+      "label": "Microsoft",
+      "value": 12,
+      "value_text": "−12%",
+      "color": "warm",
+      "sync": "Microsoft"
+     },
+     {
+      "label": "Amazon",
+      "value": 12,
+      "value_text": "−12%",
+      "color": "warm",
+      "sync": "Amazon"
+     },
+     {
+      "label": "Apple",
+      "value": 0.6,
+      "value_text": "−1%",
+      "color": "warm",
+      "sync": "Apple"
+     }
+    ],
+    "pre": "drop from 52-week high",
+    "titulo": "HOW FAR HAVE THEY FALLEN?",
+    "vmax": 40,
+    "nota": "Yahoo Finance · Nov 27, 2026 close",
+    "nota_color": "grey"
+   }
+  },
+  {
+   "texto": "But falling isn't the same as cheap. That's what the P E ratio is for: how many years of profits you pay for the stock.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "P/E = price ÷ earnings",
+    "word": "P/E 20",
+    "size": 220,
+    "sync": "years",
+    "sub": "= paying 20 years of profits",
+    "color": "blue"
+   }
+  },
+  {
+   "texto": "The trailing twelve month P E, the one you see on Yahoo or Investing: Google, fourteen. Nvidia, sixteen. Amazon and Meta, twenty one. Microsoft, twenty six. Apple, forty. And Tesla, four hundred forty.",
+   "visual": {
+    "tipo": "ranking",
+    "items": [
+     {
+      "label": "Google",
+      "value": 14.4,
+      "value_text": "14",
+      "color": "green",
+      "sync": "Google"
+     },
+     {
+      "label": "Nvidia",
+      "value": 16.2,
+      "value_text": "16",
+      "color": "green",
+      "sync": "Nvidia"
+     },
+     {
+      "label": "Amazon",
+      "value": 20.5,
+      "value_text": "21",
+      "color": "blue",
+      "sync": "Amazon"
+     },
+     {
+      "label": "Meta",
+      "value": 21.5,
+      "value_text": "21",
+      "color": "blue",
+      "sync": "Meta"
+     },
+     {
+      "label": "Microsoft",
+      "value": 25.7,
+      "value_text": "26",
+      "color": "blue",
+      "sync": "Microsoft"
+     },
+     {
+      "label": "Apple",
+      "value": 39.9,
+      "value_text": "40",
+      "color": "blue",
+      "sync": "Apple"
+     },
+     {
+      "label": "Tesla",
+      "value": 440,
+      "value_text": "440",
+      "color": "warm",
+      "sync": "Tesla",
+      "tope": true
+     }
+    ],
+    "pre": "trailing 12-month P/E",
+    "titulo": "LOWER = CHEAPER",
+    "vmax": 42,
+    "nota": "Yahoo Finance · Nov 27, 2026 close",
+    "nota_color": "grey"
+   }
+  },
+  {
+   "texto": "And cheap isn't everything: growth matters. Nvidia doubled its sales in a year. Meta and Google grow twenty five percent. Amazon and Apple, twelve. Tesla, zero.",
+   "visual": {
+    "tipo": "ranking",
+    "items": [
+     {
+      "label": "Nvidia",
+      "value": 103,
+      "value_text": "+103%",
+      "color": "green",
+      "sync": "Nvidia"
+     },
+     {
+      "label": "Meta",
+      "value": 26,
+      "value_text": "+26%",
+      "color": "green",
+      "sync": "Meta"
+     },
+     {
+      "label": "Google",
+      "value": 25,
+      "value_text": "+25%",
+      "color": "green",
+      "sync": "Google"
+     },
+     {
+      "label": "Microsoft",
+      "value": 19,
+      "value_text": "+19%",
+      "color": "green",
+      "sync": null
+     },
+     {
+      "label": "Amazon",
+      "value": 12,
+      "value_text": "+12%",
+      "color": "green",
+      "sync": "Amazon"
+     },
+     {
+      "label": "Apple",
+      "value": 12,
+      "value_text": "+12%",
+      "color": "green",
+      "sync": "Apple"
+     },
+     {
+      "label": "Tesla",
+      "value": 0,
+      "value_text": "0%",
+      "color": "warm",
+      "sync": "Tesla"
+     }
+    ],
+    "pre": "sales growth, past year",
+    "titulo": "HOW FAST DO THEY GROW?",
+    "vmax": 103,
+    "nota": "Yahoo Finance · Nov 27, 2026 close",
+    "nota_color": "grey"
+   }
+  },
+  {
+   "texto": "And where's the money going? In the last quarter alone: Amazon, seventy seven billion dollars. Google, fifty one. Microsoft, thirty nine. Meta, thirty four. Mostly A I data centers, packed with Nvidia chips.",
+   "visual": {
+    "tipo": "ranking",
+    "items": [
+     {
+      "label": "Amazon",
+      "value": 77,
+      "value_text": "$77B",
+      "color": "blue",
+      "sync": "Amazon"
+     },
+     {
+      "label": "Google",
+      "value": 51,
+      "value_text": "$51B",
+      "color": "blue",
+      "sync": "Google"
+     },
+     {
+      "label": "Microsoft",
+      "value": 39,
+      "value_text": "$39B",
+      "color": "blue",
+      "sync": "Microsoft"
+     },
+     {
+      "label": "Meta",
+      "value": 34,
+      "value_text": "$34B",
+      "color": "blue",
+      "sync": "Meta"
+     }
+    ],
+    "pre": "capex, last quarter",
+    "titulo": "THE AI SPENDING SPREE",
+    "y": 600,
+    "alto_fila": 150,
+    "nota": "…and the chips come from Nvidia",
+    "nota_sync": "chips"
+   }
+  },
+  {
+   "texto": "The verdict, by the numbers: on P E, the cheapest are Google and Nvidia. But Nvidia grows much faster, and on analysts' expected profits its P E drops to about ten. The priciest, Tesla. Careful: Nvidia is cheap for a reason, its CEO crisis.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "CHEAPEST",
+     "value": "NVIDIA",
+     "sub": "P/E 16 · expected ~10",
+     "color": "green",
+     "sync": "cheapest"
+    },
+    "right": {
+     "label": "PRICIEST",
+     "value": "TESLA",
+     "sub": "P/E 440",
+     "color": "warm",
+     "sync": "priciest"
+    }
+   }
+  },
+  {
+   "texto": "This is educational, not investment advice. Which one do you think is cheapest? Comment below.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "WHICH ONE IS",
+     "CHEAPEST?"
+    ],
+    "syncs": [
+     null,
+     "cheapest"
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

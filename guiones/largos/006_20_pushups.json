@@ -1,0 +1,686 @@
+{
+ "titulo": "What happens to your body if you do 20 push-ups a day? (backed by science)",
+ "idioma": "en",
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "pausa": 0.4,
+ "intro_capitulo": "Intro",
+ "miniatura": {
+  "estilo": "monito",
+  "lineas": [
+   "20 PUSH-UPS",
+   "A DAY"
+  ],
+  "colores": [
+   "negro",
+   "rojo"
+  ],
+  "chip": "WHAT HAPPENS TO YOUR BODY?",
+  "monito": {
+   "pose": "flexion",
+   "cara": "esfuerzo",
+   "sudor": true,
+   "brillo": [
+    "pecho",
+    "brazos"
+   ]
+  },
+  "t": 0.9
+ },
+ "descripcion": "What happens to your body if you do 20 push-ups every day? How much weight you push (≈64% of body weight; 49% on your knees), which muscles you train, week-one soreness, why week two feels easier (nervous system), whether push-ups build muscle like the bench press (Kikuchi & Nakazato, 2017), how many calories they burn (≈10 kcal for a 70 kg person), the Harvard study of 1,104 firefighters (40+ push-ups: 96% fewer cardiovascular events than fewer than 10; an association, not proof of cause, active men only) and the 16-study meta-analysis on 30–60 min of strength training per week. Educational content; if you have an injury or medical condition, check with a professional.",
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6484614/ (Yang et al., JAMA Netw Open 2019)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864/ (Kikuchi & Nakazato, J Exerc Sci Fit 2017)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9209691/ (Momma et al., Br J Sports Med 2022)",
+  "https://ojs.ub.uni-konstanz.de/cpa/article/view/4457 (Ebben et al., kinetics of push-up variations)",
+  "https://pacompendium.com/ (Compendium of Physical Activities)"
+ ],
+ "hashtags": [
+  "#pushups",
+  "#exercise",
+  "#health",
+  "#fitness",
+  "#science"
+ ],
+ "escenas": [
+  {
+   "texto": "What happens to your body if you do twenty push-ups every day? It sounds like nothing. But a Harvard study found that the number of push-ups you can do says a lot about your heart. Let's go week by week, with what the studies say.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "contador": {
+      "hasta": 20,
+      "x": 540,
+      "y": 760
+     },
+     "sudor": true
+    },
+    "pre": "what happens to your body?",
+    "titulo": "20 PUSH-UPS A DAY",
+    "titulo_sync": "push",
+    "puntos": [
+     {
+      "texto": "What muscles you train",
+      "sync": "sounds",
+      "icono": "1"
+     },
+     {
+      "texto": "Week by week",
+      "sync": "week",
+      "icono": "2"
+     },
+     {
+      "texto": "The Harvard finding",
+      "sync": "harvard",
+      "icono": "3"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "First: how much weight you're lifting. In a regular push-up, your arms push about sixty four percent of your body weight. If you weigh seventy kilos, that's around forty five kilos every rep.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "brillo": [
+      "pecho",
+      "brazos"
+     ],
+     "brillo_sync": "arms"
+    },
+    "pre": "how much you push",
+    "titulo": "64% OF YOUR WEIGHT",
+    "titulo_sync": "sixty",
+    "cifra": {
+     "valor": "≈ 45 kg",
+     "sub": "if you weigh 70 kg (154 lb)",
+     "sync": "forty"
+    },
+    "fuente": "Ebben et al., cited in Kikuchi & Nakazato (2017)"
+   }
+  },
+  {
+   "texto": "On your knees, it drops to about forty nine percent. That's the perfect way to start if you can't do twenty yet.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "ritmo": 2.2
+    },
+    "pre": "easier to start",
+    "titulo": "KNEES: 49%",
+    "titulo_sync": "knees",
+    "puntos": [
+     {
+      "texto": "Regular: 64% of body weight",
+      "sync": "drops",
+      "color": "blue"
+     },
+     {
+      "texto": "Knees: 49%",
+      "sync": "forty",
+      "color": "green"
+     }
+    ],
+    "fuente": "Ebben et al., cited in Kikuchi & Nakazato (2017)"
+   }
+  },
+  {
+   "texto": "And it's not just chest. A push-up works your chest, the front of your shoulders and your triceps. And since you hold your body straight like a plank, it works your abs too.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "brillo": [
+      "pecho",
+      "hombros",
+      "brazos",
+      "abdomen"
+     ],
+     "brillo_sync": "chest"
+    },
+    "pre": "what you train",
+    "titulo": "NOT JUST CHEST",
+    "titulo_sync": "chest",
+    "puntos": [
+     {
+      "texto": "Chest",
+      "sync": "chest",
+      "icono": "💪"
+     },
+     {
+      "texto": "Shoulders",
+      "sync": "shoulders",
+      "icono": "💪"
+     },
+     {
+      "texto": "Triceps",
+      "sync": "triceps",
+      "icono": "💪"
+     },
+     {
+      "texto": "Abs",
+      "sync": "abs",
+      "icono": "🧱"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Week one. The soreness.",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 1,
+    "titulo": "Week one",
+    "sub": "the soreness"
+   }
+  },
+  {
+   "texto": "If you're not used to it, the first days will hurt. But the soreness doesn't hit right away: it shows up a day or two later, and can last up to three days. It's called delayed onset muscle soreness.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "cansado",
+     "cara": "dolor",
+     "brillo": [
+      "pecho",
+      "brazos"
+     ],
+     "brillo_sync": "hurt",
+     "sudor": true
+    },
+    "pre": "delayed onset muscle soreness",
+    "titulo": "IT COMES LATER",
+    "titulo_sync": "hurt",
+    "cifra": {
+     "valor": "24–72 h",
+     "sub": "after the workout",
+     "sync": "day",
+     "color": "warm"
+    }
+   }
+  },
+  {
+   "texto": "It's normal: your muscle is adapting to a new effort. And the good news is that, with the same exercise, next week it'll barely hurt. Your body already learned.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "saludo",
+     "cara": "feliz"
+    },
+    "pre": "the good news",
+    "titulo": "IT HURTS LESS NEXT TIME",
+    "titulo_sync": "good",
+    "puntos": [
+     {
+      "texto": "The muscle adapts",
+      "sync": "adapting",
+      "color": "green"
+     },
+     {
+      "texto": "Week 2 barely hurts",
+      "sync": "next",
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Week two. The brain trick.",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 2,
+    "titulo": "Week two",
+    "sub": "the brain trick"
+   }
+  },
+  {
+   "texto": "In week two, suddenly, the twenty feel easier. Did the muscle grow already? Not much yet. What improves first is your nervous system: it learns to fire more fibers at once, and to coordinate them better.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "pensando",
+     "accesorio": {
+      "emoji": "🧠",
+      "sync": "nervous",
+      "dx": 170,
+      "dy": -120
+     }
+    },
+    "pre": "why is it easier?",
+    "titulo": "IT'S YOUR BRAIN",
+    "titulo_sync": "nervous",
+    "puntos": [
+     {
+      "texto": "Fires more fibers at once",
+      "sync": "fibers",
+      "color": "blue"
+     },
+     {
+      "texto": "Coordinates them better",
+      "sync": "coordinate",
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "That's why, in the first weeks of training, strength goes up faster than muscle size.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "musculo",
+     "cara": "sorprendido"
+    },
+    "pre": "the first weeks",
+    "titulo": "STRENGTH BEFORE SIZE",
+    "titulo_sync": "strength",
+    "puntos": [
+     {
+      "texto": "Strength: up fast",
+      "sync": "strength",
+      "color": "green",
+      "icono": "↑"
+     },
+     {
+      "texto": "Size: up slowly",
+      "sync": "size",
+      "color": "warm",
+      "icono": "↗"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Weeks three and four. Does the muscle grow?",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 3,
+    "titulo": "Weeks 3 and 4",
+    "sub": "does the muscle grow?"
+   }
+  },
+  {
+   "texto": "Do push-ups really build muscle? In a Japanese study from twenty seventeen, they compared push-ups with bench press, at a similar load, twice a week for eight weeks.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "brillo": [
+      "pecho"
+     ],
+     "brillo_sync": "muscle"
+    },
+    "pre": "push-ups vs. bench press",
+    "titulo": "THE EXPERIMENT",
+    "titulo_sync": "study",
+    "puntos": [
+     {
+      "texto": "Same load",
+      "sync": "load",
+      "color": "blue"
+     },
+     {
+      "texto": "Twice a week",
+      "sync": "twice",
+      "color": "blue"
+     },
+     {
+      "texto": "8 weeks",
+      "sync": "eight",
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The result? Similar gains in muscle and strength. Push-ups worked as well as the bench press.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "musculo",
+     "brillo": [
+      "pecho",
+      "brazos"
+     ],
+     "brillo_sync": "result"
+    },
+    "pre": "the result",
+    "titulo": "JUST AS EFFECTIVE",
+    "titulo_sync": "similar",
+    "captura": {
+     "src": "flex_kikuchi_pmc.png",
+     "recorte": [
+      0,
+      0.09816999849691868,
+      1,
+      0.10192770178866677
+     ],
+     "resaltar": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "resaltar_sync": "similar",
+     "fuente": "Kikuchi & Nakazato, J Exerc Sci Fit (2017)",
+     "sync": "result",
+     "alto_max": 380
+    }
+   }
+  },
+  {
+   "texto": "But careful, there's a catch. Once twenty push-ups stop being hard, the muscle has no reason to keep growing. To keep improving you need to get closer to fatigue: more reps, slower reps, or feet up.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "ritmo": 3.0,
+     "cara": "esfuerzo",
+     "sudor": true
+    },
+    "pre": "the catch",
+    "titulo": "IF IT'S EASY, IT WON'T GROW",
+    "titulo_sync": "catch",
+    "puntos": [
+     {
+      "texto": "More reps",
+      "sync": "reps",
+      "color": "warm"
+     },
+     {
+      "texto": "3-second lowering",
+      "sync": "slower",
+      "color": "warm"
+     },
+     {
+      "texto": "Feet elevated",
+      "sync": "feet",
+      "color": "warm"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And fat?",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 4,
+    "titulo": "And fat?",
+    "sub": "the bad news"
+   }
+  },
+  {
+   "texto": "What about belly fat? Here's the bad news. Twenty push-ups take about a minute, and burn roughly ten calories for a seventy kilo person. Less than a cookie.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "pensando",
+     "accesorio": {
+      "emoji": "🍪",
+      "sync": "cookie",
+      "dx": 170,
+      "dy": -120
+     }
+    },
+    "pre": "calories in 20 push-ups",
+    "titulo": "ALMOST NOTHING",
+    "titulo_sync": "bad",
+    "cifra": {
+     "valor": "≈ 10 kcal",
+     "sub": "70 kg person · 1 minute",
+     "sync": "ten",
+     "color": "warm"
+    },
+    "fuente": "Compendium of Physical Activities: vigorous calisthenics ≈ 8 METs"
+   }
+  },
+  {
+   "texto": "Losing fat depends mostly on what you eat and how much you move during the day. Push-ups build muscle. They're not a fat-burning machine.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "parado"
+    },
+    "pre": "what each one does",
+    "titulo": "MUSCLE ≠ FAT BURN",
+    "titulo_sync": "fat",
+    "puntos": [
+     {
+      "texto": "Fat: food and daily movement",
+      "sync": "eat",
+      "color": "warm"
+     },
+     {
+      "texto": "Push-ups: muscle and strength",
+      "sync": "build",
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The Harvard finding.",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 5,
+    "titulo": "The Harvard finding",
+    "sub": "push-ups and your heart"
+   }
+  },
+  {
+   "texto": "Now, the most surprising part. Harvard researchers followed one thousand one hundred four firefighters for ten years. Those who could do more than forty push-ups had ninety six percent fewer cardiovascular events than those who did fewer than ten.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "brillo": [
+      "pecho"
+     ],
+     "brillo_sync": "forty"
+    },
+    "pre": "1,104 firefighters · 10 years",
+    "titulo": "40+ PUSH-UPS: −96%",
+    "titulo_sync": "forty",
+    "captura": {
+     "src": "flex_yang_pmc.png",
+     "recorte": [
+      0,
+      0.11248770626161075,
+      1,
+      0.11651732051141951
+     ],
+     "resaltar": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "resaltar_sync": "ninety",
+     "fuente": "Yang et al., JAMA Network Open (2019)",
+     "sync": "researchers",
+     "alto_max": 380
+    }
+   }
+  },
+  {
+   "texto": "But careful how you read this. It doesn't mean push-ups protect your heart on their own. Being able to do many is a sign of how fit you are. And the study only included active men, so it doesn't apply equally to everyone.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "pensando"
+    },
+    "pre": "how to read the study",
+    "titulo": "IT'S A SIGNAL",
+    "titulo_sync": "sign",
+    "puntos": [
+     {
+      "texto": "Doesn't prove cause and effect",
+      "sync": "own",
+      "color": "warm",
+      "icono": "!"
+     },
+     {
+      "texto": "Measures how fit you are",
+      "sync": "sign",
+      "color": "green",
+      "icono": "✓"
+     },
+     {
+      "texto": "Only active men",
+      "sync": "men",
+      "color": "warm",
+      "icono": "!"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And there's more. An analysis of sixteen studies found that thirty to sixty minutes a week of strength training is linked to a ten to twenty percent lower risk of dying from any cause.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "musculo",
+     "cara": "feliz"
+    },
+    "pre": "16 studies",
+    "titulo": "30–60 MIN A WEEK",
+    "titulo_sync": "thirty",
+    "captura": {
+     "src": "flex_momma_pmc.png",
+     "recorte": [
+      0,
+      0.04800023630885567,
+      1,
+      0.04984147614265178
+     ],
+     "resaltar": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "resaltar_sync": "thirty",
+     "fuente": "Momma et al., Br J Sports Med (2022)",
+     "sync": "analysis",
+     "alto_max": 380
+    }
+   }
+  },
+  {
+   "texto": "Your plan.",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 6,
+    "titulo": "Your plan",
+    "sub": "how to start today"
+   }
+  },
+  {
+   "texto": "So, is it worth doing twenty push-ups a day? Yes, especially if you don't do any strength training right now. It's free, you don't need a gym, and in a month you'll feel the difference.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "saludo",
+     "cara": "feliz"
+    },
+    "pre": "is it worth it?",
+    "titulo": "YES",
+    "titulo_sync": "worth",
+    "puntos": [
+     {
+      "texto": "Free",
+      "sync": "free",
+      "color": "green",
+      "icono": "✓"
+     },
+     {
+      "texto": "No gym needed",
+      "sync": "gym",
+      "color": "green",
+      "icono": "✓"
+     },
+     {
+      "texto": "You'll feel it in a month",
+      "sync": "month",
+      "color": "green",
+      "icono": "✓"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "If you can't do twenty yet, start on your knees or with your hands on a table. Watch your form: body straight, elbows at about forty five degrees, and lower until your chest almost touches the floor. If you have an injury, check with a professional first.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "ritmo": 2.6
+    },
+    "pre": "form",
+    "titulo": "DO IT RIGHT",
+    "titulo_sync": "form",
+    "puntos": [
+     {
+      "texto": "Body straight like a plank",
+      "sync": "straight",
+      "color": "blue"
+     },
+     {
+      "texto": "Elbows at about 45°",
+      "sync": "elbows",
+      "color": "blue"
+     },
+     {
+      "texto": "Chest almost to the floor",
+      "sync": "chest",
+      "color": "blue"
+     },
+     {
+      "texto": "Injured? Check first",
+      "sync": "injury",
+      "color": "warm",
+      "icono": "!"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And when twenty feels easy, level up. Comment challenge if you're starting today, and see you in the next one: what happens to your body if…?",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "saludo",
+     "cara": "feliz",
+     "boton": "SUBSCRIBE",
+     "boton_sync": "next"
+    },
+    "pre": "are you in?",
+    "titulo": "COMMENT \"CHALLENGE\"",
+    "titulo_sync": "challenge",
+    "puntos": [
+     {
+      "texto": "More reps",
+      "sync": "level",
+      "color": "warm"
+     },
+     {
+      "texto": "Slower",
+      "sync": "level",
+      "color": "warm"
+     },
+     {
+      "texto": "Feet up",
+      "sync": "level",
+      "color": "warm"
+     }
+    ]
+   }
+  }
+ ]
+}

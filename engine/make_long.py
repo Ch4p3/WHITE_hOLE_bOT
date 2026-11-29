@@ -1133,7 +1133,7 @@ def _thumb_monito(cfg, path):
         colr = (16, 16, 20) if m.get("colores", ["negro", "rojo"])[i % 2] == "negro" else (226, 36, 36)
         size = fit(d, ln, 230, "black", 1080)
         d.text((80, y), ln, font=font(size, "black"), fill=colr, anchor="lm")
-        y += int(size * 1.18)
+        y += int(size * 1.32)
     if m.get("chip"):
         chip(d, 80, y + 50, m["chip"], 62, fill=(255, 138, 76), fg=(16, 16, 20), weight="black", anchor="lm")
     img.resize((1280, 720), Image.LANCZOS).save(path, quality=92)

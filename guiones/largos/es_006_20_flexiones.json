@@ -1,0 +1,687 @@
+{
+ "titulo": "¿Qué le pasa a tu cuerpo si haces 20 flexiones al día? (según la ciencia)",
+ "idioma": "es",
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pausa": 0.4,
+ "intro_capitulo": "Intro",
+ "miniatura": {
+  "estilo": "monito",
+  "lineas": [
+   "20 FLEXIONES",
+   "AL DÍA"
+  ],
+  "colores": [
+   "negro",
+   "rojo"
+  ],
+  "chip": "¿QUÉ LE PASA A TU CUERPO?",
+  "monito": {
+   "pose": "flexion",
+   "cara": "esfuerzo",
+   "sudor": true,
+   "brillo": [
+    "pecho",
+    "brazos"
+   ]
+  },
+  "t": 0.9
+ },
+ "descripcion": "¿Qué le pasa a tu cuerpo si haces 20 flexiones todos los días? Cuánto peso empujas (≈64 % de tu peso; 49 % con rodillas), qué músculos trabajas, el dolor de la primera semana, por qué la segunda ya es más fácil (sistema nervioso), si las flexiones construyen músculo como el press de banca (Kikuchi y Nakazato, 2017), cuántas calorías queman (≈10 kcal, persona de 70 kg), el estudio de Harvard con 1.104 bomberos (más de 40 flexiones: 96 % menos eventos cardiovasculares que menos de 10; asociación, no causa, solo hombres activos) y el metaanálisis de 16 estudios sobre 30–60 min de fuerza por semana. Contenido educativo; si tienes una lesión o condición médica, consulta a un profesional.",
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6484614/ (Yang et al., JAMA Netw Open 2019)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864/ (Kikuchi y Nakazato, J Exerc Sci Fit 2017)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9209691/ (Momma et al., Br J Sports Med 2022)",
+  "https://ojs.ub.uni-konstanz.de/cpa/article/view/4457 (Ebben et al., cinética de variantes de flexiones)",
+  "https://pacompendium.com/ (Compendio de Actividades Físicas)"
+ ],
+ "hashtags": [
+  "#flexiones",
+  "#ejercicio",
+  "#salud",
+  "#fitness",
+  "#ciencia",
+  "#WhiteHole"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo si haces veinte flexiones todos los días? Parece poquito. Pero un estudio de Harvard encontró que las flexiones que puedes hacer dicen mucho de tu corazón. Vamos semana por semana, con lo que dicen los estudios.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "contador": {
+      "hasta": 20,
+      "x": 540,
+      "y": 760
+     },
+     "sudor": true
+    },
+    "pre": "¿qué le pasa a tu cuerpo?",
+    "titulo": "20 FLEXIONES AL DÍA",
+    "titulo_sync": "flexiones",
+    "puntos": [
+     {
+      "texto": "Qué músculos trabajas",
+      "sync": "parece",
+      "icono": "1"
+     },
+     {
+      "texto": "Semana por semana",
+      "sync": "semana",
+      "icono": "2"
+     },
+     {
+      "texto": "El dato de Harvard",
+      "sync": "harvard",
+      "icono": "3"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Primero: cuánto peso estás levantando. En una flexión normal, tus brazos empujan cerca del sesenta y cuatro por ciento de tu peso. Si pesas setenta kilos, son unos cuarenta y cinco kilos en cada repetición.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "brillo": [
+      "pecho",
+      "brazos"
+     ],
+     "brillo_sync": "brazos"
+    },
+    "pre": "cuánto peso empujas",
+    "titulo": "EL 64 % DE TU PESO",
+    "titulo_sync": "sesenta",
+    "cifra": {
+     "valor": "≈ 45 kg",
+     "sub": "si pesas 70 kg",
+     "sync": "cuarenta"
+    },
+    "fuente": "Ebben et al., citado en Kikuchi y Nakazato (2017)"
+   }
+  },
+  {
+   "texto": "Si apoyas las rodillas, baja a cerca del cuarenta y nueve por ciento. Por eso es la forma perfecta de empezar si todavía no puedes con veinte.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "ritmo": 2.2
+    },
+    "pre": "más fácil para empezar",
+    "titulo": "RODILLAS: 49 %",
+    "titulo_sync": "rodillas",
+    "puntos": [
+     {
+      "texto": "Normal: 64 % de tu peso",
+      "sync": "apoyas",
+      "color": "blue"
+     },
+     {
+      "texto": "Rodillas: 49 %",
+      "sync": "cuarenta",
+      "color": "green"
+     }
+    ],
+    "fuente": "Ebben et al., citado en Kikuchi y Nakazato (2017)"
+   }
+  },
+  {
+   "texto": "Y no es solo pecho. La flexión trabaja el pecho, la parte de adelante de los hombros y los tríceps. Y como tienes que mantener el cuerpo recto como una tabla, también trabaja el abdomen.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "brillo": [
+      "pecho",
+      "hombros",
+      "brazos",
+      "abdomen"
+     ],
+     "brillo_sync": "pecho"
+    },
+    "pre": "lo que trabajas",
+    "titulo": "NO ES SOLO PECHO",
+    "titulo_sync": "pecho",
+    "puntos": [
+     {
+      "texto": "Pecho",
+      "sync": "pecho",
+      "icono": "💪"
+     },
+     {
+      "texto": "Hombros",
+      "sync": "hombros",
+      "icono": "💪"
+     },
+     {
+      "texto": "Tríceps",
+      "sync": "tríceps",
+      "icono": "💪"
+     },
+     {
+      "texto": "Abdomen",
+      "sync": "abdomen",
+      "icono": "🧱"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Semana uno. El dolor.",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 1,
+    "titulo": "Semana uno",
+    "sub": "el dolor"
+   }
+  },
+  {
+   "texto": "Si no estás acostumbrado, los primeros días te va a doler. Pero el dolor no llega de inmediato: aparece uno o dos días después, y puede durar hasta tres días. Se llama dolor muscular de aparición tardía.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "cansado",
+     "cara": "dolor",
+     "brillo": [
+      "pecho",
+      "brazos"
+     ],
+     "brillo_sync": "doler",
+     "sudor": true
+    },
+    "pre": "dolor muscular tardío",
+    "titulo": "LLEGA DESPUÉS",
+    "titulo_sync": "doler",
+    "cifra": {
+     "valor": "24–72 h",
+     "sub": "después del ejercicio",
+     "sync": "días",
+     "color": "warm"
+    }
+   }
+  },
+  {
+   "texto": "Es normal: el músculo se está adaptando a un esfuerzo nuevo. Y la buena noticia es que, con el mismo ejercicio, la próxima semana casi no te va a doler. Tu cuerpo ya aprendió.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "saludo",
+     "cara": "feliz"
+    },
+    "pre": "la buena noticia",
+    "titulo": "LA 2ª VEZ DUELE MENOS",
+    "titulo_sync": "buena",
+    "puntos": [
+     {
+      "texto": "El músculo se adapta",
+      "sync": "adaptando",
+      "color": "green"
+     },
+     {
+      "texto": "Casi no duele la semana 2",
+      "sync": "próxima",
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Semana dos. El truco del cerebro.",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 2,
+    "titulo": "Semana dos",
+    "sub": "el truco del cerebro"
+   }
+  },
+  {
+   "texto": "En la segunda semana, de repente, las veinte salen más fáciles. ¿Ya creció el músculo? Todavía no mucho. Lo que mejora primero es tu sistema nervioso: aprende a activar más fibras al mismo tiempo, y a coordinarlas mejor.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "pensando",
+     "accesorio": {
+      "emoji": "🧠",
+      "sync": "nervioso",
+      "dx": 170,
+      "dy": -120
+     }
+    },
+    "pre": "¿por qué ya es más fácil?",
+    "titulo": "ES TU CEREBRO",
+    "titulo_sync": "nervioso",
+    "puntos": [
+     {
+      "texto": "Activa más fibras a la vez",
+      "sync": "fibras",
+      "color": "blue"
+     },
+     {
+      "texto": "Las coordina mejor",
+      "sync": "coordinarlas",
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Por eso, en las primeras semanas de entrenamiento, la fuerza sube más rápido que el tamaño del músculo.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "musculo",
+     "cara": "sorprendido"
+    },
+    "pre": "las primeras semanas",
+    "titulo": "FUERZA ANTES QUE TAMAÑO",
+    "titulo_sync": "fuerza",
+    "puntos": [
+     {
+      "texto": "Fuerza: sube rápido",
+      "sync": "fuerza",
+      "color": "green",
+      "icono": "↑"
+     },
+     {
+      "texto": "Tamaño: sube despacio",
+      "sync": "tamaño",
+      "color": "warm",
+      "icono": "↗"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Semanas tres y cuatro. ¿Crece el músculo?",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 3,
+    "titulo": "Semanas 3 y 4",
+    "sub": "¿crece el músculo?"
+   }
+  },
+  {
+   "texto": "¿Y las flexiones sirven para ganar músculo de verdad? En un estudio japonés de dos mil diecisiete, compararon flexiones con press de banca, con una carga parecida, dos veces por semana durante ocho semanas.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "brillo": [
+      "pecho"
+     ],
+     "brillo_sync": "músculo"
+    },
+    "pre": "flexiones vs. press de banca",
+    "titulo": "EL EXPERIMENTO",
+    "titulo_sync": "estudio",
+    "puntos": [
+     {
+      "texto": "Misma carga",
+      "sync": "carga",
+      "color": "blue"
+     },
+     {
+      "texto": "2 veces por semana",
+      "sync": "dos",
+      "color": "blue"
+     },
+     {
+      "texto": "8 semanas",
+      "sync": "ocho",
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "¿El resultado? Ganancias parecidas de músculo y de fuerza. Las flexiones funcionaron tan bien como el press de banca.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "musculo",
+     "brillo": [
+      "pecho",
+      "brazos"
+     ],
+     "brillo_sync": "resultado"
+    },
+    "pre": "el resultado",
+    "titulo": "IGUAL DE EFECTIVAS",
+    "titulo_sync": "parecidas",
+    "captura": {
+     "src": "flex_kikuchi_pmc.png",
+     "recorte": [
+      0,
+      0.09816999849691868,
+      1,
+      0.10192770178866677
+     ],
+     "resaltar": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "resaltar_sync": "parecidas",
+     "fuente": "Kikuchi y Nakazato, J Exerc Sci Fit (2017)",
+     "sync": "resultado",
+     "alto_max": 380
+    }
+   }
+  },
+  {
+   "texto": "Pero ojo, hay una trampa. Cuando veinte flexiones ya no te cuestan, el músculo deja de tener razones para crecer. Para seguir avanzando hay que acercarse al cansancio: hacer más repeticiones, bajar más lento, o subir los pies.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "ritmo": 3.0,
+     "cara": "esfuerzo",
+     "sudor": true
+    },
+    "pre": "la trampa",
+    "titulo": "SI ES FÁCIL, NO CRECE",
+    "titulo_sync": "trampa",
+    "puntos": [
+     {
+      "texto": "Más repeticiones",
+      "sync": "repeticiones",
+      "color": "warm"
+     },
+     {
+      "texto": "Bajar en 3 segundos",
+      "sync": "lento",
+      "color": "warm"
+     },
+     {
+      "texto": "Pies elevados",
+      "sync": "pies",
+      "color": "warm"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "¿Y la grasa?",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 4,
+    "titulo": "¿Y la grasa?",
+    "sub": "la mala noticia"
+   }
+  },
+  {
+   "texto": "¿Y la barriga? Aquí viene la mala noticia. Veinte flexiones duran como un minuto, y queman alrededor de diez calorías en una persona de setenta kilos. Menos que una galleta.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "pensando",
+     "accesorio": {
+      "emoji": "🍪",
+      "sync": "galleta",
+      "dx": 170,
+      "dy": -120
+     }
+    },
+    "pre": "calorías en 20 flexiones",
+    "titulo": "CASI NADA",
+    "titulo_sync": "mala",
+    "cifra": {
+     "valor": "≈ 10 kcal",
+     "sub": "persona de 70 kg · 1 minuto",
+     "sync": "diez",
+     "color": "warm"
+    },
+    "fuente": "Compendio de Actividades Físicas: calistenia vigorosa ≈ 8 MET"
+   }
+  },
+  {
+   "texto": "Bajar grasa depende sobre todo de lo que comes y de cuánto te mueves en el día. Las flexiones construyen músculo. No son una máquina de quemar grasa.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "parado"
+    },
+    "pre": "lo que sí hace cada cosa",
+    "titulo": "MÚSCULO ≠ QUEMAR GRASA",
+    "titulo_sync": "grasa",
+    "puntos": [
+     {
+      "texto": "Grasa: comida y movimiento diario",
+      "sync": "comes",
+      "color": "warm"
+     },
+     {
+      "texto": "Flexiones: músculo y fuerza",
+      "sync": "construyen",
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "El dato de Harvard.",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 5,
+    "titulo": "El dato de Harvard",
+    "sub": "flexiones y corazón"
+   }
+  },
+  {
+   "texto": "Ahora, el dato que más sorprende. Investigadores de Harvard siguieron durante diez años a mil ciento cuatro bomberos. Los que podían hacer más de cuarenta flexiones tuvieron noventa y seis por ciento menos problemas cardiovasculares que los que hacían menos de diez.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "brillo": [
+      "pecho"
+     ],
+     "brillo_sync": "cuarenta"
+    },
+    "pre": "1.104 bomberos · 10 años",
+    "titulo": "40+ FLEXIONES: −96 %",
+    "titulo_sync": "cuarenta",
+    "captura": {
+     "src": "flex_yang_pmc.png",
+     "recorte": [
+      0,
+      0.11248770626161075,
+      1,
+      0.11651732051141951
+     ],
+     "resaltar": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "resaltar_sync": "noventa",
+     "fuente": "Yang et al., JAMA Network Open (2019)",
+     "sync": "investigadores",
+     "alto_max": 380
+    }
+   }
+  },
+  {
+   "texto": "Pero ojo con cómo se lee esto. No significa que las flexiones protejan el corazón por sí solas. Poder hacer muchas es una señal de qué tan en forma estás. Y el estudio fue solo con hombres activos, así que no aplica igual a todo el mundo.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "pensando"
+    },
+    "pre": "cómo leer el estudio",
+    "titulo": "ES UNA SEÑAL",
+    "titulo_sync": "señal",
+    "puntos": [
+     {
+      "texto": "No prueba causa y efecto",
+      "sync": "solas",
+      "color": "warm",
+      "icono": "!"
+     },
+     {
+      "texto": "Mide qué tan en forma estás",
+      "sync": "señal",
+      "color": "green",
+      "icono": "✓"
+     },
+     {
+      "texto": "Solo hombres activos",
+      "sync": "hombres",
+      "color": "warm",
+      "icono": "!"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Y hay más. Un análisis de dieciséis estudios encontró que entre treinta y sesenta minutos a la semana de ejercicios de fuerza se asocian con diez a veinte por ciento menos riesgo de morir por cualquier causa.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "musculo",
+     "cara": "feliz"
+    },
+    "pre": "16 estudios",
+    "titulo": "30–60 MIN A LA SEMANA",
+    "titulo_sync": "treinta",
+    "captura": {
+     "src": "flex_momma_pmc.png",
+     "recorte": [
+      0,
+      0.04800023630885567,
+      1,
+      0.04984147614265178
+     ],
+     "resaltar": [
+      0.02,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "resaltar_sync": "treinta",
+     "fuente": "Momma et al., Br J Sports Med (2022)",
+     "sync": "análisis",
+     "alto_max": 380
+    }
+   }
+  },
+  {
+   "texto": "Tu plan.",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 6,
+    "titulo": "Tu plan",
+    "sub": "cómo empezar hoy"
+   }
+  },
+  {
+   "texto": "Entonces, ¿vale la pena hacer veinte flexiones al día? Sí, sobre todo si hoy no haces ningún ejercicio de fuerza. Es gratis, no necesitas gimnasio, y en un mes vas a notar la diferencia.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "saludo",
+     "cara": "feliz"
+    },
+    "pre": "¿vale la pena?",
+    "titulo": "SÍ",
+    "titulo_sync": "vale",
+    "puntos": [
+     {
+      "texto": "Gratis",
+      "sync": "gratis",
+      "color": "green",
+      "icono": "✓"
+     },
+     {
+      "texto": "Sin gimnasio",
+      "sync": "gimnasio",
+      "color": "green",
+      "icono": "✓"
+     },
+     {
+      "texto": "Lo notas en un mes",
+      "sync": "mes",
+      "color": "green",
+      "icono": "✓"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Si todavía no puedes con veinte, empieza con las rodillas o con las manos en una mesa. Cuida la técnica: el cuerpo recto, los codos a unos cuarenta y cinco grados, y baja hasta que el pecho casi toque el piso. Si tienes una lesión, consulta primero.",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "flexion",
+     "ritmo": 2.6
+    },
+    "pre": "la técnica",
+    "titulo": "HAZLA BIEN",
+    "titulo_sync": "técnica",
+    "puntos": [
+     {
+      "texto": "Cuerpo recto como una tabla",
+      "sync": "recto",
+      "color": "blue"
+     },
+     {
+      "texto": "Codos a unos 45°",
+      "sync": "codos",
+      "color": "blue"
+     },
+     {
+      "texto": "Pecho casi al piso",
+      "sync": "pecho",
+      "color": "blue"
+     },
+     {
+      "texto": "Con lesión: consulta",
+      "sync": "lesión",
+      "color": "warm",
+      "icono": "!"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Y cuando veinte te parezcan fáciles, súbele. Comenta reto si empiezas hoy, y nos vemos en el próximo: ¿qué le pasa a tu cuerpo si…?",
+   "visual": {
+    "tipo": "monito_panel",
+    "monito": {
+     "pose": "saludo",
+     "cara": "feliz",
+     "boton": "SUSCRÍBETE",
+     "boton_sync": "próximo"
+    },
+    "pre": "¿te animas?",
+    "titulo": "COMENTA «RETO»",
+    "titulo_sync": "reto",
+    "puntos": [
+     {
+      "texto": "Más repeticiones",
+      "sync": "súbele",
+      "color": "warm"
+     },
+     {
+      "texto": "Más lento",
+      "sync": "súbele",
+      "color": "warm"
+     },
+     {
+      "texto": "Pies elevados",
+      "sync": "súbele",
+      "color": "warm"
+     }
+    ]
+   }
+  }
+ ]
+}

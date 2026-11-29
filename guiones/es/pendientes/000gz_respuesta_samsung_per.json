@@ -1,0 +1,218 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Respuestas",
+ "titulo": "¿Samsung con PER de 3? Respondemos a un comentario 📊",
+ "descripcion": "Respuesta al comentario de @samuelkim3203 («Samsung pe 3 or less») en nuestro video de las 7 magníficas. Datos: PER de los últimos 12 meses 5,62 y PER proyectado 2,49 al cierre del 27 nov 2026 (stockanalysis.com; companiesmarketcap muestra 9,9, con datos de ganancias más atrasados). Samsung T3 2026: ventas de 195,3 billones de wones y utilidad operativa de 107,4 billones; la división de chips (DS) vendió 147,1 billones y ganó 106,5; celulares y redes 37,7 (pérdida de 0,6); TV y electrodomésticos 13,9 (pérdida de 0,2); pantallas (SDC) 8,0 (ganancia de 1,1). La acción pasó de 262.000 wones (8 oct, The Korea Herald) a 179.100 (27 nov). Samsung Securities estimó a inicios de noviembre que el precio ya reflejaba una caída de ~46 % en los precios de la memoria. En 2023 la utilidad operativa cayó 84,9 % (de 43,4 a 6,6 billones) y el PER de fin de año fue 36,1 (2022: 6,5). Contenido educativo, no es recomendación de inversión. Imágenes: Wikimedia Commons (John McMaster, CC BY 4.0; oblea, CC BY 2.0).",
+ "hashtags": "#samsung #bolsa #inversion #PER #economia #WhiteHole #reels",
+ "fuentes": [
+  "https://stockanalysis.com/quote/krx/005930/statistics/",
+  "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+  "https://mbiz.heraldcorp.com/article/10897545",
+  "https://fourweekmba.com/ai-broker-says-samsung-sk-hynix-price-in-46-36-memory-drops/",
+  "https://companiesmarketcap.com/samsung/pe-ratio/",
+  "https://news.samsung.com/nl/samsung-electronics-announces-fourth-quarter-and-fy-2023-results"
+ ],
+ "escenas": [
+  {
+   "texto": "Samuel nos comentó: Samsung tiene un PER de tres o menos. Revisamos: tiene razón a medias.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "RESPONDIENDO A @samuelkim3203",
+    "word": "«PER 3 O MENOS»",
+    "sub": "“Samsung pe 3 or less”",
+    "sync": "samsung",
+    "color": "warm",
+    "size": 120,
+    "sub_sync": "razón"
+   }
+  },
+  {
+   "texto": "Con las ganancias de los últimos doce meses, Samsung cotiza a un PER de cinco coma seis. Con las que esperan los analistas, dos coma cinco. Nvidia, dieciséis.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "PER al 27 de noviembre",
+    "titulo": "¿QUÉ TAN BARATA?",
+    "items": [
+     {
+      "label": "Nvidia",
+      "value": 16.0,
+      "value_text": "16",
+      "color": "blue",
+      "sync": "nvidia"
+     },
+     {
+      "label": "Samsung (12 m)",
+      "value": 5.6,
+      "value_text": "5,6",
+      "color": "warm",
+      "sync": "cinco"
+     },
+     {
+      "label": "Samsung (proy.)",
+      "value": 2.5,
+      "value_text": "2,5",
+      "color": "green",
+      "sync": "analistas",
+      "resaltar": true
+     }
+    ],
+    "nota": "Fuente: stockanalysis.com · cierre del 27 nov 2026",
+    "ancho_etiqueta": 400,
+    "y": 620,
+    "alto_fila": 150
+   }
+  },
+  {
+   "texto": "¿Por qué tan barata? Gana muchísimo: ciento siete billones de wones de utilidad operativa en el tercer trimestre, un récord.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "utilidad operativa · 3.er trimestre 2026",
+    "word": "₩107,4 BILLONES",
+    "sub": "Fuente: Samsung, informe del 29 oct 2026",
+    "sync": "ciento",
+    "color": "green",
+    "size": 120,
+    "sub_sync": "récord"
+   }
+  },
+  {
+   "texto": "Pero mira de dónde sale: los chips vendieron ciento cuarenta y siete billones y ganaron ciento seis coma cinco. Celulares, televisores y electrodomésticos perdieron plata.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "ventas por división · billones de wones",
+    "titulo": "¿DE DÓNDE SALE?",
+    "items": [
+     {
+      "label": "Chips",
+      "value": 147.1,
+      "value_text": "147,1 · gana 106,5",
+      "color": "green",
+      "sync": "chips",
+      "resaltar": true
+     },
+     {
+      "label": "Celulares",
+      "value": 37.7,
+      "value_text": "37,7 · pierde 0,6",
+      "color": "warm",
+      "sync": "celulares"
+     },
+     {
+      "label": "TV y hogar",
+      "value": 13.9,
+      "value_text": "13,9 · pierde 0,2",
+      "color": "warm",
+      "sync": "televisores"
+     },
+     {
+      "label": "Pantallas",
+      "value": 8.0,
+      "value_text": "8,0 · gana 1,1",
+      "color": "blue",
+      "sync": "plata"
+     }
+    ],
+    "nota": "Fuente: Samsung, resultados del 3.er trimestre 2026",
+    "ancho_etiqueta": 320,
+    "y": 600,
+    "alto_fila": 140
+   }
+  },
+  {
+   "texto": "El noventa y nueve por ciento de la ganancia viene de los chips, sobre todo de memoria, cuyo precio sube y baja como montaña rusa.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Wafer - 2.jpg",
+    "titulo": "99 % DE LA GANANCIA",
+    "titulo_sync": "noventa",
+    "chip": "106,5 de 107,4 billones vienen de los chips",
+    "chip_sync": "memoria",
+    "chip_color": "green",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "Por eso, pese al récord, la acción cayó treinta y dos por ciento desde octubre. Según Samsung Securities, el precio ya descuenta una caída de cerca de cuarenta y seis por ciento en la memoria.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "LA ACCIÓN",
+     "value": "−32 %",
+     "sub": "262.000 → 179.100 wones",
+     "color": "warm",
+     "sync": "cayó"
+    },
+    "right": {
+     "label": "LA MEMORIA",
+     "value": "−46 %",
+     "sub": "ya descontada · Samsung Sec.",
+     "color": "blue",
+     "sync": "descuenta"
+    }
+   }
+  },
+  {
+   "texto": "Ya pasó: en dos mil veintidós su PER era seis coma cinco. En dos mil veintitrés saltó a treinta y seis, porque la utilidad se desplomó ochenta y cinco por ciento.",
+   "visual": {
+    "tipo": "captura",
+    "src": "samsung_pe_historia.png",
+    "recorte": [
+     0,
+     0.36384096024006,
+     1,
+     0.4088522130532633
+    ],
+    "resaltar": [
+     0.02,
+     0.49,
+     0.98,
+     0.83
+    ],
+    "resaltar_sync": "veintitrés",
+    "pre": "el PER de Samsung por año",
+    "titulo": "YA PASÓ EN 2023",
+    "fuente": "companiesmarketcap.com; utilidad 2023: Samsung",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "En un negocio cíclico, el PER se ve más bajo justo en la cima de las ganancias. ¿Ganga o trampa? Depende de la memoria. Esto es educativo, no una recomendación.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Package top - Samsung K4H280838D - John McMaster.jpg",
+    "titulo": "¿GANGA O TRAMPA?",
+    "titulo_sync": "ganga",
+    "chip": "chip de memoria DRAM de Samsung",
+    "chip_sync": "cíclico",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "Gracias por la pregunta, Samuel. ¿Tú qué ves en Samsung? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿GANGA",
+     "O",
+     "TRAMPA?"
+    ],
+    "syncs": [
+     "gracias",
+     null,
+     "samsung"
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ]
+}

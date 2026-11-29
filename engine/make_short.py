@@ -868,8 +868,9 @@ def v_mercado(img, d, t, sc, p):
             d.line([xx, yy, min(xx + 26, bx1), yy], fill=c2, width=4); xx += 44
         if nv.get("texto"):
             f = font(34, "xbold"); tw = d.textlength(nv["texto"], font=f)
-            d.rounded_rectangle([bx0, yy - 50, bx0 + tw + 30, yy - 8], 12, fill=PANEL)
-            d.text((bx0 + 15, yy - 29), nv["texto"], font=f, fill=c2, anchor="lm")
+            ty = yy + 29 if nv.get("abajo") else yy - 29
+            d.rounded_rectangle([bx0, ty - 21, bx0 + tw + 30, ty + 21], 12, fill=PANEL)
+            d.text((bx0 + 15, ty), nv["texto"], font=f, fill=c2, anchor="lm")
     for m in p.get("marcas", []):
         if m["i"] > vis + 0.01: continue
         k = back(prog(t, at(sc, m.get("sync"), 0.3), 0.4))

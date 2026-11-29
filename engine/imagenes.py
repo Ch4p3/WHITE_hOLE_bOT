@@ -53,7 +53,23 @@ def _info(titulos, ancho=1600):
     return out
 
 
+def buscar_pagina(pagina, n=8, wiki="en"):
+    """Imagenes usadas en un articulo de Wikipedia (p. ej. 'wp:Starfish_Prime')."""
+    r = requests.get(f"https://{wiki}.wikipedia.org/w/api.php", headers=UA, timeout=60, params={
+        "action": "query", "format": "json", "prop": "images", "titles": pagina, "imlimit": 100})
+    r.raise_for_status()
+    titulos = [im["title"] for pg in r.json().get("query", {}).get("pages", {}).values()
+               for im in pg.get("images", []) if im["title"].lower().endswith((".jpg", ".jpeg", ".png", ".tif", ".tiff"))]
+    cands = []
+    for i in range(0, len(titulos), 20):
+        cands += _info(titulos[i:i + 20], ancho=800)
+    ok = [c for c in cands if c.get("url") and licencia_ok(c["licencia"]) and c["ancho"] >= 400]
+    return ok[:n]
+
+
 def buscar(consulta, n=8):
+    if consulta.startswith("wp:"):
+        return buscar_pagina(consulta[3:].strip(), n)
     r = requests.get(API, headers=UA, timeout=60, params={
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
         "gsrsearch": f"{consulta} filetype:bitmap", "gsrlimit": 30})

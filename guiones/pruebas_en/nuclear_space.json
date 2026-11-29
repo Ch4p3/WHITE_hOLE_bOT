@@ -8,9 +8,10 @@
  },
  "serie": "News",
  "titulo": "Is Russia building a nuclear bomb for space? It already happened in 1962 ☢️🛰️ #shorts",
- "descripcion": "The U.S. Defense Intelligence Agency (DIA) released \"Challenges to Security in Space 2026\" on October 26, 2026: it says Russia is developing a satellite designed to carry a nuclear weapon, despite the 1967 Outer Space Treaty, which could disable thousands of satellites. The precedent: Starfish Prime (U.S., July 9, 1962), a detonation 400 km above the Pacific; in Hawaii, about 1,450 km away, some 300 streetlights went out, and at least six satellites failed from the radiation, including Telstar 1. Today there are 17,099 active satellites (Jonathan McDowell's catalog, Oct 26, 2026). Russia denies it: Putin said in February 2024 Russia is \"categorically opposed\" to nuclear weapons in space, and the Kremlin accused Washington of using the issue for political ends. We present both sides; this is not independent confirmation. Images: U.S. government and NASA (public domain); Telstar 1 replica (Wikimedia Commons, CC BY 4.0).",
+ "descripcion": "The U.S. Defense Intelligence Agency (DIA) released \"Challenges to Security in Space 2026\" on October 26, 2026: it says Russia is developing a satellite designed to carry a nuclear weapon, despite the 1967 Outer Space Treaty, which could disable thousands of satellites. The precedent: Starfish Prime (U.S., July 9, 1962), a detonation 400 km above the Pacific; in Hawaii, about 1,450 km away, some 300 streetlights went out, and at least six satellites failed from the radiation, including Telstar 1. Today there are 17,099 active satellites (Jonathan McDowell's catalog, Oct 26, 2026). Russia denies it: Putin said in February 2024 Russia is \"categorically opposed\" to nuclear weapons in space, and the Kremlin accused Washington of using the issue for political ends. In April 2024 Russia vetoed a U.S.-Japan U.N. Security Council resolution reaffirming the ban (13 in favor, Russia against, China abstaining); Moscow said it should cover all weapons in space, not just weapons of mass destruction. The treaty was signed by the Soviet Union; Russia inherited it as the continuing state. We present both sides; this is not independent confirmation. Images: U.S. government and NASA (public domain); Telstar 1 replica (Wikimedia Commons, CC BY 4.0).",
  "hashtags": "#news #space #russia #satellites #starlink #gps #shorts",
  "fuentes": [
+  "https://www.pbs.org/newshour/world/russia-vetoes-un-resolution-on-preventing-nuclear-arms-race-in-space",
   "https://defence-industry.eu/defense-intelligence-agency-says-russian-nuclear-satellite-program-could-threaten-thousands-of-spacecraft/",
   "https://www.pbs.org/newshour/world/putin-denies-u-s-claims-that-russia-intends-to-deploy-nuclear-weapons-in-space",
   "https://en.wikipedia.org/wiki/Starfish_Prime",
@@ -56,7 +57,7 @@
    }
   },
   {
-   "texto": "That's despite the nineteen sixty seven Outer Space Treaty, which Russia signed and which bans nuclear weapons in orbit.",
+   "texto": "That's despite the nineteen sixty seven Outer Space Treaty, signed by the Soviet Union and inherited by Russia, which bans nuclear weapons in orbit.",
    "visual": {
     "tipo": "captura",
     "src": "nuclear_dia_die.png",
@@ -80,7 +81,7 @@
    }
   },
   {
-   "texto": "What would happen? It already happened once. On July ninth, nineteen sixty two, the U.S. set off a bomb four hundred kilometers above the Pacific.",
+   "texto": "It already happened once. On July ninth, nineteen sixty two, the U.S. set off a bomb four hundred kilometers above the Pacific.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Operation Dominic Starfish-Prime nuclear test from plane.jpg",
@@ -173,23 +174,27 @@
    }
   },
   {
-   "texto": "The Kremlin accuses Washington of hyping the threat for politics. Washington insists it's real.",
+   "texto": "In twenty twenty four, the U.S. and Japan asked the U.N. to reaffirm that ban. Russia vetoed it, saying all weapons should be banned, not just nuclear ones.",
    "visual": {
-    "tipo": "versus",
-    "left": {
-     "label": "U.S.",
-     "value": "REAL THREAT",
-     "sub": "2026 intelligence report",
-     "color": "warm",
-     "sync": "washington"
-    },
-    "right": {
-     "label": "RUSSIA",
-     "value": "IT'S FALSE",
-     "sub": "a Washington ploy",
-     "color": "blue",
-     "sync": "kremlin"
-    }
+    "tipo": "captura",
+    "src": "nuclear_veto_pbs.png",
+    "recorte": [
+     0,
+     0.11780438104941417,
+     1,
+     0.1369077941925624
+    ],
+    "resaltar": [
+     0.02,
+     0.0,
+     0.98,
+     0.98
+    ],
+    "resaltar_sync": "vetoed",
+    "pre": "U.N., April 2024",
+    "titulo": "RUSSIA VETOED IT",
+    "fuente": "Associated Press via PBS · Apr 24, 2024",
+    "alto_max": 820
    }
   },
   {

@@ -8,9 +8,10 @@
  },
  "serie": "Noticias",
  "titulo": "¿Rusia prepara una bomba nuclear para el espacio? Ya pasó en 1962 ☢️🛰️",
- "descripcion": "La Agencia de Inteligencia de Defensa de EE. UU. (DIA) publicó el 26 de octubre de 2026 su informe «Challenges to Security in Space 2026»: dice que Rusia desarrolla un satélite diseñado para llevar un arma nuclear, pese al Tratado del Espacio Ultraterrestre de 1967, y que podría inutilizar miles de satélites. El precedente: Starfish Prime (EE. UU., 9 de julio de 1962), una detonación a 400 km de altura sobre el Pacífico; en Hawái, a unos 1.450 km, se apagaron unos 300 faroles y al menos seis satélites fallaron por la radiación, entre ellos el Telstar 1. Hoy hay 17.099 satélites activos (catálogo de Jonathan McDowell, 26 oct 2026). Rusia lo niega: Putin dijo en febrero de 2024 que están «categóricamente en contra» de las armas nucleares en el espacio, y el Kremlin acusó a Washington de usar el tema con fines políticos. Presentamos lo que dicen ambas partes; no es una confirmación independiente. Imágenes: gobierno de EE. UU. y NASA (dominio público); réplica del Telstar 1 (Wikimedia Commons, CC BY 4.0).",
+ "descripcion": "La Agencia de Inteligencia de Defensa de EE. UU. (DIA) publicó el 26 de octubre de 2026 su informe «Challenges to Security in Space 2026»: dice que Rusia desarrolla un satélite diseñado para llevar un arma nuclear, pese al Tratado del Espacio Ultraterrestre de 1967, y que podría inutilizar miles de satélites. El precedente: Starfish Prime (EE. UU., 9 de julio de 1962), una detonación a 400 km de altura sobre el Pacífico; en Hawái, a unos 1.450 km, se apagaron unos 300 faroles y al menos seis satélites fallaron por la radiación, entre ellos el Telstar 1. Hoy hay 17.099 satélites activos (catálogo de Jonathan McDowell, 26 oct 2026). Rusia lo niega: Putin dijo en febrero de 2024 que están «categóricamente en contra» de las armas nucleares en el espacio, y el Kremlin acusó a Washington de usar el tema con fines políticos. En abril de 2024 Rusia vetó en el Consejo de Seguridad de la ONU una resolución de EE. UU. y Japón que reafirmaba la prohibición (13 a favor, Rusia en contra, China se abstuvo); Moscú dijo que debía prohibir todas las armas en el espacio, no solo las de destrucción masiva. El tratado lo firmó la Unión Soviética y Rusia lo heredó como Estado continuador. Presentamos lo que dicen ambas partes; no es una confirmación independiente. Imágenes: gobierno de EE. UU. y NASA (dominio público); réplica del Telstar 1 (Wikimedia Commons, CC BY 4.0).",
  "hashtags": "#noticias #espacio #rusia #satelites #starlink #gps #WhiteHole #reels",
  "fuentes": [
+  "https://www.pbs.org/newshour/world/russia-vetoes-un-resolution-on-preventing-nuclear-arms-race-in-space",
   "https://defence-industry.eu/defense-intelligence-agency-says-russian-nuclear-satellite-program-could-threaten-thousands-of-spacecraft/",
   "https://www.pbs.org/newshour/world/putin-denies-u-s-claims-that-russia-intends-to-deploy-nuclear-weapons-in-space",
   "https://en.wikipedia.org/wiki/Starfish_Prime",
@@ -56,7 +57,7 @@
    }
   },
   {
-   "texto": "Y eso pese al Tratado del Espacio de mil novecientos sesenta y siete, que Rusia firmó y que prohíbe poner armas nucleares en órbita.",
+   "texto": "Y eso pese al Tratado del Espacio de mil novecientos sesenta y siete, que firmó la Unión Soviética y heredó Rusia, y que prohíbe poner armas nucleares en órbita.",
    "visual": {
     "tipo": "captura",
     "src": "nuclear_dia_die.png",
@@ -80,7 +81,7 @@
    }
   },
   {
-   "texto": "¿Y qué pasaría? Ya pasó una vez. El nueve de julio de mil novecientos sesenta y dos, Estados Unidos detonó una bomba a cuatrocientos kilómetros de altura sobre el Pacífico.",
+   "texto": "Ya pasó una vez. El nueve de julio de mil novecientos sesenta y dos, Estados Unidos detonó una bomba a cuatrocientos kilómetros de altura sobre el Pacífico.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Operation Dominic Starfish-Prime nuclear test from plane.jpg",
@@ -122,7 +123,7 @@
    }
   },
   {
-   "texto": "Y eso que en mil novecientos sesenta y dos casi no había satélites. Hoy hay más de diecisiete mil activos.",
+   "texto": "En esa época casi no había satélites. Hoy hay más de diecisiete mil activos.",
    "visual": {
     "tipo": "bigword",
     "pre": "satélites activos hoy",
@@ -173,23 +174,27 @@
    }
   },
   {
-   "texto": "El Kremlin acusa a Washington de inflar la amenaza por política. Washington insiste en que es real.",
+   "texto": "En dos mil veinticuatro, Estados Unidos y Japón pidieron en la ONU reafirmar esa prohibición. Rusia la vetó: quería prohibir todas las armas, no solo las nucleares.",
    "visual": {
-    "tipo": "versus",
-    "left": {
-     "label": "EE. UU.",
-     "value": "AMENAZA REAL",
-     "sub": "informe de inteligencia 2026",
-     "color": "warm",
-     "sync": "washington"
-    },
-    "right": {
-     "label": "RUSIA",
-     "value": "ES FALSO",
-     "sub": "una maniobra de Washington",
-     "color": "blue",
-     "sync": "kremlin"
-    }
+    "tipo": "captura",
+    "src": "nuclear_veto_pbs.png",
+    "recorte": [
+     0,
+     0.11780438104941417,
+     1,
+     0.1369077941925624
+    ],
+    "resaltar": [
+     0.02,
+     0.0,
+     0.98,
+     0.98
+    ],
+    "resaltar_sync": "vetó",
+    "pre": "ONU, abril de 2024",
+    "titulo": "RUSIA VETÓ",
+    "fuente": "Associated Press vía PBS · 24 abr 2024",
+    "alto_max": 820
    }
   },
   {

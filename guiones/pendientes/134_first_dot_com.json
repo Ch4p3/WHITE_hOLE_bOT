@@ -1,0 +1,103 @@
+{
+ "titulo": "The first .com ever was registered in 1985 🌐",
+ "descripcion": "symbolics.com became the first registered .com domain on March 15, 1985. Only six companies registered one that year. By mid-2025 there were about 158 million .com domains.",
+ "hashtags": "#internet #domains #history #tech #shorts",
+ "fuentes": [
+  "https://techcrunch.com/2009/08/27/25-years-later-first-registered-domain-name-changes-hands/",
+  "https://www.nasdaq.com/press-release/dnibcom-reports-internet-has-3717-million-domain-name-registrations-end-second"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first dot com ever registered was symbolics dot com.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "the first .com ever",
+    "word": "symbolics.com",
+    "size": 150,
+    "sync": "symbolics"
+   }
+  },
+  {
+   "texto": "A computer company called Symbolics registered it on March fifteenth, nineteen eighty five. About six years before the web launched.",
+   "visual": {
+    "tipo": "card",
+    "title": "SYMBOLICS",
+    "tag": "MAR 15, 1985",
+    "panel": {
+     "label": "First .com domain ever registered",
+     "value": "day one",
+     "progress": 0.05,
+     "color": "warm",
+     "sync": "registered",
+     "value_sync": "March"
+    }
+   }
+  },
+  {
+   "texto": "In that whole year, only six companies bothered to grab a dot com.",
+   "visual": {
+    "tipo": "counter",
+    "to": 6,
+    "label": "companies with a .com in 1985",
+    "sync": "six"
+   }
+  },
+  {
+   "texto": "By the middle of twenty twenty five, there were about one hundred fifty eight million dot com domains.",
+   "visual": {
+    "tipo": "counter",
+    "to": 158,
+    "suffix": "M",
+    "label": ".com domains (June 2025)",
+    "sync": "hundred"
+   }
+  },
+  {
+   "texto": "From six to one hundred fifty eight million, in forty years.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1985",
+     "value": "6",
+     "sub": "companies",
+     "color": "grey",
+     "sync": "six"
+    },
+    "right": {
+     "label": "2025",
+     "value": "158M",
+     "sub": ".com domains",
+     "color": "blue",
+     "sync": "million"
+    },
+    "badge": {
+     "top": "",
+     "bottom": "40y",
+     "sync": "forty"
+    }
+   }
+  },
+  {
+   "texto": "Every dot com started with one. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "IT ALL",
+     "STARTED",
+     "WITH ONE."
+    ],
+    "syncs": [
+     null,
+     "started",
+     "one"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

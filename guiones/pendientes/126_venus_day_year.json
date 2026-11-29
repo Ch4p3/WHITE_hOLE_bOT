@@ -1,0 +1,110 @@
+{
+ "titulo": "On Venus, a day is longer than a year 🪐",
+ "descripcion": "Venus takes about 243 Earth days to spin once but only 225 Earth days to orbit the Sun. It also spins backwards, so the Sun rises in the west.",
+ "hashtags": "#venus #space #nasa #science #shorts",
+ "fuentes": [
+  "https://spaceplace.nasa.gov/all-about-venus/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "On Venus, one day lasts longer than a whole year. And it gets even stranger.",
+   "visual": {
+    "tipo": "title",
+    "pre": "on Venus…",
+    "lines": [
+     "1 DAY",
+     "> 1 YEAR"
+    ],
+    "colors": [
+     "white",
+     "warm"
+    ],
+    "sync": "day"
+   }
+  },
+  {
+   "texto": "Venus takes about two hundred forty three Earth days to spin around just once.",
+   "visual": {
+    "tipo": "counter",
+    "to": 243,
+    "suffix": " days",
+    "label": "one spin of Venus",
+    "sync": "two"
+   }
+  },
+  {
+   "texto": "But it goes all the way around the Sun in just two hundred twenty five days.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "One spin",
+      "value": 243,
+      "value_text": "243 days",
+      "color": "warm",
+      "sync": "But"
+     },
+     {
+      "label": "One orbit (a year)",
+      "value": 225,
+      "value_text": "225 days",
+      "color": "blue",
+      "sync": "twenty"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "It also spins backwards, so the Sun rises in the west and sets in the east.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "EARTH",
+     "value": "EAST",
+     "sub": "sun rises",
+     "color": "blue",
+     "sync": "spins"
+    },
+    "right": {
+     "label": "VENUS",
+     "value": "WEST",
+     "sub": "sun rises",
+     "color": "warm",
+     "sync": "west"
+    }
+   }
+  },
+  {
+   "texto": "And the Sun rises there only about every one hundred seventeen Earth days.",
+   "visual": {
+    "tipo": "counter",
+    "to": 117,
+    "suffix": " days",
+    "label": "between sunrises on Venus",
+    "sync": "hundred"
+   }
+  },
+  {
+   "texto": "A planet where the year ends before the day. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "THE YEAR",
+     "ENDS BEFORE",
+     "THE DAY."
+    ],
+    "syncs": [
+     null,
+     "ends",
+     "day"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

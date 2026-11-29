@@ -1,0 +1,104 @@
+{
+ "titulo": "Webb's golden mirror uses only 50 grams of gold ✨",
+ "descripcion": "The James Webb Space Telescope's 6.6-meter mirror has 18 gold-coated segments. The coating is about 100 nanometers thick, and the total gold is only about 50 grams, roughly a golf ball's mass.",
+ "hashtags": "#jwst #nasa #space #telescope #shorts",
+ "fuentes": [
+  "https://science.nasa.gov/mission/webb/science-overview/science-explainers/telescope-overview"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The James Webb telescope's giant golden mirror uses only about fifty grams of gold.",
+   "visual": {
+    "tipo": "counter",
+    "to": 50,
+    "prefix": "≈",
+    "suffix": " g",
+    "label": "of gold on all of Webb's mirrors",
+    "sync": "fifty"
+   }
+  },
+  {
+   "texto": "That's less than two ounces. About the mass of a golf ball.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1 GOLF BALL",
+    "size": 180,
+    "sub": "about the same mass",
+    "sync": "golf"
+   }
+  },
+  {
+   "texto": "The main mirror is six point six meters wide, made of eighteen hexagon segments.",
+   "visual": {
+    "tipo": "counter",
+    "to": 6.6,
+    "decimals": 1,
+    "suffix": " m",
+    "label": "primary mirror",
+    "note": "18 hexagonal segments",
+    "note_sync": "eighteen",
+    "sync": "six"
+   }
+  },
+  {
+   "texto": "And the gold layer is only about one hundred nanometers thick.",
+   "visual": {
+    "tipo": "counter",
+    "to": 100,
+    "suffix": " nm",
+    "label": "gold coating thickness",
+    "sync": "hundred"
+   }
+  },
+  {
+   "texto": "Gold is used because it reflects infrared light extremely well.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "INFRARED",
+    "size": 220,
+    "sub": "gold reflects it very well",
+    "sync": "infrared"
+   }
+  },
+  {
+   "texto": "A sunshield the size of a tennis court, with five layers, keeps the telescope cold.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "SUNSHIELD",
+     "value": "5 layers",
+     "color": "blue",
+     "sync": "sunshield"
+    },
+    "right": {
+     "label": "SIZE",
+     "value": "tennis court",
+     "color": "warm",
+     "sync": "tennis"
+    }
+   }
+  },
+  {
+   "texto": "A golf ball of gold, for a whole new view of space. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "A GOLF BALL",
+     "OF GOLD,",
+     "A NEW VIEW."
+    ],
+    "syncs": [
+     null,
+     "gold",
+     "view"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

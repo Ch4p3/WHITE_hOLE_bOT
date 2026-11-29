@@ -1,0 +1,95 @@
+{
+ "titulo": "NASA only needs 15 digits of pi 🥧",
+ "descripcion": "For its most precise interplanetary navigation, NASA's JPL uses pi to 15 decimals. Even the size of the known universe would need only 37.",
+ "hashtags": "#pi #math #nasa #space #shorts",
+ "fuentes": [
+  "https://www.jpl.nasa.gov/edu/news/how-many-decimals-of-pi-do-we-really-need/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Computers have calculated pi to trillions of digits. NASA uses just fifteen.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "trillions of digits known…",
+    "word": "15",
+    "size": 300,
+    "sub": "decimals used by NASA",
+    "sync": "fifteen"
+   }
+  },
+  {
+   "texto": "For its most precise interplanetary navigation, J P L uses three point one four one five nine two six five three five eight nine seven nine three.",
+   "visual": {
+    "tipo": "formula",
+    "tex": "\\pi \\approx 3.141592653589793",
+    "size": 60,
+    "sync": "navigation",
+    "sub": "15 decimals",
+    "sub_sync": "three"
+   }
+  },
+  {
+   "texto": "Voyager one is about sixteen billion miles away.",
+   "visual": {
+    "tipo": "counter",
+    "to": 16,
+    "suffix": "B miles",
+    "label": "Voyager 1's distance",
+    "sync": "sixteen"
+   }
+  },
+  {
+   "texto": "Take a circle forty billion miles across. With fifteen decimals, the error in its circumference is just over half an inch.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "CIRCLE",
+     "value": "40B mi",
+     "sub": "across",
+     "color": "blue",
+     "sync": "circle"
+    },
+    "right": {
+     "label": "ERROR",
+     "value": "½ inch",
+     "sub": "about 1.5 cm",
+     "color": "warm",
+     "sync": "error"
+    }
+   }
+  },
+  {
+   "texto": "To measure the whole known universe to the width of a hydrogen atom, you would need only thirty seven decimals.",
+   "visual": {
+    "tipo": "counter",
+    "to": 37,
+    "label": "decimals for the known universe",
+    "note": "to the width of a hydrogen atom",
+    "note_sync": "hydrogen",
+    "sync": "thirty"
+   }
+  },
+  {
+   "texto": "Trillions of digits, and fifteen are enough. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TRILLIONS",
+     "KNOWN.",
+     "15 NEEDED."
+    ],
+    "syncs": [
+     null,
+     "digits",
+     "enough"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "titulo": "Astronauts see 16 sunrises every day 🌅",
+ "descripcion": "The International Space Station circles Earth about every 90 minutes, so in 24 hours it makes 16 orbits and passes through 16 sunrises and sunsets.",
+ "hashtags": "#space #nasa #iss #science #shorts",
+ "fuentes": [
+  "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Astronauts on the International Space Station see sixteen sunrises every single day. Here's why.",
+   "visual": {
+    "tipo": "counter",
+    "to": 16,
+    "label": "sunrises per day",
+    "note": "International Space Station",
+    "note_sync": "station",
+    "sync": "sixteen"
+   }
+  },
+  {
+   "texto": "The station circles Earth about every ninety minutes.",
+   "visual": {
+    "tipo": "counter",
+    "to": 90,
+    "suffix": " min",
+    "label": "one full orbit",
+    "sync": "ninety"
+   }
+  },
+  {
+   "texto": "To do that, it races along at about five miles every single second.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "5 MILES",
+    "size": 230,
+    "sub": "every second",
+    "sync": "five"
+   }
+  },
+  {
+   "texto": "So in twenty four hours, it completes sixteen orbits, with a sunrise and a sunset on each one.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "24 hours ÷ 90 min",
+      "sync": "twenty"
+     }
+    ],
+    "result": {
+     "value": 16,
+     "label": "orbits = 16 sunrises",
+     "sync": "sixteen"
+    }
+   }
+  },
+  {
+   "texto": "That means each day and each night up there lasts only roughly forty five minutes. Breakfast in daylight, lunch in the dark.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "DAY",
+     "value": "≈45 min",
+     "color": "warm",
+     "sync": "day"
+    },
+    "right": {
+     "label": "NIGHT",
+     "value": "≈45 min",
+     "color": "blue",
+     "sync": "night"
+    }
+   }
+  },
+  {
+   "texto": "Sixteen mornings, every day. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "16",
+     "MORNINGS,",
+     "EVERY DAY."
+    ],
+    "syncs": [
+     null,
+     "mornings",
+     "every"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

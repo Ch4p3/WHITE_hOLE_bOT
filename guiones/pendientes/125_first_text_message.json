@@ -1,0 +1,108 @@
+{
+ "titulo": "The first text message ever was just 2 words 📱",
+ "descripcion": "On December 3, 1992, 22-year-old engineer Neil Papworth sent the first SMS, \"Merry Christmas\", from a computer to a phone. Early texts were limited to 160 characters.",
+ "hashtags": "#sms #history #phone #tech #shorts",
+ "fuentes": [
+  "https://www.vodafone.com/news/technology/25-anniversary-text-message",
+  "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The very first text message was just two words. Merry Christmas.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "the first text message ever",
+    "word": "MERRY CHRISTMAS",
+    "size": 150,
+    "sync": "Merry"
+   }
+  },
+  {
+   "texto": "It was sent on December third, nineteen ninety two, by Neil Papworth, a twenty two year old engineer.",
+   "visual": {
+    "tipo": "card",
+    "title": "FIRST SMS",
+    "tag": "DEC 3, 1992",
+    "panel": {
+     "label": "Sent by a 22-year-old engineer",
+     "value": "Neil Papworth",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "sent",
+     "value_sync": "Neil"
+    }
+   }
+  },
+  {
+   "texto": "He sent it from a computer to the phone of a colleague, Richard Jarvis, because mobile phones could not send texts yet.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "SENT FROM",
+     "value": "PC",
+     "sub": "a computer",
+     "color": "blue",
+     "sync": "computer"
+    },
+    "right": {
+     "label": "RECEIVED ON",
+     "value": "PHONE",
+     "sub": "couldn't send yet",
+     "color": "warm",
+     "sync": "phones"
+    }
+   }
+  },
+  {
+   "texto": "Early text messages were limited to one hundred sixty characters.",
+   "visual": {
+    "tipo": "counter",
+    "to": 160,
+    "label": "character limit",
+    "sync": "hundred"
+   }
+  },
+  {
+   "texto": "Merry Christmas, with the space, used only fifteen of them. Short and sweet.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "LIMIT",
+     "value": "160",
+     "sub": "characters",
+     "color": "grey",
+     "sync": "Merry"
+    },
+    "right": {
+     "label": "FIRST SMS",
+     "value": "15",
+     "sub": "characters used",
+     "color": "warm",
+     "sync": "fifteen"
+    }
+   }
+  },
+  {
+   "texto": "Two words that started texting. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "2 WORDS",
+     "STARTED",
+     "TEXTING."
+    ],
+    "syncs": [
+     null,
+     "started",
+     "texting"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

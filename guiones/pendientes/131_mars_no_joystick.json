@@ -1,0 +1,126 @@
+{
+ "titulo": "Why nobody drives a Mars rover with a joystick 🔴",
+ "descripcion": "Radio signals take about 4 minutes to reach Mars at its closest and about 24 minutes at its farthest, so rover drivers send commands for the next day and let the rover plan safe routes itself.",
+ "hashtags": "#mars #nasa #space #rover #shorts",
+ "fuentes": [
+  "https://www.nasa.gov/missions/tech-demonstration/space-communications-7-things-you-need-to-know",
+  "https://www.jpl.nasa.gov/videos/mars-in-a-minute-how-do-rovers-drive-on-mars/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "There's no joystick for driving a Mars rover. Here's why.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "driving on Mars",
+    "word": "NO JOYSTICK",
+    "size": 170,
+    "sync": "joystick"
+   }
+  },
+  {
+   "texto": "A radio signal takes about four minutes to reach Mars when it's closest.",
+   "visual": {
+    "tipo": "counter",
+    "to": 4,
+    "suffix": " min",
+    "label": "signal delay, Mars at closest",
+    "sync": "four"
+   }
+  },
+  {
+   "texto": "When Mars is farthest away, it takes about twenty four minutes.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "CLOSEST",
+     "value": "4 min",
+     "sub": "≈35M miles",
+     "color": "blue",
+     "sync": "When"
+    },
+    "right": {
+     "label": "FARTHEST",
+     "value": "24 min",
+     "sub": "≈250M miles",
+     "color": "warm",
+     "sync": "twenty"
+    },
+    "badge": {
+     "top": "",
+     "bottom": "×6",
+     "sync": "minutes"
+    }
+   }
+  },
+  {
+   "texto": "So a command and its reply could take up to forty eight minutes, round trip.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "24 min to Mars",
+      "sync": "command"
+     },
+     {
+      "text": "+ 24 min back",
+      "sync": "reply"
+     }
+    ],
+    "result": {
+     "value": 48,
+     "suffix": " min",
+     "label": "round trip",
+     "sync": "forty"
+    }
+   }
+  },
+  {
+   "texto": "Instead, engineers send commands overnight, telling the rover where to go the next day.",
+   "visual": {
+    "tipo": "card",
+    "title": "ROVER",
+    "tag": "NEXT-DAY PLAN",
+    "panel": {
+     "label": "Commands sent overnight",
+     "value": "go here tomorrow",
+     "progress": 0.7,
+     "color": "warm",
+     "sync": "engineers",
+     "value_sync": "next"
+    }
+   }
+  },
+  {
+   "texto": "The rover can also think on its own, mapping hazards with its cameras and picking the safest route.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "AUTO-DRIVE",
+    "size": 200,
+    "sub": "it plots its own safe path",
+    "sync": "think"
+   }
+  },
+  {
+   "texto": "Driving on Mars means planning a day ahead. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PLAN",
+     "A DAY",
+     "AHEAD."
+    ],
+    "syncs": [
+     null,
+     "day",
+     "ahead"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

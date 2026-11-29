@@ -1,0 +1,106 @@
+{
+ "titulo": "The internet crosses oceans on cables, not satellites 🌊",
+ "descripcion": "Submarine cables carry over 99% of intercontinental data. TeleGeography estimates over 1.5 million km of cable in service and tracks more than 600 active and planned systems.",
+ "hashtags": "#internet #cables #ocean #tech #shorts",
+ "fuentes": [
+  "https://resources.telegeography.com/2023-mythbusting-part-3",
+  "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Over ninety nine percent of internet data between continents doesn't fly through space. It travels through cables on the ocean floor.",
+   "visual": {
+    "tipo": "counter",
+    "to": 99,
+    "suffix": "%+",
+    "label": "of intercontinental data",
+    "note": "via undersea cables",
+    "note_sync": "cables",
+    "sync": "ninety"
+   }
+  },
+  {
+   "texto": "Not through satellites. All together, satellites carry less than one percent of it.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "SEA CABLES",
+     "value": "99%+",
+     "color": "blue",
+     "sync": "Not"
+    },
+    "right": {
+     "label": "SATELLITES",
+     "value": "< 1%",
+     "color": "grey",
+     "sync": "less"
+    }
+   }
+  },
+  {
+   "texto": "There are over one point five million kilometers of these cables in service.",
+   "visual": {
+    "tipo": "counter",
+    "to": 1.5,
+    "decimals": 1,
+    "suffix": "M km",
+    "label": "of submarine cable in service",
+    "sync": "one"
+   }
+  },
+  {
+   "texto": "That's enough to wrap around Earth more than thirty seven times.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "1,500,000 km",
+      "sync": "enough"
+     },
+     {
+      "text": "÷ 40,075 km (Earth)",
+      "sync": "wrap"
+     }
+    ],
+    "result": {
+     "value": 37,
+     "suffix": "×",
+     "label": "around the Earth",
+     "sync": "thirty"
+    }
+   }
+  },
+  {
+   "texto": "And more than six hundred cable systems are active or planned.",
+   "visual": {
+    "tipo": "counter",
+    "to": 600,
+    "suffix": "+",
+    "label": "cables, active or planned",
+    "sync": "six"
+   }
+  },
+  {
+   "texto": "The cloud lives at the bottom of the sea. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "THE CLOUD",
+     "IS UNDER",
+     "THE SEA."
+    ],
+    "syncs": [
+     null,
+     "bottom",
+     "sea"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

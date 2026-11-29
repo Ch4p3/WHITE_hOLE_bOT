@@ -1,0 +1,100 @@
+{
+ "titulo": "Your card shuffle is probably a first in history 🃏",
+ "descripcion": "A 52-card deck can be ordered in 52! ways, more than 8 × 10^67. So a well-shuffled deck is quite likely in an order that has never appeared before.",
+ "hashtags": "#math #cards #probability #science #shorts",
+ "fuentes": [
+  "https://math.hmc.edu/funfacts/making-history-by-card-shuffling/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Shuffle a deck of cards well, and you have quite likely made an order nobody has ever seen.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "shuffle a deck well…",
+    "word": "NEVER SEEN",
+    "size": 200,
+    "sub": "before in history",
+    "sync": "order"
+   }
+  },
+  {
+   "texto": "A deck has fifty two cards. The number of ways to order them is fifty two factorial.",
+   "visual": {
+    "tipo": "formula",
+    "tex": "52! = 52 \\times 51 \\times 50 \\times \\cdots \\times 1",
+    "size": 50,
+    "sync": "ways",
+    "sub": "52 factorial",
+    "sub_sync": "factorial"
+   }
+  },
+  {
+   "texto": "That's more than eight times ten to the sixty seventh power.",
+   "visual": {
+    "tipo": "formula",
+    "tex": "52! > 8 \\times 10^{67}",
+    "size": 80,
+    "sync": "eight",
+    "sub": "an 8 with 67 zeros",
+    "sub_sync": "power"
+   }
+  },
+  {
+   "texto": "Even if eight billion people shuffled once every second for ten billion years, they wouldn't come close.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "8 billion people",
+      "sync": "people"
+     },
+     {
+      "text": "× 1 shuffle per second",
+      "sync": "second"
+     },
+     {
+      "text": "× 10 billion years",
+      "sync": "years"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "So your shuffle is probably a first in the history of cards.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "A FIRST",
+     "IN HISTORY"
+    ],
+    "colors": [
+     "white",
+     "blue"
+    ],
+    "sync": "first"
+   }
+  },
+  {
+   "texto": "Every good shuffle is quite likely brand new. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "EVERY",
+     "SHUFFLE IS",
+     "NEW."
+    ],
+    "syncs": [
+     null,
+     "shuffle",
+     "new"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "titulo": "Saturn could float in water 🪐",
+ "descripcion": "Saturn is about 9 times wider than Earth, but it's the only planet in our solar system with an average density lower than water. In a big enough bathtub, it would float.",
+ "hashtags": "#saturn #space #nasa #science #shorts",
+ "fuentes": [
+  "https://science.nasa.gov/saturn/facts/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Saturn is a giant planet, but it's so light for its size that it could float in water.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Saturn vs water",
+    "word": "IT FLOATS",
+    "size": 220,
+    "sync": "float"
+   }
+  },
+  {
+   "texto": "And it really is huge. It's about nine times wider than our planet.",
+   "visual": {
+    "tipo": "counter",
+    "to": 9,
+    "prefix": "×",
+    "label": "wider than Earth",
+    "sync": "nine"
+   }
+  },
+  {
+   "texto": "Its equator stretches about one hundred twenty thousand five hundred kilometers across.",
+   "visual": {
+    "tipo": "counter",
+    "to": 120500,
+    "suffix": " km",
+    "label": "Saturn's diameter",
+    "sync": "hundred"
+   }
+  },
+  {
+   "texto": "But it's mostly hydrogen and helium, so its average density is lower than water's.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "WATER",
+     "value": "1.0",
+     "sub": "density",
+     "color": "blue",
+     "sync": "average"
+    },
+    "right": {
+     "label": "SATURN",
+     "value": "< 1",
+     "sub": "average density",
+     "color": "warm",
+     "sync": "lower"
+    },
+    "badge": {
+     "top": "",
+     "bottom": ">",
+     "sync": "water"
+    }
+   }
+  },
+  {
+   "texto": "It's the only planet in our solar system like that. In a big enough bathtub, it would float.",
+   "visual": {
+    "tipo": "title",
+    "pre": "less dense than water:",
+    "lines": [
+     "THE ONLY",
+     "PLANET"
+    ],
+    "colors": [
+     "white",
+     "warm"
+    ],
+    "sync": "only"
+   }
+  },
+  {
+   "texto": "A giant that would float. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "A GIANT",
+     "THAT WOULD",
+     "FLOAT."
+    ],
+    "syncs": [
+     null,
+     "would",
+     "float"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

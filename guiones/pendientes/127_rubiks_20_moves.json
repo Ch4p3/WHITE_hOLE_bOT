@@ -1,0 +1,91 @@
+{
+ "titulo": "Any Rubik's Cube can be solved in 20 moves 🧩",
+ "descripcion": "The cube has 43,252,003,274,489,856,000 positions, yet in 2010 a team proved every one can be solved in 20 moves or fewer, using about 35 CPU-years of computer time donated by Google.",
+ "hashtags": "#rubikscube #math #puzzle #computers #shorts",
+ "fuentes": [
+  "https://cube20.org/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Every scrambled Rubik's Cube can be solved in twenty moves or fewer.",
+   "visual": {
+    "tipo": "counter",
+    "to": 20,
+    "label": "moves max, for ANY scramble",
+    "sync": "twenty"
+   }
+  },
+  {
+   "texto": "That's wild, because the cube has forty three quintillion possible positions.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "43,252,003,274,489,856,000",
+    "size": 90,
+    "sub": "possible positions",
+    "sync": "forty"
+   }
+  },
+  {
+   "texto": "Checking a billion positions per second, you would need about one thousand three hundred seventy years.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "43 quintillion ÷ 1 billion/s",
+      "sync": "Checking"
+     }
+    ],
+    "result": {
+     "value": 1370,
+     "prefix": "≈",
+     "suffix": " years",
+     "label": "to check them all",
+     "sync": "thousand"
+    }
+   }
+  },
+  {
+   "texto": "In twenty ten, a team proved that twenty is the true maximum. They call it God's Number.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "proved in 2010",
+    "word": "GOD'S NUMBER",
+    "size": 150,
+    "sub": "= 20",
+    "sync": "God"
+   }
+  },
+  {
+   "texto": "It took about thirty five years of computer time, donated by Google.",
+   "visual": {
+    "tipo": "counter",
+    "to": 35,
+    "suffix": " CPU-years",
+    "label": "of donated computer time",
+    "sync": "thirty"
+   }
+  },
+  {
+   "texto": "Quintillions of positions, never more than twenty moves. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "QUINTILLIONS",
+     "OF POSITIONS.",
+     "MAX 20 MOVES."
+    ],
+    "syncs": [
+     null,
+     "positions",
+     "twenty"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "titulo": "The first website ever went live in 1990 🌐",
+ "descripcion": "info.cern.ch was the address of the world's first website and web server, running on Tim Berners-Lee's NeXT computer at CERN. It went live in December 1990 and was announced publicly on August 6, 1991.",
+ "hashtags": "#internet #history #web #tech #shorts",
+ "fuentes": [
+  "https://web30.web.cern.ch/web-history.html",
+  "https://www.npr.org/2021/08/06/1025554426/a-look-back-at-the-very-first-website-ever-launched-30-years-later"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The world's first website had a very simple address. info dot cern dot c h.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "the first website ever",
+    "word": "info.cern.ch",
+    "size": 170,
+    "sync": "address"
+   }
+  },
+  {
+   "texto": "It went live at CERN in December nineteen ninety.",
+   "visual": {
+    "tipo": "card",
+    "title": "CERN",
+    "tag": "DEC 1990",
+    "panel": {
+     "label": "World's first website and web server",
+     "value": "info.cern.ch",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "live",
+     "value_sync": "December"
+    }
+   }
+  },
+  {
+   "texto": "Its creator, Tim Berners-Lee, ran it on a single NeXT computer. That machine was the first web server ever.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1 COMPUTER",
+    "size": 200,
+    "sub": "the first web server",
+    "sync": "single"
+   }
+  },
+  {
+   "texto": "It was announced to the public on August sixth, nineteen ninety one.",
+   "visual": {
+    "tipo": "title",
+    "pre": "public announcement",
+    "lines": [
+     "AUG 6",
+     "1991"
+    ],
+    "colors": [
+     "white",
+     "blue"
+    ],
+    "sync": "August"
+   }
+  },
+  {
+   "texto": "Then in twenty thirteen, CERN launched a project to restore that very first website, at its original address.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "restoration project",
+    "word": "2013",
+    "size": 280,
+    "sub": "CERN restores it",
+    "sync": "twenty"
+   }
+  },
+  {
+   "texto": "Every website started with this one. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "EVERY SITE",
+     "STARTED",
+     "HERE."
+    ],
+    "syncs": [
+     null,
+     "started",
+     "one"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "titulo": "Without relativity, GPS would drift 10 km a day 🛰️",
+ "descripcion": "GPS satellite clocks run 45 microseconds a day fast because of weaker gravity and 7 microseconds slow because of their speed. Uncorrected, that net 38 µs would add about 10 km of error per day.",
+ "hashtags": "#gps #physics #relativity #science #shorts",
+ "fuentes": [
+  "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Without Einstein's relativity, your G P S would be off by about ten more kilometers every day.",
+   "visual": {
+    "tipo": "counter",
+    "to": 10,
+    "suffix": " km",
+    "label": "of error added per day",
+    "sync": "ten"
+   }
+  },
+  {
+   "texto": "G P S satellites carry very precise clocks, and they tick at a different speed than clocks on the ground.",
+   "visual": {
+    "tipo": "card",
+    "title": "GPS",
+    "tag": "ATOMIC CLOCKS",
+    "panel": {
+     "label": "Satellite clock vs ground clock",
+     "value": "not in sync",
+     "progress": 0.5,
+     "color": "warm",
+     "sync": "satellites",
+     "value_sync": "different"
+    }
+   }
+  },
+  {
+   "texto": "Weaker gravity up there makes them run fast by forty five microseconds a day.",
+   "visual": {
+    "tipo": "counter",
+    "to": 45,
+    "prefix": "+",
+    "suffix": " µs",
+    "label": "per day · weaker gravity",
+    "sync": "forty"
+   }
+  },
+  {
+   "texto": "Their speed makes them run slow by about seven microseconds.",
+   "visual": {
+    "tipo": "counter",
+    "to": 7,
+    "prefix": "−",
+    "suffix": " µs",
+    "label": "per day · orbital speed",
+    "color": "warm",
+    "sync": "seven"
+   }
+  },
+  {
+   "texto": "Net result: thirty eight microseconds fast, every single day.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "+45 µs",
+      "sync": "Net"
+     },
+     {
+      "text": "−7 µs",
+      "sync": "result"
+     }
+    ],
+    "result": {
+     "value": 38,
+     "prefix": "+",
+     "suffix": " µs",
+     "label": "per day",
+     "sync": "thirty"
+    }
+   }
+  },
+  {
+   "texto": "That sounds tiny, but G P S runs on timing, so engineers correct the clocks for it.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "CORRECTED",
+    "size": 200,
+    "sub": "for relativity",
+    "sync": "correct"
+   }
+  },
+  {
+   "texto": "Relativity is in your pocket. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "RELATIVITY",
+     "IS IN YOUR",
+     "POCKET."
+    ],
+    "syncs": [
+     null,
+     "your",
+     "pocket"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "titulo": "About 1 in 10 PINs is 1234 🔢",
+ "descripcion": "A 2012 DataGenetics analysis of 3.4 million four-digit PINs found 1234 made up 10.7% of them, and the top 20 PINs covered 26.8%. The least common was 8068.",
+ "hashtags": "#cybersecurity #security #pin #tech #shorts",
+ "fuentes": [
+  "https://www.schneier.com/blog/archives/2012/09/analysis_of_pin.html",
+  "https://www.npr.org/2012/09/20/161502081/your-pin-may-not-be-uncrackable-after-all"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "About one in ten four digit PINs is the same. One, two, three, four.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1234",
+    "size": 300,
+    "sub": "≈ 1 in 10 PINs",
+    "sync": "same"
+   }
+  },
+  {
+   "texto": "A four digit PIN has ten thousand possible combinations.",
+   "visual": {
+    "tipo": "counter",
+    "to": 10000,
+    "label": "possible 4-digit PINs",
+    "sync": "ten"
+   }
+  },
+  {
+   "texto": "But a twenty twelve analysis of three point four million real PINs found that one two three four alone was ten point seven percent.",
+   "visual": {
+    "tipo": "counter",
+    "to": 10.7,
+    "decimals": 1,
+    "suffix": "%",
+    "label": "of all PINs were 1234",
+    "note": "3.4 million PINs analyzed",
+    "note_sync": "analysis",
+    "sync": "alone"
+   }
+  },
+  {
+   "texto": "The top twenty codes covered almost twenty seven percent of all PINs.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Top 20 PINs",
+      "value": 26.8,
+      "value_text": "26.8%",
+      "color": "warm",
+      "sync": "top"
+     },
+     {
+      "label": "The other 9,980",
+      "value": 73.2,
+      "value_text": "73.2%",
+      "color": "grey",
+      "sync": "all"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And the least common one in that whole study? Eight, zero, six, eight.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "least common in the study",
+    "word": "8068",
+    "size": 300,
+    "sync": "Eight"
+   }
+  },
+  {
+   "texto": "If your PIN is on this list, change it. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "IF IT'S",
+     "ON THE LIST,",
+     "CHANGE IT."
+    ],
+    "syncs": [
+     null,
+     "list",
+     "change"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

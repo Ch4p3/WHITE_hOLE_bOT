@@ -1,0 +1,113 @@
+{
+ "titulo": "A melted candy bar led to the microwave oven 🍫",
+ "descripcion": "In 1946, engineer Percy Spencer noticed a candy bar in his pocket melted near a magnetron. The first commercial microwave, the 1947 Radarange, stood about 6 feet tall, weighed about 750 lb and cost about $5,000.",
+ "hashtags": "#inventions #history #microwave #science #shorts",
+ "fuentes": [
+  "https://spectrum.ieee.org/a-history-of-the-microwave-oven",
+  "https://en.wikipedia.org/wiki/Percy_Spencer",
+  "https://lemelson.mit.edu/resources/percy-spencer"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The microwave oven started with a melted candy bar.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "MELTED",
+    "size": 260,
+    "sub": "candy bar → microwave",
+    "sync": "melted"
+   }
+  },
+  {
+   "texto": "In nineteen forty six, engineer Percy Spencer stood near a magnetron, a radar part, and the chocolate in his pocket melted.",
+   "visual": {
+    "tipo": "card",
+    "title": "MAGNETRON",
+    "tag": "1946",
+    "panel": {
+     "label": "A radar part · engineer Percy Spencer",
+     "value": "chocolate melted",
+     "progress": 0.8,
+     "color": "warm",
+     "sync": "magnetron",
+     "value_sync": "chocolate"
+    }
+   }
+  },
+  {
+   "texto": "So he tried popcorn kernels next. They popped. The first microwave popcorn.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "POP!",
+    "size": 300,
+    "sub": "first microwaved popcorn",
+    "sync": "popped"
+   }
+  },
+  {
+   "texto": "The first commercial microwave, the Radarange, came out in nineteen forty seven.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "RADARANGE",
+     "1947"
+    ],
+    "colors": [
+     "white",
+     "blue"
+    ],
+    "sync": "Radarange"
+   }
+  },
+  {
+   "texto": "It stood about six feet tall, and weighed about seven hundred fifty pounds.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "HEIGHT",
+     "value": "≈6 ft",
+     "color": "blue",
+     "sync": "six"
+    },
+    "right": {
+     "label": "WEIGHT",
+     "value": "≈750 lb",
+     "color": "warm",
+     "sync": "seven"
+    }
+   }
+  },
+  {
+   "texto": "And it cost about five thousand dollars.",
+   "visual": {
+    "tipo": "counter",
+    "to": 5000,
+    "prefix": "≈$",
+    "label": "price in 1947",
+    "sync": "five"
+   }
+  },
+  {
+   "texto": "A snack accident, now in millions of kitchens. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "A SNACK",
+     "ACCIDENT,",
+     "NOW EVERYWHERE."
+    ],
+    "syncs": [
+     null,
+     "accident",
+     "kitchens"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

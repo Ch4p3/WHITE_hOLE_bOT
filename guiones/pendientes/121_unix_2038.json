@@ -1,0 +1,122 @@
+{
+ "titulo": "Many computers think time ends in 2038 ⏳",
+ "descripcion": "Systems that store Unix time in a signed 32-bit number run out at 03:14:07 UTC on January 19, 2038. One second later, the counter wraps around to December 13, 1901.",
+ "hashtags": "#y2038 #programming #computers #tech #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Year_2038_problem"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "On January nineteenth, twenty thirty eight, some computers could jump back to nineteen oh one.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "January 19, 2038…",
+    "word": "1901",
+    "size": 280,
+    "sub": "time jumps back",
+    "sync": "jump"
+   }
+  },
+  {
+   "texto": "Many systems count time in seconds since January first, nineteen seventy.",
+   "visual": {
+    "tipo": "card",
+    "title": "UNIX TIME",
+    "tag": "SINCE 1970",
+    "panel": {
+     "label": "Seconds counted since Jan 1, 1970",
+     "value": "+1 every second",
+     "progress": 0.92,
+     "color": "blue",
+     "sync": "seconds",
+     "value_sync": "nineteen"
+    }
+   }
+  },
+  {
+   "texto": "Stored in thirty two bits, that counter tops out at two billion, one hundred forty seven million, four hundred eighty three thousand, six hundred forty seven.",
+   "visual": {
+    "tipo": "counter",
+    "to": 2147483647,
+    "label": "max seconds in 32 bits",
+    "note": "2³¹ − 1",
+    "note_sync": "forty",
+    "sync": "tops"
+   }
+  },
+  {
+   "texto": "The last second it can show is three fourteen and seven seconds, U T C.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "the last second it can store",
+    "word": "03:14:07",
+    "size": 230,
+    "sub": "UTC · Jan 19, 2038",
+    "sync": "last"
+   }
+  },
+  {
+   "texto": "One second later, the number flips negative, and the date reads December thirteenth, nineteen oh one.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "BEFORE",
+     "value": "2038",
+     "sub": "03:14:07 UTC",
+     "color": "blue",
+     "sync": "One"
+    },
+    "right": {
+     "label": "AFTER",
+     "value": "1901",
+     "sub": "Dec 13, 20:45:52",
+     "color": "warm",
+     "sync": "December"
+    },
+    "badge": {
+     "top": "",
+     "bottom": "+1s",
+     "sync": "flips"
+    }
+   }
+  },
+  {
+   "texto": "The fix is sixty four bits, which lasts for billions of years. Most new systems already use it.",
+   "visual": {
+    "tipo": "title",
+    "pre": "the fix",
+    "lines": [
+     "64 BITS",
+     "= FIXED"
+    ],
+    "colors": [
+     "blue",
+     "white"
+    ],
+    "sync": "sixty"
+   }
+  },
+  {
+   "texto": "A tiny counter with a big deadline. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "A TINY",
+     "COUNTER,",
+     "BIG DEADLINE."
+    ],
+    "syncs": [
+     null,
+     "counter",
+     "deadline"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

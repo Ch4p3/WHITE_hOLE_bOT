@@ -1,0 +1,94 @@
+{
+ "titulo": "The original emoji were just 12×12 pixels 😀",
+ "descripcion": "In 1999, NTT DOCOMO released Shigetaka Kurita's set of 176 emoji, each designed on a 12 × 12 pixel grid. The set is now in MoMA's collection. Unicode listed 3,953 emoji as of September 2025.",
+ "hashtags": "#emoji #design #history #tech #shorts",
+ "fuentes": [
+  "https://www.moma.org/collection/works/196070",
+  "https://emojipedia.org/stats"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The original emoji set had just one hundred seventy six icons.",
+   "visual": {
+    "tipo": "counter",
+    "to": 176,
+    "label": "original emoji (1999)",
+    "sync": "hundred"
+   }
+  },
+  {
+   "texto": "Shigetaka Kurita designed them for Japanese mobile phones in nineteen ninety nine.",
+   "visual": {
+    "tipo": "card",
+    "title": "EMOJI",
+    "tag": "1999",
+    "panel": {
+     "label": "Designed by Shigetaka Kurita · NTT DOCOMO",
+     "value": "176 icons",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "designed",
+     "value_sync": "Japanese"
+    }
+   }
+  },
+  {
+   "texto": "Each one was drawn on a tiny grid of twelve by twelve pixels.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "12 × 12",
+      "sync": "twelve"
+     }
+    ],
+    "result": {
+     "value": 144,
+     "label": "pixels per emoji",
+     "sync": "pixels"
+    }
+   }
+  },
+  {
+   "texto": "Today, that tiny original set is part of the collection of the Museum of Modern Art in New York.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "MoMA",
+    "size": 280,
+    "sub": "in the museum's collection",
+    "sync": "Museum"
+   }
+  },
+  {
+   "texto": "And by September twenty twenty five, Unicode had three thousand nine hundred fifty three emoji.",
+   "visual": {
+    "tipo": "counter",
+    "to": 3953,
+    "label": "emoji in Unicode (Sept 2025)",
+    "sync": "three"
+   }
+  },
+  {
+   "texto": "From one hundred seventy six to almost four thousand. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "176",
+     "TO",
+     "3,953."
+    ],
+    "syncs": [
+     null,
+     "to",
+     "four"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

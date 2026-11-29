@@ -1,0 +1,113 @@
+{
+ "titulo": "The first digital camera took 23 seconds per photo 📷",
+ "descripcion": "Steven Sasson built the first digital camera at Kodak in 1975: 100 × 100 pixels (0.01 megapixels), black and white, 23 seconds to record each image to cassette tape, and 8 pounds.",
+ "hashtags": "#camera #photography #history #tech #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Steven_Sasson",
+  "https://spectrum.ieee.org/first-digital-camera-history"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first digital camera ever made needed twenty three seconds to save just one photo.",
+   "visual": {
+    "tipo": "counter",
+    "to": 23,
+    "suffix": " s",
+    "label": "to save ONE photo",
+    "sync": "twenty"
+   }
+  },
+  {
+   "texto": "Engineer Steven Sasson built it at Kodak in nineteen seventy five.",
+   "visual": {
+    "tipo": "card",
+    "title": "KODAK",
+    "tag": "1975",
+    "panel": {
+     "label": "Built by engineer Steven Sasson",
+     "value": "first digital camera",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "built",
+     "value_sync": "seventy"
+    }
+   }
+  },
+  {
+   "texto": "It shot black and white images of one hundred by one hundred pixels. That's zero point zero one megapixels.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "100 × 100 pixels",
+      "sync": "hundred",
+      "sub": "black & white"
+     }
+    ],
+    "result": {
+     "value": 0.01,
+     "decimals": 2,
+     "suffix": " MP",
+     "label": "megapixels",
+     "sync": "zero"
+    }
+   }
+  },
+  {
+   "texto": "Compare that with a twelve megapixel phone camera. It has twelve hundred times more pixels.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1975",
+     "value": "0.01 MP",
+     "color": "grey",
+     "sync": "Compare"
+    },
+    "right": {
+     "label": "PHONE",
+     "value": "12 MP",
+     "color": "blue",
+     "sync": "phone"
+    },
+    "badge": {
+     "top": "",
+     "bottom": "×1,200",
+     "sync": "hundred"
+    }
+   }
+  },
+  {
+   "texto": "Each photo was recorded onto a cassette tape, and the camera weighed eight pounds.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "saved on cassette tape",
+    "word": "8 LB",
+    "size": 280,
+    "sub": "camera weight",
+    "sync": "eight"
+   }
+  },
+  {
+   "texto": "From cassette tape to your pocket. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "FROM",
+     "TAPE TO",
+     "YOUR POCKET."
+    ],
+    "syncs": [
+     null,
+     "tape",
+     "pocket"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

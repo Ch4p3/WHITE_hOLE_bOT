@@ -1,0 +1,113 @@
+{
+ "titulo": "From 2,300 transistors to 208 billion 🔬",
+ "descripcion": "Intel's 4004 microprocessor (1971) held 2,300 transistors. NVIDIA's Blackwell GPUs pack 208 billion, about 90 million times more.",
+ "hashtags": "#chips #computers #hardware #tech #shorts",
+ "fuentes": [
+  "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html",
+  "https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "In nineteen seventy one, a whole processor had just two thousand three hundred transistors.",
+   "visual": {
+    "tipo": "counter",
+    "to": 2300,
+    "label": "transistors · Intel 4004",
+    "note": "1971",
+    "note_sync": "seventy",
+    "sync": "two"
+   }
+  },
+  {
+   "texto": "Intel's four oh oh four was the size of a little fingernail, with lines ten microns wide.",
+   "visual": {
+    "tipo": "card",
+    "title": "INTEL 4004",
+    "tag": "1971",
+    "panel": {
+     "label": "Circuit line width",
+     "value": "10 microns",
+     "progress": 0.35,
+     "color": "warm",
+     "sync": "fingernail",
+     "value_sync": "ten"
+    }
+   }
+  },
+  {
+   "texto": "Today, one of NVIDIA's Blackwell chips packs two hundred eight billion transistors.",
+   "visual": {
+    "tipo": "counter",
+    "to": 208,
+    "suffix": "B",
+    "label": "transistors · NVIDIA Blackwell",
+    "sync": "hundred"
+   }
+  },
+  {
+   "texto": "Do the math, and that's about ninety million times more transistors on one chip.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "208,000,000,000",
+      "sync": "That's"
+     },
+     {
+      "text": "÷ 2,300",
+      "sync": "about"
+     }
+    ],
+    "result": {
+     "value": 90,
+     "prefix": "≈",
+     "suffix": " million ×",
+     "label": "more transistors",
+     "sync": "ninety"
+    }
+   }
+  },
+  {
+   "texto": "In about fifty years, chips went from thousands of switches to hundreds of billions.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1971",
+     "value": "2,300",
+     "sub": "transistors",
+     "color": "grey",
+     "sync": "thousands"
+    },
+    "right": {
+     "label": "TODAY",
+     "value": "208B",
+     "sub": "transistors",
+     "color": "blue",
+     "sync": "billions"
+    }
+   }
+  },
+  {
+   "texto": "Thousands to billions in one lifetime. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "THOUSANDS",
+     "TO",
+     "BILLIONS."
+    ],
+    "syncs": [
+     null,
+     "to",
+     "billions"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

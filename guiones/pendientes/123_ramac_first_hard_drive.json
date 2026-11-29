@@ -1,0 +1,125 @@
+{
+ "titulo": "The first hard drive weighed over a ton 💾",
+ "descripcion": "IBM's 350 RAMAC (1956) used fifty 24-inch disks, weighed over a ton and stored 5 million characters, about 3.75 MB. It leased for $750 a month.",
+ "hashtags": "#history #computers #harddrive #tech #shorts",
+ "fuentes": [
+  "https://www.computerhistory.org/storageengine/first-commercial-hard-disk-drive-shipped/",
+  "https://www.tomshardware.com/pc-components/hdds/ibm-announced-the-worlds-first-hdd-the-3-75mb-ramac-350-disk-storage-unit-69-years-ago-today-unit-weighed-more-than-a-ton-50-platters-ran-at-1-200-rpm"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first hard drive weighed more than a ton, and held less than four megabytes.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "the first hard drive",
+    "word": "1 TON",
+    "size": 280,
+    "sub": "for 3.75 MB",
+    "sync": "ton"
+   }
+  },
+  {
+   "texto": "IBM shipped it in nineteen fifty six, as part of the RAMAC computer.",
+   "visual": {
+    "tipo": "card",
+    "title": "IBM 350",
+    "tag": "1956",
+    "panel": {
+     "label": "First commercial hard disk drive",
+     "value": "RAMAC",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "shipped",
+     "value_sync": "RAMAC"
+    }
+   }
+  },
+  {
+   "texto": "Inside were fifty metal disks, each twenty four inches wide, spinning at twelve hundred r p m.",
+   "visual": {
+    "tipo": "counter",
+    "to": 50,
+    "label": "disks, 24 inches each",
+    "note": "1,200 rpm",
+    "note_sync": "spinning",
+    "sync": "fifty"
+   }
+  },
+  {
+   "texto": "All of that stored five million characters. About three point seven five megabytes.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "5,000,000 characters",
+      "sync": "five"
+     }
+    ],
+    "result": {
+     "value": 3.75,
+     "decimals": 2,
+     "suffix": " MB",
+     "label": "total storage",
+     "sync": "three"
+    }
+   }
+  },
+  {
+   "texto": "Companies leased it for seven hundred fifty dollars a month.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "$750",
+    "size": 280,
+    "sub": "per month (lease)",
+    "sync": "seven"
+   }
+  },
+  {
+   "texto": "Today a one terabyte memory card fits on your fingertip, and holds over two hundred sixty thousand times more.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1956",
+     "value": "3.75 MB",
+     "sub": "over 1 ton",
+     "color": "grey",
+     "sync": "Today"
+    },
+    "right": {
+     "label": "TODAY",
+     "value": "1 TB",
+     "sub": "memory card",
+     "color": "blue",
+     "sync": "terabyte"
+    },
+    "badge": {
+     "top": "",
+     "bottom": "×266K",
+     "sync": "times"
+    }
+   }
+  },
+  {
+   "texto": "From a ton to a fingertip. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "FROM A TON",
+     "TO A",
+     "FINGERTIP."
+    ],
+    "syncs": [
+     null,
+     "ton",
+     "fingertip"
+    ]
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

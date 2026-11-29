@@ -48,6 +48,135 @@ def diagnose_chat(token):
         print(f"  Chat privado encontrado: ...{str(cid)[-3:]}")
     return list(chats)
 
+
+# ------------------------------------------------------------------ pilares y turnos
+# Cada guion pertenece a un pilar (campo "pilar" o, si falta, se deduce del nombre del archivo).
+# Cada turno prefiere ciertos pilares; si no hay ninguno en cola, sale el primero de la cola (FIFO).
+import re
+PILAR_PALABRAS = [
+    ("mercado", r"0000_mercado"),
+    ("cuerpo", r"qps|whatif|plancha|sentadilla|squat|puente|bridge|plank|pasos|steps|caminar|walking|ejercicio|exercise|fitness|medicin|medication|gluteo|glute|crunch|push"),
+    ("historia", r"roma|rome|espana|spain|hungria|hungary|imperio|empire|historia|history"),
+    ("dinero", r"mercado|market|magnific|google|nvidia|samsung|dinero|money|pago|payment|compound|liquidity|vwap|moving_average|economia|credit|cvv|recompensas|rewards|debt"),
+    ("tech", r"tech|_ia_|_ai_|what_is_ai|rsa|primo|prime|luhn|euclid|noticia|news|airplane|battery|phone|celular|gps|qr|spam|webcam|incognito|divide|quadratic|neutron|voyager|sunlight"),
+]
+
+def pilar(ruta):
+    try:
+        p = json.load(open(ruta, encoding="utf-8")).get("pilar")
+        if p:
+            return p
+    except Exception:
+        pass
+    nombre = os.path.basename(ruta).lower()
+    for pil, rx in PILAR_PALABRAS:
+        if re.search(rx, nombre):
+            return pil
+    return "otro"
+
+def turno_bogota():
+    ahora = datetime.datetime.utcnow() - datetime.timedelta(hours=5)
+    return ahora.hour, ahora.weekday()
+
+def preferencias(es):
+    h, wd = turno_bogota()
+    finde = wd >= 5
+    dia = (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).timetuple().tm_yday
+    noche = ["dinero", "tech"] if dia % 2 == 0 else ["tech", "dinero"]      # la noche alterna dinero / tecnología
+    if es:      # 7:15 mercado · 10:15 cuerpo · 13:15 capítulo de historia · 16:15 cuerpo · 19:15 dinero o tecnología
+        if h < 9:   return ["cuerpo"] if finde else ["mercado", "cuerpo"]
+        if h < 12:  return ["cuerpo"]
+        if h < 15:  return ["historia", "dinero"]
+        if h < 18:  return ["cuerpo"]
+        return noche + ["historia"]
+    # inglés: 7:15 cuerpo · 13:15 historia · 19:15 dinero o tecnología
+    if h < 11:  return ["cuerpo"]
+    if h < 17:  return ["historia", "dinero"]
+    return noche + ["cuerpo"]
+
+def turno_actual(es):
+    h, _ = turno_bogota()
+    if es:
+        return "07:15" if h < 9 else "10:15" if h < 12 else "13:15" if h < 15 else "16:15" if h < 18 else "19:15"
+    return "07:15" if h < 11 else "13:15" if h < 17 else "19:15"
+
+def elegir(pendientes, es):
+    """Primero un guion fijado a este turno (campos "fecha" AAAA-MM-DD y "turno" HH:MM); luego por pilar; luego FIFO."""
+    if not pendientes:
+        return None
+    hoy = (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).date().isoformat()
+    t = turno_actual(es)
+    fijados = []
+    for g in pendientes:
+        try:
+            c = json.load(open(g, encoding="utf-8"))
+        except Exception:
+            continue
+        if c.get("turno"):
+            fijados.append(g)
+            if c.get("turno") == t and c.get("fecha", hoy) <= hoy:
+                return g
+    libres = [g for g in pendientes if g not in fijados] or pendientes
+    pendientes = libres
+    for pref in preferencias(es):
+        for g in pendientes:
+            if pilar(g) == pref:
+                return g
+    return pendientes[0]
+
+# ------------------------------------------------------------------ verificación antes de publicar
+def verificar(ruta, es):
+    """Devuelve (errores, avisos). Un error bloquea la publicación de ese guion."""
+    errores, avisos = [], []
+    try:
+        g = json.load(open(ruta, encoding="utf-8"))
+    except Exception as e:
+        return [f"JSON inválido: {e}"], []
+    idioma = g.get("idioma", "en")
+    if es and idioma != "es":
+        errores.append(f"guion en '{idioma}' dentro de la cola en español")
+    if not es and idioma == "es":
+        errores.append("guion en español dentro de la cola en inglés")
+    voz = (g.get("kokoro") or {}).get("lang", "")
+    if voz and es != voz.startswith("es"):
+        errores.append(f"la voz ({voz}) no coincide con el idioma de la cola")
+    texto_visual = json.dumps([e.get("visual", {}) for e in g.get("escenas", [])], ensure_ascii=False)
+    texto_voz = " ".join(e.get("texto", "") for e in g.get("escenas", []))
+    norm = lambda x: x.replace("−", "-").replace("\u00a0", " ").replace(" %", "%")
+    tv = norm(texto_visual)
+    for n in re.findall(r"[-−]?\d[\d.,]*\s?%", g.get("titulo", "")):
+        if norm(n) not in tv:
+            errores.append(f"el número del título '{n}' no aparece en el video")
+    if not g.get("fuentes"):
+        avisos.append("no tiene fuentes")
+    if len(texto_voz.split()) > (245 if es else 260):
+        avisos.append(f"texto largo ({len(texto_voz.split())} palabras): puede pasar de 90 s")
+    return errores, avisos
+
+def tomar(pend_dir, es, token=None, chat=None):
+    """Elige el guion del turno, saltando (y apartando en revisar/) los que no pasen la verificación."""
+    revisar = os.path.join(os.path.dirname(pend_dir), "revisar")
+    while True:
+        pend = sorted(glob.glob(os.path.join(pend_dir, "*.json")))
+        g = elegir(pend, es)
+        if not g:
+            return None
+        err, av = verificar(g, es)
+        for x in av:
+            print("⚠️ Aviso", os.path.basename(g), "→", x)
+        if not err:
+            print(f"Turno: pilar '{pilar(g)}' → {os.path.basename(g)}")
+            return g
+        msg = f"⛔ White Hole: aparté {os.path.basename(g)} para revisión:\n- " + "\n- ".join(err)
+        print(msg)
+        os.makedirs(revisar, exist_ok=True)
+        shutil.move(g, os.path.join(revisar, os.path.basename(g)))
+        if token and chat:
+            try:
+                telegram("sendMessage", token, data={"chat_id": chat, "text": msg})
+            except Exception:
+                pass
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--prueba", action="store_true", help="no envía a Telegram ni mueve el guion")
@@ -61,7 +190,9 @@ def main():
                          "(Settings → Secrets and variables → Actions).")
 
     pendientes = sorted(glob.glob(os.path.join(PEND, "*.json")))
-    if not pendientes:
+    elegido = tomar(PEND, False, token, chat) if pendientes else None
+    pendientes = sorted(glob.glob(os.path.join(PEND, "*.json")))
+    if not pendientes or not elegido:
         msg = "⚠️ White Hole: no quedan guiones pendientes. Pídele a Claude un nuevo lote."
         print(msg)
         if not a.prueba:
@@ -71,7 +202,7 @@ def main():
                 raise SystemExit(str(e))
         return
 
-    guion = pendientes[0]
+    guion = elegido
     cfg = json.load(open(guion, encoding="utf-8"))
     os.makedirs(OUT, exist_ok=True)
     video = os.path.join(OUT, "short.mp4")
@@ -152,11 +283,11 @@ def reel_es():
     conf = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("facebook", {})
     if not conf.get("reels_es") or not facebook.creds_disponibles():
         return
-    pend = sorted(glob.glob(os.path.join(PEND_ES, "*.json")))
-    if not pend:
+    tok0, chat0 = os.environ.get("TELEGRAM_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    guion = tomar(PEND_ES, True, tok0, chat0)
+    if not guion:
         print("Facebook: no quedan guiones en español.")
         return
-    guion = pend[0]
     cfg = json.load(open(guion, encoding="utf-8"))
     video = os.path.join(OUT, "reel_es.mp4")
     print("Generando Reel en español:", os.path.basename(guion))

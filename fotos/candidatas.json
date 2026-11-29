@@ -1,481 +1,479 @@
 {
- "wp:Edict_on_Maximum_Prices": [],
- "wp:Tetrarchy": [
+ "Edict Diocletian prices inscription": [],
+ "Portrait of the Four Tetrarchs Venice": [
   {
-   "titulo": "File:Const.chlorus01 pushkin.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Const.chlorus01_pushkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Const.chlorus01_pushkin.jpg",
-   "ancho": 686,
-   "alto": 949,
+   "titulo": "File:0 Venise, les Tétrarques de la basilique San Marco (2).JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/0_Venise%2C_les_T%C3%A9trarques_de_la_basilique_San_Marco_%282%29.JPG/960px-0_Venise%2C_les_T%C3%A9trarques_de_la_basilique_San_Marco_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:0_Venise,_les_T%C3%A9trarques_de_la_basilique_San_Marco_(2).JPG",
+   "ancho": 3046,
+   "alto": 4568,
    "mime": "image/jpeg",
-   "licencia": "CC BY 3.0",
-   "autor": "shakko",
-   "descripcion": "Emperor Constantius I Chlorus. Cast in Pushkin museum after original in Antik Sammlung, Berlin"
-  },
-  {
-   "titulo": "File:Constantius Chlorus Ny Carlsberg Glyptotek IN836 (head).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Constantius_Chlorus_Ny_Carlsberg_Glyptotek_IN836_%28head%29.jpg/960px-Constantius_Chlorus_Ny_Carlsberg_Glyptotek_IN836_%28head%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Constantius_Chlorus_Ny_Carlsberg_Glyptotek_IN836_(head).jpg",
-   "ancho": 2729,
-   "alto": 3635,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Marie-Lan Nguyen",
+   "licencia": "CC BY 4.0",
+   "autor": "Jean-Pol GRANDMONT",
    "descripcion": ""
   },
   {
-   "titulo": "File:Gold Aureus of Maximinus Daia, Alexandria, AD 311 - AD 313.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Gold_Aureus_of_Maximinus_Daia%2C_Alexandria%2C_AD_311_-_AD_313.jpg/960px-Gold_Aureus_of_Maximinus_Daia%2C_Alexandria%2C_AD_311_-_AD_313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Gold_Aureus_of_Maximinus_Daia,_Alexandria,_AD_311_-_AD_313.jpg",
-   "ancho": 2162,
-   "alto": 2123,
+   "titulo": "File:Detail of the Four Tetrarchs, ca. 300; Venice (1).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Detail_of_the_Four_Tetrarchs%2C_ca._300%3B_Venice_%281%29.jpg/960px-Detail_of_the_Four_Tetrarchs%2C_ca._300%3B_Venice_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Detail_of_the_Four_Tetrarchs,_ca._300;_Venice_(1).jpg",
+   "ancho": 5472,
+   "alto": 3648,
    "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "ANS",
-   "descripcion": "MAXIMI-NVS P F AVG"
+   "licencia": "CC BY 2.0",
+   "autor": "Prof. Mortel",
+   "descripcion": ""
   },
   {
-   "titulo": "File:Gold Aureus of Severus II (MANTIS).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gold_Aureus_of_Severus_II_%28MANTIS%29.jpg/960px-Gold_Aureus_of_Severus_II_%28MANTIS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Gold_Aureus_of_Severus_II_(MANTIS).jpg",
-   "ancho": 2254,
-   "alto": 2204,
+   "titulo": "File:Detail of the Four Tetrarchs, ca. 300; Venice (2).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Detail_of_the_Four_Tetrarchs%2C_ca._300%3B_Venice_%282%29.jpg/960px-Detail_of_the_Four_Tetrarchs%2C_ca._300%3B_Venice_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Detail_of_the_Four_Tetrarchs,_ca._300;_Venice_(2).jpg",
+   "ancho": 5402,
+   "alto": 3540,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Prof. Mortel",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Detail of the Four Tetrarchs, ca. 300; Venice (3).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Detail_of_the_Four_Tetrarchs%2C_ca._300%3B_Venice_%283%29.jpg/960px-Detail_of_the_Four_Tetrarchs%2C_ca._300%3B_Venice_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Detail_of_the_Four_Tetrarchs,_ca._300;_Venice_(3).jpg",
+   "ancho": 3646,
+   "alto": 5470,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Prof. Mortel",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Detail of the Four Tetrarchs, ca. 300; Venice (4).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Detail_of_the_Four_Tetrarchs%2C_ca._300%3B_Venice_%284%29.jpg/960px-Detail_of_the_Four_Tetrarchs%2C_ca._300%3B_Venice_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Detail_of_the_Four_Tetrarchs,_ca._300;_Venice_(4).jpg",
+   "ancho": 5472,
+   "alto": 3648,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Prof. Mortel",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Portrait of the Four Tetrarchs (Monumento ai Tetrarchi), San Marco, Venice (22764702088).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Portrait_of_the_Four_Tetrarchs_%28Monumento_ai_Tetrarchi%29%2C_San_Marco%2C_Venice_%2822764702088%29.jpg/960px-Portrait_of_the_Four_Tetrarchs_%28Monumento_ai_Tetrarchi%29%2C_San_Marco%2C_Venice_%2822764702088%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Four_Tetrarchs_(Monumento_ai_Tetrarchi),_San_Marco,_Venice_(22764702088).jpg",
+   "ancho": 4608,
+   "alto": 3456,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Dimitris Kamaras from Athens, Greece",
+   "descripcion": "Portrait of the Four Tetrarchs (Monumento ai Tetrarchi), San Marco, Venice"
+  },
+  {
+   "titulo": "File:Portrait of the Four Tetrarchs (Monumento ai Tetrarchi), San Marco, Venice (23809990288).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Portrait_of_the_Four_Tetrarchs_%28Monumento_ai_Tetrarchi%29%2C_San_Marco%2C_Venice_%2823809990288%29.jpg/960px-Portrait_of_the_Four_Tetrarchs_%28Monumento_ai_Tetrarchi%29%2C_San_Marco%2C_Venice_%2823809990288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Four_Tetrarchs_(Monumento_ai_Tetrarchi),_San_Marco,_Venice_(23809990288).jpg",
+   "ancho": 4032,
+   "alto": 3024,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Dimitris Kamaras from Athens, Greece",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Portrait of the Four Tetrarchs (Monumento ai Tetrarchi), San Marco, Venice (30641516220).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Portrait_of_the_Four_Tetrarchs_%28Monumento_ai_Tetrarchi%29%2C_San_Marco%2C_Venice_%2830641516220%29.jpg/960px-Portrait_of_the_Four_Tetrarchs_%28Monumento_ai_Tetrarchi%29%2C_San_Marco%2C_Venice_%2830641516220%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Four_Tetrarchs_(Monumento_ai_Tetrarchi),_San_Marco,_Venice_(30641516220).jpg",
+   "ancho": 4608,
+   "alto": 3456,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Dimitris Kamaras from Athens, Greece",
+   "descripcion": ""
+  }
+ ],
+ "Nero denarius": [
+  {
+   "titulo": "File:Denarius, Rome, Nero, Romeins keizerrijk.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Denarius%2C_Rome%2C_Nero%2C_Romeins_keizerrijk.jpg/960px-Denarius%2C_Rome%2C_Nero%2C_Romeins_keizerrijk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Denarius,_Rome,_Nero,_Romeins_keizerrijk.jpg",
+   "ancho": 2848,
+   "alto": 2848,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "Nero, Emperor of Rome, 37-68",
+   "descripcion": "AuthorNero, Emperor of Rome, 37-68 (viaf)84036175 (role)dpcTitle[coin] Denarius, Rome, Nero, Romeins keizerrijk.Description1 munt : Geslagen, 330 h. ; Diameter 17,9 mm ; gewicht 3,35 g.DescriptionZilv"
+  },
+  {
+   "titulo": "File:Denarius, Rome, Nero, Romeins keizerrijk (2).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Denarius%2C_Rome%2C_Nero%2C_Romeins_keizerrijk_%282%29.jpg/960px-Denarius%2C_Rome%2C_Nero%2C_Romeins_keizerrijk_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Denarius,_Rome,_Nero,_Romeins_keizerrijk_(2).jpg",
+   "ancho": 2848,
+   "alto": 2848,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "Nero, Emperor of Rome, 37-68",
+   "descripcion": "AuthorNero, Emperor of Rome, 37-68 (viaf)84036175 (role)dpcTitle[coin] Denarius, Rome, Nero, Romeins keizerrijk.Description1 munt : Geslagen, 330 h. ; Diameter 17,9 mm ; gewicht 3,35 g.DescriptionZilv"
+  },
+  {
+   "titulo": "File:Denarius of Nero-Tiberius (FindID 969068).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Denarius_of_Nero-Tiberius_%28FindID_969068%29.jpg/960px-Denarius_of_Nero-Tiberius_%28FindID_969068%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Denarius_of_Nero-Tiberius_(FindID_969068).jpg",
+   "ancho": 6000,
+   "alto": 4286,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Berkshire Archaeology, Rod Trevaskus, 2019-09-03 10:06:01",
+   "descripcion": "Silver plated contemporary copy with an obverse of Nero and reverse of Tiberius, c. 54 - 68 AD. Obverse with bare head of Nero right, reverse with female seated right, holding vertical sceptre and bra"
+  },
+  {
+   "titulo": "File:Denarius of Nero (FindID 802720).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Denarius_of_Nero_%28FindID_802720%29.jpg/960px-Denarius_of_Nero_%28FindID_802720%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Denarius_of_Nero_(FindID_802720).jpg",
+   "ancho": 8376,
+   "alto": 5017,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "All rights reserved, The Man With The Hat, 2016-09-06 14:49:15",
+   "descripcion": "Silver denarius of Nero (AD 54-68), dating to AD 67-8 (Reece Period 4), Eagle between two vexilla. Mint of Rome. RIC I, p. 154, no. 68.\nWeight 2.1g, Diameter 18.28mm, Thickness 1.97mm"
+  },
+  {
+   "titulo": "File:Silver Denarius of Nero, Rome (MANTIS).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Silver_Denarius_of_Nero%2C_Rome_%28MANTIS%29.jpg/960px-Silver_Denarius_of_Nero%2C_Rome_%28MANTIS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Silver_Denarius_of_Nero,_Rome_(MANTIS).jpg",
+   "ancho": 1748,
+   "alto": 1743,
    "mime": "image/jpeg",
    "licencia": "CC0",
    "autor": "American Numismatic Society",
-   "descripcion": "Gold Aureus of Constantius Chlorus, Trier, AD 305 - AD 307"
+   "descripcion": "NERO CAESAR AVGVSTVS"
+  }
+ ],
+ "antoninianus coin": [
+  {
+   "titulo": "File:Herennius Etruscus antoninianus.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Herennius_Etruscus_antoninianus.jpg/960px-Herennius_Etruscus_antoninianus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Herennius_Etruscus_antoninianus.jpg",
+   "ancho": 1024,
+   "alto": 1024,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "Velatrix",
+   "descripcion": "Obverse: Radiate draped bust of Herennius Etruscus right.\nQ HER ETR MES DECIVS NOB C\nReverse: Sacrificial implements\nPIETAS AVGVSTODVM [sic]\n\nRIC 143"
   },
   {
-   "titulo": "File:Head Constantine Musei Capitolini MC1072 (cropped).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Head_Constantine_Musei_Capitolini_MC1072_%28cropped%29.jpg/960px-Head_Constantine_Musei_Capitolini_MC1072_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Head_Constantine_Musei_Capitolini_MC1072_(cropped).jpg",
-   "ancho": 1358,
-   "alto": 1811,
+   "titulo": "File:Philip II Antoninianus.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Philip_II_Antoninianus.jpg/960px-Philip_II_Antoninianus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Philip_II_Antoninianus.jpg",
+   "ancho": 1024,
+   "alto": 1024,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "Velatrix",
+   "descripcion": "AR Antoninianus.\nRadiate, draped bust right, seen from rear. M IVL PHILIPPVS CAES\nReverse: Philip II standing left, holding globe and reversed spear, captive at foot. PRINCIPI IVVENT\n\nRIC IV 219, Rome"
+  },
+  {
+   "titulo": "File:Silver antoninianus of Philip the Arab from Krzynia.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Silver_antoninianus_of_Philip_the_Arab_from_Krzynia.jpg/960px-Silver_antoninianus_of_Philip_the_Arab_from_Krzynia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Silver_antoninianus_of_Philip_the_Arab_from_Krzynia.jpg",
+   "ancho": 2128,
+   "alto": 2335,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "Unknown authorUnknown author",
+   "descripcion": "MNS/A/22151 The images and inscriptions on the obverse and reverse of the coin are clearly visible. The obverse depicts the right profile of the emperor’s head, with a beard, wearing a corona radiata "
+  },
+  {
+   "titulo": "File:Trajan Decius antoninianus.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Trajan_Decius_antoninianus.jpg/960px-Trajan_Decius_antoninianus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Trajan_Decius_antoninianus.jpg",
+   "ancho": 1024,
+   "alto": 1024,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "Velatrix",
+   "descripcion": "Radiate bust of Trajan Decius right.\nReverse: Dacia standing\n\n3.94g, 23.59mm (max diameter)"
+  }
+ ],
+ "Carthage ruins": [
+  {
+   "titulo": "File:'Marius Meditating on the Ruins of Carthage' by Pierre-Nolasque Bergeret, Dayton Art Institute.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/%27Marius_Meditating_on_the_Ruins_of_Carthage%27_by_Pierre-Nolasque_Bergeret%2C_Dayton_Art_Institute.JPG/960px-%27Marius_Meditating_on_the_Ruins_of_Carthage%27_by_Pierre-Nolasque_Bergeret%2C_Dayton_Art_Institute.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:%27Marius_Meditating_on_the_Ruins_of_Carthage%27_by_Pierre-Nolasque_Bergeret,_Dayton_Art_Institute.JPG",
+   "ancho": 1732,
+   "alto": 2396,
    "mime": "image/jpeg",
    "licencia": "Public domain",
-   "autor": "Unknown artistUnknown artist",
-   "descripcion": "Head of Emperor Constantine I, part of a colossal statue. Bronze, Roman artwork, 4th century CE, Musei Capitolini, Rome. Formerly at the Lateran Palace; gift of Sixtus IV, 1471."
+   "autor": "Pierre-Nolasque Bergeret",
+   "descripcion": ""
   },
   {
-   "titulo": "File:Head of Maxentius from Dresden Colosseum Rome Italy (cropped).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Head_of_Maxentius_from_Dresden_Colosseum_Rome_Italy_%28cropped%29.jpg/960px-Head_of_Maxentius_from_Dresden_Colosseum_Rome_Italy_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Head_of_Maxentius_from_Dresden_Colosseum_Rome_Italy_(cropped).jpg",
-   "ancho": 1632,
-   "alto": 2177,
+   "titulo": "File:Caius Marius on the Ruins of Carthage MET DP828610.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Caius_Marius_on_the_Ruins_of_Carthage_MET_DP828610.jpg/960px-Caius_Marius_on_the_Ruins_of_Carthage_MET_DP828610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Caius_Marius_on_the_Ruins_of_Carthage_MET_DP828610.jpg",
+   "ancho": 2979,
+   "alto": 3748,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "Robert Blyth / After John Hamilton Mortimer",
+   "descripcion": "Print; Prints"
+  },
+  {
+   "titulo": "File:Exiled Gaius Marius sitting among the ruins of Carthage by Joseph Kremer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Exiled_Gaius_Marius_sitting_among_the_ruins_of_Carthage_by_Joseph_Kremer.jpg/960px-Exiled_Gaius_Marius_sitting_among_the_ruins_of_Carthage_by_Joseph_Kremer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Exiled_Gaius_Marius_sitting_among_the_ruins_of_Carthage_by_Joseph_Kremer.jpg",
+   "ancho": 2242,
+   "alto": 2018,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Joseph Kremer",
+   "descripcion": "Exiled Gaius Marius sitting among the ruins of Carthage by Joseph Kremer (18th century)"
+  },
+  {
+   "titulo": "File:James Bruce - The Ruins of Carthage - B1977.14.9080 - Yale Center for British Art.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/James_Bruce_-_The_Ruins_of_Carthage_-_B1977.14.9080_-_Yale_Center_for_British_Art.jpg/960px-James_Bruce_-_The_Ruins_of_Carthage_-_B1977.14.9080_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:James_Bruce_-_The_Ruins_of_Carthage_-_B1977.14.9080_-_Yale_Center_for_British_Art.jpg",
+   "ancho": 1920,
+   "alto": 1332,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "James Bruce",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:John Vanderlyn - Caius Marius Amid the Ruins of Carthage - Google Art Project.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/John_Vanderlyn_-_Caius_Marius_Amid_the_Ruins_of_Carthage_-_Google_Art_Project.jpg/960px-John_Vanderlyn_-_Caius_Marius_Amid_the_Ruins_of_Carthage_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:John_Vanderlyn_-_Caius_Marius_Amid_the_Ruins_of_Carthage_-_Google_Art_Project.jpg",
+   "ancho": 3697,
+   "alto": 4761,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "John Vanderlyn",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:New-York Mirror The Ruins of Carthage 1841.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/New-York_Mirror_The_Ruins_of_Carthage_1841.jpg/960px-New-York_Mirror_The_Ruins_of_Carthage_1841.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:New-York_Mirror_The_Ruins_of_Carthage_1841.jpg",
+   "ancho": 3254,
+   "alto": 2244,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Painted by William LintonEngraved by A. Dick",
+   "descripcion": "Steel engraving from the New-York Mirror depicting The Ruins of Carthage"
+  },
+  {
+   "titulo": "File:Punic Ruins, Carthage.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Punic_Ruins%2C_Carthage.jpg/960px-Punic_Ruins%2C_Carthage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Punic_Ruins,_Carthage.jpg",
+   "ancho": 1280,
+   "alto": 825,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "upyernoz",
+   "descripcion": "Punic Ruins, Carthage."
+  },
+  {
+   "titulo": "File:Ruins at Carthage, with salt marshes in the distance, Tunisi Wellcome V0050117.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ruins_at_Carthage%2C_with_salt_marshes_in_the_distance%2C_Tunisi_Wellcome_V0050117.jpg/960px-Ruins_at_Carthage%2C_with_salt_marshes_in_the_distance%2C_Tunisi_Wellcome_V0050117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ruins_at_Carthage,_with_salt_marshes_in_the_distance,_Tunisi_Wellcome_V0050117.jpg",
+   "ancho": 3232,
+   "alto": 2372,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Ruins at Carthage, with salt marshes in the distance, Tunisia. Watercolour by Charles Gülin, 1778.\n\nIconographic Collections\nKeywords: John Swan; Charles Gülin"
+  }
+ ],
+ "Valerian Shapur relief Naqsh-e Rustam": [
+  {
+   "titulo": "File:Naqsh-e Rostam (20973448659).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Naqsh-e_Rostam_%2820973448659%29.jpg/960px-Naqsh-e_Rostam_%2820973448659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Naqsh-e_Rostam_(20973448659).jpg",
+   "ancho": 6000,
+   "alto": 4000,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "s1ingshot from Berlin, Germany",
+   "descripcion": "roman caesar Valerion being captured by Persian king"
+  },
+  {
+   "titulo": "File:Naqsh-e Rustam (19339702160).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Naqsh-e_Rustam_%2819339702160%29.jpg/960px-Naqsh-e_Rustam_%2819339702160%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Naqsh-e_Rustam_(19339702160).jpg",
+   "ancho": 3888,
+   "alto": 2592,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Blondinrikard Fröberg from Göteborg, Sweden",
+   "descripcion": "Tombs of Darius I the Great, Xerxes I, Artaxerxes, and, Darius II"
+  },
+  {
+   "titulo": "File:Naqsh i Rustam. Shapour.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Naqsh_i_Rustam._Shapour.jpg/960px-Naqsh_i_Rustam._Shapour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Naqsh_i_Rustam._Shapour.jpg",
+   "ancho": 1507,
+   "alto": 1010,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.5",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Naqsh-i Rustam (Iran). Bas-relief rupestre représentant le triomphe du roi Shapour Ier sur les empereurs romains Philippe l'Arabe (244-249), à genoux faisant sa soumission, et Valérien (253-260) debou"
+  },
+  {
+   "titulo": "File:Relief of Shapur I capturing Valerian.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Relief_of_Shapur_I_capturing_Valerian.jpg/960px-Relief_of_Shapur_I_capturing_Valerian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Relief_of_Shapur_I_capturing_Valerian.jpg",
+   "ancho": 3072,
+   "alto": 2048,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Ali Ganjei علی گنجه ای",
+   "descripcion": "A bas relief sculpture at Naqsh-e Rostam, Iran, depicting the triumph of Shapur I over the Roman Emperor Valerian."
+  }
+ ],
+ "Theodosian Walls Istanbul": [
+  {
+   "titulo": "File:Restored Theodosian Walls, Istanbul, Turkey, 2019.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Restored_Theodosian_Walls%2C_Istanbul%2C_Turkey%2C_2019.jpg/960px-Restored_Theodosian_Walls%2C_Istanbul%2C_Turkey%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Restored_Theodosian_Walls,_Istanbul,_Turkey,_2019.jpg",
+   "ancho": 5216,
+   "alto": 3980,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Middle East Minorities",
+   "descripcion": "Restored battlemented section of the Byzantine land walls above market gardens, Istanbul, Turkey, 3 November 2019."
+  },
+  {
+   "titulo": "File:Ruined tower on the Theodosian Walls, Istanbul, Turkey, 2019.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ruined_tower_on_the_Theodosian_Walls%2C_Istanbul%2C_Turkey%2C_2019.jpg/960px-Ruined_tower_on_the_Theodosian_Walls%2C_Istanbul%2C_Turkey%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ruined_tower_on_the_Theodosian_Walls,_Istanbul,_Turkey,_2019.jpg",
+   "ancho": 3024,
+   "alto": 4032,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Middle East Minorities",
+   "descripcion": "Ruined tower of the Byzantine land walls against a blue sky, Istanbul, Turkey, 3 November 2019."
+  },
+  {
+   "titulo": "File:Theodosian Wall (AP4M2130 1PS) (28977603682).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Theodosian_Wall_%28AP4M2130_1PS%29_%2828977603682%29.jpg/960px-Theodosian_Wall_%28AP4M2130_1PS%29_%2828977603682%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Theodosian_Wall_(AP4M2130_1PS)_(28977603682).jpg",
+   "ancho": 2688,
+   "alto": 3584,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Alexandru Panoiu from Bucharest, Romania",
+   "descripcion": "The Theodosian Wall of Constantinople was built in the fifth century under Emperor Theodosius II. They defended the city for a thousand years; today they are a wondrous attaction in Istanbul, Turkey."
+  },
+  {
+   "titulo": "File:Theodosian Walls ruins, Istanbul, Turkey, 2019.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Theodosian_Walls_ruins%2C_Istanbul%2C_Turkey%2C_2019.jpg/960px-Theodosian_Walls_ruins%2C_Istanbul%2C_Turkey%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_ruins,_Istanbul,_Turkey,_2019.jpg",
+   "ancho": 4032,
+   "alto": 3024,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Middle East Minorities",
+   "descripcion": "Ruined brick and stone sections of the Byzantine land walls with an overgrown moat, Istanbul, Turkey, 3 November 2019."
+  },
+  {
+   "titulo": "File:Walls of Constantinople 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Walls_of_Constantinople_1.jpg/960px-Walls_of_Constantinople_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Walls_of_Constantinople_1.jpg",
+   "ancho": 1200,
+   "alto": 900,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Wikimedia Commons",
+   "descripcion": ""
+  }
+ ],
+ "Colosseum Rome": [
+  {
+   "titulo": "File:Arch Colosseum Rome Italy.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Arch_Colosseum_Rome_Italy.jpg/960px-Arch_Colosseum_Rome_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Arch_Colosseum_Rome_Italy.jpg",
+   "ancho": 3061,
+   "alto": 4603,
    "mime": "image/jpeg",
    "licencia": "CC0",
    "autor": "Jebulon",
-   "descripcion": "Marble head of emperor Maxentius  (Marcus Aurelius Valerius Maxentius) (306 - 312), Staatliche Kunstsammlungen, Skulpturensammlung of Dresden (Germany), on display in a temporary exhibition (aug.2013)"
+   "descripcion": "View of inside of the Colosseum, through an arch. Rome, Italy."
   },
   {
-   "titulo": "File:Istanbul - Museo archeol. - Diocleziano (284-305 d.C.) - Foto G. Dall'Orto 28-5-2006.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Istanbul_-_Museo_archeol._-_Diocleziano_%28284-305_d.C.%29_-_Foto_G._Dall%27Orto_28-5-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Istanbul_-_Museo_archeol._-_Diocleziano_(284-305_d.C.)_-_Foto_G._Dall%27Orto_28-5-2006.jpg",
-   "ancho": 794,
-   "alto": 978,
-   "mime": "image/jpeg",
-   "licencia": "Attribution",
-   "autor": "G.dallorto",
-   "descripcion": "Istanbul - Archaeological Museum - Statue head of the Roman emperor Diocletian (284-305 AD)"
-  },
-  {
-   "titulo": "File:Istanbul - Museo archeol. - Diocleziano (284-305 d.C.) - Foto G. Dall'Orto 28-5-2006 (cropped).jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Istanbul_-_Museo_archeol._-_Diocleziano_%28284-305_d.C.%29_-_Foto_G._Dall%27Orto_28-5-2006_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Istanbul_-_Museo_archeol._-_Diocleziano_(284-305_d.C.)_-_Foto_G._Dall%27Orto_28-5-2006_(cropped).jpg",
-   "ancho": 608,
-   "alto": 788,
-   "mime": "image/jpeg",
-   "licencia": "Attribution",
-   "autor": "Wikimedia Commons",
-   "descripcion": "Laureate head of Diocletian"
-  }
- ],
- "wp:Aurelian_Walls": [
-  {
-   "titulo": "File:Celio - Porta san Sebastiano - camminamento fra le torri 1992st.JPG",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Celio_-_Porta_san_Sebastiano_-_camminamento_fra_le_torri_1992st.JPG/960px-Celio_-_Porta_san_Sebastiano_-_camminamento_fra_le_torri_1992st.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Celio_-_Porta_san_Sebastiano_-_camminamento_fra_le_torri_1992st.JPG",
-   "ancho": 1821,
-   "alto": 1109,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "user:Lalupa",
-   "descripcion": "Vue de la tour-porte occidentale de la Porta Appia sur le mur d'Aurélien (Rome, Latium, Italie), montrant le chemin de ronde et les créneaux. La hauteur des merlons est importante."
-  },
-  {
-   "titulo": "File:Celio - le mura tra porta san Sebastiano e porta Ardeatina 1974.JPG",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_1974.JPG/960px-Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_1974.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_1974.JPG",
-   "ancho": 2272,
-   "alto": 1704,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "user:Lalupa",
-   "descripcion": "The Aurelian walls between Porta San Sebastiano and Porta Ardeatina (Viale di Porta Ardeatina)"
-  },
-  {
-   "titulo": "File:Celio - le mura tra porta san Sebastiano e porta Ardeatina 2004.JPG",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_2004.JPG/960px-Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_2004.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_2004.JPG",
-   "ancho": 2272,
-   "alto": 1704,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "user:Lalupa",
-   "descripcion": "Vue du mur d'Aurélien entre la porta San Sebastiano et la porta Ardeatina depuis une tour de la porta San Sebastiano (Rome, Latium, Italie)."
-  },
-  {
-   "titulo": "File:Esquilino - mura a porta Tiburtina 2076.JPG",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Esquilino_-_mura_a_porta_Tiburtina_2076.JPG/960px-Esquilino_-_mura_a_porta_Tiburtina_2076.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Esquilino_-_mura_a_porta_Tiburtina_2076.JPG",
-   "ancho": 2272,
-   "alto": 1704,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "user:Lalupa",
-   "descripcion": "Roma, Mura Aureliane a Porta Tiburtina (con sopra le case, abitate)"
-  },
-  {
-   "titulo": "File:Ludovisi - mura e latrina 1870.JPG",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ludovisi_-_mura_e_latrina_1870.JPG/960px-Ludovisi_-_mura_e_latrina_1870.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Ludovisi_-_mura_e_latrina_1870.JPG",
-   "ancho": 2272,
-   "alto": 1704,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "user:Lalupa",
-   "descripcion": "Roma, piazza Fiume: latrina nelle mura Aureliane presso Porta Salaria"
-  },
-  {
-   "titulo": "File:Porta Asinaria 2948.JPG",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Porta_Asinaria_2948.JPG/960px-Porta_Asinaria_2948.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Porta_Asinaria_2948.JPG",
-   "ancho": 2272,
-   "alto": 1704,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "user:Lalupa",
-   "descripcion": "Porta Asinaria sur le mur d'Aurélien (Rome, Latium, Italie)."
-  },
-  {
-   "titulo": "File:Roma PlanFXD.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Roma_PlanFXD.jpg/960px-Roma_PlanFXD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Roma_PlanFXD.jpg",
-   "ancho": 1840,
-   "alto": 1463,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Henri Jordan",
-   "descripcion": "Map of Rome during Antiquity"
-  }
- ],
- "wp:Crisis_of_the_Third_Century": [
-  {
-   "titulo": "File:5305 - Brescia - S. Giulia - Ritratto di Claudio II il Gotico - Foto Giovanni Dall'Orto, 25 Giu 2011 (cropped).jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/5305_-_Brescia_-_S._Giulia_-_Ritratto_di_Claudio_II_il_Gotico_-_Foto_Giovanni_Dall%27Orto%2C_25_Giu_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:5305_-_Brescia_-_S._Giulia_-_Ritratto_di_Claudio_II_il_Gotico_-_Foto_Giovanni_Dall%27Orto,_25_Giu_2011_(cropped).jpg",
-   "ancho": 791,
-   "alto": 1054,
-   "mime": "image/jpeg",
-   "licencia": "Attribution",
-   "autor": "Giovanni Dall'Orto.",
-   "descripcion": "The first one of the two twin bronze busts of Claudiu II \"the Gothic\" (268/269 d.C.). The gilded bronze portraits, five of Roman emperors and one of an empress, were hidden beneath the Capitoline temp"
-  },
-  {
-   "titulo": "File:Aureus Laelianus.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aureus_Laelianus.jpg/960px-Aureus_Laelianus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Aureus_Laelianus.jpg",
-   "ancho": 2348,
-   "alto": 2418,
+   "titulo": "File:Chrisme Colosseum Rome Italy.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Chrisme_Colosseum_Rome_Italy.jpg/960px-Chrisme_Colosseum_Rome_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Chrisme_Colosseum_Rome_Italy.jpg",
+   "ancho": 4009,
+   "alto": 3764,
    "mime": "image/jpeg",
    "licencia": "CC0",
-   "autor": "MNAHA",
-   "descripcion": "IMP C LAELIANVS P F AVG"
+   "autor": "Jebulon",
+   "descripcion": "Monogramme of Christ on a plaque of a sarcophagus, 4th-century CE, marble, Musei Vaticani, on display in a temporary exhibition at Colosseum, Rome, Italy."
   },
   {
-   "titulo": "File:Aureus of Florianus (obverse).jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Aureus_of_Florianus_%28obverse%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Aureus_of_Florianus_(obverse).jpg",
-   "ancho": 720,
-   "alto": 720,
+   "titulo": "File:Colosseum-Rome-May-2009.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Colosseum-Rome-May-2009.jpg/960px-Colosseum-Rome-May-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Colosseum-Rome-May-2009.jpg",
+   "ancho": 3264,
+   "alto": 2346,
    "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Numista.com",
-   "descripcion": "Bust of Florian, laureate, cuirassed, left, holding sceptre in right hand and shield in left hand.\nLettering: VIRTVS FLORIANI AVG"
+   "licencia": "CC BY 4.0",
+   "autor": "Acediscovery",
+   "descripcion": "The Colosseum in Rome, Italy in May 2009"
   },
   {
-   "titulo": "File:Aureus of Numerian (obverse).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Aureus_of_Numerian_%28obverse%29.jpg/960px-Aureus_of_Numerian_%28obverse%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Aureus_of_Numerian_(obverse).jpg",
-   "ancho": 998,
-   "alto": 959,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Heritage Auctions",
-   "descripcion": "Numerian. 283-284 AD. Aureus, 4.78g (6h). Siscia. Obv: IMP C NVMERIANVS P F AVG Bust laureate, cuirassed right, seen from front, clasp and fold of cloak on right shoulder. Rx: ABVNDAN - TIA AVGG Abund"
-  },
-  {
-   "titulo": "File:Bust Gordianus III Louvre Ma1063 (cropped).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Bust_Gordianus_III_Louvre_Ma1063_%28cropped%29.jpg/960px-Bust_Gordianus_III_Louvre_Ma1063_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Bust_Gordianus_III_Louvre_Ma1063_(cropped).jpg",
-   "ancho": 1671,
-   "alto": 2229,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.5",
-   "autor": "Wikimedia Commons",
-   "descripcion": "Bust of Gordianus III. Marble, Roman artwork, between 242 and 244 AD. From Gabii."
-  },
-  {
-   "titulo": "File:ClaudiusGothicusSC265569.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/ClaudiusGothicusSC265569.jpg/960px-ClaudiusGothicusSC265569.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:ClaudiusGothicusSC265569.jpg",
-   "ancho": 1315,
-   "alto": 1268,
+   "titulo": "File:Colosseum Cross Rome Italy.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Colosseum_Cross_Rome_Italy.jpg/960px-Colosseum_Cross_Rome_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Colosseum_Cross_Rome_Italy.jpg",
+   "ancho": 4592,
+   "alto": 3056,
    "mime": "image/jpeg",
    "licencia": "CC0",
-   "autor": "Museum of Fine Arts, Boston",
-   "descripcion": "Medallion (8 aurei) with bust of Claudius Gothicus\nRoman Imperial Period, about A.D. 268\nMint: Mediolanum\nDESCRIPTION\nObverse: Laureate, cuirassed bust of Claudius Gothicus, head right, aegis on left "
+   "autor": "Jebulon",
+   "descripcion": "Interior of the Colosseum, the cross. Rome, Italy."
   },
   {
-   "titulo": "File:Gallienus Louvre Ma512.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Gallienus_Louvre_Ma512.jpg/960px-Gallienus_Louvre_Ma512.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Gallienus_Louvre_Ma512.jpg",
-   "ancho": 2433,
-   "alto": 3650,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.5",
-   "autor": "Wikimedia Commons",
-   "descripcion": "Portrait of Emperor Gallienus. Marble, ca. 261 AD."
-  },
-  {
-   "titulo": "File:Golden coin of Postumus.png",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Golden_coin_of_Postumus.png/960px-Golden_coin_of_Postumus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Golden_coin_of_Postumus.png",
-   "ancho": 1024,
-   "alto": 1020,
-   "mime": "image/png",
-   "licencia": "Public domain",
-   "autor": "NumisCorner",
-   "descripcion": "Aureus of Postumus, marked: \"POSTVMVS AVG\""
-  }
- ],
- "wp:Solidus_(coin)": [],
- "wp:Sack_of_Rome_(410)": [
-  {
-   "titulo": "File:Alaric entering Athens.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Alaric_entering_Athens.jpg/960px-Alaric_entering_Athens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Alaric_entering_Athens.jpg",
-   "ancho": 1171,
-   "alto": 1600,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Allan Stewart",
-   "descripcion": "Alaric entering Rome"
-  },
-  {
-   "titulo": "File:Consular diptych Probus 406.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Consular_diptych_Probus_406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Consular_diptych_Probus_406.jpg",
-   "ancho": 904,
-   "alto": 1820,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Wikimedia Commons",
-   "descripcion": ""
-  },
-  {
-   "titulo": "File:Eroberung roms 410.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Eroberung_roms_410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Eroberung_roms_410.jpg",
-   "ancho": 532,
-   "alto": 653,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Wikimedia Commons",
-   "descripcion": ""
-  },
-  {
-   "titulo": "File:Evariste-Vital Luminais - Le Sac de Rome.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Evariste-Vital_Luminais_-_Le_Sac_de_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Evariste-Vital_Luminais_-_Le_Sac_de_Rome.jpg",
-   "ancho": 629,
-   "alto": 924,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Évariste-Vital Luminais",
-   "descripcion": "Le Sac de Rome par Evariste-Vital Luminais. New-York, Sherpherd Gallery."
-  },
-  {
-   "titulo": "File:John William Waterhouse - The Favorites of the Emperor Honorius - 1883.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/John_William_Waterhouse_-_The_Favorites_of_the_Emperor_Honorius_-_1883.jpg/960px-John_William_Waterhouse_-_The_Favorites_of_the_Emperor_Honorius_-_1883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Favorites_of_the_Emperor_Honorius_-_1883.jpg",
-   "ancho": 3307,
-   "alto": 1907,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "John William Waterhouse",
-   "descripcion": ""
-  },
-  {
-   "titulo": "File:Roman empire 395.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Roman_empire_395.jpg/960px-Roman_empire_395.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Roman_empire_395.jpg",
-   "ancho": 2316,
-   "alto": 1861,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Shepherd, William R.",
-   "descripcion": "Das römische Reich zum Zeitpunkt des Todes Theodosius' I. 395 n. Chr."
-  },
-  {
-   "titulo": "File:Visigoths sack Rome.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Visigoths_sack_Rome.jpg/960px-Visigoths_sack_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Visigoths_sack_Rome.jpg",
-   "ancho": 2072,
-   "alto": 3190,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Joseph-Noël Sylvestre",
-   "descripcion": "Painting by Joseph-Noel Silvestre \"The Plunder of Rome\""
-  }
- ],
- "wp:Romulus_Augustulus": [
-  {
-   "titulo": "File:Gold Solidus of Romulus Augustulus.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Gold_Solidus_of_Romulus_Augustulus.jpg/960px-Gold_Solidus_of_Romulus_Augustulus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Gold_Solidus_of_Romulus_Augustulus.jpg",
-   "ancho": 2493,
-   "alto": 2422,
+   "titulo": "File:Colosseum largeur Rome Italy.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Colosseum_largeur_Rome_Italy.jpg/960px-Colosseum_largeur_Rome_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Colosseum_largeur_Rome_Italy.jpg",
+   "ancho": 2927,
+   "alto": 4540,
    "mime": "image/jpeg",
    "licencia": "CC0",
-   "autor": "ANS",
-   "descripcion": "D N ROMVLVS A-GVSTVS P F AVG"
-  }
- ],
- "wp:Battle_of_Adrianople": [],
- "wp:Denarius": [
-  {
-   "titulo": "File:Antonia1.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Antonia1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Antonia1.jpg",
-   "ancho": 928,
-   "alto": 464,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Wikimedia Commons",
-   "descripcion": ""
+   "autor": "Jebulon",
+   "descripcion": "View of the Colosseum, width. Rome, Italy."
   },
   {
-   "titulo": "File:Fineness of early Roman Imperial silver coins.png",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Fineness_of_early_Roman_Imperial_silver_coins.png/960px-Fineness_of_early_Roman_Imperial_silver_coins.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Fineness_of_early_Roman_Imperial_silver_coins.png",
-   "ancho": 2520,
-   "alto": 1852,
-   "mime": "image/png",
+   "titulo": "File:Colosseum of Rome, Italy.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Colosseum_of_Rome%2C_Italy.jpg/960px-Colosseum_of_Rome%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome,_Italy.jpg",
+   "ancho": 8200,
+   "alto": 5162,
+   "mime": "image/jpeg",
    "licencia": "CC0",
-   "autor": "Velatrix",
-   "descripcion": "Data from Walker, D.R. (1976-78), The Metrology of the Roman Silver Coinage. Parts I to III.\nBefore the civil war of 69, the exact time of a coin's manufacture within a reign is usually unknown. Durin"
+   "autor": "Wilfredor",
+   "descripcion": "Colosseum of Rome, Italy"
   },
   {
-   "titulo": "File:United States penny, obverse, 2002.png",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/United_States_penny%2C_obverse%2C_2002.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:United_States_penny,_obverse,_2002.png",
-   "ancho": 903,
-   "alto": 901,
-   "mime": "image/png",
-   "licencia": "Public domain",
-   "autor": "Wikimedia Commons",
-   "descripcion": ""
-  }
- ],
- "wp:Fall_of_Constantinople": [
-  {
-   "titulo": "File:Bellini, Gentile - Sultan Mehmet II.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg/960px-Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
-   "ancho": 3132,
-   "alto": 4226,
+   "titulo": "File:Colosseum of Rome and Roman forum.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Colosseum_of_Rome_and_Roman_forum.jpg/960px-Colosseum_of_Rome_and_Roman_forum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome_and_Roman_forum.jpg",
+   "ancho": 7316,
+   "alto": 4330,
    "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Gentile Bellini",
-   "descripcion": ""
+   "licencia": "CC0",
+   "autor": "Wilfredor",
+   "descripcion": "Colosseum of Rome and Roman Forum, Italy"
   },
   {
-   "titulo": "File:Conquest of Constantinople, Zonaro.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Conquest_of_Constantinople%2C_Zonaro.jpg/960px-Conquest_of_Constantinople%2C_Zonaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Conquest_of_Constantinople,_Zonaro.jpg",
-   "ancho": 1600,
-   "alto": 1112,
+   "titulo": "File:Colosseum ovale sous-sol Rome Italy.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Colosseum_ovale_sous-sol_Rome_Italy.jpg/960px-Colosseum_ovale_sous-sol_Rome_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Colosseum_ovale_sous-sol_Rome_Italy.jpg",
+   "ancho": 4795,
+   "alto": 3427,
    "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Fausto Zonaro",
-   "descripcion": ""
-  },
-  {
-   "titulo": "File:Dardanelles Gun Turkish Bronze 15c.png",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Dardanelles_Gun_Turkish_Bronze_15c.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Dardanelles_Gun_Turkish_Bronze_15c.png",
-   "ancho": 800,
-   "alto": 442,
-   "mime": "image/png",
-   "licencia": "Public domain",
-   "autor": "en:User:The Land",
-   "descripcion": "Dardanelles Gun. Very heavy 15th-C bronze muzzle-loading cannon of type used by Turks in siege of Constantinople, 1453, showing ornate decoration. Taken by The Land  Feb 07 at Fort Nelson, Hampshire.\n"
-  },
-  {
-   "titulo": "File:Fall-of-constantinople-22.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fall-of-constantinople-22.jpg/960px-Fall-of-constantinople-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Fall-of-constantinople-22.jpg",
-   "ancho": 1920,
-   "alto": 1595,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Theophilos Chatzimichael",
-   "descripcion": "Constantine the Emperor of the Greco-Romans exits fearless into the battle on 1453 May 29.  Mural recovered from the house-cafe of G. Antikas in Skopelos, Gera, Mytilene, 141 cm x 179 cm."
-  },
-  {
-   "titulo": "File:Hagia-Sophia-Laengsschnitt.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hagia-Sophia-Laengsschnitt.jpg/960px-Hagia-Sophia-Laengsschnitt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Hagia-Sophia-Laengsschnitt.jpg",
-   "ancho": 3996,
-   "alto": 1912,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Wikimedia Commons",
-   "descripcion": "Cross-section of Hagia Sophia, reconstruction"
-  },
-  {
-   "titulo": "File:Kusatma Zonaro.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Kusatma_Zonaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Kusatma_Zonaro.jpg",
-   "ancho": 700,
-   "alto": 506,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Fausto Zonaro",
-   "descripcion": "Ο σουλτάνος Μωάμεθ Β΄ επιβλέπει την υπερνεώλκηση του τουρκικού στόλου. Πίνακας του Φαούστο Τσονάρο, (1854-1929)"
-  },
-  {
-   "titulo": "File:Le siège de Constantinople (1453) by Jean Le Tavernier after 1455.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg/960px-Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Le_si%C3%A8ge_de_Constantinople_(1453)_by_Jean_Le_Tavernier_after_1455.jpg",
-   "ancho": 1210,
-   "alto": 1788,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Wikimedia Commons",
-   "descripcion": "Le siège de Constantinople (1453) by Jean Le Tavernier after 1455"
-  },
-  {
-   "titulo": "File:Siege constantinople bnf fr2691.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Siege_constantinople_bnf_fr2691.jpg/960px-Siege_constantinople_bnf_fr2691.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Siege_constantinople_bnf_fr2691.jpg",
-   "ancho": 2952,
-   "alto": 2342,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Attributed to Philippe de Mazerolles",
-   "descripcion": "Siege of Constantinople, Chronique de Charles VII by Jean Chartier."
+   "licencia": "CC0",
+   "autor": "Jebulon",
+   "descripcion": "The oval of the arena of the Colosseum, view over the underground. Rome, Italy."
   }
  ]
 }

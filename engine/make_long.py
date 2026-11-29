@@ -1017,6 +1017,133 @@ def thumbnail(cfg, path):
     d.text((100, 120), "WHITE HOLE", font=font(44, "black"), fill=GREY, anchor="lm")
     img.resize((1280, 720), Image.LANCZOS).save(path, quality=92)
 
+
+# ---------------------------------------------------------------- monito + panel (videos medios estilo "explicado por un monito")
+import monitos as _monitos
+class _MProxy:
+    """make_short con el 'at' de los largos (respeta el adelanto de la escena)."""
+    def __getattr__(self, k): return at if k == "at" else getattr(ms, k)
+_MP = _MProxy()
+_CAP_CACHE = {}
+
+def _monito_layer(t, sc, mp):
+    canvas = Image.new("RGBA", (ms.W, ms.H), (0, 0, 0, 0))
+    _monitos.v_monito(canvas, ImageDraw.Draw(canvas), t, sc, mp, _MP)
+    return canvas.crop((0, 360, ms.W, 1480))           # 1080 x 1120
+
+def _texto_envuelto(d, s, size, weight, maxw):
+    f = font(size, weight); out = []; cur = ""
+    for w in s.split():
+        prueba = (cur + " " + w).strip()
+        if d.textlength(prueba, font=f) <= maxw: cur = prueba
+        else: out.append(cur); cur = w
+    if cur: out.append(cur)
+    return out
+
+def v_monito_panel(img, d, t, sc, p):
+    lado = p.get("lado", "izq")
+    mp = dict(p.get("monito", {})); mp.setdefault("pose", "parado")
+    lay = _monito_layer(t, sc, mp)
+    lateral = mp["pose"] in _monitos.LADO
+    hh = int(p.get("alto_monito", 940 if lateral else 980)); ww = int(lay.width * hh / lay.height)
+    lay = lay.resize((ww, hh), Image.LANCZOS)
+    x0 = (10 if lateral else -40) if lado == "izq" else W - ww - (10 if lateral else -40)
+    img.paste(lay, (x0, 1000 - hh + 40), lay)
+    # panel derecho
+    px0, px1 = (930, W - 90) if lado == "izq" else (90, 990)
+    cx = (px0 + px1) / 2; pw = px1 - px0
+    y = 210
+    if p.get("pre"):
+        slide(d, (cx, y), p["pre"], 46, GREY, t, at(sc, p.get("pre_sync"), 0.0), weight="xbold", maxw=pw); y += 80
+    if p.get("titulo"):
+        st = at(sc, p.get("titulo_sync"), 0.1)
+        for ln in _texto_envuelto(d, p["titulo"], 92, "black", pw)[:2]:
+            slide(d, (cx, y + 20), ln, 92, col(p.get("titulo_color"), WHITE), t, st, maxw=pw); y += 105
+        y += 20
+    c = p.get("cifra")
+    if c:
+        st = at(sc, c.get("sync"), 0.3)
+        pop(d, (cx, y + 80), c["valor"], c.get("size", 170), col(c.get("color"), BLUE), t, st - 0.1, maxw=pw)
+        y += 190
+        if c.get("sub"):
+            for ln in _texto_envuelto(d, c["sub"], 50, "xbold", pw)[:2]:
+                slide(d, (cx, y), ln, 50, WHITE, t, at(sc, c.get("sub_sync"), st + 0.3), weight="xbold", maxw=pw); y += 64
+        y += 20
+    cap = p.get("captura")
+    if cap:
+        st = at(sc, cap.get("sync"), 0.2)
+        k = ease_out(prog(t, st, 0.5))
+        if k > 0:
+            ruta = os.path.join(ms.ROOT, "assets", "capturas", cap["src"])
+            if ruta not in _CAP_CACHE: _CAP_CACHE[ruta] = Image.open(ruta).convert("RGB")
+            im = _CAP_CACHE[ruta]
+            x0r, y0r, x1r, y1r = cap.get("recorte", [0, 0, 1, 1])
+            cr = im.crop((int(x0r * im.width), int(y0r * im.height), int(x1r * im.width), int(y1r * im.height)))
+            cw = min(pw, int(cap.get("ancho", pw)))
+            chh = int(cr.height * cw / cr.width)
+            chh_max = int(cap.get("alto_max", 560))
+            if chh > chh_max: chh = chh_max; cw = int(cr.width * chh / cr.height)
+            cr = cr.resize((cw, chh), Image.LANCZOS)
+            yy = y + int(40 * (1 - k))
+            xx = int(cx - cw / 2)
+            d.rounded_rectangle([xx - 10, yy - 10, xx + cw + 10, yy + chh + 10], 18, fill=(250, 250, 252))
+            img.paste(cr, (xx, yy))
+            r = cap.get("resaltar")
+            if r and t >= at(sc, cap.get("resaltar_sync"), st + 0.6):
+                d.rounded_rectangle([xx + r[0] * cw, yy + r[1] * chh, xx + r[2] * cw, yy + r[3] * chh], 10, outline=WARM, width=6)
+            y = yy + chh + 30
+            if cap.get("fuente"):
+                txt = ("Fuente: " if LANG["code"] == "es" else "Source: ") + cap["fuente"]
+                f = font(fit(d, txt, 30, "bold", pw), "bold")
+                d.text((cx, y + 10), txt, font=f, fill=GREY, anchor="mm"); y += 50
+    pts = p.get("puntos") or []
+    for i, it in enumerate(pts):
+        st = at(sc, it.get("sync"), 0.5 + 0.5 * i)
+        k = ease_out(prog(t, st, 0.4))
+        if k <= 0: y += 96; continue
+        cc = col(it.get("color"), BLUE)
+        xx = px0 + 30 - 60 * (1 - k)
+        d.ellipse([xx - 26, y - 26, xx + 26, y + 26], fill=mix(BG, cc, k))
+        text(d, (xx, y), it.get("icono", str(i + 1)), 30, BG, "black")
+        d.text((xx + 56, y), it["texto"], font=font(fit(d, it["texto"], 50, "xbold", pw - 100), "xbold"), fill=mix(BG, WHITE, k), anchor="lm")
+        y += 96
+    if p.get("fuente") and not cap:
+        txt = ("Fuente: " if LANG["code"] == "es" else "Source: ") + p["fuente"]
+        f = font(fit(d, txt, 30, "bold", pw), "bold")
+        d.text((cx, 905), txt, font=f, fill=GREY, anchor="mm")
+
+VISUALS["monito_panel"] = v_monito_panel
+
+def _thumb_monito(cfg, path):
+    """Miniatura estilo dibujo: fondo claro, texto enorme negro/rojo y el monito grande a la derecha."""
+    m = cfg.get("miniatura", {})
+    img = Image.new("RGB", (W, H), tuple(m.get("fondo", (250, 246, 238))))
+    d = ImageDraw.Draw(img)
+    sc = {"start": 0, "dur": 10, "audio_dur": 10, "words": ["x"], "times": [(0, 1)], "shift": 0}
+    mp = dict(m.get("monito", {"pose": "musculo"})); mp.setdefault("pose", "musculo")
+    lay = _monito_layer(float(m.get("t", 1.2)), sc, mp)
+    bb = lay.getbbox()
+    if bb: lay = lay.crop((max(0, bb[0] - 30), max(0, bb[1] - 30), min(lay.width, bb[2] + 30), min(lay.height, bb[3] + 10)))
+    hh = int(m.get("alto_monito", 900)); ww = int(lay.width * hh / lay.height)
+    if ww > 900: ww = 900; hh = int(lay.height * ww / lay.width)
+    lay = lay.resize((ww, hh), Image.LANCZOS)
+    img.paste(lay, (W - ww - 40, H - hh - 30), lay)
+    y = 170
+    for i, ln in enumerate(m.get("lineas", ["TÍTULO"])):
+        colr = (16, 16, 20) if m.get("colores", ["negro", "rojo"])[i % 2] == "negro" else (226, 36, 36)
+        size = fit(d, ln, 230, "black", 1080)
+        d.text((80, y), ln, font=font(size, "black"), fill=colr, anchor="lm")
+        y += int(size * 1.18)
+    if m.get("chip"):
+        chip(d, 80, y + 50, m["chip"], 62, fill=(255, 138, 76), fg=(16, 16, 20), weight="black", anchor="lm")
+    img.resize((1280, 720), Image.LANCZOS).save(path, quality=92)
+
+_thumb_original = thumbnail
+def thumbnail(cfg, path):
+    if cfg.get("miniatura", {}).get("estilo") == "monito":
+        return _thumb_monito(cfg, path)
+    return _thumb_original(cfg, path)
+
 # ---------------------------------------------------------------- render
 def plan(cfg, durs):
     gap = cfg.get("pausa", 0.35)

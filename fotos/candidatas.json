@@ -1,287 +1,481 @@
 {
- "wp:Samsung_Electronics": [
+ "wp:Edict_on_Maximum_Prices": [],
+ "wp:Tetrarchy": [
   {
-   "titulo": "File:Samsung 870 QVO 8TB SATA 2,5 Zoll Internes Solid State Drive (SSD) (MZ-77Q8T0BW) 20211008 SSD023 corr.png",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png/960px-Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Samsung_870_QVO_8TB_SATA_2,5_Zoll_Internes_Solid_State_Drive_(SSD)_(MZ-77Q8T0BW)_20211008_SSD023_corr.png",
-   "ancho": 6000,
-   "alto": 4250,
-   "mime": "image/png",
-   "licencia": "CC BY 4.0",
-   "autor": "PantheraLeo1359531",
-   "descripcion": "The Samsung 870 QVO SATA SSD with 8,001,545,039,872 bytes (approx. 8 terabytes) of storage space. Internal solid state drive in 2.5\" format. It manages a read speed of 560 MB/s (in SLC cache) and a wr"
-  },
-  {
-   "titulo": "File:Samsung GX-10.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Samsung_GX-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Samsung_GX-10.jpg",
-   "ancho": 800,
-   "alto": 600,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Градинаров Михаил Юрьевич (Gradinarov Mihail Yurievich)",
-   "descripcion": "Samsung GX-10 SLR camera."
-  },
-  {
-   "titulo": "File:Samsung Sharp Sans sample.png",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Samsung_Sharp_Sans_sample.png/960px-Samsung_Sharp_Sans_sample.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Samsung_Sharp_Sans_sample.png",
-   "ancho": 2023,
-   "alto": 921,
-   "mime": "image/png",
-   "licencia": "CC0",
-   "autor": "Wikimedia Commons",
-   "descripcion": "Samsung Sharp Sans typeface sample"
-  },
-  {
-   "titulo": "File:Samsung UN105S9 20140127.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Samsung_UN105S9_20140127.jpg/960px-Samsung_UN105S9_20140127.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Samsung_UN105S9_20140127.jpg",
-   "ancho": 4384,
-   "alto": 2928,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.0",
-   "autor": "Janitors from Flickr",
-   "descripcion": "Samsung UN105S9 110 inch ultra high definition 4K television"
-  }
- ],
- "Samsung semiconductor fab": [],
- "DRAM memory chip": [
-  {
-   "titulo": "File:Logo - Samsung K4H280838D - John McMaster.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Logo_-_Samsung_K4H280838D_-_John_McMaster.jpg/960px-Logo_-_Samsung_K4H280838D_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Logo_-_Samsung_K4H280838D_-_John_McMaster.jpg",
-   "ancho": 1632,
-   "alto": 1224,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "John McMaster",
-   "descripcion": "A Samsung DRAM chip"
-  },
-  {
-   "titulo": "File:Overview mit2x - Samsung K4H280838D - John McMaster.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Overview_mit2x_-_Samsung_K4H280838D_-_John_McMaster.jpg/960px-Overview_mit2x_-_Samsung_K4H280838D_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Overview_mit2x_-_Samsung_K4H280838D_-_John_McMaster.jpg",
-   "ancho": 1632,
-   "alto": 1224,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "John McMaster",
-   "descripcion": "A Samsung DRAM chip"
-  },
-  {
-   "titulo": "File:Overview mit2x - Samsung K4H560838C-TCA0 - John McMaster.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Overview_mit2x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg/960px-Overview_mit2x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Overview_mit2x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg",
-   "ancho": 1632,
-   "alto": 1224,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "John McMaster",
-   "descripcion": "A Samsung DRAM chip"
-  },
-  {
-   "titulo": "File:Overview mit2x - Samsung K4H560838E - John McMaster.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Overview_mit2x_-_Samsung_K4H560838E_-_John_McMaster.jpg/960px-Overview_mit2x_-_Samsung_K4H560838E_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Overview_mit2x_-_Samsung_K4H560838E_-_John_McMaster.jpg",
-   "ancho": 1632,
-   "alto": 1224,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "John McMaster",
-   "descripcion": "A Samsung DRAM chip"
-  },
-  {
-   "titulo": "File:Package top - Samsung K4H280838D - John McMaster.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Package_top_-_Samsung_K4H280838D_-_John_McMaster.jpg/960px-Package_top_-_Samsung_K4H280838D_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Package_top_-_Samsung_K4H280838D_-_John_McMaster.jpg",
-   "ancho": 1145,
-   "alto": 580,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "John McMaster",
-   "descripcion": "A Samsung DRAM chip"
-  },
-  {
-   "titulo": "File:Sample mit20x - Samsung K4H280838D - John McMaster.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Sample_mit20x_-_Samsung_K4H280838D_-_John_McMaster.jpg/960px-Sample_mit20x_-_Samsung_K4H280838D_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Sample_mit20x_-_Samsung_K4H280838D_-_John_McMaster.jpg",
-   "ancho": 1632,
-   "alto": 1224,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "John McMaster",
-   "descripcion": "A Samsung DRAM chip"
-  },
-  {
-   "titulo": "File:Sample mit20x - Samsung K4H560838C-TCA0 - John McMaster.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Sample_mit20x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg/960px-Sample_mit20x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Sample_mit20x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg",
-   "ancho": 1632,
-   "alto": 1224,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "John McMaster",
-   "descripcion": "A Samsung DRAM chip"
-  },
-  {
-   "titulo": "File:Sample mit20x - Samsung K4H560838E - John McMaster.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Sample_mit20x_-_Samsung_K4H560838E_-_John_McMaster.jpg/960px-Sample_mit20x_-_Samsung_K4H560838E_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Sample_mit20x_-_Samsung_K4H560838E_-_John_McMaster.jpg",
-   "ancho": 1632,
-   "alto": 1224,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "John McMaster",
-   "descripcion": "A Samsung DRAM chip"
-  }
- ],
- "wafer semiconductor": [
-  {
-   "titulo": "File:200mm Wafer Fertigungslinie.JPG",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/200mm_Wafer_Fertigungslinie.JPG/960px-200mm_Wafer_Fertigungslinie.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:200mm_Wafer_Fertigungslinie.JPG",
-   "ancho": 1600,
-   "alto": 1200,
-   "mime": "image/jpeg",
-   "licencia": "Attribution",
-   "autor": "austriamicrosystems AG",
-   "descripcion": "200mm Wafer Production Hall"
-  },
-  {
-   "titulo": "File:A semiconductor wafer being removed from processing equipment.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/A_semiconductor_wafer_being_removed_from_processing_equipment.jpg/960px-A_semiconductor_wafer_being_removed_from_processing_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg",
-   "ancho": 1667,
-   "alto": 901,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "YouTube — Purdue Engineering",
-   "descripcion": "Screenshot from a Creative Commons-licensed YouTube video showing a worker removing a semiconductor wafer from semiconductor manufacturing equipment."
-  },
-  {
-   "titulo": "File:Micro-chips wafer (69536).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Micro-chips_wafer_%2869536%29.jpg/960px-Micro-chips_wafer_%2869536%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Micro-chips_wafer_(69536).jpg",
-   "ancho": 4000,
-   "alto": 3000,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "Syced",
-   "descripcion": "Micro-chips wafer"
-  },
-  {
-   "titulo": "File:Wafer - 1.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Wafer_-_1.jpg/960px-Wafer_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Wafer_-_1.jpg",
-   "ancho": 3264,
-   "alto": 2448,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.0",
-   "autor": "Windell Oskay",
-   "descripcion": "An interesting wafer that I picked up."
-  },
-  {
-   "titulo": "File:Wafer - 2.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wafer_-_2.jpg/960px-Wafer_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Wafer_-_2.jpg",
-   "ancho": 2106,
-   "alto": 1579,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.0",
-   "autor": "Windell Oskay",
-   "descripcion": "An interesting wafer that I picked up."
-  },
-  {
-   "titulo": "File:Wafer - 3.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Wafer_-_3.jpg/960px-Wafer_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Wafer_-_3.jpg",
-   "ancho": 1965,
-   "alto": 1474,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.0",
-   "autor": "Windell Oskay",
-   "descripcion": "An interesting wafer that I picked up."
-  },
-  {
-   "titulo": "File:Wafer - 4.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Wafer_-_4.jpg/960px-Wafer_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Wafer_-_4.jpg",
-   "ancho": 2592,
-   "alto": 1944,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.0",
-   "autor": "Windell Oskay",
-   "descripcion": "An interesting wafer that I picked up."
-  },
-  {
-   "titulo": "File:Wafer - 5.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Wafer_-_5.jpg/960px-Wafer_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Wafer_-_5.jpg",
-   "ancho": 2592,
-   "alto": 1944,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.0",
-   "autor": "Windell Oskay",
-   "descripcion": "An interesting wafer that I picked up."
-  }
- ],
- "wp:Samsung_Town": [],
- "Seoul skyline night": [
-  {
-   "titulo": "File:Cyberpunk Seoul View.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cyberpunk_Seoul_View.jpg/960px-Cyberpunk_Seoul_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Cyberpunk_Seoul_View.jpg",
-   "ancho": 3818,
-   "alto": 5992,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "Original: mauveine.kimEdited: Ox1997cow",
-   "descripcion": "Edited cyberpunk version of File:Seoul Skyline Night 2018.jpg"
-  },
-  {
-   "titulo": "File:Han River Bridge in Vietnam Night View.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Han_River_Bridge_in_Vietnam_Night_View.jpg/960px-Han_River_Bridge_in_Vietnam_Night_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Han_River_Bridge_in_Vietnam_Night_View.jpg",
-   "ancho": 4228,
-   "alto": 2378,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.0",
-   "autor": "kizamaya",
-   "descripcion": "Do not confuse Han River Bridge in Da Nang, Vietnam with Hangang Bridge in Seoul, South Korea."
-  },
-  {
-   "titulo": "File:Seoul Skyline Night 2018.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Seoul_Skyline_Night_2018.jpg/960px-Seoul_Skyline_Night_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Seoul_Skyline_Night_2018.jpg",
-   "ancho": 3818,
-   "alto": 5992,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "mauveine.kim",
-   "descripcion": "Seoul Skyline Night"
-  },
-  {
-   "titulo": "File:Seoul Station (229045223).jpeg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Seoul_Station_%28229045223%29.jpeg/960px-Seoul_Station_%28229045223%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Seoul_Station_(229045223).jpeg",
-   "ancho": 2048,
-   "alto": 1364,
+   "titulo": "File:Const.chlorus01 pushkin.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Const.chlorus01_pushkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Const.chlorus01_pushkin.jpg",
+   "ancho": 686,
+   "alto": 949,
    "mime": "image/jpeg",
    "licencia": "CC BY 3.0",
-   "autor": "Jongsu Pyeon",
-   "descripcion": "500px provided description: Seoul Station [#downtown ,#cityscape ,#skyline ,#dusseldorf ,#waterfront ,#metropolis ,#blue hour ,#city light ,#main river ,#city at night ,#city skyline ,#rheinturm ,#Sta"
+   "autor": "shakko",
+   "descripcion": "Emperor Constantius I Chlorus. Cast in Pushkin museum after original in Antik Sammlung, Berlin"
   },
   {
-   "titulo": "File:Yeouido Night View 2010.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Yeouido_Night_View_2010.jpg/960px-Yeouido_Night_View_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Yeouido_Night_View_2010.jpg",
-   "ancho": 5616,
-   "alto": 3744,
+   "titulo": "File:Constantius Chlorus Ny Carlsberg Glyptotek IN836 (head).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Constantius_Chlorus_Ny_Carlsberg_Glyptotek_IN836_%28head%29.jpg/960px-Constantius_Chlorus_Ny_Carlsberg_Glyptotek_IN836_%28head%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Constantius_Chlorus_Ny_Carlsberg_Glyptotek_IN836_(head).jpg",
+   "ancho": 2729,
+   "alto": 3635,
    "mime": "image/jpeg",
-   "licencia": "CC BY 2.0",
-   "autor": "Bryan Dorrough",
-   "descripcion": "Yeouido Night View"
+   "licencia": "Public domain",
+   "autor": "Marie-Lan Nguyen",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Gold Aureus of Maximinus Daia, Alexandria, AD 311 - AD 313.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Gold_Aureus_of_Maximinus_Daia%2C_Alexandria%2C_AD_311_-_AD_313.jpg/960px-Gold_Aureus_of_Maximinus_Daia%2C_Alexandria%2C_AD_311_-_AD_313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gold_Aureus_of_Maximinus_Daia,_Alexandria,_AD_311_-_AD_313.jpg",
+   "ancho": 2162,
+   "alto": 2123,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "ANS",
+   "descripcion": "MAXIMI-NVS P F AVG"
+  },
+  {
+   "titulo": "File:Gold Aureus of Severus II (MANTIS).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gold_Aureus_of_Severus_II_%28MANTIS%29.jpg/960px-Gold_Aureus_of_Severus_II_%28MANTIS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gold_Aureus_of_Severus_II_(MANTIS).jpg",
+   "ancho": 2254,
+   "alto": 2204,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "American Numismatic Society",
+   "descripcion": "Gold Aureus of Constantius Chlorus, Trier, AD 305 - AD 307"
+  },
+  {
+   "titulo": "File:Head Constantine Musei Capitolini MC1072 (cropped).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Head_Constantine_Musei_Capitolini_MC1072_%28cropped%29.jpg/960px-Head_Constantine_Musei_Capitolini_MC1072_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Head_Constantine_Musei_Capitolini_MC1072_(cropped).jpg",
+   "ancho": 1358,
+   "alto": 1811,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Unknown artistUnknown artist",
+   "descripcion": "Head of Emperor Constantine I, part of a colossal statue. Bronze, Roman artwork, 4th century CE, Musei Capitolini, Rome. Formerly at the Lateran Palace; gift of Sixtus IV, 1471."
+  },
+  {
+   "titulo": "File:Head of Maxentius from Dresden Colosseum Rome Italy (cropped).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Head_of_Maxentius_from_Dresden_Colosseum_Rome_Italy_%28cropped%29.jpg/960px-Head_of_Maxentius_from_Dresden_Colosseum_Rome_Italy_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Head_of_Maxentius_from_Dresden_Colosseum_Rome_Italy_(cropped).jpg",
+   "ancho": 1632,
+   "alto": 2177,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "Jebulon",
+   "descripcion": "Marble head of emperor Maxentius  (Marcus Aurelius Valerius Maxentius) (306 - 312), Staatliche Kunstsammlungen, Skulpturensammlung of Dresden (Germany), on display in a temporary exhibition (aug.2013)"
+  },
+  {
+   "titulo": "File:Istanbul - Museo archeol. - Diocleziano (284-305 d.C.) - Foto G. Dall'Orto 28-5-2006.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Istanbul_-_Museo_archeol._-_Diocleziano_%28284-305_d.C.%29_-_Foto_G._Dall%27Orto_28-5-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Istanbul_-_Museo_archeol._-_Diocleziano_(284-305_d.C.)_-_Foto_G._Dall%27Orto_28-5-2006.jpg",
+   "ancho": 794,
+   "alto": 978,
+   "mime": "image/jpeg",
+   "licencia": "Attribution",
+   "autor": "G.dallorto",
+   "descripcion": "Istanbul - Archaeological Museum - Statue head of the Roman emperor Diocletian (284-305 AD)"
+  },
+  {
+   "titulo": "File:Istanbul - Museo archeol. - Diocleziano (284-305 d.C.) - Foto G. Dall'Orto 28-5-2006 (cropped).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Istanbul_-_Museo_archeol._-_Diocleziano_%28284-305_d.C.%29_-_Foto_G._Dall%27Orto_28-5-2006_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Istanbul_-_Museo_archeol._-_Diocleziano_(284-305_d.C.)_-_Foto_G._Dall%27Orto_28-5-2006_(cropped).jpg",
+   "ancho": 608,
+   "alto": 788,
+   "mime": "image/jpeg",
+   "licencia": "Attribution",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Laureate head of Diocletian"
+  }
+ ],
+ "wp:Aurelian_Walls": [
+  {
+   "titulo": "File:Celio - Porta san Sebastiano - camminamento fra le torri 1992st.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Celio_-_Porta_san_Sebastiano_-_camminamento_fra_le_torri_1992st.JPG/960px-Celio_-_Porta_san_Sebastiano_-_camminamento_fra_le_torri_1992st.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Celio_-_Porta_san_Sebastiano_-_camminamento_fra_le_torri_1992st.JPG",
+   "ancho": 1821,
+   "alto": 1109,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "user:Lalupa",
+   "descripcion": "Vue de la tour-porte occidentale de la Porta Appia sur le mur d'Aurélien (Rome, Latium, Italie), montrant le chemin de ronde et les créneaux. La hauteur des merlons est importante."
+  },
+  {
+   "titulo": "File:Celio - le mura tra porta san Sebastiano e porta Ardeatina 1974.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_1974.JPG/960px-Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_1974.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_1974.JPG",
+   "ancho": 2272,
+   "alto": 1704,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "user:Lalupa",
+   "descripcion": "The Aurelian walls between Porta San Sebastiano and Porta Ardeatina (Viale di Porta Ardeatina)"
+  },
+  {
+   "titulo": "File:Celio - le mura tra porta san Sebastiano e porta Ardeatina 2004.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_2004.JPG/960px-Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_2004.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_2004.JPG",
+   "ancho": 2272,
+   "alto": 1704,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "user:Lalupa",
+   "descripcion": "Vue du mur d'Aurélien entre la porta San Sebastiano et la porta Ardeatina depuis une tour de la porta San Sebastiano (Rome, Latium, Italie)."
+  },
+  {
+   "titulo": "File:Esquilino - mura a porta Tiburtina 2076.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Esquilino_-_mura_a_porta_Tiburtina_2076.JPG/960px-Esquilino_-_mura_a_porta_Tiburtina_2076.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Esquilino_-_mura_a_porta_Tiburtina_2076.JPG",
+   "ancho": 2272,
+   "alto": 1704,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "user:Lalupa",
+   "descripcion": "Roma, Mura Aureliane a Porta Tiburtina (con sopra le case, abitate)"
+  },
+  {
+   "titulo": "File:Ludovisi - mura e latrina 1870.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ludovisi_-_mura_e_latrina_1870.JPG/960px-Ludovisi_-_mura_e_latrina_1870.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ludovisi_-_mura_e_latrina_1870.JPG",
+   "ancho": 2272,
+   "alto": 1704,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "user:Lalupa",
+   "descripcion": "Roma, piazza Fiume: latrina nelle mura Aureliane presso Porta Salaria"
+  },
+  {
+   "titulo": "File:Porta Asinaria 2948.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Porta_Asinaria_2948.JPG/960px-Porta_Asinaria_2948.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Porta_Asinaria_2948.JPG",
+   "ancho": 2272,
+   "alto": 1704,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "user:Lalupa",
+   "descripcion": "Porta Asinaria sur le mur d'Aurélien (Rome, Latium, Italie)."
+  },
+  {
+   "titulo": "File:Roma PlanFXD.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Roma_PlanFXD.jpg/960px-Roma_PlanFXD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Roma_PlanFXD.jpg",
+   "ancho": 1840,
+   "alto": 1463,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Henri Jordan",
+   "descripcion": "Map of Rome during Antiquity"
+  }
+ ],
+ "wp:Crisis_of_the_Third_Century": [
+  {
+   "titulo": "File:5305 - Brescia - S. Giulia - Ritratto di Claudio II il Gotico - Foto Giovanni Dall'Orto, 25 Giu 2011 (cropped).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/5305_-_Brescia_-_S._Giulia_-_Ritratto_di_Claudio_II_il_Gotico_-_Foto_Giovanni_Dall%27Orto%2C_25_Giu_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:5305_-_Brescia_-_S._Giulia_-_Ritratto_di_Claudio_II_il_Gotico_-_Foto_Giovanni_Dall%27Orto,_25_Giu_2011_(cropped).jpg",
+   "ancho": 791,
+   "alto": 1054,
+   "mime": "image/jpeg",
+   "licencia": "Attribution",
+   "autor": "Giovanni Dall'Orto.",
+   "descripcion": "The first one of the two twin bronze busts of Claudiu II \"the Gothic\" (268/269 d.C.). The gilded bronze portraits, five of Roman emperors and one of an empress, were hidden beneath the Capitoline temp"
+  },
+  {
+   "titulo": "File:Aureus Laelianus.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aureus_Laelianus.jpg/960px-Aureus_Laelianus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Aureus_Laelianus.jpg",
+   "ancho": 2348,
+   "alto": 2418,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "MNAHA",
+   "descripcion": "IMP C LAELIANVS P F AVG"
+  },
+  {
+   "titulo": "File:Aureus of Florianus (obverse).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Aureus_of_Florianus_%28obverse%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Aureus_of_Florianus_(obverse).jpg",
+   "ancho": 720,
+   "alto": 720,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Numista.com",
+   "descripcion": "Bust of Florian, laureate, cuirassed, left, holding sceptre in right hand and shield in left hand.\nLettering: VIRTVS FLORIANI AVG"
+  },
+  {
+   "titulo": "File:Aureus of Numerian (obverse).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Aureus_of_Numerian_%28obverse%29.jpg/960px-Aureus_of_Numerian_%28obverse%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Aureus_of_Numerian_(obverse).jpg",
+   "ancho": 998,
+   "alto": 959,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Heritage Auctions",
+   "descripcion": "Numerian. 283-284 AD. Aureus, 4.78g (6h). Siscia. Obv: IMP C NVMERIANVS P F AVG Bust laureate, cuirassed right, seen from front, clasp and fold of cloak on right shoulder. Rx: ABVNDAN - TIA AVGG Abund"
+  },
+  {
+   "titulo": "File:Bust Gordianus III Louvre Ma1063 (cropped).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Bust_Gordianus_III_Louvre_Ma1063_%28cropped%29.jpg/960px-Bust_Gordianus_III_Louvre_Ma1063_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bust_Gordianus_III_Louvre_Ma1063_(cropped).jpg",
+   "ancho": 1671,
+   "alto": 2229,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.5",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Bust of Gordianus III. Marble, Roman artwork, between 242 and 244 AD. From Gabii."
+  },
+  {
+   "titulo": "File:ClaudiusGothicusSC265569.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/ClaudiusGothicusSC265569.jpg/960px-ClaudiusGothicusSC265569.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:ClaudiusGothicusSC265569.jpg",
+   "ancho": 1315,
+   "alto": 1268,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "Museum of Fine Arts, Boston",
+   "descripcion": "Medallion (8 aurei) with bust of Claudius Gothicus\nRoman Imperial Period, about A.D. 268\nMint: Mediolanum\nDESCRIPTION\nObverse: Laureate, cuirassed bust of Claudius Gothicus, head right, aegis on left "
+  },
+  {
+   "titulo": "File:Gallienus Louvre Ma512.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Gallienus_Louvre_Ma512.jpg/960px-Gallienus_Louvre_Ma512.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gallienus_Louvre_Ma512.jpg",
+   "ancho": 2433,
+   "alto": 3650,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.5",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Portrait of Emperor Gallienus. Marble, ca. 261 AD."
+  },
+  {
+   "titulo": "File:Golden coin of Postumus.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Golden_coin_of_Postumus.png/960px-Golden_coin_of_Postumus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Golden_coin_of_Postumus.png",
+   "ancho": 1024,
+   "alto": 1020,
+   "mime": "image/png",
+   "licencia": "Public domain",
+   "autor": "NumisCorner",
+   "descripcion": "Aureus of Postumus, marked: \"POSTVMVS AVG\""
+  }
+ ],
+ "wp:Solidus_(coin)": [],
+ "wp:Sack_of_Rome_(410)": [
+  {
+   "titulo": "File:Alaric entering Athens.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Alaric_entering_Athens.jpg/960px-Alaric_entering_Athens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Alaric_entering_Athens.jpg",
+   "ancho": 1171,
+   "alto": 1600,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Allan Stewart",
+   "descripcion": "Alaric entering Rome"
+  },
+  {
+   "titulo": "File:Consular diptych Probus 406.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Consular_diptych_Probus_406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Consular_diptych_Probus_406.jpg",
+   "ancho": 904,
+   "alto": 1820,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Wikimedia Commons",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Eroberung roms 410.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Eroberung_roms_410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Eroberung_roms_410.jpg",
+   "ancho": 532,
+   "alto": 653,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Wikimedia Commons",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Evariste-Vital Luminais - Le Sac de Rome.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Evariste-Vital_Luminais_-_Le_Sac_de_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Evariste-Vital_Luminais_-_Le_Sac_de_Rome.jpg",
+   "ancho": 629,
+   "alto": 924,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Évariste-Vital Luminais",
+   "descripcion": "Le Sac de Rome par Evariste-Vital Luminais. New-York, Sherpherd Gallery."
+  },
+  {
+   "titulo": "File:John William Waterhouse - The Favorites of the Emperor Honorius - 1883.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/John_William_Waterhouse_-_The_Favorites_of_the_Emperor_Honorius_-_1883.jpg/960px-John_William_Waterhouse_-_The_Favorites_of_the_Emperor_Honorius_-_1883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Favorites_of_the_Emperor_Honorius_-_1883.jpg",
+   "ancho": 3307,
+   "alto": 1907,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "John William Waterhouse",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Roman empire 395.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Roman_empire_395.jpg/960px-Roman_empire_395.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Roman_empire_395.jpg",
+   "ancho": 2316,
+   "alto": 1861,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Shepherd, William R.",
+   "descripcion": "Das römische Reich zum Zeitpunkt des Todes Theodosius' I. 395 n. Chr."
+  },
+  {
+   "titulo": "File:Visigoths sack Rome.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Visigoths_sack_Rome.jpg/960px-Visigoths_sack_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Visigoths_sack_Rome.jpg",
+   "ancho": 2072,
+   "alto": 3190,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Joseph-Noël Sylvestre",
+   "descripcion": "Painting by Joseph-Noel Silvestre \"The Plunder of Rome\""
+  }
+ ],
+ "wp:Romulus_Augustulus": [
+  {
+   "titulo": "File:Gold Solidus of Romulus Augustulus.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Gold_Solidus_of_Romulus_Augustulus.jpg/960px-Gold_Solidus_of_Romulus_Augustulus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gold_Solidus_of_Romulus_Augustulus.jpg",
+   "ancho": 2493,
+   "alto": 2422,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "ANS",
+   "descripcion": "D N ROMVLVS A-GVSTVS P F AVG"
+  }
+ ],
+ "wp:Battle_of_Adrianople": [],
+ "wp:Denarius": [
+  {
+   "titulo": "File:Antonia1.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Antonia1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Antonia1.jpg",
+   "ancho": 928,
+   "alto": 464,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Wikimedia Commons",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Fineness of early Roman Imperial silver coins.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Fineness_of_early_Roman_Imperial_silver_coins.png/960px-Fineness_of_early_Roman_Imperial_silver_coins.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fineness_of_early_Roman_Imperial_silver_coins.png",
+   "ancho": 2520,
+   "alto": 1852,
+   "mime": "image/png",
+   "licencia": "CC0",
+   "autor": "Velatrix",
+   "descripcion": "Data from Walker, D.R. (1976-78), The Metrology of the Roman Silver Coinage. Parts I to III.\nBefore the civil war of 69, the exact time of a coin's manufacture within a reign is usually unknown. Durin"
+  },
+  {
+   "titulo": "File:United States penny, obverse, 2002.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/United_States_penny%2C_obverse%2C_2002.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:United_States_penny,_obverse,_2002.png",
+   "ancho": 903,
+   "alto": 901,
+   "mime": "image/png",
+   "licencia": "Public domain",
+   "autor": "Wikimedia Commons",
+   "descripcion": ""
+  }
+ ],
+ "wp:Fall_of_Constantinople": [
+  {
+   "titulo": "File:Bellini, Gentile - Sultan Mehmet II.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg/960px-Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+   "ancho": 3132,
+   "alto": 4226,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Gentile Bellini",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Conquest of Constantinople, Zonaro.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Conquest_of_Constantinople%2C_Zonaro.jpg/960px-Conquest_of_Constantinople%2C_Zonaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Conquest_of_Constantinople,_Zonaro.jpg",
+   "ancho": 1600,
+   "alto": 1112,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Fausto Zonaro",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Dardanelles Gun Turkish Bronze 15c.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Dardanelles_Gun_Turkish_Bronze_15c.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Dardanelles_Gun_Turkish_Bronze_15c.png",
+   "ancho": 800,
+   "alto": 442,
+   "mime": "image/png",
+   "licencia": "Public domain",
+   "autor": "en:User:The Land",
+   "descripcion": "Dardanelles Gun. Very heavy 15th-C bronze muzzle-loading cannon of type used by Turks in siege of Constantinople, 1453, showing ornate decoration. Taken by The Land  Feb 07 at Fort Nelson, Hampshire.\n"
+  },
+  {
+   "titulo": "File:Fall-of-constantinople-22.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fall-of-constantinople-22.jpg/960px-Fall-of-constantinople-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fall-of-constantinople-22.jpg",
+   "ancho": 1920,
+   "alto": 1595,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Theophilos Chatzimichael",
+   "descripcion": "Constantine the Emperor of the Greco-Romans exits fearless into the battle on 1453 May 29.  Mural recovered from the house-cafe of G. Antikas in Skopelos, Gera, Mytilene, 141 cm x 179 cm."
+  },
+  {
+   "titulo": "File:Hagia-Sophia-Laengsschnitt.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hagia-Sophia-Laengsschnitt.jpg/960px-Hagia-Sophia-Laengsschnitt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hagia-Sophia-Laengsschnitt.jpg",
+   "ancho": 3996,
+   "alto": 1912,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Cross-section of Hagia Sophia, reconstruction"
+  },
+  {
+   "titulo": "File:Kusatma Zonaro.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Kusatma_Zonaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kusatma_Zonaro.jpg",
+   "ancho": 700,
+   "alto": 506,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Fausto Zonaro",
+   "descripcion": "Ο σουλτάνος Μωάμεθ Β΄ επιβλέπει την υπερνεώλκηση του τουρκικού στόλου. Πίνακας του Φαούστο Τσονάρο, (1854-1929)"
+  },
+  {
+   "titulo": "File:Le siège de Constantinople (1453) by Jean Le Tavernier after 1455.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg/960px-Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Le_si%C3%A8ge_de_Constantinople_(1453)_by_Jean_Le_Tavernier_after_1455.jpg",
+   "ancho": 1210,
+   "alto": 1788,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Le siège de Constantinople (1453) by Jean Le Tavernier after 1455"
+  },
+  {
+   "titulo": "File:Siege constantinople bnf fr2691.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Siege_constantinople_bnf_fr2691.jpg/960px-Siege_constantinople_bnf_fr2691.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Siege_constantinople_bnf_fr2691.jpg",
+   "ancho": 2952,
+   "alto": 2342,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Attributed to Philippe de Mazerolles",
+   "descripcion": "Siege of Constantinople, Chronique de Charles VII by Jean Chartier."
   }
  ]
 }

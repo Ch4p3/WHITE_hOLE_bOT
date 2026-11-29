@@ -1,232 +1,287 @@
 {
- "wp:Starfish_Prime": [
+ "wp:Samsung_Electronics": [
   {
-   "titulo": "File:Operation Dominic Starfish-Prime nuclear test from plane.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Operation_Dominic_Starfish-Prime_nuclear_test_from_plane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Operation_Dominic_Starfish-Prime_nuclear_test_from_plane.jpg",
-   "ancho": 451,
-   "alto": 460,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "U.S. Air Force 1352nd Photographic Group, Lookout Mountain Station",
-   "descripcion": "Photograph of the Starfish Prime high-altitude nuclear test explosion in course of Operation Dominic on July 9, 1962. Yield 1450 kilotons."
-  },
-  {
-   "titulo": "File:Starfish5.JPG",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Starfish5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Starfish5.JPG",
-   "ancho": 466,
-   "alto": 457,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "US gov",
-   "descripcion": "Image of Starfish Prime from U.S. Congress \"Report of the Commission to Assess the\nThreat to the United States from Electromagnetic Pulse (EMP) Attack, Volume 1: Executive Report, 2004\" on line at [1]"
-  },
-  {
-   "titulo": "File:Starfish Prime aurora from Honolulu 1.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Starfish_Prime_aurora_from_Honolulu_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Starfish_Prime_aurora_from_Honolulu_1.jpg",
-   "ancho": 640,
-   "alto": 432,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Wikimedia Commons",
-   "descripcion": ""
-  },
-  {
-   "titulo": "File:Telstar 1 replica.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Telstar_1_replica.jpg/960px-Telstar_1_replica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Telstar_1_replica.jpg",
-   "ancho": 1151,
-   "alto": 1287,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "This file comes from Science Museum Collections, a website operated by Science Museum Group, a non-departmental public body in the UK. This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
-   "descripcion": "A replica of Telstar 1 the first communications satellite to relay television signals between the US and Europe.  This replica is on display in the Science Museum, London.  Telstar 1 was constructed b"
-  }
- ],
- "wp:Operation_Fishbowl": [
-  {
-   "titulo": "File:Bluegill Prime Thor Missile Explodes.JPG",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Bluegill_Prime_Thor_Missile_Explodes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Bluegill_Prime_Thor_Missile_Explodes.JPG",
-   "ancho": 640,
-   "alto": 426,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Department of Defense",
-   "descripcion": "Thor missile launch failure and explosion contaminates Johnston Island with Plutonium during the Operation \"Bluegill Prime\" nuclear test, July 25, 1962"
-  },
-  {
-   "titulo": "File:Contaminated Johnston Island Launch Emplacement 1, Bluegill Prime, Thor failure, July 25, 1962..jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Contaminated_Johnston_Island_Launch_Emplacement_1%2C_Bluegill_Prime%2C_Thor_failure%2C_July_25%2C_1962..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Contaminated_Johnston_Island_Launch_Emplacement_1,_Bluegill_Prime,_Thor_failure,_July_25,_1962..jpg",
-   "ancho": 710,
-   "alto": 480,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "U.S Defense Nuclear Agency",
-   "descripcion": "Johnston Island Launch Emplacement 1, contaminated during Thor missile launch failure, Operation Bluegill Prime, July 25, 1962."
-  },
-  {
-   "titulo": "File:Dominic Bluegill Prime radiation cleanup.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Dominic_Bluegill_Prime_radiation_cleanup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Dominic_Bluegill_Prime_radiation_cleanup.jpg",
-   "ancho": 480,
-   "alto": 333,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "United States Government Defense Nuclear Agency",
-   "descripcion": "Photo showing inspection of Thor rocket engine remains after failure of Bluegill Prime nuclear test attempt on 25 July 1962. Photo taken on Johnston Island in 1962."
-  },
-  {
-   "titulo": "File:Dominic Checkmate 001.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Dominic_Checkmate_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Dominic_Checkmate_001.jpg",
-   "ancho": 823,
-   "alto": 480,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Federal government of the United States",
-   "descripcion": "Operation Dominic/Fishbowl - Checkmate shot."
-  },
-  {
-   "titulo": "File:Dominic Checkmate 002.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Dominic_Checkmate_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Dominic_Checkmate_002.jpg",
-   "ancho": 709,
-   "alto": 538,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Federal government of the United States",
-   "descripcion": "Operation Dominic/Fishbowl - Checkmate shot."
-  },
-  {
-   "titulo": "File:Dominic Kingfish 001.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Dominic_Kingfish_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Dominic_Kingfish_001.jpg",
-   "ancho": 693,
-   "alto": 536,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Federal government of the United States",
-   "descripcion": "Operation Dominic - shot Kingfish. Detonation altitude: 96300m. Yield: 400kt."
-  },
-  {
-   "titulo": "File:Dominic Kingfish 002.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Dominic_Kingfish_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Dominic_Kingfish_002.jpg",
-   "ancho": 700,
-   "alto": 509,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Federal government of the United States",
-   "descripcion": "Operation Dominic - shot Kingfish. Detonation altitude: 96300m. Yield: 400kt."
-  },
-  {
-   "titulo": "File:Fishbowlrockets.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Fishbowlrockets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Fishbowlrockets.jpg",
-   "ancho": 438,
-   "alto": 368,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "United States Government Defense Nuclear Agency.",
-   "descripcion": "Rockets carrying instrumentation for scientific measurements of Operation Fishbowl high altitude nuclear tests, shown on Johnston Island before liftoff.  Photo taken mid-1962. Exact date unknown."
-  }
- ],
- "wp:Telstar_1": [
-  {
-   "titulo": "File:AT&T Telstar test.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/AT%26T_Telstar_test.jpg/960px-AT%26T_Telstar_test.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:AT%26T_Telstar_test.jpg",
-   "ancho": 3904,
-   "alto": 3158,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Thomas J. O'Halloran",
-   "descripcion": "A photograph of a monitor taken during the first test of Telstar 1 on July 11, 1962"
-  },
-  {
-   "titulo": "File:Delta Rocket Telstar1.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Delta_Rocket_Telstar1.jpg/960px-Delta_Rocket_Telstar1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Delta_Rocket_Telstar1.jpg",
-   "ancho": 1761,
-   "alto": 2251,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Wikimedia Commons",
-   "descripcion": ""
-  },
-  {
-   "titulo": "File:Relay 1 antenna USA.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Relay_1_antenna_USA.jpg/960px-Relay_1_antenna_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Relay_1_antenna_USA.jpg",
-   "ancho": 1258,
-   "alto": 752,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Unknown authorUnknown author",
-   "descripcion": "Huge horn antenna at the AT&T Andover satellite ground station at Andover, Maine, USA, used to communicate with the first direct relay communications satellite, Telstar.  Also used with the Relay 1 sa"
-  },
-  {
-   "titulo": "File:Telstar 1 replica.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Telstar_1_replica.jpg/960px-Telstar_1_replica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Telstar_1_replica.jpg",
-   "ancho": 1151,
-   "alto": 1287,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "This file comes from Science Museum Collections, a website operated by Science Museum Group, a non-departmental public body in the UK. This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
-   "descripcion": "A replica of Telstar 1 the first communications satellite to relay television signals between the US and Europe.  This replica is on display in the Science Museum, London.  Telstar 1 was constructed b"
-  }
- ],
- "wp:High-altitude_nuclear_explosion": [
-  {
-   "titulo": "File:EMP mechanism.png",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/EMP_mechanism.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:EMP_mechanism.png",
-   "ancho": 618,
-   "alto": 729,
+   "titulo": "File:Samsung 870 QVO 8TB SATA 2,5 Zoll Internes Solid State Drive (SSD) (MZ-77Q8T0BW) 20211008 SSD023 corr.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png/960px-Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Samsung_870_QVO_8TB_SATA_2,5_Zoll_Internes_Solid_State_Drive_(SSD)_(MZ-77Q8T0BW)_20211008_SSD023_corr.png",
+   "ancho": 6000,
+   "alto": 4250,
    "mime": "image/png",
-   "licencia": "Public domain",
-   "autor": "User:Photocopier",
-   "descripcion": "Colored version of illustrations from the 1994 U.S. Army report ADA278230, \"Nuclear Environment Survivability\". The mechanism is for a 400 km high altitude burst EMP: gamma rays hit the atmosphere bet"
+   "licencia": "CC BY 4.0",
+   "autor": "PantheraLeo1359531",
+   "descripcion": "The Samsung 870 QVO SATA SSD with 8,001,545,039,872 bytes (approx. 8 terabytes) of storage space. Internal solid state drive in 2.5\" format. It manages a read speed of 560 MB/s (in SLC cache) and a wr"
   },
   {
-   "titulo": "File:HD.10.069 (10562002014).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/HD.10.069_%2810562002014%29.jpg/960px-HD.10.069_%2810562002014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:HD.10.069_(10562002014).jpg",
-   "ancho": 2971,
-   "alto": 3200,
+   "titulo": "File:Samsung GX-10.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Samsung_GX-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Samsung_GX-10.jpg",
+   "ancho": 800,
+   "alto": 600,
    "mime": "image/jpeg",
    "licencia": "Public domain",
-   "autor": "ENERGY.GOV",
-   "descripcion": "Late phases of TEAK fireball and formation of Northern Branch of Aurora as viewed from aircraft flying northwest of explosion."
+   "autor": "Градинаров Михаил Юрьевич (Gradinarov Mihail Yurievich)",
+   "descripcion": "Samsung GX-10 SLR camera."
   },
   {
-   "titulo": "File:Operation Dominic Starfish-Prime nuclear test from plane.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Operation_Dominic_Starfish-Prime_nuclear_test_from_plane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Operation_Dominic_Starfish-Prime_nuclear_test_from_plane.jpg",
-   "ancho": 451,
-   "alto": 460,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "U.S. Air Force 1352nd Photographic Group, Lookout Mountain Station",
-   "descripcion": "Photograph of the Starfish Prime high-altitude nuclear test explosion in course of Operation Dominic on July 9, 1962. Yield 1450 kilotons."
+   "titulo": "File:Samsung Sharp Sans sample.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Samsung_Sharp_Sans_sample.png/960px-Samsung_Sharp_Sans_sample.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Samsung_Sharp_Sans_sample.png",
+   "ancho": 2023,
+   "alto": 921,
+   "mime": "image/png",
+   "licencia": "CC0",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Samsung Sharp Sans typeface sample"
   },
   {
-   "titulo": "File:Starfish5.JPG",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Starfish5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Starfish5.JPG",
-   "ancho": 466,
-   "alto": 457,
+   "titulo": "File:Samsung UN105S9 20140127.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Samsung_UN105S9_20140127.jpg/960px-Samsung_UN105S9_20140127.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Samsung_UN105S9_20140127.jpg",
+   "ancho": 4384,
+   "alto": 2928,
    "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "US gov",
-   "descripcion": "Image of Starfish Prime from U.S. Congress \"Report of the Commission to Assess the\nThreat to the United States from Electromagnetic Pulse (EMP) Attack, Volume 1: Executive Report, 2004\" on line at [1]"
+   "licencia": "CC BY 2.0",
+   "autor": "Janitors from Flickr",
+   "descripcion": "Samsung UN105S9 110 inch ultra high definition 4K television"
   }
  ],
- "wp:Outer_Space_Treaty": [],
- "wp:Kosmos_2553": []
+ "Samsung semiconductor fab": [],
+ "DRAM memory chip": [
+  {
+   "titulo": "File:Logo - Samsung K4H280838D - John McMaster.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Logo_-_Samsung_K4H280838D_-_John_McMaster.jpg/960px-Logo_-_Samsung_K4H280838D_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Logo_-_Samsung_K4H280838D_-_John_McMaster.jpg",
+   "ancho": 1632,
+   "alto": 1224,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "John McMaster",
+   "descripcion": "A Samsung DRAM chip"
+  },
+  {
+   "titulo": "File:Overview mit2x - Samsung K4H280838D - John McMaster.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Overview_mit2x_-_Samsung_K4H280838D_-_John_McMaster.jpg/960px-Overview_mit2x_-_Samsung_K4H280838D_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Overview_mit2x_-_Samsung_K4H280838D_-_John_McMaster.jpg",
+   "ancho": 1632,
+   "alto": 1224,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "John McMaster",
+   "descripcion": "A Samsung DRAM chip"
+  },
+  {
+   "titulo": "File:Overview mit2x - Samsung K4H560838C-TCA0 - John McMaster.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Overview_mit2x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg/960px-Overview_mit2x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Overview_mit2x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg",
+   "ancho": 1632,
+   "alto": 1224,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "John McMaster",
+   "descripcion": "A Samsung DRAM chip"
+  },
+  {
+   "titulo": "File:Overview mit2x - Samsung K4H560838E - John McMaster.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Overview_mit2x_-_Samsung_K4H560838E_-_John_McMaster.jpg/960px-Overview_mit2x_-_Samsung_K4H560838E_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Overview_mit2x_-_Samsung_K4H560838E_-_John_McMaster.jpg",
+   "ancho": 1632,
+   "alto": 1224,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "John McMaster",
+   "descripcion": "A Samsung DRAM chip"
+  },
+  {
+   "titulo": "File:Package top - Samsung K4H280838D - John McMaster.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Package_top_-_Samsung_K4H280838D_-_John_McMaster.jpg/960px-Package_top_-_Samsung_K4H280838D_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Package_top_-_Samsung_K4H280838D_-_John_McMaster.jpg",
+   "ancho": 1145,
+   "alto": 580,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "John McMaster",
+   "descripcion": "A Samsung DRAM chip"
+  },
+  {
+   "titulo": "File:Sample mit20x - Samsung K4H280838D - John McMaster.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Sample_mit20x_-_Samsung_K4H280838D_-_John_McMaster.jpg/960px-Sample_mit20x_-_Samsung_K4H280838D_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sample_mit20x_-_Samsung_K4H280838D_-_John_McMaster.jpg",
+   "ancho": 1632,
+   "alto": 1224,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "John McMaster",
+   "descripcion": "A Samsung DRAM chip"
+  },
+  {
+   "titulo": "File:Sample mit20x - Samsung K4H560838C-TCA0 - John McMaster.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Sample_mit20x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg/960px-Sample_mit20x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sample_mit20x_-_Samsung_K4H560838C-TCA0_-_John_McMaster.jpg",
+   "ancho": 1632,
+   "alto": 1224,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "John McMaster",
+   "descripcion": "A Samsung DRAM chip"
+  },
+  {
+   "titulo": "File:Sample mit20x - Samsung K4H560838E - John McMaster.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Sample_mit20x_-_Samsung_K4H560838E_-_John_McMaster.jpg/960px-Sample_mit20x_-_Samsung_K4H560838E_-_John_McMaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sample_mit20x_-_Samsung_K4H560838E_-_John_McMaster.jpg",
+   "ancho": 1632,
+   "alto": 1224,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "John McMaster",
+   "descripcion": "A Samsung DRAM chip"
+  }
+ ],
+ "wafer semiconductor": [
+  {
+   "titulo": "File:200mm Wafer Fertigungslinie.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/200mm_Wafer_Fertigungslinie.JPG/960px-200mm_Wafer_Fertigungslinie.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:200mm_Wafer_Fertigungslinie.JPG",
+   "ancho": 1600,
+   "alto": 1200,
+   "mime": "image/jpeg",
+   "licencia": "Attribution",
+   "autor": "austriamicrosystems AG",
+   "descripcion": "200mm Wafer Production Hall"
+  },
+  {
+   "titulo": "File:A semiconductor wafer being removed from processing equipment.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/A_semiconductor_wafer_being_removed_from_processing_equipment.jpg/960px-A_semiconductor_wafer_being_removed_from_processing_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg",
+   "ancho": 1667,
+   "alto": 901,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "YouTube — Purdue Engineering",
+   "descripcion": "Screenshot from a Creative Commons-licensed YouTube video showing a worker removing a semiconductor wafer from semiconductor manufacturing equipment."
+  },
+  {
+   "titulo": "File:Micro-chips wafer (69536).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Micro-chips_wafer_%2869536%29.jpg/960px-Micro-chips_wafer_%2869536%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Micro-chips_wafer_(69536).jpg",
+   "ancho": 4000,
+   "alto": 3000,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "Syced",
+   "descripcion": "Micro-chips wafer"
+  },
+  {
+   "titulo": "File:Wafer - 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Wafer_-_1.jpg/960px-Wafer_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Wafer_-_1.jpg",
+   "ancho": 3264,
+   "alto": 2448,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Windell Oskay",
+   "descripcion": "An interesting wafer that I picked up."
+  },
+  {
+   "titulo": "File:Wafer - 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wafer_-_2.jpg/960px-Wafer_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Wafer_-_2.jpg",
+   "ancho": 2106,
+   "alto": 1579,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Windell Oskay",
+   "descripcion": "An interesting wafer that I picked up."
+  },
+  {
+   "titulo": "File:Wafer - 3.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Wafer_-_3.jpg/960px-Wafer_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Wafer_-_3.jpg",
+   "ancho": 1965,
+   "alto": 1474,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Windell Oskay",
+   "descripcion": "An interesting wafer that I picked up."
+  },
+  {
+   "titulo": "File:Wafer - 4.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Wafer_-_4.jpg/960px-Wafer_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Wafer_-_4.jpg",
+   "ancho": 2592,
+   "alto": 1944,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Windell Oskay",
+   "descripcion": "An interesting wafer that I picked up."
+  },
+  {
+   "titulo": "File:Wafer - 5.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Wafer_-_5.jpg/960px-Wafer_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Wafer_-_5.jpg",
+   "ancho": 2592,
+   "alto": 1944,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Windell Oskay",
+   "descripcion": "An interesting wafer that I picked up."
+  }
+ ],
+ "wp:Samsung_Town": [],
+ "Seoul skyline night": [
+  {
+   "titulo": "File:Cyberpunk Seoul View.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cyberpunk_Seoul_View.jpg/960px-Cyberpunk_Seoul_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cyberpunk_Seoul_View.jpg",
+   "ancho": 3818,
+   "alto": 5992,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "Original: mauveine.kimEdited: Ox1997cow",
+   "descripcion": "Edited cyberpunk version of File:Seoul Skyline Night 2018.jpg"
+  },
+  {
+   "titulo": "File:Han River Bridge in Vietnam Night View.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Han_River_Bridge_in_Vietnam_Night_View.jpg/960px-Han_River_Bridge_in_Vietnam_Night_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Han_River_Bridge_in_Vietnam_Night_View.jpg",
+   "ancho": 4228,
+   "alto": 2378,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "kizamaya",
+   "descripcion": "Do not confuse Han River Bridge in Da Nang, Vietnam with Hangang Bridge in Seoul, South Korea."
+  },
+  {
+   "titulo": "File:Seoul Skyline Night 2018.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Seoul_Skyline_Night_2018.jpg/960px-Seoul_Skyline_Night_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Seoul_Skyline_Night_2018.jpg",
+   "ancho": 3818,
+   "alto": 5992,
+   "mime": "image/jpeg",
+   "licencia": "CC0",
+   "autor": "mauveine.kim",
+   "descripcion": "Seoul Skyline Night"
+  },
+  {
+   "titulo": "File:Seoul Station (229045223).jpeg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Seoul_Station_%28229045223%29.jpeg/960px-Seoul_Station_%28229045223%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Seoul_Station_(229045223).jpeg",
+   "ancho": 2048,
+   "alto": 1364,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 3.0",
+   "autor": "Jongsu Pyeon",
+   "descripcion": "500px provided description: Seoul Station [#downtown ,#cityscape ,#skyline ,#dusseldorf ,#waterfront ,#metropolis ,#blue hour ,#city light ,#main river ,#city at night ,#city skyline ,#rheinturm ,#Sta"
+  },
+  {
+   "titulo": "File:Yeouido Night View 2010.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Yeouido_Night_View_2010.jpg/960px-Yeouido_Night_View_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Yeouido_Night_View_2010.jpg",
+   "ancho": 5616,
+   "alto": 3744,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Bryan Dorrough",
+   "descripcion": "Yeouido Night View"
+  }
+ ]
 }

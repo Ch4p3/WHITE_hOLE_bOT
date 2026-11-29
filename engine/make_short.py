@@ -826,7 +826,7 @@ def v_mercado(img, d, t, sc, p):
                 xx = bx0
                 while xx < bx0 + (bx1 - bx0) * ka2:
                     d.line([xx, YR(z), min(xx + 18, bx1), YR(z)], fill=c2, width=3); xx += 32
-                d.text((bx0 + 4, YR(z) + (-18 if z == 70 else 18)), "sobrecompra 70" if z == 70 else "sobreventa 30", font=font(24, "bold"), fill=c2, anchor="lm")
+                d.text((bx0 + 4, YR(z) + (-18 if z == 70 else 18)), (("sobrecompra 70" if z == 70 else "sobreventa 30") if LANG["code"] == "es" else ("overbought 70" if z == 70 else "oversold 30")), font=font(24, "bold"), fill=c2, anchor="lm")
             rp = _serie_parcial(ind["valores"], YR)
             if len(rp) > 1: d.line(rp, fill=(190, 140, 255), width=6, joint="curve")
             if rp:
@@ -851,12 +851,12 @@ def v_mercado(img, d, t, sc, p):
                 if len(lp) > 1: d.line(lp, fill=c2, width=5, joint="curve")
             f2 = font(26, "bold")
             d.text((bx1, py0 + 4), "MACD", font=f2, fill=BLUE, anchor="rm")
-            d.text((bx1 - 100, py0 + 4), "señal", font=f2, fill=(255, 170, 60), anchor="rm")
+            d.text((bx1 - 100, py0 + 4), "señal" if LANG["code"] == "es" else "signal", font=f2, fill=(255, 170, 60), anchor="rm")
     hx, hy = pts[-1]
     d.ellipse([hx - 14, hy - 14, hx + 14, hy + 14], fill=cc, outline=WHITE, width=4)
     if p.get("precio_cabeza", True):
         pv = precios[min(n - 1, last)]
-        lab = "$" + fmt_num(pv, 0)
+        lab = p.get("moneda", "$") + fmt_num(pv, 0)
         tx = min(max(hx, bx0 + 90), bx1 - 90)
         text(d, (tx, hy - 50 if hy > by1 + 80 else hy + 50), lab, 46, WHITE, "black")
     for nv in p.get("niveles", []):

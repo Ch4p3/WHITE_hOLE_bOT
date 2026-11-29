@@ -1,0 +1,168 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.0
+ },
+ "titulo": "Medicinas que tomaste hace años todavía cambian tu intestino 🦠 (con el estudio)",
+ "descripcion": "Estudio de la Universidad de Tartu (Estonia) con 2.509 personas del Biobanco de Estonia: casi la mitad de 186 medicamentos dejaron cambios en las bacterias del intestino que duraban años, y en algunos el efecto se suma con cada tratamiento. No dejes ningún tratamiento sin hablar con tu médico. Imágenes: Wikimedia Commons.",
+ "hashtags": "#salud #intestino #microbiota #antibioticos #ciencia #WhiteHole #reels",
+ "fuentes": [
+  "https://www.sciencedaily.com/releases/2025/10/251008030953.htm",
+  "https://doi.org/10.1128/msystems.00541-25",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12542764/",
+  "https://www.cdc.gov/antibiotic-use/about/index.html"
+ ],
+ "escenas": [
+  {
+   "texto": "Una pastilla que tomaste hace años puede seguir cambiando las bacterias de tu intestino hoy.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:E coli at 10000x, original.jpg",
+    "titulo": "TU INTESTINO RECUERDA",
+    "titulo_sync": "intestino",
+    "chip": "bacterias E. coli, 10.000 aumentos",
+    "chip_sync": "bacterias",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "Lo descubrieron científicos de la Universidad de Tartu, en Estonia, en un estudio publicado en octubre de dos mil veinticinco.",
+   "visual": {
+    "tipo": "captura",
+    "src": "medicinas_sciencedaily.png",
+    "recorte": [
+     0,
+     0.03507242489270386,
+     1,
+     0.09361587982832618
+    ],
+    "resaltar": [
+     0.02,
+     0.37,
+     0.98,
+     0.57
+    ],
+    "resaltar_sync": "descubrieron",
+    "pre": "el estudio",
+    "titulo": "MEDICINAS QUE DEJAN HUELLA",
+    "fuente": "ScienceDaily · 9 oct 2025",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Cruzaron las recetas médicas de los últimos cinco años con muestras de heces de dos mil quinientas nueve personas.",
+   "visual": {
+    "tipo": "captura",
+    "src": "medicinas_pmc.png",
+    "recorte": [
+     0,
+     0.156278393603489,
+     1,
+     0.1789932763946938
+    ],
+    "resaltar": [
+     0.02,
+     0.03,
+     0.98,
+     0.34
+    ],
+    "resaltar_sync": "dos",
+    "pre": "cómo lo midieron",
+    "titulo": "2.509 PERSONAS",
+    "fuente": "revista mSystems · sep 2025",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Resultado: casi la mitad de los ciento ochenta y seis medicamentos dejaban cambios que duraban años. Y no solo los antibióticos: también antidepresivos, betabloqueadores, protectores de estómago y tranquilizantes.",
+   "visual": {
+    "tipo": "captura",
+    "src": "medicinas_pmc.png",
+    "recorte": [
+     0,
+     0.156278393603489,
+     1,
+     0.1789932763946938
+    ],
+    "resaltar": [
+     0.02,
+     0.47,
+     0.98,
+     0.99
+    ],
+    "resaltar_sync": "mitad",
+    "pre": "el resultado",
+    "titulo": "CASI LA MITAD DEJA HUELLA",
+    "fuente": "revista mSystems · sep 2025",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Y en algunos medicamentos el efecto se suma: cuantas más veces repites el tratamiento, mayor es el cambio.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Bottle of Doxycycline (37280175550).jpg",
+    "titulo": "SE SUMA",
+    "titulo_sync": "suma",
+    "chip": "más tratamientos, más cambio",
+    "chip_sync": "repites",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "Entonces, ¿qué hago? Primero: no dejes ningún tratamiento por tu cuenta. Habla con tu médico.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "lo más importante",
+    "word": "NO LO DEJES",
+    "sub": "habla con tu médico",
+    "sync": "dejes",
+    "color": "warm",
+    "size": 170
+   }
+  },
+  {
+   "texto": "Y segundo: los antibióticos no sirven para la gripa ni para el resfriado, porque esos son virus. Tómalos solo cuando un médico te los recete.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "GRIPA Y RESFRIADO",
+     "value": "VIRUS",
+     "sub": "el antibiótico no sirve",
+     "color": "warm",
+     "sync": "gripa"
+    },
+    "right": {
+     "label": "ANTIBIÓTICO",
+     "value": "BACTERIAS",
+     "sub": "solo con receta",
+     "color": "blue",
+     "sync": "médico"
+    }
+   }
+  },
+  {
+   "texto": "Guárdalo para la próxima vez que alguien te ofrezca un antibiótico para la gripa. Síguenos para más ciencia con fuentes.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "GUÁRDALO",
+     "Y COMPÁRTELO"
+    ],
+    "syncs": [
+     null,
+     "guárdalo"
+    ],
+    "button": "SÍGUENOS",
+    "button_sync": "síguenos"
+   }
+  }
+ ]
+}

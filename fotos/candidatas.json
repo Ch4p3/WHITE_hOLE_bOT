@@ -1,39 +1,209 @@
 {
- "Google TPU": [
+ "Escherichia coli scanning electron micrograph": [
   {
-   "titulo": "File:TPU - panoramio.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/TPU_-_panoramio.jpg/960px-TPU_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:TPU_-_panoramio.jpg",
-   "ancho": 2587,
-   "alto": 1940,
+   "titulo": "File:E. coli - 1111122.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/E._coli_-_1111122.jpg/960px-E._coli_-_1111122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:E._coli_-_1111122.jpg",
+   "ancho": 2095,
+   "alto": 1515,
    "mime": "image/jpeg",
-   "licencia": "CC BY 3.0",
-   "autor": "Akhmad Fauzi",
-   "descripcion": "TPU"
+   "licencia": "CC BY 2.0",
+   "autor": "NIAID",
+   "descripcion": "Colorized scanning electron micrograph of Escherichia coli, grown in culture and adhered to a cover slip. Captured at NIAID's Rocky Mountain Laboratories (RML) in Hamilton, Montana. Credit: NIAID"
   },
   {
-   "titulo": "File:TPU Jagalan, Jombang-1.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/TPU_Jagalan%2C_Jombang-1.jpg/960px-TPU_Jagalan%2C_Jombang-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:TPU_Jagalan,_Jombang-1.jpg",
-   "ancho": 4000,
-   "alto": 3000,
+   "titulo": "File:E. coli Bacteria (16578744517).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/E._coli_Bacteria_%2816578744517%29.jpg/960px-E._coli_Bacteria_%2816578744517%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:E._coli_Bacteria_(16578744517).jpg",
+   "ancho": 2095,
+   "alto": 1515,
    "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "Indonesiagood",
-   "descripcion": "TPU Jagalan merupakan salah satu area pemakaman di Kabupaten Jombang. Lokasinya berada di dekat SMP Islam Brawijaya, TK Muslimat 1 Roushon Fikr, dan KB Roushon Fikr. TPU ini menjadi tempat pemakaman d"
+   "licencia": "CC BY 2.0",
+   "autor": "NIAID",
+   "descripcion": "Colorized scanning electron micrograph of Escherichia coli, grown in culture and adhered to a cover slip."
   },
   {
-   "titulo": "File:TPU Jagalan, Jombang-2.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/TPU_Jagalan%2C_Jombang-2.jpg/960px-TPU_Jagalan%2C_Jombang-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:TPU_Jagalan,_Jombang-2.jpg",
-   "ancho": 4000,
-   "alto": 3000,
+   "titulo": "File:E. coli Bacteria (7316101966).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/E._coli_Bacteria_%287316101966%29.jpg/960px-E._coli_Bacteria_%287316101966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:E._coli_Bacteria_(7316101966).jpg",
+   "ancho": 2100,
+   "alto": 1766,
    "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "Indonesiagood",
-   "descripcion": "TPU Jagalan merupakan salah satu area pemakaman di Kabupaten Jombang. Lokasinya berada di dekat SMP Islam Brawijaya, TK Muslimat 1 Roushon Fikr, dan KB Roushon Fikr. TPU ini menjadi tempat pemakaman d"
+   "licencia": "Public domain",
+   "autor": "NIAID",
+   "descripcion": "Scanning electron micrograph of Escherichia coli, grown in culture and adhered to a cover slip. Credit: NIAID"
+  },
+  {
+   "titulo": "File:E coli at 10000x, original.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/E_coli_at_10000x%2C_original.jpg/960px-E_coli_at_10000x%2C_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:E_coli_at_10000x,_original.jpg",
+   "ancho": 2598,
+   "alto": 1889,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Photo by Eric Erbe, digital colorization by Christopher Pooley, both of USDA, ARS, EMU.",
+   "descripcion": "Low-temperature electron micrograph of a cluster of E. coli bacteria, magnified 10,000 times. Each individual bacterium is oblong shaped."
+  },
+  {
+   "titulo": "File:E coli at 10000x.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/E_coli_at_10000x.jpg/960px-E_coli_at_10000x.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:E_coli_at_10000x.jpg",
+   "ancho": 1600,
+   "alto": 1200,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Photo by Eric Erbe, digital colorization by Christopher Pooley, both of USDA, ARS, EMU.",
+   "descripcion": "Low-temperature electron micrograph of a cluster of E. coli bacteria, magnified 10,000 times. Each individual bacterium is oblong shaped."
+  },
+  {
+   "titulo": "File:Ecoli dividing.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ecoli_dividing.jpg/960px-Ecoli_dividing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ecoli_dividing.jpg",
+   "ancho": 2835,
+   "alto": 1927,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "CDC/ Evangeline Sowers, Janice Haney Carr€",
+   "descripcion": "This scanning electron micrograph (SEM) depicts a highly magnified view of a dividing Escherichia coli bacteria, clearly displaying the point at which the bacteria’s cell wall was dividing; Magnificat"
   }
  ],
- "Tensor Processing Unit 3.0": [],
- "Cloud TPU pod": []
+ "gut bacteria microscope": [],
+ "pills tablets medicine": [
+  {
+   "titulo": "File:A black man buying some of J. Morison's pills, hoping they will make him white. Wellcome V0011130.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/A_black_man_buying_some_of_J._Morison%27s_pills%2C_hoping_they_will_make_him_white._Wellcome_V0011130.jpg/960px-A_black_man_buying_some_of_J._Morison%27s_pills%2C_hoping_they_will_make_him_white._Wellcome_V0011130.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_black_man_buying_some_of_J._Morison%27s_pills,_hoping_they_will_make_him_white._Wellcome_V0011130.jpg",
+   "ancho": 2496,
+   "alto": 3049,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Topic-LCSH: Tablets (Medicine) Drugstores. Racism. Costume -- History -- 19th century.\n\nGenre/Technique: Caricatures. Lithographs."
+  },
+  {
+   "titulo": "File:A doctor presenting a patient with a large pill; satirizing Wellcome V0011308.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/A_doctor_presenting_a_patient_with_a_large_pill%3B_satirizing_Wellcome_V0011308.jpg/960px-A_doctor_presenting_a_patient_with_a_large_pill%3B_satirizing_Wellcome_V0011308.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_doctor_presenting_a_patient_with_a_large_pill;_satirizing_Wellcome_V0011308.jpg",
+   "ancho": 2257,
+   "alto": 3464,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Wikimedia Commons",
+   "descripcion": "A doctor presenting a patient with a large pill; satirizing Addington's concession to the City of London by withdrawing income tax. Coloured etching by C. Williams, 1802.\n\nIconographic Collections\nKey"
+  },
+  {
+   "titulo": "File:A horrified gouty man discovering grass is growing out of hi Wellcome V0011131.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/A_horrified_gouty_man_discovering_grass_is_growing_out_of_hi_Wellcome_V0011131.jpg/960px-A_horrified_gouty_man_discovering_grass_is_growing_out_of_hi_Wellcome_V0011131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_horrified_gouty_man_discovering_grass_is_growing_out_of_hi_Wellcome_V0011131.jpg",
+   "ancho": 2850,
+   "alto": 2560,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Topic-LCSH: Gout. Tablets (Medicine) Household employees. Costume -- History -- 19th century. House furnishings -- Great Britain -- 19th century.\n\nGenre/Technique: Caricatures. Lithographs."
+  },
+  {
+   "titulo": "File:A horrified man discovering that as a result of taking J. Morison's vegetable pills, his nose has turned into a carrot Wellcome V0011127.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/A_horrified_man_discovering_that_as_a_result_of_taking_J._Morison%27s_vegetable_pills%2C_his_nose_has_turned_into_a_carrot_Wellcome_V0011127.jpg/960px-A_horrified_man_discovering_that_as_a_result_of_taking_J._Morison%27s_vegetable_pills%2C_his_nose_has_turned_into_a_carrot_Wellcome_V0011127.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_horrified_man_discovering_that_as_a_result_of_taking_J._Morison%27s_vegetable_pills,_his_nose_has_turned_into_a_carrot_Wellcome_V0011127.jpg",
+   "ancho": 2568,
+   "alto": 3036,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Topic-LCSH: Tablets (Medicine) Vegetables. House furnishings -- Great Britain -- 19th century.\n\nGenre/Technique: Caricatures. Lithographs."
+  },
+  {
+   "titulo": "File:A love sick man taking some of Doctor Hymen's pills to try a Wellcome V0011132.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/A_love_sick_man_taking_some_of_Doctor_Hymen%27s_pills_to_try_a_Wellcome_V0011132.jpg/960px-A_love_sick_man_taking_some_of_Doctor_Hymen%27s_pills_to_try_a_Wellcome_V0011132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_love_sick_man_taking_some_of_Doctor_Hymen%27s_pills_to_try_a_Wellcome_V0011132.jpg",
+   "ancho": 2256,
+   "alto": 3432,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Wikimedia Commons",
+   "descripcion": "A love sick man taking some of Doctor Hymen's pills to try and cure himself. Watercolour painting.\n\nIconographic Collections\nKeywords: tablets (medicine); lovesickness; Doctor Hymen; doctor hymen; cen"
+  },
+  {
+   "titulo": "File:A man in bed with vegetables sprouting from all parts of his Wellcome V0011125.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/A_man_in_bed_with_vegetables_sprouting_from_all_parts_of_his_Wellcome_V0011125.jpg/960px-A_man_in_bed_with_vegetables_sprouting_from_all_parts_of_his_Wellcome_V0011125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_man_in_bed_with_vegetables_sprouting_from_all_parts_of_his_Wellcome_V0011125.jpg",
+   "ancho": 2955,
+   "alto": 3905,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Topic-LCSH: Vegetables. Tablets (Medicine) Alternative medicine. Beds.\n\nGenre/Technique: Caricatures. Lithographs."
+  },
+  {
+   "titulo": "File:A person discovering that they have been transformed into se Wellcome V0011124.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/A_person_discovering_that_they_have_been_transformed_into_se_Wellcome_V0011124.jpg/960px-A_person_discovering_that_they_have_been_transformed_into_se_Wellcome_V0011124.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_person_discovering_that_they_have_been_transformed_into_se_Wellcome_V0011124.jpg",
+   "ancho": 2604,
+   "alto": 2922,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Topic-LCSH: Vegetables. Tablets (Medicine) Alternative medicine. House furnishings -- Great Britain -- 19th century. Mirrors.\n\nGenre/Technique: Caricatures. Lithographs."
+  },
+  {
+   "titulo": "File:A sailor surviving in a large empty box of J. Morison's pill Wellcome V0011128.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_sailor_surviving_in_a_large_empty_box_of_J._Morison%27s_pill_Wellcome_V0011128.jpg/960px-A_sailor_surviving_in_a_large_empty_box_of_J._Morison%27s_pill_Wellcome_V0011128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_sailor_surviving_in_a_large_empty_box_of_J._Morison%27s_pill_Wellcome_V0011128.jpg",
+   "ancho": 2298,
+   "alto": 3336,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Topic-LCSH: Sailors. Tablets (Medicine) Ocean.\n\nGenre/Technique: Caricatures. Lithographs."
+  }
+ ],
+ "antibiotic capsules": [
+  {
+   "titulo": "File:Bottle of Doxycycline (37280175550).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Bottle_of_Doxycycline_%2837280175550%29.jpg/960px-Bottle_of_Doxycycline_%2837280175550%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bottle_of_Doxycycline_(37280175550).jpg",
+   "ancho": 3264,
+   "alto": 2448,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "NIAID",
+   "descripcion": "Capsules of the antibiotic doxycycline spill from a medication bottle. Oral antibiotics, such as doxycycline or amoxicillin, are often prescribed after exposure to tickborne Lyme disease. Credit: NIAI"
+  }
+ ],
+ "Bacteroides fragilis": [
+  {
+   "titulo": "File:Bacteroides fragilis on Fastidious Anaerobe Agar - Sensitive to Metronidazole.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Bacteroides_fragilis_on_Fastidious_Anaerobe_Agar_-_Sensitive_to_Metronidazole.jpg/960px-Bacteroides_fragilis_on_Fastidious_Anaerobe_Agar_-_Sensitive_to_Metronidazole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bacteroides_fragilis_on_Fastidious_Anaerobe_Agar_-_Sensitive_to_Metronidazole.jpg",
+   "ancho": 2420,
+   "alto": 2420,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Nathan Reading from Halesowen, UK",
+   "descripcion": "Bacteroides fragilis isolated from a blood culture obtained from a patient with an abdominal abscess. Isolate was sensitive to Metronidazole."
+  },
+  {
+   "titulo": "File:Bacteroides fragilis on Fastidious Anaerobe Agar - Sensitive to Metronidazole - Detail.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bacteroides_fragilis_on_Fastidious_Anaerobe_Agar_-_Sensitive_to_Metronidazole_-_Detail.jpg/960px-Bacteroides_fragilis_on_Fastidious_Anaerobe_Agar_-_Sensitive_to_Metronidazole_-_Detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bacteroides_fragilis_on_Fastidious_Anaerobe_Agar_-_Sensitive_to_Metronidazole_-_Detail.jpg",
+   "ancho": 3264,
+   "alto": 2448,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Nathan Reading from Halesowen, UK",
+   "descripcion": "Bacteroides fragilis isolated from a blood culture obtained from a patient with an abdominal abscess. Isolate was sensitive to Metronidazole."
+  },
+  {
+   "titulo": "File:Bacteroides fragilis on Fastidious Anaerobe Agar - Sensitive to Metronidazole - Detail - (1).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bacteroides_fragilis_on_Fastidious_Anaerobe_Agar_-_Sensitive_to_Metronidazole_-_Detail_-_%281%29.jpg/960px-Bacteroides_fragilis_on_Fastidious_Anaerobe_Agar_-_Sensitive_to_Metronidazole_-_Detail_-_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bacteroides_fragilis_on_Fastidious_Anaerobe_Agar_-_Sensitive_to_Metronidazole_-_Detail_-_(1).jpg",
+   "ancho": 3264,
+   "alto": 2448,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Nathan Reading from Halesowen, UK",
+   "descripcion": "Bacteroides fragilis isolated from a blood culture obtained from a patient with an abdominal abscess. Isolate was sensitive to Metronidazole."
+  }
+ ]
 }

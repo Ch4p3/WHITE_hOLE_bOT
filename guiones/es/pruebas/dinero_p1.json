@@ -1,0 +1,174 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "¿Qué es el dinero?",
+ "titulo": "El dinero NO nació para acabar con el trueque 🪙 (¿Qué es el dinero? 1/4)",
+ "descripcion": "¿Qué es el dinero? Parte 1 de 4. Adam Smith (La riqueza de las naciones, 1776) explicó el dinero como solución al trueque: el carnicero, el cervecero y el panadero. Pero la antropóloga Caroline Humphrey (Cambridge, 1985) escribió que nunca se ha descrito una economía de puro trueque, ni el nacimiento del dinero a partir de una. El trueque sí existe (entre desconocidos, en crisis), pero lo que aparece primero en los registros son deudas y crédito, como esta tablilla asiria de un préstamo de plata de hace casi 4.000 años. Las primeras monedas, hacia el 600 a. C. Ojo: el artículo de Cato que citamos defiende en parte a Smith; aquí presentamos el debate. Imágenes: Wikimedia Commons (Metropolitan Museum, CC0; Zentralbibliothek Zürich).",
+ "hashtags": "#dinero #economia #historia #trueque #finanzas #WhiteHole #reels",
+ "fuentes": [
+  "https://www.cato.org/blog/myth-myth-barter",
+  "https://www.metmuseum.org/",
+  "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_DP-13441-009.jpg",
+  "https://www.gutenberg.org/ebooks/3300"
+ ],
+ "escenas": [
+  {
+   "texto": "Te enseñaron que el dinero nació para acabar con el trueque. Los antropólogos buscaron ese pueblo del trueque durante décadas. Nunca lo encontraron.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "¿QUÉ ES EL DINERO? · PARTE 1",
+    "word": "EL MITO",
+    "sub": "del trueque",
+    "sync": "enseñaron",
+    "color": "warm",
+    "size": 230,
+    "sub_sync": "trueque"
+   }
+  },
+  {
+   "texto": "La historia viene de Adam Smith, en su libro de mil setecientos setenta y seis, La riqueza de las naciones.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Zentralbibliothek Zürich Untersuchung der Natur und Ursachen des Nationalreichthümern Smith 1776.jpg",
+    "titulo": "1776: ADAM SMITH",
+    "titulo_sync": "smith",
+    "chip": "«La riqueza de las naciones» (edición de 1776)",
+    "chip_sync": "riqueza",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "Su ejemplo: el carnicero tiene carne de sobra, y el panadero quiere carne, pero el carnicero ya tiene pan. Nadie puede cambiar nada. Para resolver eso, dice Smith, nació el dinero.",
+   "visual": {
+    "tipo": "captura",
+    "src": "dinero_cato.png",
+    "recorte": [
+     0,
+     0.08900304890782275,
+     1,
+     0.09627030864970973
+    ],
+    "resaltar": [
+     0.02,
+     0.03,
+     0.98,
+     0.8
+    ],
+    "resaltar_sync": "carnicero",
+    "pre": "el ejemplo de Smith",
+    "titulo": "EL CARNICERO Y EL PANADERO",
+    "fuente": "Adam Smith (1776), citado por Cato Institute",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Suena lógico. Pero en mil novecientos ochenta y cinco, la antropóloga Caroline Humphrey lo resumió: nunca se ha descrito una economía de puro trueque, ni una de la que naciera el dinero.",
+   "visual": {
+    "tipo": "captura",
+    "src": "dinero_cato.png",
+    "recorte": [
+     0,
+     0.12613289896838326,
+     1,
+     0.13887148644697825
+    ],
+    "resaltar": [
+     0.02,
+     0.37,
+     0.98,
+     0.9
+    ],
+    "resaltar_sync": "nunca",
+    "pre": "lo que encontró la antropología",
+    "titulo": "NI UN SOLO CASO",
+    "fuente": "Caroline Humphrey (1985), citada por Cato Institute",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Ojo: el trueque sí existe, entre desconocidos o cuando una moneda se derrumba. Lo que nunca se encontró es un pueblo entero que viviera solo de eso.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "EL TRUEQUE",
+     "value": "SÍ EXISTE",
+     "sub": "entre desconocidos y en crisis",
+     "color": "blue",
+     "sync": "existe"
+    },
+    "right": {
+     "label": "UNA ECONOMÍA DE TRUEQUE",
+     "value": "NUNCA",
+     "sub": "no hay registro de una",
+     "color": "warm",
+     "sync": "pueblo"
+    }
+   }
+  },
+  {
+   "texto": "Lo que sí se encontró son tablillas como esta, de mercaderes asirios de hace casi cuatro mil años: un préstamo de plata. Quién le debe cuánto a quién.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Cuneiform tablet- loan of silver MET DP-13441-009.jpg",
+    "titulo": "UN PRÉSTAMO DE PLATA",
+    "titulo_sync": "préstamo",
+    "chip": "tablilla asiria · hace casi 4.000 años",
+    "chip_sync": "tablillas",
+    "chip_color": "green",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "Primero vinieron las deudas: te doy hoy, me pagas en la cosecha. Las monedas llegaron mucho después, hacia el seiscientos antes de Cristo.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "el orden real",
+    "word": "DEUDA → MONEDA",
+    "sub": "las primeras monedas: hacia el 600 a. C.",
+    "sync": "deudas",
+    "color": "green",
+    "size": 160,
+    "sub_sync": "monedas"
+   }
+  },
+  {
+   "texto": "Y hoy, tu plata en el banco tampoco es un billete guardado: es un registro de cuánto te debe el banco. Eso, en la parte cuatro.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "y hoy…",
+    "word": "UN REGISTRO",
+    "sub": "tu saldo = lo que el banco te debe",
+    "sync": "registro",
+    "color": "blue",
+    "size": 200,
+    "sub_sync": "debe"
+   }
+  },
+  {
+   "texto": "En la parte dos: si el dinero es una deuda, ¿por qué un papel vale algo? ¿Oro o Estado? Comenta: ¿a ti te enseñaron lo del trueque?",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PARTE 2:",
+     "¿POR QUÉ VALE",
+     "UN PAPEL?"
+    ],
+    "syncs": [
+     null,
+     "papel",
+     "estado"
+    ],
+    "button": "¿TE LO ENSEÑARON?",
+    "button_sync": "comenta"
+   }
+  }
+ ]
+}

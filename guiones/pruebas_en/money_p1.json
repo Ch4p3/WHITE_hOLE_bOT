@@ -1,0 +1,174 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What is money?",
+ "titulo": "Money was NOT invented to end barter 🪙 (What is money? 1/4) #shorts",
+ "descripcion": "What is money? Part 1 of 4. Adam Smith (The Wealth of Nations, 1776) described money as the fix for barter: the butcher, the brewer and the baker. But Cambridge anthropologist Caroline Humphrey (1985) wrote that no example of a pure barter economy has ever been described, let alone money emerging from one. Barter does exist (between strangers, in crises), but the early records are full of debt and credit, like this Assyrian loan-of-silver tablet from almost 4,000 years ago. First coins: around 600 BC. Note: the Cato article we quote partly defends Smith; we're presenting the debate. Images: Wikimedia Commons (Metropolitan Museum, CC0; Zentralbibliothek Zürich).",
+ "hashtags": "#money #economics #history #barter #finance #shorts",
+ "fuentes": [
+  "https://www.cato.org/blog/myth-myth-barter",
+  "https://www.metmuseum.org/",
+  "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_DP-13441-009.jpg",
+  "https://www.gutenberg.org/ebooks/3300"
+ ],
+ "escenas": [
+  {
+   "texto": "You were taught that money was invented to end barter. Anthropologists searched for that barter society for decades. They never found it.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "WHAT IS MONEY? · PART 1",
+    "word": "THE MYTH",
+    "sub": "of barter",
+    "sync": "taught",
+    "color": "warm",
+    "size": 230,
+    "sub_sync": "barter"
+   }
+  },
+  {
+   "texto": "The story comes from Adam Smith, in his seventeen seventy six book, The Wealth of Nations.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Zentralbibliothek Zürich Untersuchung der Natur und Ursachen des Nationalreichthümern Smith 1776.jpg",
+    "titulo": "1776: ADAM SMITH",
+    "titulo_sync": "smith",
+    "chip": "\"The Wealth of Nations\" (1776 edition)",
+    "chip_sync": "wealth",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "His example: the butcher has extra meat, and the baker wants meat, but the butcher already has bread. Nobody can trade. To fix that, Smith says, money was born.",
+   "visual": {
+    "tipo": "captura",
+    "src": "dinero_cato.png",
+    "recorte": [
+     0,
+     0.08900304890782275,
+     1,
+     0.09627030864970973
+    ],
+    "resaltar": [
+     0.02,
+     0.03,
+     0.98,
+     0.8
+    ],
+    "resaltar_sync": "butcher",
+    "pre": "Smith's example",
+    "titulo": "THE BUTCHER AND THE BAKER",
+    "fuente": "Adam Smith (1776), quoted by the Cato Institute",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Sounds logical. But in nineteen eighty five, anthropologist Caroline Humphrey summed it up: no pure barter economy has ever been described, let alone one that money emerged from.",
+   "visual": {
+    "tipo": "captura",
+    "src": "dinero_cato.png",
+    "recorte": [
+     0,
+     0.12613289896838326,
+     1,
+     0.13887148644697825
+    ],
+    "resaltar": [
+     0.02,
+     0.37,
+     0.98,
+     0.9
+    ],
+    "resaltar_sync": "example",
+    "pre": "what anthropology found",
+    "titulo": "NOT A SINGLE CASE",
+    "fuente": "Caroline Humphrey (1985), quoted by the Cato Institute",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Careful: barter does exist, between strangers or when a currency collapses. What was never found is a whole society living on it.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "BARTER",
+     "value": "EXISTS",
+     "sub": "between strangers, in crises",
+     "color": "blue",
+     "sync": "exist"
+    },
+    "right": {
+     "label": "A BARTER ECONOMY",
+     "value": "NEVER",
+     "sub": "not a single record",
+     "color": "warm",
+     "sync": "society"
+    }
+   }
+  },
+  {
+   "texto": "What was found are tablets like this one, from Assyrian merchants almost four thousand years ago: a loan of silver. Who owes how much to whom.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Cuneiform tablet- loan of silver MET DP-13441-009.jpg",
+    "titulo": "A LOAN OF SILVER",
+    "titulo_sync": "loan",
+    "chip": "Assyrian tablet · almost 4,000 years old",
+    "chip_sync": "tablets",
+    "chip_color": "green",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "Debt came first: I give you something today, you pay me at harvest. Coins came much later, around six hundred B C.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "the real order",
+    "word": "DEBT → COINS",
+    "sub": "first coins: around 600 BC",
+    "sync": "deudas",
+    "color": "green",
+    "size": 160,
+    "sub_sync": "coins"
+   }
+  },
+  {
+   "texto": "And today, your money in the bank isn't a bill in a vault either: it's a record of how much the bank owes you. More on that in part four.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "and today…",
+    "word": "A RECORD",
+    "sub": "your balance = what the bank owes you",
+    "sync": "record",
+    "color": "blue",
+    "size": 200,
+    "sub_sync": "owes"
+   }
+  },
+  {
+   "texto": "In part two: if money is debt, why is a piece of paper worth anything? Gold or the State? Comment: were you taught the barter story?",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PART 2:",
+     "WHY IS PAPER",
+     "WORTH ANYTHING?"
+    ],
+    "syncs": [
+     null,
+     "paper",
+     "state"
+    ],
+    "button": "WERE YOU TAUGHT IT?",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

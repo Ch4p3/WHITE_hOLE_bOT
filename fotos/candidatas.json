@@ -1,5 +1,27 @@
 {
- "Starfish Prime nuclear test": [
+ "Starfish Prime": [
+  {
+   "titulo": "File:20230915-FS-DM-PB-Starfish-0013 (53330035098).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20230915-FS-DM-PB-Starfish-0013_%2853330035098%29.jpg/960px-20230915-FS-DM-PB-Starfish-0013_%2853330035098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:20230915-FS-DM-PB-Starfish-0013_(53330035098).jpg",
+   "ancho": 3924,
+   "alto": 2944,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Forest Service Alaska Region, USDA",
+   "descripcion": "Clusters of starfish grouped on the rocky beach in Portage Bay near West Point Cabin. USDA Forest Service photo by Danielle MacPhee."
+  },
+  {
+   "titulo": "File:20240802-FS-CD-cochrane-bay-starfish-0002 (54091059151).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/20240802-FS-CD-cochrane-bay-starfish-0002_%2854091059151%29.jpg/960px-20240802-FS-CD-cochrane-bay-starfish-0002_%2854091059151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:20240802-FS-CD-cochrane-bay-starfish-0002_(54091059151).jpg",
+   "ancho": 2612,
+   "alto": 3483,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Forest Service Alaska Region, USDA",
+   "descripcion": "Red sea star clinging to a rock in Cochrane Bay, Cordova Ranger District, Chugach National Forest. USDA Forest Service photo by Carlos De La Torre."
+  },
   {
    "titulo": "File:Boom Festival 2018 Starfish prime (43889353755).jpg",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Boom_Festival_2018_Starfish_prime_%2843889353755%29.jpg/960px-Boom_Festival_2018_Starfish_prime_%2843889353755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12,18 +34,87 @@
    "descripcion": "Starfish prime"
   },
   {
-   "titulo": "File:Telstar 1 replica.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Telstar_1_replica.jpg/960px-Telstar_1_replica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Telstar_1_replica.jpg",
-   "ancho": 1151,
-   "alto": 1287,
+   "titulo": "File:Campagne CYATOX - Etoile de mer (Ifremer 00808-91993).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Campagne_CYATOX_-_Etoile_de_mer_%28Ifremer_00808-91993%29.jpg/960px-Campagne_CYATOX_-_Etoile_de_mer_%28Ifremer_00808-91993%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Campagne_CYATOX_-_Etoile_de_mer_(Ifremer_00808-91993).jpg",
+   "ancho": 3360,
+   "alto": 2240,
    "mime": "image/jpeg",
    "licencia": "CC BY 4.0",
-   "autor": "This file comes from Science Museum Collections, a website operated by Science Museum Group, a non-departmental public body in the UK. This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
-   "descripcion": "A replica of Telstar 1 the first communications satellite to relay television signals between the US and Europe.  This replica is on display in the Science Museum, London.  Telstar 1 was constructed b"
+   "autor": "null",
+   "descripcion": "Starfish"
+  },
+  {
+   "titulo": "File:Campagne IBTS 2010 - Etoile de mer (Hippasteria phrygiana) (Ifremer 00569-68117 - 25327).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Campagne_IBTS_2010_-_Etoile_de_mer_%28Hippasteria_phrygiana%29_%28Ifremer_00569-68117_-_25327%29.jpg/960px-Campagne_IBTS_2010_-_Etoile_de_mer_%28Hippasteria_phrygiana%29_%28Ifremer_00569-68117_-_25327%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Campagne_IBTS_2010_-_Etoile_de_mer_(Hippasteria_phrygiana)_(Ifremer_00569-68117_-_25327).jpg",
+   "ancho": 4256,
+   "alto": 2832,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Olivier Dugornay (IFREMER, Pôle Images, Centre Bretagne - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané, France)",
+   "descripcion": "Starfish Hippasteria phrygiana"
+  },
+  {
+   "titulo": "File:Campagne IBTS 2010 - Etoile de mer (Hippasteria phrygiana) (Ifremer 00569-68117 - 49405).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Campagne_IBTS_2010_-_Etoile_de_mer_%28Hippasteria_phrygiana%29_%28Ifremer_00569-68117_-_49405%29.jpg/960px-Campagne_IBTS_2010_-_Etoile_de_mer_%28Hippasteria_phrygiana%29_%28Ifremer_00569-68117_-_49405%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Campagne_IBTS_2010_-_Etoile_de_mer_(Hippasteria_phrygiana)_(Ifremer_00569-68117_-_49405).jpg",
+   "ancho": 4256,
+   "alto": 2832,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Olivier Dugornay (IFREMER, Pôle Images, Centre Bretagne - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané, France)",
+   "descripcion": "Starfish Hippasteria phrygiana"
+  },
+  {
+   "titulo": "File:Crown-of-thorns starfish at Palmyra Atoll (52944786052).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Crown-of-thorns_starfish_at_Palmyra_Atoll_%2852944786052%29.jpg/960px-Crown-of-thorns_starfish_at_Palmyra_Atoll_%2852944786052%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Crown-of-thorns_starfish_at_Palmyra_Atoll_(52944786052).jpg",
+   "ancho": 8192,
+   "alto": 5464,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "USFWS Pacific",
+   "descripcion": "A large crown-of-thorns starfish, partially obscured by coral, attaches to a different section of coral at Palmyra Atoll National Wildlife Refuge, April 7, 2023. USFWS photo: Ryan Hagerty\nTo find the "
+  },
+  {
+   "titulo": "File:Crown-of-thorns starfish at Palmyra Atoll (52945381806).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Crown-of-thorns_starfish_at_Palmyra_Atoll_%2852945381806%29.jpg/960px-Crown-of-thorns_starfish_at_Palmyra_Atoll_%2852945381806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Crown-of-thorns_starfish_at_Palmyra_Atoll_(52945381806).jpg",
+   "ancho": 8192,
+   "alto": 5464,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "USFWS Pacific",
+   "descripcion": "A large crown-of-thorns starfish attaches to coral at Palmyra Atoll National Wildlife Refuge, April 7, 2023. USFWS photo: Ryan Hagerty\nTo find the spiked, predatory starfish, divers in the middle of t"
   }
  ],
- "Telstar satellite 1962": [
+ "Starfish nuclear test Honolulu": [],
+ "high altitude nuclear explosion": [
+  {
+   "titulo": "File:Bell telephone magazine (1922) (14755768882).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bell_telephone_magazine_%281922%29_%2814755768882%29.jpg/960px-Bell_telephone_magazine_%281922%29_%2814755768882%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bell_telephone_magazine_(1922)_(14755768882).jpg",
+   "ancho": 2124,
+   "alto": 1052,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Internet Archive Book Images",
+   "descripcion": "Identifier: belltelephonemag4344amerrich (find matches)\nTitle: Bell telephone magazine\nYear: 1922 (1920s)\nAuthors:  American Telephone and Telegraph Company American Telephone and Telegraph Company. I"
+  },
+  {
+   "titulo": "File:Pacific Beach Bikes4.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Pacific_Beach_Bikes4.jpg/960px-Pacific_Beach_Bikes4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pacific_Beach_Bikes4.jpg",
+   "ancho": 1642,
+   "alto": 1676,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "https://www.flickr.com/photos/carfreeworldview/",
+   "descripcion": "California Beach Cruisers chic #4"
+  }
+ ],
+ "Telstar 1 satellite": [
   {
    "titulo": "File:AT&T Telstar test.jpg",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/AT%26T_Telstar_test.jpg/960px-AT%26T_Telstar_test.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -36,365 +127,96 @@
    "descripcion": "A photograph of a monitor taken during the first test of Telstar 1 on July 11, 1962"
   },
   {
-   "titulo": "File:Ajax tegen Telstar 1-1, Brokamp scoort, midden keer Bloem, Bestanddeelnr 927-7274.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ajax_tegen_Telstar_1-1%2C_Brokamp_scoort%2C_midden_keer_Bloem%2C_Bestanddeelnr_927-7274.jpg/960px-Ajax_tegen_Telstar_1-1%2C_Brokamp_scoort%2C_midden_keer_Bloem%2C_Bestanddeelnr_927-7274.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Ajax_tegen_Telstar_1-1,_Brokamp_scoort,_midden_keer_Bloem,_Bestanddeelnr_927-7274.jpg",
-   "ancho": 3680,
-   "alto": 2429,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "Rob Bogaerts for Anefo",
-   "descripcion": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Ajax tegen Telstar 1-1, Brokamp scoort, midden keer Bloem\nDatum : 2 februari 1975\nTrefwoorden : sport, voetbal"
-  },
-  {
-   "titulo": "File:Ajax tegen Telstar 1-1, spelmomenten, Bestanddeelnr 927-7275.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ajax_tegen_Telstar_1-1%2C_spelmomenten%2C_Bestanddeelnr_927-7275.jpg/960px-Ajax_tegen_Telstar_1-1%2C_spelmomenten%2C_Bestanddeelnr_927-7275.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Ajax_tegen_Telstar_1-1,_spelmomenten,_Bestanddeelnr_927-7275.jpg",
-   "ancho": 3680,
-   "alto": 2429,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "Rob Bogaerts for Anefo",
-   "descripcion": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Ajax tegen Telstar 1-1, spelmomenten\nDatum : 2 februari 1975\nTrefwoorden : sport, voetbal\nInstellingsnaam : AJ"
-  },
-  {
-   "titulo": "File:BDI 1965 MiNr0168A pm B002.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/BDI_1965_MiNr0168A_pm_B002.jpg/960px-BDI_1965_MiNr0168A_pm_B002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:BDI_1965_MiNr0168A_pm_B002.jpg",
-   "ancho": 1005,
-   "alto": 1974,
+   "titulo": "File:Relay 1 antenna USA.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Relay_1_antenna_USA.jpg/960px-Relay_1_antenna_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Relay_1_antenna_USA.jpg",
+   "ancho": 1258,
+   "alto": 752,
    "mime": "image/jpeg",
    "licencia": "Public domain",
-   "autor": "Postal administration of the Kingdom of Burundi",
-   "descripcion": "Stamp of the Kingdom of Burundi (\"Royaume du Burundi\"); 1965; commemorative stamp of the issue \"100th Anniversary of the UIT (\"International Telecommunication Union\")\"; stamp motive with a \"Telstar\"-s"
+   "autor": "Unknown authorUnknown author",
+   "descripcion": "Huge horn antenna at the AT&T Andover satellite ground station at Andover, Maine, USA, used to communicate with the first direct relay communications satellite, Telstar.  Also used with the Relay 1 sa"
   },
   {
-   "titulo": "File:DWS tegen Telstar, doelman Stuy (Telstar), Bestanddeelnr 919-1039.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/DWS_tegen_Telstar%2C_doelman_Stuy_%28Telstar%29%2C_Bestanddeelnr_919-1039.jpg/960px-DWS_tegen_Telstar%2C_doelman_Stuy_%28Telstar%29%2C_Bestanddeelnr_919-1039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:DWS_tegen_Telstar,_doelman_Stuy_(Telstar),_Bestanddeelnr_919-1039.jpg",
-   "ancho": 2406,
-   "alto": 3648,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "Pieter Jongerhuis / Anefo",
-   "descripcion": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : DWS tegen Telstar, doelman Stuy (Telstar)\nDatum : 1 mei 1966\nTrefwoorden : doelmannen, sport, voetbal\nFotograa"
-  },
-  {
-   "titulo": "File:DWS tegen Telstar, doelman Stuy blijft verslagen op de grond liggen, Bestanddeelnr 919-1038.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/DWS_tegen_Telstar%2C_doelman_Stuy_blijft_verslagen_op_de_grond_liggen%2C_Bestanddeelnr_919-1038.jpg/960px-DWS_tegen_Telstar%2C_doelman_Stuy_blijft_verslagen_op_de_grond_liggen%2C_Bestanddeelnr_919-1038.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:DWS_tegen_Telstar,_doelman_Stuy_blijft_verslagen_op_de_grond_liggen,_Bestanddeelnr_919-1038.jpg",
-   "ancho": 3648,
-   "alto": 2406,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "Pieter Jongerhuis / Anefo",
-   "descripcion": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : DWS tegen Telstar, doelman Stuy blijft verslagen op de grond liggen\nDatum : 1 mei 1966\nTrefwoorden : doelmanne"
-  },
-  {
-   "titulo": "File:DWS tegen Telstar 1-0, Nieuwenhuis (DWS) breekt door, keeper Stuy weet bal te pa, Bestanddeelnr 920-1863.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/DWS_tegen_Telstar_1-0%2C_Nieuwenhuis_%28DWS%29_breekt_door%2C_keeper_Stuy_weet_bal_te_pa%2C_Bestanddeelnr_920-1863.jpg/960px-DWS_tegen_Telstar_1-0%2C_Nieuwenhuis_%28DWS%29_breekt_door%2C_keeper_Stuy_weet_bal_te_pa%2C_Bestanddeelnr_920-1863.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:DWS_tegen_Telstar_1-0,_Nieuwenhuis_(DWS)_breekt_door,_keeper_Stuy_weet_bal_te_pa,_Bestanddeelnr_920-1863.jpg",
-   "ancho": 3648,
-   "alto": 2406,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "Ron Kroon / Anefo",
-   "descripcion": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : DWS tegen Telstar 1-0, Nieuwenhuis (DWS) breekt door, keeper Stuy weet bal te pakken\nDatum : 27 maart 1967\nTre"
-  },
-  {
-   "titulo": "File:DWS tegen Telstar 1-0, trainers van Telstar en DWS zitten in grote plas water, Bestanddeelnr 920-1864.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/DWS_tegen_Telstar_1-0%2C_trainers_van_Telstar_en_DWS_zitten_in_grote_plas_water%2C_Bestanddeelnr_920-1864.jpg/960px-DWS_tegen_Telstar_1-0%2C_trainers_van_Telstar_en_DWS_zitten_in_grote_plas_water%2C_Bestanddeelnr_920-1864.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:DWS_tegen_Telstar_1-0,_trainers_van_Telstar_en_DWS_zitten_in_grote_plas_water,_Bestanddeelnr_920-1864.jpg",
-   "ancho": 2406,
-   "alto": 3648,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "Ron Kroon / Anefo",
-   "descripcion": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : DWS tegen Telstar 1-0, trainers van Telstar en DWS zitten in grote plas water\nDatum : 27 maart 1967\nTrefwoorde"
-  }
- ],
- "Earth at night NASA Black Marble": [
-  {
-   "titulo": "File:Black Marble - Africa, Europe, and the Middle East (8247962102).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Black_Marble_-_Africa%2C_Europe%2C_and_the_Middle_East_%288247962102%29.jpg/960px-Black_Marble_-_Africa%2C_Europe%2C_and_the_Middle_East_%288247962102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Black_Marble_-_Africa,_Europe,_and_the_Middle_East_(8247962102).jpg",
-   "ancho": 8192,
-   "alto": 8192,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "NASA Earth Observatory",
-   "descripcion": "NASA image acquired April 18 - October 23, 2012\nThis new image of Europe, Africa, and the Middle East at night is a composite assembled from data acquired by the Suomi NPP satellite in April and Octob"
-  },
-  {
-   "titulo": "File:Black Marble - Asia and Australia (8246893143).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Black_Marble_-_Asia_and_Australia_%288246893143%29.jpg/960px-Black_Marble_-_Asia_and_Australia_%288246893143%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Black_Marble_-_Asia_and_Australia_(8246893143).jpg",
-   "ancho": 8192,
-   "alto": 8192,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
-   "descripcion": "NASA image acquired April 18 - October 23, 2012\nThis image of Asia and Australia at night is a composite assembled from data acquired by the Suomi NPP satellite in April and October 2012. The new data"
-  },
-  {
-   "titulo": "File:Black Marble - City Lights 2012 (8246892319).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Black_Marble_-_City_Lights_2012_%288246892319%29.jpg/960px-Black_Marble_-_City_Lights_2012_%288246892319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Black_Marble_-_City_Lights_2012_(8246892319).jpg",
-   "ancho": 1920,
-   "alto": 1080,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
-   "descripcion": "The night side of Earth twinkles with light, and the first thing to stand out is the cities. “Nothing tells us more about the spread of humans across the Earth than city lights,” asserts Chris Elvidge"
-  },
-  {
-   "titulo": "File:Black Marble - City Lights 2012 (hd animation) (8246896057).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Black_Marble_-_City_Lights_2012_%28hd_animation%29_%288246896057%29.jpg/960px-Black_Marble_-_City_Lights_2012_%28hd_animation%29_%288246896057%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Black_Marble_-_City_Lights_2012_(hd_animation)_(8246896057).jpg",
-   "ancho": 1280,
-   "alto": 720,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
-   "descripcion": "The night side of Earth twinkles with light, and the first thing to stand out is the cities. “Nothing tells us more about the spread of humans across the Earth than city lights,” asserts Chris Elvidge"
-  },
-  {
-   "titulo": "File:Black Marble Americas.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Black_Marble_Americas.jpg/960px-Black_Marble_Americas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Black_Marble_Americas.jpg",
-   "ancho": 8192,
-   "alto": 8192,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "NASA Earth Observatory",
-   "descripcion": "This image of North and South America at night is a composite assembled from data acquired by the Suomi NPP satellite in April and October 2012. The new data was mapped over existing Blue Marble image"
-  },
-  {
-   "titulo": "File:Blue Marble Western Hemisphere.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Blue_Marble_Western_Hemisphere.jpg/960px-Blue_Marble_Western_Hemisphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Blue_Marble_Western_Hemisphere.jpg",
-   "ancho": 3718,
-   "alto": 3718,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "NASA images by Reto Stöckli, based on data from NASA and NOAA. Instrument: Terra - MODIS",
-   "descripcion": "RELEASE DATE: OCTOBER 9, 2007\nCredit: NASA/Goddard Space Flight Center/Reto Stöckli\nA day’s clouds. The shape and texture of the land. The living ocean. City lights as a beacon of human presence acros"
-  },
-  {
-   "titulo": "File:Change in Night Lights between 2012 and 2023 (SVS5276 - change 2012-2023 globe 02 04450).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Change_in_Night_Lights_between_2012_and_2023_%28SVS5276_-_change_2012-2023_globe_02_04450%29.jpg/960px-Change_in_Night_Lights_between_2012_and_2023_%28SVS5276_-_change_2012-2023_globe_02_04450%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Change_in_Night_Lights_between_2012_and_2023_(SVS5276_-_change_2012-2023_globe_02_04450).jpg",
-   "ancho": 1920,
-   "alto": 1080,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "NASA's Scientific Visualization Studio - USRA/Kel Elkins, University of Maryland/Zhuosen Wang, Leidos/Miguel Román, SSAI/Ranjay Shrestha, USRA/Srija Chakraborty, NASA/Virginia Kalb",
-   "descripcion": "Night lights change between 2012 and 2023, with regions of more light depicted in purple and regions with less light depicted in orange. Presented on a 3D, spinning Earth. This video can be looped."
-  },
-  {
-   "titulo": "File:Change in Night Lights between 2012 and 2023 (SVS5276 - nightlights 2023 globe 04450 print).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Change_in_Night_Lights_between_2012_and_2023_%28SVS5276_-_nightlights_2023_globe_04450_print%29.jpg/960px-Change_in_Night_Lights_between_2012_and_2023_%28SVS5276_-_nightlights_2023_globe_04450_print%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Change_in_Night_Lights_between_2012_and_2023_(SVS5276_-_nightlights_2023_globe_04450_print).jpg",
-   "ancho": 1024,
-   "alto": 576,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "NASA's Scientific Visualization Studio - USRA/Kel Elkins, University of Maryland/Zhuosen Wang, Leidos/Miguel Román, SSAI/Ranjay Shrestha, USRA/Srija Chakraborty, NASA/Virginia Kalb",
-   "descripcion": "2023 annual average night lights data presented on a 3D, spinning Earth. This video can be looped."
-  }
- ],
- "Starlink satellites train": [
-  {
-   "titulo": "File:C2023 A3 (Tsuchinshan-ATLAS) with the Starlink satellite train - 18th of October 2024, Poland.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/C2023_A3_%28Tsuchinshan-ATLAS%29_with_the_Starlink_satellite_train_-_18th_of_October_2024%2C_Poland.jpg/960px-C2023_A3_%28Tsuchinshan-ATLAS%29_with_the_Starlink_satellite_train_-_18th_of_October_2024%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:C2023_A3_(Tsuchinshan-ATLAS)_with_the_Starlink_satellite_train_-_18th_of_October_2024,_Poland.jpg",
-   "ancho": 3072,
-   "alto": 3543,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "Foksiu998",
-   "descripcion": "C/2023 A3 (Tsuchinshan-ATLAS) seen close to a Starlink train that just so happened to pass near it :)"
-  },
-  {
-   "titulo": "File:ISS-62 Earth's glow and Aurora australis with Starlink satellite constellation.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/ISS-62_Earth%27s_glow_and_Aurora_australis_with_Starlink_satellite_constellation.jpg/960px-ISS-62_Earth%27s_glow_and_Aurora_australis_with_Starlink_satellite_constellation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:ISS-62_Earth%27s_glow_and_Aurora_australis_with_Starlink_satellite_constellation.jpg",
-   "ancho": 5568,
-   "alto": 3712,
+   "titulo": "File:STS-51-G Telstar 3-D deployment.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/STS-51-G_Telstar_3-D_deployment.jpg/960px-STS-51-G_Telstar_3-D_deployment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:STS-51-G_Telstar_3-D_deployment.jpg",
+   "ancho": 5250,
+   "alto": 5324,
    "mime": "image/jpeg",
    "licencia": "Public domain",
    "autor": "NASA",
-   "descripcion": "Earth as seen from the ISS. You can spot a Starlink satellite train in the background."
+   "descripcion": "Telstar 3-D communications satellite deploying from Discovery's payload bay. Cloudy Earth's surface can be seen to the left of the frame."
   },
   {
-   "titulo": "File:Starlink over M.B Gonnet 05.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Starlink_over_M.B_Gonnet_05.jpg/960px-Starlink_over_M.B_Gonnet_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Starlink_over_M.B_Gonnet_05.jpg",
-   "ancho": 1657,
-   "alto": 1479,
+   "titulo": "File:Telstar-and-Delta-Rocket.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Telstar-and-Delta-Rocket.jpg/960px-Telstar-and-Delta-Rocket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Telstar-and-Delta-Rocket.jpg",
+   "ancho": 1024,
+   "alto": 511,
    "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "BugWarp",
-   "descripcion": "Starlink satellite train as seen from M.B Gonnet, Buenos Aires, Argentina."
+   "licencia": "Public domain",
+   "autor": "Government of Sharjah",
+   "descripcion": "1965 stamps of Sharjah"
   },
   {
-   "titulo": "File:Starlink over M.B Gonnet 06.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Starlink_over_M.B_Gonnet_06.jpg/960px-Starlink_over_M.B_Gonnet_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Starlink_over_M.B_Gonnet_06.jpg",
-   "ancho": 2089,
-   "alto": 1314,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "BugWarp",
-   "descripcion": "Starlink satellite train as seen from M.B Gonnet, Buenos Aires, Argentina."
-  },
-  {
-   "titulo": "File:Starlink satellites seen from Poland, 20241031 1751 2625.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Starlink_satellites_seen_from_Poland%2C_20241031_1751_2625.jpg/960px-Starlink_satellites_seen_from_Poland%2C_20241031_1751_2625.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Starlink_satellites_seen_from_Poland,_20241031_1751_2625.jpg",
-   "ancho": 2064,
-   "alto": 3102,
+   "titulo": "File:Telstar 1 replica.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Telstar_1_replica.jpg/960px-Telstar_1_replica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Telstar_1_replica.jpg",
+   "ancho": 1151,
+   "alto": 1287,
    "mime": "image/jpeg",
    "licencia": "CC BY 4.0",
-   "autor": "Jakub Hałun",
-   "descripcion": "Starlink satellites seen from the vicinity of Ostrowiec Świętokrzyski in Poland"
+   "autor": "This file comes from Science Museum Collections, a website operated by Science Museum Group, a non-departmental public body in the UK. This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+   "descripcion": "A replica of Telstar 1 the first communications satellite to relay television signals between the US and Europe.  This replica is on display in the Science Museum, London.  Telstar 1 was constructed b"
   },
   {
-   "titulo": "File:Starlink satellites seen from Poland, 20241031 1752 2631.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Starlink_satellites_seen_from_Poland%2C_20241031_1752_2631.jpg/960px-Starlink_satellites_seen_from_Poland%2C_20241031_1752_2631.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Starlink_satellites_seen_from_Poland,_20241031_1752_2631.jpg",
-   "ancho": 2392,
-   "alto": 3596,
+   "titulo": "File:Telstar II Satellite Parade of Progress.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Telstar_II_Satellite_Parade_of_Progress.jpg/960px-Telstar_II_Satellite_Parade_of_Progress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Telstar_II_Satellite_Parade_of_Progress.jpg",
+   "ancho": 2880,
+   "alto": 3600,
    "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "Jakub Hałun",
-   "descripcion": "Starlink satellites seen from the vicinity of Ostrowiec Świętokrzyski in Poland"
+   "licencia": "Public domain",
+   "autor": "NASA",
+   "descripcion": "Telstar II Satellite for use at the parade of progress show at the public hall, Cleveland, Ohio."
   },
   {
-   "titulo": "File:Starlink satellites seen from Poland, 20241102 1749 2657.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Starlink_satellites_seen_from_Poland%2C_20241102_1749_2657.jpg/960px-Starlink_satellites_seen_from_Poland%2C_20241102_1749_2657.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Starlink_satellites_seen_from_Poland,_20241102_1749_2657.jpg",
-   "ancho": 2676,
-   "alto": 4024,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 4.0",
-   "autor": "Jakub Hałun",
-   "descripcion": "Starlink satellites seen from the vicinity of Ostrowiec Świętokrzyski in Poland"
-  },
-  {
-   "titulo": "File:Starlink über dem Rathaus in Tübingen.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Starlink_%C3%BCber_dem_Rathaus_in_T%C3%BCbingen.jpg/960px-Starlink_%C3%BCber_dem_Rathaus_in_T%C3%BCbingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Starlink_%C3%BCber_dem_Rathaus_in_T%C3%BCbingen.jpg",
-   "ancho": 5387,
-   "alto": 4078,
+   "titulo": "File:Telstar satellite, Smithsonian National Air and Space Museum, April 2019.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Telstar_satellite%2C_Smithsonian_National_Air_and_Space_Museum%2C_April_2019.jpg/960px-Telstar_satellite%2C_Smithsonian_National_Air_and_Space_Museum%2C_April_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Telstar_satellite,_Smithsonian_National_Air_and_Space_Museum,_April_2019.jpg",
+   "ancho": 3456,
+   "alto": 2304,
    "mime": "image/jpeg",
    "licencia": "CC0",
-   "autor": "Dktue",
-   "descripcion": "Starlink über dem Rathaus in Tübingen"
+   "autor": "Thomson200",
+   "descripcion": "Telstar satellite, Smithsonian National Air and Space Museum"
   }
  ],
- "GPS satellite Block": [
+ "Thor missile Johnston Island": [
   {
-   "titulo": "File:GPS-0012 San Diego Air & Space Museum.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/GPS-0012_San_Diego_Air_%26_Space_Museum.jpg/960px-GPS-0012_San_Diego_Air_%26_Space_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:GPS-0012_San_Diego_Air_%26_Space_Museum.jpg",
-   "ancho": 4032,
-   "alto": 3024,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "Blervis",
-   "descripcion": "GPS-0012, a Qualification Test Vehicle for GPS Block II on display at the San Diego Air & Space Museum in September 2024. This was intended for launch on the Space Shuttle but was relegated to a test "
-  },
-  {
-   "titulo": "File:GPS-IIR.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/GPS-IIR.jpg/960px-GPS-IIR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:GPS-IIR.jpg",
-   "ancho": 1800,
-   "alto": 1800,
+   "titulo": "File:Program 437 Thor missile.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Program_437_Thor_missile.jpg/960px-Program_437_Thor_missile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Program_437_Thor_missile.jpg",
+   "ancho": 6000,
+   "alto": 4800,
    "mime": "image/jpeg",
    "licencia": "Public domain",
-   "autor": "US Government",
-   "descripcion": "Artist's impression of a GPS-IIR satellite in orbit"
-  },
-  {
-   "titulo": "File:GPS-IIRM (cropped).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/GPS-IIRM_%28cropped%29.jpg/960px-GPS-IIRM_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:GPS-IIRM_(cropped).jpg",
-   "ancho": 2105,
-   "alto": 1578,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "US Government",
-   "descripcion": "Artist's impression of a GPS-IIRM satellite in orbit"
-  },
-  {
-   "titulo": "File:GPS Block IIIA.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/GPS_Block_IIIA.jpg/960px-GPS_Block_IIIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg",
-   "ancho": 3150,
-   "alto": 3150,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "U.S. Air Force",
-   "descripcion": "Artist's impression of a GPS Block IIIA satellite in orbit"
-  },
-  {
-   "titulo": "File:GPS Block IIIA (cropped).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/GPS_Block_IIIA_%28cropped%29.jpg/960px-GPS_Block_IIIA_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA_(cropped).jpg",
-   "ancho": 2836,
-   "alto": 2013,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "U.S. Air Force",
-   "descripcion": "Artist's impression of a GPS Block IIIA satellite in orbit"
-  },
-  {
-   "titulo": "File:GPS III-SV09 Launches from Cape Canaveral Space Force Station (9496877).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/GPS_III-SV09_Launches_from_Cape_Canaveral_Space_Force_Station_%289496877%29.jpg/960px-GPS_III-SV09_Launches_from_Cape_Canaveral_Space_Force_Station_%289496877%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:GPS_III-SV09_Launches_from_Cape_Canaveral_Space_Force_Station_(9496877).jpg",
-   "ancho": 8256,
-   "alto": 5504,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "U.S. Space Force photo by Gwendolyn Kurzen",
-   "descripcion": "A Falcon 9 rocket carrying the GPS III-SV09 mission successfully launches from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida, on Jan. 27, 2026. The overall objective of GPS II"
-  },
-  {
-   "titulo": "File:GPS III-SV09 Launches from Cape Canaveral Space Force Station (9496880).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/GPS_III-SV09_Launches_from_Cape_Canaveral_Space_Force_Station_%289496880%29.jpg/960px-GPS_III-SV09_Launches_from_Cape_Canaveral_Space_Force_Station_%289496880%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:GPS_III-SV09_Launches_from_Cape_Canaveral_Space_Force_Station_(9496880).jpg",
-   "ancho": 5874,
-   "alto": 3908,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "U.S. Space Force photo by Gwendolyn Kurzen",
-   "descripcion": "A Falcon 9 rocket carrying the GPS III-SV09 mission successfully launches from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida, on Jan. 27, 2026. The overall objective of GPS II"
-  },
-  {
-   "titulo": "File:GPS III-SV09 Launches from Cape Canaveral Space Force Station (9496887).jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/GPS_III-SV09_Launches_from_Cape_Canaveral_Space_Force_Station_%289496887%29.jpg/960px-GPS_III-SV09_Launches_from_Cape_Canaveral_Space_Force_Station_%289496887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:GPS_III-SV09_Launches_from_Cape_Canaveral_Space_Force_Station_(9496887).jpg",
-   "ancho": 7886,
-   "alto": 5257,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "U.S. Space Force photo by Gwendolyn Kurzen",
-   "descripcion": "A Falcon 9 rocket carrying the GPS III-SV09 mission successfully launches from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida, on Jan. 27, 2026. The overall objective of GPS II"
+   "autor": "United States Air Force",
+   "descripcion": "Thor 278 missile, Johnston Island, Program 437"
   }
  ],
- "Johnston Atoll 1962": [],
- "Operation Fishbowl": [
+ "Outer Space Treaty 1967": [
   {
-   "titulo": "File:National Security Action Memorandum No. 198 Presidential Authorization for KINGFISH - NARA - 193583.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/National_Security_Action_Memorandum_No._198_Presidential_Authorization_for_KINGFISH_-_NARA_-_193583.jpg/960px-National_Security_Action_Memorandum_No._198_Presidential_Authorization_for_KINGFISH_-_NARA_-_193583.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:National_Security_Action_Memorandum_No._198_Presidential_Authorization_for_KINGFISH_-_NARA_-_193583.jpg",
-   "ancho": 2406,
-   "alto": 3150,
+   "titulo": "File:Signing Outer Space Treaty.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Signing_Outer_Space_Treaty.jpg/960px-Signing_Outer_Space_Treaty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Signing_Outer_Space_Treaty.jpg",
+   "ancho": 1200,
+   "alto": 807,
    "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Carl Kaysen",
-   "descripcion": "Scope and content:  Memorandum for Secretary of Defense, Chairman, Atomic Energy Commission, Director, National Aeronautics and Space Administration on the President's authorization of KINGFISH."
+   "licencia": "CC BY 2.0",
+   "autor": "ITU",
+   "descripcion": "Signing of the Outer Space Treaty"
   }
  ]
 }

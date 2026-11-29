@@ -1,0 +1,214 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Noticias",
+ "titulo": "¿Rusia prepara una bomba nuclear para el espacio? Ya pasó en 1962 ☢️🛰️",
+ "descripcion": "La Agencia de Inteligencia de Defensa de EE. UU. (DIA) publicó el 26 de octubre de 2026 su informe «Challenges to Security in Space 2026»: dice que Rusia desarrolla un satélite diseñado para llevar un arma nuclear, pese al Tratado del Espacio Ultraterrestre de 1967, y que podría inutilizar miles de satélites. El precedente: Starfish Prime (EE. UU., 9 de julio de 1962), una detonación a 400 km de altura sobre el Pacífico; en Hawái, a unos 1.450 km, se apagaron unos 300 faroles y al menos seis satélites fallaron por la radiación, entre ellos el Telstar 1. Hoy hay 17.099 satélites activos (catálogo de Jonathan McDowell, 26 oct 2026). Rusia lo niega: Putin dijo en febrero de 2024 que están «categóricamente en contra» de las armas nucleares en el espacio, y el Kremlin acusó a Washington de usar el tema con fines políticos. Presentamos lo que dicen ambas partes; no es una confirmación independiente. Imágenes: gobierno de EE. UU. y NASA (dominio público); réplica del Telstar 1 (Wikimedia Commons, CC BY 4.0).",
+ "hashtags": "#noticias #espacio #rusia #satelites #starlink #gps #WhiteHole #reels",
+ "fuentes": [
+  "https://defence-industry.eu/defense-intelligence-agency-says-russian-nuclear-satellite-program-could-threaten-thousands-of-spacecraft/",
+  "https://www.pbs.org/newshour/world/putin-denies-u-s-claims-that-russia-intends-to-deploy-nuclear-weapons-in-space",
+  "https://en.wikipedia.org/wiki/Starfish_Prime",
+  "https://planet4589.org/space/con/conlist.html",
+  "https://www.reuters.com/business/aerospace-defense/russian-satellite-linked-nuclear-weapon-program-appears-out-control-us-analysts-2025-04-25/"
+ ],
+ "escenas": [
+  {
+   "texto": "Una bomba nuclear en el espacio. No explota una desde mil novecientos sesenta y dos, y Estados Unidos dice que Rusia está preparando una.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "INFORME DE EE. UU. · OCTUBRE 2026",
+    "word": "¿BOMBA NUCLEAR",
+    "sub": "en el espacio?",
+    "sync": "bomba",
+    "color": "warm",
+    "size": 150,
+    "sub_sync": "rusia"
+   }
+  },
+  {
+   "texto": "Lo dice un informe de la Agencia de Inteligencia de Defensa: Rusia desarrolla un satélite diseñado para llevar un arma nuclear, capaz de inutilizar miles de naves espaciales.",
+   "visual": {
+    "tipo": "captura",
+    "src": "nuclear_dia_die.png",
+    "recorte": [
+     0,
+     0.07591969835931928,
+     1,
+     0.10241516355854478
+    ],
+    "resaltar": [
+     0.02,
+     0.02,
+     0.98,
+     0.42
+    ],
+    "resaltar_sync": "satélite",
+    "pre": "lo que dice el informe",
+    "titulo": "MILES DE SATÉLITES",
+    "fuente": "DIA, oct. 2026 (vía Defence Industry Europe)",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Y eso pese al Tratado del Espacio de mil novecientos sesenta y siete, que Rusia firmó y que prohíbe poner armas nucleares en órbita.",
+   "visual": {
+    "tipo": "captura",
+    "src": "nuclear_dia_die.png",
+    "recorte": [
+     0,
+     0.13120350555385712,
+     1,
+     0.15209416080709262
+    ],
+    "resaltar": [
+     0.02,
+     0.0,
+     0.98,
+     0.56
+    ],
+    "resaltar_sync": "tratado",
+    "pre": "lo que prohíbe el tratado",
+    "titulo": "TRATADO DE 1967",
+    "fuente": "DIA, oct. 2026 (vía Defence Industry Europe)",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "¿Y qué pasaría? Ya pasó una vez. El nueve de julio de mil novecientos sesenta y dos, Estados Unidos detonó una bomba a cuatrocientos kilómetros de altura sobre el Pacífico.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Operation Dominic Starfish-Prime nuclear test from plane.jpg",
+    "titulo": "STARFISH PRIME",
+    "titulo_sync": "nueve",
+    "chip": "9 jul 1962 · foto: gobierno de EE. UU.",
+    "chip_sync": "cuatrocientos",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "En Hawái, a casi mil quinientos kilómetros, el cielo se tiñó de rojo y se apagaron unos trescientos faroles.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Starfish5.JPG",
+    "titulo": "HONOLULU, ESA NOCHE",
+    "titulo_sync": "hawái",
+    "chip": "a ~1.450 km de la explosión",
+    "chip_sync": "faroles",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 110
+   }
+  },
+  {
+   "texto": "Pero lo peor fue arriba: la radiación quedó atrapada alrededor de la Tierra, y al menos seis satélites dejaron de funcionar. Entre ellos el Telstar, que transmitió la primera televisión en vivo entre Estados Unidos y Europa.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Telstar 1 replica.jpg",
+    "titulo": "TELSTAR 1",
+    "titulo_sync": "telstar",
+    "chip": "dañado por la radiación de Starfish Prime",
+    "chip_sync": "radiación",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "Y eso que en mil novecientos sesenta y dos casi no había satélites. Hoy hay más de diecisiete mil activos.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "satélites activos hoy",
+    "word": "17.099",
+    "sub": "catálogo de Jonathan McDowell · 26 oct 2026",
+    "sync": "diecisiete",
+    "color": "blue",
+    "size": 210,
+    "sub_sync": "activos"
+   }
+  },
+  {
+   "texto": "De ellos dependen tu GPS, las llamadas, el pronóstico del clima y hasta las transacciones bancarias.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Black Marble Americas.jpg",
+    "titulo": "TODO PASA POR ARRIBA",
+    "titulo_sync": "dependen",
+    "chip": "GPS · comunicaciones · clima · pagos",
+    "chip_sync": "transacciones",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 110
+   }
+  },
+  {
+   "texto": "Rusia lo niega. Putin dijo en dos mil veinticuatro que siempre han estado categóricamente en contra de armas nucleares en el espacio.",
+   "visual": {
+    "tipo": "captura",
+    "src": "nuclear_putin_pbs.png",
+    "recorte": [
+     0,
+     0.25029298509961495,
+     1,
+     0.2687091913611251
+    ],
+    "resaltar": [
+     0.02,
+     0.0,
+     0.98,
+     0.98
+    ],
+    "resaltar_sync": "categóricamente",
+    "pre": "la respuesta de Rusia",
+    "titulo": "«CATEGÓRICAMENTE EN CONTRA»",
+    "fuente": "Associated Press vía PBS · 20 feb 2024",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Y el Kremlin acusa a Washington de inflar la amenaza para conseguir apoyo político. Washington insiste en que es real.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "EE. UU.",
+     "value": "AMENAZA REAL",
+     "sub": "informe de inteligencia 2026",
+     "color": "warm",
+     "sync": "washington"
+    },
+    "right": {
+     "label": "RUSIA",
+     "value": "ES FALSO",
+     "sub": "una maniobra de Washington",
+     "color": "blue",
+     "sync": "kremlin"
+    }
+   }
+  },
+  {
+   "texto": "¿Tú qué crees: advertencia real o exageración? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿AMENAZA REAL",
+     "O",
+     "EXAGERACIÓN?"
+    ],
+    "syncs": [
+     "advertencia",
+     null,
+     "exageración"
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ]
+}

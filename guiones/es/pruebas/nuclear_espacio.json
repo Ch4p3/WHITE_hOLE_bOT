@@ -32,7 +32,7 @@
    }
   },
   {
-   "texto": "Lo dice un informe de la Agencia de Inteligencia de Defensa: Rusia desarrolla un satélite diseñado para llevar un arma nuclear, capaz de inutilizar miles de naves espaciales.",
+   "texto": "Lo dice la Agencia de Inteligencia de Defensa: Rusia desarrolla un satélite diseñado para llevar un arma nuclear, capaz de inutilizar miles de naves.",
    "visual": {
     "tipo": "captura",
     "src": "nuclear_dia_die.png",
@@ -108,7 +108,7 @@
    }
   },
   {
-   "texto": "Pero lo peor fue arriba: la radiación quedó atrapada alrededor de la Tierra, y al menos seis satélites dejaron de funcionar. Entre ellos el Telstar, que transmitió la primera televisión en vivo entre Estados Unidos y Europa.",
+   "texto": "Y arriba, la radiación quedó atrapada y al menos seis satélites dejaron de funcionar. Entre ellos el Telstar, el de la primera televisión en vivo entre Estados Unidos y Europa.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Telstar 1 replica.jpg",
@@ -173,7 +173,7 @@
    }
   },
   {
-   "texto": "Y el Kremlin acusa a Washington de inflar la amenaza para conseguir apoyo político. Washington insiste en que es real.",
+   "texto": "El Kremlin acusa a Washington de inflar la amenaza por política. Washington insiste en que es real.",
    "visual": {
     "tipo": "versus",
     "left": {

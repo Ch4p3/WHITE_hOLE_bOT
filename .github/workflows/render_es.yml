@@ -83,7 +83,7 @@ jobs:
         run: |
           git config user.name "white-hole-bot"
           git config user.email "white-hole-bot@users.noreply.github.com"
-          name=$(basename "${{ inputs.guion }}" .json)
+          name=$(basename "${{ inputs.guion }}" .json); case "${{ inputs.guion }}" in *pruebas_en*|guiones/pendientes/*) name="${name}_en";; esac
           cp out/es.mp4 /tmp/$name.mp4
           git stash -q -u || true
           git fetch -q origin previews && git checkout -q previews

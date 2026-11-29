@@ -1,0 +1,142 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo quebró España",
+ "titulo": "Más plata, más precios 💸 (Cómo quebró España 2/6)",
+ "descripcion": "Cómo quebró España, capítulo 2 de 6: Más plata, más precios. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y grabados de dominio público; fotos con su licencia indicada en pantalla).",
+ "hashtags": "#españa #historia #imperioespañol #economia #dinero #WhiteHole #reels",
+ "escenas": [
+  {
+   "texto": "Piénsalo así: si de repente hay mucho más dinero, pero la misma cantidad de pan, de zapatos y de casas, ¿qué pasa?",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "CÓMO QUEBRÓ ESPAÑA · CAP. 2",
+    "items": [
+     {
+      "texto": "Mucho más dinero",
+      "sync": "dinero",
+      "emoji": "🪙"
+     },
+     {
+      "texto": "El mismo pan",
+      "sync": "pan",
+      "emoji": "🍞"
+     },
+     {
+      "texto": "Los mismos zapatos",
+      "sync": "zapatos",
+      "emoji": "👞"
+     },
+     {
+      "texto": "¿Qué pasa?",
+      "sync": "pasa",
+      "emoji": "❓"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Los precios suben. Eso pasó en España y en toda Europa durante más de un siglo: cerca de uno o uno y medio por ciento cada año.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "inflación por año, durante más de un siglo",
+    "word": "1–1,5 %",
+    "sub": "la revolución de los precios",
+    "sync": "suben",
+    "color": "warm",
+    "size": 220,
+    "sub_sync": "siglo"
+   }
+  },
+  {
+   "texto": "Hoy suena a poco. Pero en una época en que los precios casi no cambiaban, los historiadores la llaman la revolución de los precios.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "en el siglo XVI",
+    "word": "REVOLUCIÓN",
+    "sub": "de los precios",
+    "sync": "revolución",
+    "color": "warm",
+    "size": 190,
+    "sub_sync": "historiadores"
+   }
+  },
+  {
+   "texto": "Y la plata no se quedaba en España. Se iba a pagar ejércitos en Flandes y en Italia, y a los banqueros de Génova y de Augsburgo que le prestaban al rey.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "A DÓNDE SE IBA",
+    "items": [
+     {
+      "texto": "Ejércitos en Flandes",
+      "sync": "flandes",
+      "emoji": "⚔️"
+     },
+     {
+      "texto": "Ejércitos en Italia",
+      "sync": "italia",
+      "emoji": "⚔️"
+     },
+     {
+      "texto": "Banqueros de Génova",
+      "sync": "génova",
+      "emoji": "🏦"
+     },
+     {
+      "texto": "Banqueros de Augsburgo",
+      "sync": "augsburgo",
+      "emoji": "🏦"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "España tenía la plata. Pero buena parte terminaba en otras manos.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ESPAÑA",
+     "value": "LA SACABA",
+     "color": "warm",
+     "sync": "tenía"
+    },
+    "right": {
+     "label": "OTROS",
+     "value": "LA COBRABAN",
+     "color": "blue",
+     "sync": "manos"
+    }
+   }
+  },
+  {
+   "texto": "Mañana: el rey más poderoso del mundo, que no le pagaba a nadie.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "EL REY QUE",
+     "NO PAGABA"
+    ],
+    "syncs": [
+     null,
+     "rey",
+     "pagaba"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "mañana"
+   }
+  }
+ ],
+ "pilar": "historia",
+ "fecha": "2026-12-08",
+ "turno": "13:15",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Price_revolution",
+  "https://en.wikipedia.org/wiki/Spanish_Empire"
+ ]
+}

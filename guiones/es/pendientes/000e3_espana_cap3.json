@@ -1,0 +1,124 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo quebró España",
+ "titulo": "El rey más poderoso del mundo no pagaba sus deudas 👑 (Cómo quebró España 3/6)",
+ "descripcion": "Cómo quebró España, capítulo 3 de 6: El rey que no pagaba. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y grabados de dominio público; fotos con su licencia indicada en pantalla).",
+ "hashtags": "#españa #historia #imperioespañol #economia #dinero #WhiteHole #reels",
+ "escenas": [
+  {
+   "texto": "En mil quinientos cincuenta y seis, Carlos Quinto le deja el trono a su hijo, Felipe Segundo. Y con el trono, una montaña de deudas.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Anthony van Dyck- Portrait of Charles V on Horseback.JPG",
+    "titulo": "LA HERENCIA",
+    "titulo_sync": "deudas",
+    "chip": "Carlos V, por Van Dyck · capítulo 3",
+    "chip_sync": "carlos",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "Felipe Segundo gobernaba el imperio más grande del mundo, casi siempre en guerra: contra Francia, contra los turcos, contra Flandes y contra Inglaterra.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:King Philip II of Spain, by Sofonisba Anguissola (Museo del Prado, Madrid).jpg",
+    "titulo": "FELIPE II",
+    "titulo_sync": "felipe",
+    "chip": "por Sofonisba Anguissola · Prado",
+    "chip_sync": "guerra",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "Para pagar, pedía prestado a banqueros genoveses, y prometía pagarles con la plata que vendría de América. Llegó a deber cerca del sesenta por ciento de todo lo que producía Castilla en un año.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "deuda de la Corona frente a la economía de Castilla",
+    "word": "≈ 60 %",
+    "sub": "con Felipe II",
+    "sync": "sesenta",
+    "color": "warm",
+    "size": 230,
+    "sub_sync": "genoveses"
+   }
+  },
+  {
+   "texto": "Y cuatro veces dejó de pagarles: en mil quinientos cincuenta y siete, sesenta, setenta y cinco y noventa y seis.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "SUSPENDIÓ PAGOS",
+    "items": [
+     {
+      "texto": "1557",
+      "sync": "cincuenta",
+      "emoji": "1"
+     },
+     {
+      "texto": "1560",
+      "sync": "sesenta",
+      "emoji": "2"
+     },
+     {
+      "texto": "1575",
+      "sync": "setenta",
+      "emoji": "3"
+     },
+     {
+      "texto": "1596",
+      "sync": "noventa",
+      "emoji": "4"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Ojo: varios historiadores económicos creen que no era ruina, sino falta de liquidez. La plata llegaba, pero tarde. Y los banqueros le seguían prestando.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "NO ERA",
+     "value": "RUINA",
+     "color": "warm",
+     "sync": "ruina"
+    },
+    "right": {
+     "label": "ERA",
+     "value": "LIQUIDEZ",
+     "color": "blue",
+     "sync": "liquidez"
+    }
+   }
+  },
+  {
+   "texto": "Mientras tanto, levantaba El Escorial. Y preparaba su apuesta más grande. Mañana: la Gran Armada.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Facade monastery San Lorenzo de El Escorial Spain.jpg",
+    "titulo": "MAÑANA: LA ARMADA",
+    "titulo_sync": "mañana",
+    "chip": "El Escorial, cerca de Madrid",
+    "chip_sync": "escorial",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  }
+ ],
+ "pilar": "historia",
+ "fecha": "2026-12-09",
+ "turno": "13:15",
+ "fuentes": [
+  "https://econ-papers.upf.edu/papers/1284.pdf",
+  "https://en.wikipedia.org/wiki/Spanish_Empire"
+ ]
+}

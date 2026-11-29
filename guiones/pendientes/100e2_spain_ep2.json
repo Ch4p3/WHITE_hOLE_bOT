@@ -1,0 +1,142 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How Spain Went Broke",
+ "titulo": "More silver, higher prices 💸 (How Spain Went Broke 2/6) #shorts",
+ "descripcion": "How Spain Went Broke, episode 2 of 6: More silver, higher prices. A new episode every day. Images: Wikimedia Commons (public-domain paintings and engravings; photos with their license shown on screen).",
+ "hashtags": "#spain #history #spanishempire #economics #money #shorts",
+ "escenas": [
+  {
+   "texto": "Think about it: if suddenly there's much more money, but the same amount of bread, shoes and houses, what happens?",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "HOW SPAIN WENT BROKE · EP. 2",
+    "items": [
+     {
+      "texto": "Much more money",
+      "sync": "money",
+      "emoji": "🪙"
+     },
+     {
+      "texto": "The same bread",
+      "sync": "bread",
+      "emoji": "🍞"
+     },
+     {
+      "texto": "The same shoes",
+      "sync": "shoes",
+      "emoji": "👞"
+     },
+     {
+      "texto": "What happens?",
+      "sync": "happens",
+      "emoji": "❓"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Prices go up. That happened in Spain and across Europe for more than a century: about one to one and a half percent a year.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "inflation per year, for over a century",
+    "word": "1–1.5%",
+    "sub": "the price revolution",
+    "sync": "prices",
+    "color": "warm",
+    "size": 220,
+    "sub_sync": "century"
+   }
+  },
+  {
+   "texto": "Sounds small today. But when prices barely changed, historians call it the price revolution.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "in the 16th century",
+    "word": "REVOLUTION",
+    "sub": "in prices",
+    "sync": "revolution",
+    "color": "warm",
+    "size": 190,
+    "sub_sync": "historians"
+   }
+  },
+  {
+   "texto": "And the silver didn't stay in Spain. It went to pay armies in Flanders and Italy, and the bankers of Genoa and Augsburg who lent to the king.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "WHERE IT WENT",
+    "items": [
+     {
+      "texto": "Armies in Flanders",
+      "sync": "flanders",
+      "emoji": "⚔️"
+     },
+     {
+      "texto": "Armies in Italy",
+      "sync": "italy",
+      "emoji": "⚔️"
+     },
+     {
+      "texto": "Bankers in Genoa",
+      "sync": "genoa",
+      "emoji": "🏦"
+     },
+     {
+      "texto": "Bankers in Augsburg",
+      "sync": "augsburg",
+      "emoji": "🏦"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Spain had the silver. But much of it ended up in other hands.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "SPAIN",
+     "value": "MINED IT",
+     "color": "warm",
+     "sync": "had"
+    },
+    "right": {
+     "label": "OTHERS",
+     "value": "COLLECTED IT",
+     "color": "blue",
+     "sync": "hands"
+    }
+   }
+  },
+  {
+   "texto": "Tomorrow: the most powerful king in the world, who didn't pay anyone.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "THE KING WHO",
+     "DIDN'T PAY"
+    ],
+    "syncs": [
+     null,
+     "king",
+     "pay"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "tomorrow"
+   }
+  }
+ ],
+ "pilar": "historia",
+ "fecha": "2026-12-08",
+ "turno": "13:15",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Price_revolution",
+  "https://en.wikipedia.org/wiki/Spanish_Empire"
+ ]
+}

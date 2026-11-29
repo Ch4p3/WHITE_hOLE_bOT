@@ -1,0 +1,111 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How Spain Went Broke",
+ "titulo": "The silver mountain that made Spain rich ⛰️ (How Spain Went Broke 1/6) #shorts",
+ "descripcion": "How Spain Went Broke, episode 1 of 6: The silver mountain. A new episode every day. Images: Wikimedia Commons (public-domain paintings and engravings; photos with their license shown on screen).",
+ "hashtags": "#spain #history #spanishempire #economics #money #shorts",
+ "escenas": [
+  {
+   "texto": "How does an empire go broke when it was literally pulling money out of the ground? This is the story of Spain.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Panorama Villa Imperial de Potosí en 1758 por Gaspar de Berrio.jpg",
+    "titulo": "HOW SPAIN WENT BROKE",
+    "titulo_sync": "spain",
+    "chip": "episode 1 of 6 · Potosí in 1758",
+    "chip_sync": "ground",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "In fifteen forty five, in what is now Bolivia, silver was found in a mountain over four thousand meters high: the Cerro Rico of Potosí.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Cerro ricco.jpg",
+    "titulo": "THE RICH HILL",
+    "titulo_sync": "rico",
+    "chip": "Potosí, Bolivia · discovered in 1545",
+    "chip_sync": "bolivia",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "But that silver didn't mine itself. Thousands of Indigenous people were forced to work in shifts, under a system called the mita. Many died in the mines.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Historia de la conquista del Perú, 1851 \"Vista del cerro de Potosí\". (3971689798).jpg",
+    "titulo": "THE MITA",
+    "titulo_sync": "mita",
+    "chip": "Potosí in an 1851 engraving",
+    "chip_sync": "forced",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 150
+   }
+  },
+  {
+   "texto": "That silver became the piece of eight, which circulated across Europe, the Americas and Asia. For many historians, the first global currency.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Ocho reales.jpg",
+    "titulo": "THE PIECE OF EIGHT",
+    "titulo_sync": "eight",
+    "chip": "the first global currency",
+    "chip_sync": "global",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120,
+    "modo": "marco"
+   }
+  },
+  {
+   "texto": "And from every mine, the king took a cut: the royal fifth. Twenty percent.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "the royal fifth",
+    "word": "20%",
+    "sub": "of the silver, for the king",
+    "sync": "twenty",
+    "color": "blue",
+    "size": 300,
+    "sub_sync": "fifth"
+   }
+  },
+  {
+   "texto": "It looked like the perfect business. But the silver had a hidden problem. Tomorrow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "SILVER'S",
+     "HIDDEN PROBLEM"
+    ],
+    "syncs": [
+     null,
+     "silver",
+     "tomorrow"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "tomorrow"
+   }
+  }
+ ],
+ "pilar": "historia",
+ "fecha": "2026-12-07",
+ "turno": "13:15",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Potos%C3%AD",
+  "https://en.wikipedia.org/wiki/Spanish_dollar",
+  "https://en.wikipedia.org/wiki/Spanish_Empire"
+ ]
+}

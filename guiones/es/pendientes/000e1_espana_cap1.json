@@ -1,0 +1,111 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo quebró España",
+ "titulo": "La montaña de plata que hizo rica a España ⛰️ (Cómo quebró España 1/6)",
+ "descripcion": "Cómo quebró España, capítulo 1 de 6: La montaña de plata. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y grabados de dominio público; fotos con su licencia indicada en pantalla).",
+ "hashtags": "#españa #historia #imperioespañol #economia #dinero #WhiteHole #reels",
+ "escenas": [
+  {
+   "texto": "¿Cómo quiebra un imperio que, literalmente, sacaba el dinero de la tierra? Esta es la historia de España.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Panorama Villa Imperial de Potosí en 1758 por Gaspar de Berrio.jpg",
+    "titulo": "CÓMO QUEBRÓ ESPAÑA",
+    "titulo_sync": "españa",
+    "chip": "capítulo 1 de 6 · Potosí en 1758",
+    "chip_sync": "tierra",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "En mil quinientos cuarenta y cinco, en lo que hoy es Bolivia, se descubrió plata en un cerro a más de cuatro mil metros de altura: el Cerro Rico de Potosí.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Cerro ricco.jpg",
+    "titulo": "EL CERRO RICO",
+    "titulo_sync": "cerro",
+    "chip": "Potosí, Bolivia · descubierto en 1545",
+    "chip_sync": "bolivia",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "Pero esa plata no salía sola. La sacaban miles de indígenas obligados a trabajar por turnos, en un sistema llamado la mita. Muchos murieron en las minas.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Historia de la conquista del Perú, 1851 \"Vista del cerro de Potosí\". (3971689798).jpg",
+    "titulo": "LA MITA",
+    "titulo_sync": "mita",
+    "chip": "Potosí en un grabado de 1851",
+    "chip_sync": "obligados",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 150
+   }
+  },
+  {
+   "texto": "Con esa plata se acuñaba el real de a ocho, que circuló por Europa, América y Asia. Para muchos historiadores, la primera moneda global.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Ocho reales.jpg",
+    "titulo": "EL REAL DE A OCHO",
+    "titulo_sync": "ocho",
+    "chip": "la primera moneda global",
+    "chip_sync": "global",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120,
+    "modo": "marco"
+   }
+  },
+  {
+   "texto": "Y de cada mina, el rey se quedaba con una parte: el quinto real. El veinte por ciento.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "el quinto real",
+    "word": "20 %",
+    "sub": "de la plata, para el rey",
+    "sync": "veinte",
+    "color": "blue",
+    "size": 300,
+    "sub_sync": "quinto"
+   }
+  },
+  {
+   "texto": "Parecía el negocio perfecto. Pero la plata tenía un problema escondido. Mañana te lo cuento.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "EL PROBLEMA",
+     "DE LA PLATA"
+    ],
+    "syncs": [
+     null,
+     "problema",
+     "mañana"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "mañana"
+   }
+  }
+ ],
+ "pilar": "historia",
+ "fecha": "2026-12-07",
+ "turno": "13:15",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Potos%C3%AD",
+  "https://en.wikipedia.org/wiki/Spanish_dollar",
+  "https://en.wikipedia.org/wiki/Spanish_Empire"
+ ]
+}

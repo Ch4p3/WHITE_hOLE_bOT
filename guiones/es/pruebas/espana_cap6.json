@@ -1,0 +1,122 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo quebró España",
+ "titulo": "Tener plata no es ser rico 🏛️ (Cómo quebró España 6/6)",
+ "descripcion": "Cómo quebró España, capítulo 6 de 6: El final y la lección. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y grabados de dominio público; fotos con su licencia indicada en pantalla).",
+ "hashtags": "#españa #historia #imperioespañol #economia #dinero #WhiteHole #reels",
+ "escenas": [
+  {
+   "texto": "Felipe Cuarto, el rey que pintó Velázquez, reinó cuarenta y cuatro años, casi todos en guerra.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Diego Rodríguez Velázquez - Felipe IV Rey de España (Prado).jpg",
+    "titulo": "FELIPE IV",
+    "titulo_sync": "felipe",
+    "chip": "por Velázquez, Museo del Prado · capítulo 6",
+    "chip_sync": "guerra",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "Suspendió pagos en mil seiscientos veintisiete, cuarenta y siete, cincuenta y dos y sesenta y dos. Al menos nueve suspensiones en un siglo.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "suspensiones de pagos, 1557–1666",
+    "to": 9,
+    "label": "al menos",
+    "sync": "nueve",
+    "suffix": "",
+    "note": "1627 · 1647 · 1652 · 1662",
+    "note_sync": "veintisiete",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "En mil seiscientos cuarenta y tres, en Rocroi, los tercios españoles, la infantería más temida de Europa, sufrieron una derrota durísima contra Francia.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:La Bataille de Rocroi.jpg",
+    "titulo": "ROCROI, 1643",
+    "titulo_sync": "rocroi",
+    "chip": "la derrota de los tercios",
+    "chip_sync": "derrota",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 150
+   }
+  },
+  {
+   "texto": "En mil seiscientos cuarenta y ocho, España reconoció la independencia de Holanda. Y en mil seiscientos cincuenta y nueve, con la Paz de los Pirineos, Francia tomó su lugar como la gran potencia de Europa.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Traite-Pyrenees.jpg",
+    "titulo": "FRANCIA TOMA EL LUGAR",
+    "titulo_sync": "francia",
+    "chip": "1648 Westfalia · 1659 Pirineos",
+    "chip_sync": "holanda",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "¿Ves el patrón? Es el mismo de Roma. Uno: gastar en guerras mucho más de lo que entra. Dos: tapar el hueco con deuda. Tres: tocar la moneda.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "EL MISMO PATRÓN QUE ROMA",
+    "items": [
+     {
+      "texto": "Guerras más caras que los ingresos",
+      "sync": "guerras",
+      "emoji": "1"
+     },
+     {
+      "texto": "Tapar el hueco con deuda",
+      "sync": "deuda",
+      "emoji": "2"
+     },
+     {
+      "texto": "Tocar la moneda",
+      "sync": "moneda",
+      "emoji": "3"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Y España deja una lección rara: tener plata no es lo mismo que ser rico. La riqueza está en lo que un país produce. ¿Qué imperio quieres en la próxima serie? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TENER PLATA",
+     "≠",
+     "SER RICO"
+    ],
+    "syncs": [
+     "plata",
+     null,
+     "riqueza"
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ],
+ "pilar": "historia",
+ "fecha": "2026-12-12",
+ "turno": "13:15",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Spain_in_the_17th_century",
+  "https://en.wikipedia.org/wiki/Battle_of_Rocroi",
+  "https://en.wikipedia.org/wiki/Peace_of_M%C3%BCnster",
+  "https://en.wikipedia.org/wiki/Treaty_of_the_Pyrenees"
+ ]
+}

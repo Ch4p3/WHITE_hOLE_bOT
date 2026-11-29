@@ -1,0 +1,109 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo quebró España",
+ "titulo": "1628: el año en que el dinero de España perdió la mitad 🪙 (Cómo quebró España 5/6)",
+ "descripcion": "Cómo quebró España, capítulo 5 de 6: La moneda de cobre. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y grabados de dominio público; fotos con su licencia indicada en pantalla).",
+ "hashtags": "#españa #historia #imperioespañol #economia #dinero #WhiteHole #reels",
+ "escenas": [
+  {
+   "texto": "Para pagar las cuentas, la Corona acuñó monedas de cobre, el vellón, y les puso el valor que quiso.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "CÓMO QUEBRÓ ESPAÑA · CAPÍTULO 5",
+    "word": "EL VELLÓN",
+    "sub": "monedas de cobre con el valor que el rey quisiera",
+    "sync": "vellón",
+    "color": "warm",
+    "size": 220,
+    "sub_sync": "valor"
+   }
+  },
+  {
+   "texto": "Es el mismo truco que vimos en Roma: si no hay plata, se fabrican más monedas con un metal barato.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ROMA",
+     "value": "COBRE EN LA PLATA",
+     "color": "warm",
+     "sync": "roma"
+    },
+    "right": {
+     "label": "ESPAÑA",
+     "value": "MONEDAS DE COBRE",
+     "color": "warm",
+     "sync": "barato"
+    }
+   }
+  },
+  {
+   "texto": "Pero la gente no es tonta. Para mil seiscientos veintiocho, cambiar cobre por plata te costaba ochenta y cuatro por ciento más.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "premio de la plata sobre el cobre, 1628",
+    "word": "+84 %",
+    "sub": "nadie quería el vellón",
+    "sync": "ochenta",
+    "color": "warm",
+    "size": 280,
+    "sub_sync": "tonta"
+   }
+  },
+  {
+   "texto": "Y ese mismo año, el rey bajó por decreto a la mitad el valor del cobre. De un día para otro, quien tenía vellón perdió la mitad de su dinero.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "1628, por decreto",
+    "word": "÷ 2",
+    "sub": "el cobre vale la mitad",
+    "sync": "mitad",
+    "color": "warm",
+    "size": 320,
+    "sub_sync": "perdió"
+   }
+  },
+  {
+   "texto": "Y ese mismo año, frente a Cuba, el corsario holandés Piet Hein capturó la flota que llevaba la plata de América. Para las cuentas del rey, un golpe brutal.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Griffis silver fleet.jpg",
+    "titulo": "1628",
+    "titulo_sync": "cuba",
+    "chip": "la flota de la plata, capturada en Matanzas",
+    "chip_sync": "flota",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 220
+   }
+  },
+  {
+   "texto": "Mañana, el final: el rey que pintó Velázquez y el día en que España dejó de ser la potencia de Europa.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "EL FINAL"
+    ],
+    "syncs": [
+     null,
+     "final"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "mañana"
+   }
+  }
+ ],
+ "pilar": "historia",
+ "fecha": "2026-12-11",
+ "turno": "13:15",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Vell%C3%B3n",
+  "https://en.wikipedia.org/wiki/Battle_in_the_Bay_of_Matanzas"
+ ]
+}

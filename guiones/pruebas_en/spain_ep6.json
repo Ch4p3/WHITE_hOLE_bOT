@@ -1,0 +1,122 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How Spain Went Broke",
+ "titulo": "Having silver isn't being rich 🏛️ (How Spain Went Broke 6/6) #shorts",
+ "descripcion": "How Spain Went Broke, episode 6 of 6: The end and the lesson. A new episode every day. Images: Wikimedia Commons (public-domain paintings and engravings; photos with their license shown on screen).",
+ "hashtags": "#spain #history #spanishempire #economics #money #shorts",
+ "escenas": [
+  {
+   "texto": "Philip the Fourth, the king Velázquez painted, reigned forty four years, almost all at war.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Diego Rodríguez Velázquez - Felipe IV Rey de España (Prado).jpg",
+    "titulo": "PHILIP IV",
+    "titulo_sync": "philip",
+    "chip": "by Velázquez, Prado Museum · episode 6",
+    "chip_sync": "war",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "He defaulted in sixteen twenty seven, forty seven, fifty two and sixty two. At least nine defaults in a century.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "Crown defaults, 1557–1666",
+    "to": 9,
+    "label": "at least",
+    "sync": "nine",
+    "suffix": "",
+    "note": "1627 · 1647 · 1652 · 1662",
+    "note_sync": "twenty",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "In sixteen forty three, at Rocroi, the Spanish tercios, Europe's most feared infantry, suffered a crushing defeat against France.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:La Bataille de Rocroi.jpg",
+    "titulo": "ROCROI, 1643",
+    "titulo_sync": "rocroi",
+    "chip": "the defeat of the tercios",
+    "chip_sync": "defeat",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 150
+   }
+  },
+  {
+   "texto": "In sixteen forty eight, Spain recognized Dutch independence. And in sixteen fifty nine, with the Peace of the Pyrenees, France took its place as Europe's great power.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Traite-Pyrenees.jpg",
+    "titulo": "FRANCE TAKES OVER",
+    "titulo_sync": "france",
+    "chip": "1648 Westphalia · 1659 Pyrenees",
+    "chip_sync": "dutch",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "See the pattern? It's the same as Rome. One: spend on wars far more than you take in. Two: cover the gap with debt. Three: mess with the money.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "SAME PATTERN AS ROME",
+    "items": [
+     {
+      "texto": "Wars costing more than income",
+      "sync": "wars",
+      "emoji": "1"
+     },
+     {
+      "texto": "Cover the gap with debt",
+      "sync": "debt",
+      "emoji": "2"
+     },
+     {
+      "texto": "Mess with the money",
+      "sync": "mess",
+      "emoji": "3"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And Spain leaves a strange lesson: having silver isn't the same as being rich. Wealth is what a country produces. Which empire do you want next? Comment.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "HAVING SILVER",
+     "≠",
+     "BEING RICH"
+    ],
+    "syncs": [
+     "silver",
+     null,
+     "wealth"
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ],
+ "pilar": "historia",
+ "fecha": "2026-12-12",
+ "turno": "13:15",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Spain_in_the_17th_century",
+  "https://en.wikipedia.org/wiki/Battle_of_Rocroi",
+  "https://en.wikipedia.org/wiki/Peace_of_M%C3%BCnster",
+  "https://en.wikipedia.org/wiki/Treaty_of_the_Pyrenees"
+ ]
+}

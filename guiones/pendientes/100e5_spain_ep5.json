@@ -1,0 +1,109 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How Spain Went Broke",
+ "titulo": "1628: the year Spain's money lost half its value 🪙 (How Spain Went Broke 5/6) #shorts",
+ "descripcion": "How Spain Went Broke, episode 5 of 6: Copper money. A new episode every day. Images: Wikimedia Commons (public-domain paintings and engravings; photos with their license shown on screen).",
+ "hashtags": "#spain #history #spanishempire #economics #money #shorts",
+ "escenas": [
+  {
+   "texto": "To pay the bills, the Crown minted copper coins, the vellón, and gave them whatever value it wanted.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "HOW SPAIN WENT BROKE · EPISODE 5",
+    "word": "VELLÓN",
+    "sub": "copper coins worth whatever the king said",
+    "sync": "vellón",
+    "color": "warm",
+    "size": 240,
+    "sub_sync": "value"
+   }
+  },
+  {
+   "texto": "It's the same trick we saw in Rome: no silver? Make more coins out of cheap metal.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ROME",
+     "value": "COPPER IN SILVER",
+     "color": "warm",
+     "sync": "rome"
+    },
+    "right": {
+     "label": "SPAIN",
+     "value": "COPPER COINS",
+     "color": "warm",
+     "sync": "cheap"
+    }
+   }
+  },
+  {
+   "texto": "But people aren't stupid. By sixteen twenty eight, swapping copper for silver cost you eighty four percent more.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "silver premium over copper, 1628",
+    "word": "+84%",
+    "sub": "nobody wanted vellón",
+    "sync": "eighty",
+    "color": "warm",
+    "size": 280,
+    "sub_sync": "stupid"
+   }
+  },
+  {
+   "texto": "And that same year, the king cut the value of copper in half by decree. Overnight, anyone holding vellón lost half their money.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "1628, by decree",
+    "word": "÷ 2",
+    "sub": "copper worth half",
+    "sync": "half",
+    "color": "warm",
+    "size": 320,
+    "sub_sync": "overnight"
+   }
+  },
+  {
+   "texto": "And that same year, off Cuba, the Dutch privateer Piet Hein captured the fleet carrying America's silver. A brutal blow to the king's books.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Griffis silver fleet.jpg",
+    "titulo": "1628",
+    "titulo_sync": "cuba",
+    "chip": "the silver fleet, captured in Matanzas Bay",
+    "chip_sync": "fleet",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 220
+   }
+  },
+  {
+   "texto": "Tomorrow, the finale: the king Velázquez painted, and the day Spain stopped being Europe's great power.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "THE FINALE"
+    ],
+    "syncs": [
+     null,
+     "finale"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "tomorrow"
+   }
+  }
+ ],
+ "pilar": "historia",
+ "fecha": "2026-12-11",
+ "turno": "13:15",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Vell%C3%B3n",
+  "https://en.wikipedia.org/wiki/Battle_in_the_Bay_of_Matanzas"
+ ]
+}

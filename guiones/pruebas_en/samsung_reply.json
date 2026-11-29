@@ -1,0 +1,218 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "Replies",
+ "titulo": "Replying to @samuelkim3203: is Samsung's P/E really 3? 📊 #shorts",
+ "descripcion": "Reply to @samuelkim3203's comment (\"Samsung pe 3 or less\") on our Magnificent 7 video. Data: trailing P/E 5.62 and forward P/E 2.49 at the Nov 27, 2026 close (stockanalysis.com; companiesmarketcap shows 9.9 on older earnings data). Samsung Q3 2026: revenue KRW 195.3T, operating profit KRW 107.4T; the chip division (DS) sold 147.1T and earned 106.5T; phones & networks 37.7T (loss of 0.6T); TVs & appliances 13.9T (loss of 0.2T); displays (SDC) 8.0T (profit of 1.1T). The stock went from 262,000 won (Oct 8, The Korea Herald) to 179,100 (Nov 27). In early November, Samsung Securities estimated the price already reflected a ~46% drop in memory prices. In 2023 operating profit fell 84.9% (43.4T to 6.6T) and the year-end P/E was 36.1 (2022: 6.5). Educational content, not investment advice. Images: Wikimedia Commons (John McMaster, CC BY 4.0; wafer, CC BY 2.0).",
+ "hashtags": "#samsung #stocks #investing #PEratio #shorts",
+ "fuentes": [
+  "https://stockanalysis.com/quote/krx/005930/statistics/",
+  "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+  "https://mbiz.heraldcorp.com/article/10897545",
+  "https://fourweekmba.com/ai-broker-says-samsung-sk-hynix-price-in-46-36-memory-drops/",
+  "https://companiesmarketcap.com/samsung/pe-ratio/",
+  "https://news.samsung.com/nl/samsung-electronics-announces-fourth-quarter-and-fy-2023-results"
+ ],
+ "escenas": [
+  {
+   "texto": "Samuel commented: Samsung's P E is three or less. We checked: he's half right.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "REPLYING TO @samuelkim3203",
+    "word": "\"P/E 3 OR LESS\"",
+    "sub": "“Samsung pe 3 or less”",
+    "sync": "samsung",
+    "color": "warm",
+    "size": 120,
+    "sub_sync": "half"
+   }
+  },
+  {
+   "texto": "On the last twelve months of earnings, Samsung trades at a P E of five point six. On what analysts expect, two point five. Nvidia, sixteen.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "P/E as of Nov 27",
+    "titulo": "HOW CHEAP?",
+    "items": [
+     {
+      "label": "Nvidia",
+      "value": 16.0,
+      "value_text": "16",
+      "color": "blue",
+      "sync": "nvidia"
+     },
+     {
+      "label": "Samsung (TTM)",
+      "value": 5.6,
+      "value_text": "5.6",
+      "color": "warm",
+      "sync": "five"
+     },
+     {
+      "label": "Samsung (fwd)",
+      "value": 2.5,
+      "value_text": "2.5",
+      "color": "green",
+      "sync": "analysts",
+      "resaltar": true
+     }
+    ],
+    "nota": "Source: stockanalysis.com · Nov 27, 2026 close",
+    "ancho_etiqueta": 400,
+    "y": 620,
+    "alto_fila": 150
+   }
+  },
+  {
+   "texto": "Why so cheap? It makes a ton of money: one hundred seven trillion won of operating profit last quarter, a record.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "operating profit · Q3 2026",
+    "word": "₩107.4 TRILLION",
+    "sub": "Source: Samsung, Oct 29, 2026 report",
+    "sync": "hundred",
+    "color": "green",
+    "size": 120,
+    "sub_sync": "record"
+   }
+  },
+  {
+   "texto": "But look where it comes from: chips sold one hundred forty seven trillion and earned one hundred six point five. Phones, TVs and appliances lost money.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "sales by division · trillion won",
+    "titulo": "WHERE DOES IT COME FROM?",
+    "items": [
+     {
+      "label": "Chips",
+      "value": 147.1,
+      "value_text": "147.1 · earns 106.5",
+      "color": "green",
+      "sync": "chips",
+      "resaltar": true
+     },
+     {
+      "label": "Phones",
+      "value": 37.7,
+      "value_text": "37.7 · loses 0.6",
+      "color": "warm",
+      "sync": "phones"
+     },
+     {
+      "label": "TV & home",
+      "value": 13.9,
+      "value_text": "13.9 · loses 0.2",
+      "color": "warm",
+      "sync": "tvs"
+     },
+     {
+      "label": "Displays",
+      "value": 8.0,
+      "value_text": "8.0 · earns 1.1",
+      "color": "blue",
+      "sync": "money"
+     }
+    ],
+    "nota": "Source: Samsung Q3 2026 results",
+    "ancho_etiqueta": 320,
+    "y": 600,
+    "alto_fila": 140
+   }
+  },
+  {
+   "texto": "Ninety nine percent of the profit comes from chips, mostly memory, whose prices swing like a roller coaster.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Wafer - 2.jpg",
+    "titulo": "99% OF THE PROFIT",
+    "titulo_sync": "ninety",
+    "chip": "106.5 of 107.4 trillion comes from chips",
+    "chip_sync": "memory",
+    "chip_color": "green",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "That's why, despite the record, the stock fell thirty two percent since October. Samsung Securities says the price already bakes in a memory price drop of about forty six percent.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "THE STOCK",
+     "value": "−32%",
+     "sub": "262,000 → 179,100 won",
+     "color": "warm",
+     "sync": "fell"
+    },
+    "right": {
+     "label": "MEMORY PRICES",
+     "value": "−46%",
+     "sub": "priced in · Samsung Sec.",
+     "color": "blue",
+     "sync": "bakes"
+    }
+   }
+  },
+  {
+   "texto": "It happened before: in twenty twenty two its P E was six point five. In twenty twenty three it jumped to thirty six, because profit collapsed eighty five percent.",
+   "visual": {
+    "tipo": "captura",
+    "src": "samsung_pe_historia.png",
+    "recorte": [
+     0,
+     0.36384096024006,
+     1,
+     0.4088522130532633
+    ],
+    "resaltar": [
+     0.02,
+     0.49,
+     0.98,
+     0.83
+    ],
+    "resaltar_sync": "three",
+    "pre": "Samsung's P/E by year",
+    "titulo": "IT HAPPENED IN 2023",
+    "fuente": "companiesmarketcap.com; 2023 profit: Samsung",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "In a cyclical business, the P E looks lowest right at the earnings peak. Bargain or trap? It depends on memory. This is educational, not a recommendation.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Package top - Samsung K4H280838D - John McMaster.jpg",
+    "titulo": "BARGAIN OR TRAP?",
+    "titulo_sync": "bargain",
+    "chip": "a Samsung DRAM memory chip",
+    "chip_sync": "cyclical",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "Thanks for the question, Samuel. What do you see in Samsung? Comment.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "BARGAIN",
+     "OR",
+     "TRAP?"
+    ],
+    "syncs": [
+     "thanks",
+     null,
+     "samsung"
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo cayó Roma",
+ "pilar": "historia",
+ "fecha": "2026-12-06",
+ "turno": "13:15",
+ "titulo": "Roma vivió mil años más… y la lección 🏛️ (Cómo cayó Roma 6/6)",
+ "descripcion": "Cómo cayó Roma, capítulo 6 de 6: Mil años más, y la lección. Serie corta: un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (monedas: MANTIS / American Numismatic Society y otras colecciones, CC0 o dominio público; fotos y pinturas con su licencia indicada en pantalla).",
+ "hashtags": "#roma #historia #imperioromano #economia #dinero #WhiteHole #reels",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+  "https://en.wikipedia.org/wiki/Solidus_(coin)",
+  "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
+ ],
+ "escenas": [
+  {
+   "texto": "Cuando cayó Occidente, el Imperio romano de Oriente siguió casi mil años más, con su capital en Constantinopla.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Walls of Constantinople 1.jpg",
+    "titulo": "ROMA SIGUIÓ VIVA",
+    "titulo_sync": "oriente",
+    "chip": "murallas de Constantinopla · capítulo 6, el final",
+    "chip_sync": "constantinopla",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "Y conservó el sólido de oro, la moneda estable. Hasta que en mil cuatrocientos cincuenta y tres, los otomanos tomaron la ciudad.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Conquest of Constantinople, Zonaro.jpg",
+    "titulo": "1453",
+    "titulo_sync": "otomanos",
+    "chip": "la toma de Constantinopla · pintura de Zonaro",
+    "chip_sync": "sólido",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 200
+   }
+  },
+  {
+   "texto": "Los historiadores todavía discuten por qué cayó Roma: el ejército, las epidemias, la economía, las guerras civiles, las invasiones, hasta el clima.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "LAS CAUSAS QUE SE DISCUTEN",
+    "items": [
+     {
+      "texto": "Ejército e invasiones",
+      "sync": "ejército",
+      "emoji": "⚔️"
+     },
+     {
+      "texto": "Epidemias",
+      "sync": "epidemias",
+      "emoji": "🦠"
+     },
+     {
+      "texto": "Economía y moneda",
+      "sync": "economía",
+      "emoji": "🪙"
+     },
+     {
+      "texto": "Guerras civiles",
+      "sync": "civiles",
+      "emoji": "👑"
+     },
+     {
+      "texto": "Clima",
+      "sync": "clima",
+      "emoji": "🌡️"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Pero mira cómo se conectan: las guerras cuestan dinero, el dinero se debilita, los precios suben, al ejército no le alcanza, y el ciclo vuelve a empezar.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "EL CICLO",
+    "items": [
+     {
+      "texto": "Guerras caras",
+      "sync": "guerras",
+      "emoji": "1"
+     },
+     {
+      "texto": "Moneda más débil",
+      "sync": "debilita",
+      "emoji": "2"
+     },
+     {
+      "texto": "Precios arriba",
+      "sync": "precios",
+      "emoji": "3"
+     },
+     {
+      "texto": "Soldados sin paga",
+      "sync": "alcanza",
+      "emoji": "4"
+     },
+     {
+      "texto": "Nuevo emperador",
+      "sync": "ciclo",
+      "emoji": "5"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Los imperios casi nunca caen en un día. Gastan más de lo que tienen, debilitan su moneda para taparlo, y se les acaba el tiempo.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "la lección",
+    "word": "SE QUEDAN SIN PLATA",
+    "sub": "mucho antes de quedarse sin soldados",
+    "sync": "casi",
+    "color": "warm",
+    "size": 150,
+    "sub_sync": "debilitan"
+   }
+  },
+  {
+   "texto": "Próxima serie: el imperio que tuvo la plata de todo un continente, y aun así quebró. España.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PRÓXIMA SERIE:",
+     "CÓMO QUEBRÓ",
+     "ESPAÑA"
+    ],
+    "syncs": [
+     "próxima",
+     "quebró",
+     "españa"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "serie"
+   }
+  }
+ ]
+}

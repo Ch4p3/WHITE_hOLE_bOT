@@ -1,0 +1,125 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How Rome Fell",
+ "pilar": "historia",
+ "fecha": "2026-12-05",
+ "turno": "13:15",
+ "titulo": "The end of the West: 378 to 476 ⚔️ (How Rome Fell 5/6) #shorts",
+ "descripcion": "How Rome Fell, episode 5 of 6: The end of the West. A new episode every day. Images: Wikimedia Commons (coins: MANTIS / American Numismatic Society and other collections, CC0 or public domain; photos and paintings with their license shown on screen).",
+ "hashtags": "#rome #history #romanempire #economics #money #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire",
+  "https://en.wikipedia.org/wiki/Vandal_Kingdom"
+ ],
+ "escenas": [
+  {
+   "texto": "The year three seventy eight, Adrianople. The Goths crush a Roman army, and Emperor Valens dies in battle.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "HOW ROME FELL · EPISODE 5",
+    "word": "AD 378",
+    "sub": "Adrianople: an emperor dies",
+    "sync": "goths",
+    "color": "warm",
+    "size": 220,
+    "sub_sync": "valens"
+   }
+  },
+  {
+   "texto": "In three ninety five, the empire is split for good: one emperor in the West, another in the East.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Roman empire 395.jpg",
+    "titulo": "TWO EMPIRES",
+    "titulo_sync": "split",
+    "chip": "the Roman Empire around AD 395",
+    "chip_sync": "east",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 120,
+    "modo": "marco"
+   }
+  },
+  {
+   "texto": "In four ten, Alaric's Visigoths sack Rome for three days. No enemy had taken the city in about eight hundred years.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Visigoths sack Rome.jpg",
+    "titulo": "ROME SACKED",
+    "titulo_sync": "sack",
+    "chip": "AD 410 · 19th-century painting",
+    "chip_sync": "eight",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "But the hardest blow came in Africa. In four thirty nine, the Vandals take Carthage, one of the West's big sources of taxes and of the grain that fed Italy.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Punic Ruins, Carthage.jpg",
+    "titulo": "THE MONEY RAN OUT",
+    "titulo_sync": "carthage",
+    "chip": "ruins of Carthage · AD 439",
+    "chip_sync": "grain",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "No taxes, no army. No army, no empire. In four fifty five, the Vandals sack Rome again.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Evariste-Vital Luminais - Le Sac de Rome.jpg",
+    "titulo": "SACKED AGAIN",
+    "titulo_sync": "sack",
+    "chip": "\"The Sack of Rome\", painting by Luminais",
+    "chip_sync": "empire",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "And in four seventy six, the general Odoacer deposes the last Western emperor: a teenager named Romulus Augustulus.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Gold Solidus of Romulus Augustulus.jpg",
+    "titulo": "THE LAST ONE",
+    "titulo_sync": "romulus",
+    "chip": "solidus of Romulus Augustulus · AD 476",
+    "chip_sync": "teenager",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140,
+    "modo": "marco"
+   }
+  },
+  {
+   "texto": "But the other half of the empire lived on. Tomorrow: the thousand years almost nobody talks about.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "A THOUSAND",
+     "MORE YEARS"
+    ],
+    "syncs": [
+     null,
+     "thousand",
+     "talks"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "tomorrow"
+   }
+  }
+ ]
+}

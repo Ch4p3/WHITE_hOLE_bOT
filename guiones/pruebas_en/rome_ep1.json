@@ -1,0 +1,133 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How Rome Fell",
+ "pilar": "historia",
+ "fecha": "2026-12-01",
+ "turno": "13:15",
+ "titulo": "Rome's coin went from 98% silver to 2% 🏛️ (How Rome Fell 1/6) #shorts",
+ "descripcion": "How Rome Fell, episode 1 of 6: The coin that melted. A new episode every day. Images: Wikimedia Commons (coins: MANTIS / American Numismatic Society and other collections, CC0 or public domain; photos and paintings with their license shown on screen).",
+ "hashtags": "#rome #history #romanempire #economics #money #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Denarius",
+  "https://en.wikipedia.org/wiki/Crisis_of_the_Third_Century"
+ ],
+ "escenas": [
+  {
+   "texto": "Rome didn't fall in a day. It took centuries, and it started with something that fit in your hand: this coin.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Silver Denarius of Augustus (MANTIS).jpg",
+    "titulo": "HOW ROME FELL",
+    "titulo_sync": "rome",
+    "chip": "episode 1 of 6 · a denarius of Augustus",
+    "chip_sync": "coin",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "This was the denarius, everyday money. Under Augustus it was about ninety eight percent silver.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "the denarius under Augustus",
+    "to": 98,
+    "label": "silver",
+    "sync": "ninety",
+    "suffix": "%",
+    "note": "almost pure",
+    "note_sync": "silver"
+   }
+  },
+  {
+   "texto": "But the army was the empire's biggest bill. And emperors found a trick: melt coins, add copper, mint more. Nero did it in the year sixty four.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Silver Denarius of Nero, Rome (MANTIS).jpg",
+    "titulo": "THE TRICK",
+    "titulo_sync": "trick",
+    "chip": "denarius of Nero · AD 64: 93.5% silver",
+    "chip_sync": "nero",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "Look at what happened over the next two centuries. Each dot is a measured coin.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Fineness of early Roman Imperial silver coins.png",
+    "titulo": "THE SILVER DRAINS",
+    "titulo_sync": "look",
+    "chip": "% silver · 31 BC to AD 250",
+    "chip_sync": "dot",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 110,
+    "modo": "marco",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "y": 640
+   }
+  },
+  {
+   "texto": "The Severan emperors grew the army by about a quarter and doubled a legionary's pay. And there was no new silver to pay for it.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "THE ARMY",
+     "value": "+25%",
+     "color": "ice",
+     "sync": "quarter"
+    },
+    "right": {
+     "label": "THE PAY",
+     "value": "×2",
+     "color": "warm",
+     "sync": "doubled"
+    }
+   }
+  },
+  {
+   "texto": "By around two seventy, the main coin was copper with a silver wash. About two percent.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Gallienus antoninianus.jpg",
+    "titulo": "~2% SILVER",
+    "titulo_sync": "copper",
+    "chip": "antoninianus of Gallienus · c. AD 260–268",
+    "chip_sync": "two",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "More coins, less value. Prices rose, and the empire fell into fifty years of chaos. Tomorrow: twenty six emperors in fifty years.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "26 EMPERORS",
+     "IN 50 YEARS"
+    ],
+    "syncs": [
+     null,
+     "twenty",
+     "fifty"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "tomorrow"
+   }
+  }
+ ]
+}

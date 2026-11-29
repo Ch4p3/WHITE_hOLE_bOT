@@ -1,0 +1,121 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo cayó Roma",
+ "pilar": "historia",
+ "fecha": "2026-12-03",
+ "turno": "13:15",
+ "titulo": "Pena de muerte por cobrar caro 🏛️ (Cómo cayó Roma 3/6)",
+ "descripcion": "Cómo cayó Roma, capítulo 3 de 6: El remedio que salió mal. Serie corta: un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (monedas: MANTIS / American Numismatic Society y otras colecciones, CC0 o dominio público; fotos y pinturas con su licencia indicada en pantalla).",
+ "hashtags": "#roma #historia #imperioromano #economia #dinero #WhiteHole #reels",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Tetrarchy",
+  "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices",
+  "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
+ ],
+ "escenas": [
+  {
+   "texto": "En el doscientos ochenta y cuatro llegó Diocleciano. Su idea: el imperio era demasiado grande para un solo hombre.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Istanbul - Museo archeol. - Diocleziano (284-305 d.C.) - Foto G. Dall'Orto 28-5-2006.jpg",
+    "titulo": "DIOCLECIANO",
+    "titulo_sync": "diocleciano",
+    "chip": "cómo cayó Roma · capítulo 3",
+    "chip_sync": "grande",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "Así que repartió el poder entre cuatro emperadores. Se llama la tetrarquía, y todavía hay una estatua de ellos en Venecia.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:0 Venise, les Tétrarques de la basilique San Marco (2).JPG",
+    "titulo": "CUATRO EMPERADORES",
+    "titulo_sync": "cuatro",
+    "chip": "los Tetrarcas · basílica de San Marco, Venecia",
+    "chip_sync": "venecia",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "También armó un Estado gigante. Un escritor de la época dice que su ejército llegó a casi trescientos noventa mil soldados.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "el ejército de Diocleciano",
+    "to": 389704,
+    "label": "soldados",
+    "sync": "noventa",
+    "suffix": "",
+    "note": "según Juan el Lidio · más 45.562 en la flota",
+    "note_sync": "escritor"
+   }
+  },
+  {
+   "texto": "Todo eso costaba, y los precios seguían subiendo. En el trescientos uno llegó su respuesta: el Edicto de Precios Máximos, con topes para más de mil productos.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "año 301: Edicto de Precios Máximos",
+    "to": 1000,
+    "label": "productos y servicios con precio máximo",
+    "sync": "mil",
+    "suffix": "+",
+    "note": "carne · vino · zapatos · salarios",
+    "note_sync": "topes"
+   }
+  },
+  {
+   "texto": "Lo más caro de la lista: una libra de seda púrpura, ciento cincuenta mil denarios. Y cobrar más te podía costar la vida.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "romper el edicto",
+    "word": "PENA DE MUERTE",
+    "sub": "1 libra de seda púrpura: 150.000 denarios",
+    "sync": "cobrar",
+    "color": "warm",
+    "size": 170,
+    "sub_sync": "seda"
+   }
+  },
+  {
+   "texto": "¿Funcionó? No. Se aplicó a medias, nadie respetaba los límites, y hacia el trescientos cinco casi nadie le hacía caso.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "¿funcionó?",
+    "word": "NO",
+    "sub": "casi ignorado hacia el año 305",
+    "sync": "no",
+    "color": "warm",
+    "size": 380,
+    "sub_sync": "caso"
+   }
+  },
+  {
+   "texto": "Porque el problema no eran los comerciantes. Era la moneda. Mañana: la moneda que duró setecientos años.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "LA MONEDA",
+     "DE 700 AÑOS"
+    ],
+    "syncs": [
+     null,
+     "moneda",
+     "setecientos"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "mañana"
+   }
+  }
+ ]
+}

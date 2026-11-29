@@ -1,0 +1,133 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo cayó Roma",
+ "pilar": "historia",
+ "fecha": "2026-12-01",
+ "turno": "13:15",
+ "titulo": "La moneda de Roma pasó de 98 % de plata a 2 % 🏛️ (Cómo cayó Roma 1/6)",
+ "descripcion": "Cómo cayó Roma, capítulo 1 de 6: La moneda que se derritió. Serie corta: un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (monedas: MANTIS / American Numismatic Society y otras colecciones, CC0 o dominio público; fotos y pinturas con su licencia indicada en pantalla).",
+ "hashtags": "#roma #historia #imperioromano #economia #dinero #WhiteHole #reels",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Denarius",
+  "https://en.wikipedia.org/wiki/Crisis_of_the_Third_Century"
+ ],
+ "escenas": [
+  {
+   "texto": "Roma no cayó en un día. Tardó siglos, y empezó con algo que cabía en tu mano: esta moneda.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Silver Denarius of Augustus (MANTIS).jpg",
+    "titulo": "CÓMO CAYÓ ROMA",
+    "titulo_sync": "roma",
+    "chip": "capítulo 1 de 6 · el denario de Augusto",
+    "chip_sync": "moneda",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "Era el denario, el dinero de todos los días. En la época de Augusto tenía alrededor de noventa y ocho por ciento de plata.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "el denario, época de Augusto",
+    "to": 98,
+    "label": "de plata",
+    "sync": "noventa",
+    "suffix": " %",
+    "note": "casi pura",
+    "note_sync": "plata"
+   }
+  },
+  {
+   "texto": "Pero el ejército era la cuenta más grande del imperio. Y los emperadores descubrieron un truco: fundir monedas, echarles cobre y acuñar más. Nerón lo hizo en el año sesenta y cuatro.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Silver Denarius of Nero, Rome (MANTIS).jpg",
+    "titulo": "EL TRUCO",
+    "titulo_sync": "truco",
+    "chip": "denario de Nerón · año 64: 93,5 % de plata",
+    "chip_sync": "nerón",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "Mira lo que pasó en los dos siglos siguientes. Cada punto es una moneda medida.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Fineness of early Roman Imperial silver coins.png",
+    "titulo": "LA PLATA SE VA",
+    "titulo_sync": "mira",
+    "chip": "% de plata · 31 a. C. a 250 d. C.",
+    "chip_sync": "punto",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 110,
+    "modo": "marco",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "y": 640
+   }
+  },
+  {
+   "texto": "Los emperadores Severos agrandaron el ejército como en una cuarta parte y duplicaron la paga del legionario. Y no había plata nueva para pagarlo.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "EL EJÉRCITO",
+     "value": "+25 %",
+     "color": "ice",
+     "sync": "cuarta"
+    },
+    "right": {
+     "label": "LA PAGA",
+     "value": "×2",
+     "color": "warm",
+     "sync": "duplicaron"
+    }
+   }
+  },
+  {
+   "texto": "Hacia el año doscientos setenta, la moneda principal era cobre con un baño de plata. Cerca de dos por ciento.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Gallienus antoninianus.jpg",
+    "titulo": "~2 % DE PLATA",
+    "titulo_sync": "cobre",
+    "chip": "antoniniano de Galieno · hacia el año 260–268",
+    "chip_sync": "dos",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "Más monedas, menos valor. Los precios subieron, y el imperio entró en cincuenta años de caos. Mañana: veintiséis emperadores en cincuenta años.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "26 EMPERADORES",
+     "EN 50 AÑOS"
+    ],
+    "syncs": [
+     null,
+     "veintiséis",
+     "cincuenta"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "mañana"
+   }
+  }
+ ]
+}

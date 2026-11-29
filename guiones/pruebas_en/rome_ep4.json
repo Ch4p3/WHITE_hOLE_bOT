@@ -1,0 +1,117 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How Rome Fell",
+ "pilar": "historia",
+ "fecha": "2026-12-04",
+ "turno": "13:15",
+ "titulo": "The coin that lasted 700 years 🪙 (How Rome Fell 4/6) #shorts",
+ "descripcion": "How Rome Fell, episode 4 of 6: The coin that lasted 700 years. A new episode every day. Images: Wikimedia Commons (coins: MANTIS / American Numismatic Society and other collections, CC0 or public domain; photos and paintings with their license shown on screen).",
+ "hashtags": "#rome #history #romanempire #economics #money #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Solidus_(coin)"
+ ],
+ "escenas": [
+  {
+   "texto": "After the chaos, someone finally fixed the money. Around three twelve, Constantine put a gold coin into circulation: the solidus.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Gold Solidus of Constantine I, Trier, AD 310 - AD 313.jpg",
+    "titulo": "THE SOLIDUS",
+    "titulo_sync": "solidus",
+    "chip": "Constantine · around AD 312",
+    "chip_sync": "constantine",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 140,
+    "modo": "marco"
+   }
+  },
+  {
+   "texto": "The rule was simple: seventy two coins per Roman pound of gold. About four and a half grams each.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "coins per Roman pound of gold",
+    "to": 72,
+    "label": "solidi",
+    "sync": "seventy",
+    "suffix": "",
+    "note": "≈ 4.5 g of gold each",
+    "note_sync": "grams",
+    "color": "blue"
+   }
+  },
+  {
+   "texto": "And most importantly: they didn't touch it. It kept practically the same weight and purity for about seven centuries.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "THE DENARIUS",
+     "value": "98% → 2%",
+     "color": "warm",
+     "sync": "touch"
+    },
+    "right": {
+     "label": "THE SOLIDUS",
+     "value": "~700 YEARS",
+     "color": "blue",
+     "sync": "centuries"
+    }
+   }
+  },
+  {
+   "texto": "Merchants all over the Mediterranean accepted it. It was the dollar of the Middle Ages.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "across the Mediterranean",
+    "word": "THE DOLLAR",
+    "sub": "of the Middle Ages",
+    "sync": "dollar",
+    "color": "blue",
+    "size": 220,
+    "sub_sync": "middle"
+   }
+  },
+  {
+   "texto": "That's the halfway lesson of this story: price controls fight the symptom. Sound money fixes the cause.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "FIGHTS THE SYMPTOM",
+     "value": "PRICE CAPS",
+     "color": "warm",
+     "sync": "symptom"
+    },
+    "right": {
+     "label": "FIXES THE CAUSE",
+     "value": "SOUND MONEY",
+     "color": "blue",
+     "sync": "cause"
+    }
+   }
+  },
+  {
+   "texto": "But good money didn't save the West. Tomorrow: how half the empire was lost.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "THE END",
+     "OF THE WEST"
+    ],
+    "syncs": [
+     null,
+     "west",
+     "half"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "tomorrow"
+   }
+  }
+ ]
+}

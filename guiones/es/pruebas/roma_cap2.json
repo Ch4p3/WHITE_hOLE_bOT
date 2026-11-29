@@ -1,0 +1,152 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo cayó Roma",
+ "pilar": "historia",
+ "fecha": "2026-12-02",
+ "turno": "13:15",
+ "titulo": "26 emperadores en 50 años 👑 (Cómo cayó Roma 2/6)",
+ "descripcion": "Cómo cayó Roma, capítulo 2 de 6: 26 emperadores en 50 años. Serie corta: un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (monedas: MANTIS / American Numismatic Society y otras colecciones, CC0 o dominio público; fotos y pinturas con su licencia indicada en pantalla).",
+ "hashtags": "#roma #historia #imperioromano #economia #dinero #WhiteHole #reels",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Crisis_of_the_Third_Century"
+ ],
+ "escenas": [
+  {
+   "texto": "Año doscientos treinta y cinco. El emperador Alejandro Severo es asesinado por sus propios soldados. Empieza la crisis del siglo tercero.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "CÓMO CAYÓ ROMA · CAPÍTULO 2",
+    "word": "AÑO 235",
+    "sub": "empieza la crisis",
+    "sync": "asesinado",
+    "color": "warm",
+    "size": 220,
+    "sub_sync": "crisis"
+   }
+  },
+  {
+   "texto": "En unos cincuenta años, al menos veintiséis hombres reclamaron el título de emperador. Muchos terminaron asesinados.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Aureus Laelianus.jpg",
+    "titulo": "26 ASPIRANTES",
+    "titulo_sync": "veintiséis",
+    "chip": "áureo de Leliano, emperador por unos meses",
+    "chip_sync": "asesinados",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140,
+    "modo": "marco"
+   }
+  },
+  {
+   "texto": "Cada emperador nuevo le debía el trono al ejército, y tenía que pagarle. Más bonos, más monedas, menos plata.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "LA ESPIRAL",
+    "items": [
+     {
+      "texto": "Nuevo emperador",
+      "sync": "emperador",
+      "emoji": "👑"
+     },
+     {
+      "texto": "Pagarle al ejército",
+      "sync": "pagarle",
+      "emoji": "💰"
+     },
+     {
+      "texto": "Monedas más débiles",
+      "sync": "monedas",
+      "emoji": "🪙"
+     },
+     {
+      "texto": "Otro golpe",
+      "sync": "plata",
+      "emoji": "🗡️"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Luego llegó una epidemia, la peste de Cipriano, entre el doscientos cuarenta y nueve y el doscientos sesenta y dos. Menos gente, menos soldados, menos impuestos.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "c. 249 – 262",
+    "word": "LA PESTE",
+    "sub": "de Cipriano",
+    "sync": "epidemia",
+    "color": "warm",
+    "size": 220,
+    "sub_sync": "impuestos"
+   }
+  },
+  {
+   "texto": "En el doscientos sesenta pasó lo impensable: el emperador Valeriano fue capturado por los persas. Murió prisionero.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Relief of Shapur I capturing Valerian.jpg",
+    "titulo": "EMPERADOR CAPTURADO",
+    "titulo_sync": "capturado",
+    "chip": "relieve persa de Naqsh-e Rustam",
+    "chip_sync": "prisionero",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 110
+   }
+  },
+  {
+   "texto": "El imperio se partió en tres. En el oeste, un Imperio galo con su propio emperador, Póstumo, y sus propias monedas. En el este, Palmira.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Golden coin of Postumus.png",
+    "titulo": "PARTIDO EN TRES",
+    "titulo_sync": "tres",
+    "chip": "moneda de Póstumo, emperador galo",
+    "chip_sync": "galo",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130,
+    "modo": "marco"
+   }
+  },
+  {
+   "texto": "Aureliano lo volvió a unir hacia el doscientos setenta y cuatro, y le construyó murallas nuevas a la propia Roma. Un año después, lo asesinaron.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Celio - le mura tra porta san Sebastiano e porta Ardeatina 2004.JPG",
+    "titulo": "MURALLAS PARA ROMA",
+    "titulo_sync": "murallas",
+    "chip": "las murallas aurelianas, todavía en pie",
+    "chip_sync": "asesinaron",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "¿Cómo se arregla algo así? Mañana: el emperador que castigó con la muerte cobrar de más.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "PENA DE MUERTE",
+     "POR COBRAR CARO"
+    ],
+    "syncs": [
+     null,
+     "muerte",
+     "cobrar"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "mañana"
+   }
+  }
+ ]
+}

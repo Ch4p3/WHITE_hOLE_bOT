@@ -143,7 +143,12 @@ def verificar(ruta, es):
     texto_visual = json.dumps([e.get("visual", {}) for e in g.get("escenas", [])], ensure_ascii=False)
     texto_voz = " ".join(e.get("texto", "") for e in g.get("escenas", []))
     norm = lambda x: x.replace("−", "-").replace("\u00a0", " ").replace(" %", "%")
-    tv = norm(texto_visual)
+    extra = []
+    for e in g.get("escenas", []):      # contadores: el número sale animado (to + suffix)
+        v = e.get("visual", {})
+        if v.get("tipo") == "counter" and "to" in v:
+            extra.append(f"{v['to']}{v.get('suffix', '')}")
+    tv = norm(texto_visual + " " + " ".join(extra))
     for n in re.findall(r"[-−]?\d[\d.,]*\s?%", g.get("titulo", "")):
         if norm(n) not in tv:
             errores.append(f"el número del título '{n}' no aparece en el video")

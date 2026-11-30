@@ -1,6 +1,24 @@
 {
- "generado": "2026-11-30 10:38 UTC",
+ "generado": "2026-11-30 10:59 UTC",
  "facebook": [
+  {
+   "id": "1531542832149808",
+   "tipo": "video_reels",
+   "fecha": "2026-11-30T10:58:23+0000",
+   "duracion": 80,
+   "texto": "Semana clave: empleo, la Fed y Nvidia en el Senado 📅 (30 nov – 4 dic)",
+   "link": "/reel/1531542832149808/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "976244798619745",
    "tipo": "video_reels",
@@ -9,10 +27,10 @@
    "texto": "Haz esto y tu celular va más rápido (2 minutos) ⚡📱",
    "link": "/reel/976244798619745/",
    "metricas": {
-    "post_video_avg_time_watched": 4798,
-    "post_video_view_time": 1089165,
-    "blue_reels_play_count": 228,
-    "fb_reels_total_plays": 249,
+    "post_video_avg_time_watched": 5006,
+    "post_video_view_time": 1141500,
+    "blue_reels_play_count": 229,
+    "fb_reels_total_plays": 250,
     "fb_reels_replay_count": 21,
     "post_video_followers": 0
    },
@@ -201,8 +219,8 @@
    "metricas": {
     "post_video_avg_time_watched": 6933,
     "post_video_view_time": 1560018,
-    "blue_reels_play_count": 225,
-    "fb_reels_total_plays": 232,
+    "blue_reels_play_count": 226,
+    "fb_reels_total_plays": 233,
     "fb_reels_replay_count": 7,
     "post_video_followers": 0
    },
@@ -453,8 +471,8 @@
    "metricas": {
     "post_video_avg_time_watched": 11393,
     "post_video_view_time": 5833674,
-    "blue_reels_play_count": 512,
-    "fb_reels_total_plays": 624,
+    "blue_reels_play_count": 513,
+    "fb_reels_total_plays": 625,
     "fb_reels_replay_count": 112,
     "post_video_followers": 1
    },
@@ -634,12 +652,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgWF4lFqtKr/",
    "metricas": {
-    "views": 96,
-    "reach": 82,
+    "views": 98,
+    "reach": 86,
     "saved": 3,
     "shares": 1,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 7771
+    "ig_reels_avg_watch_time": 8068
    }
   },
   {
@@ -1202,13 +1220,24 @@
  ],
  "youtube": [
   {
+   "id": "0I-kH-2DHME",
+   "titulo": "Big week: jobs report, the Fed and Nvidia in the Senate 📅 (Nov 30 – Dec 4) #shorts",
+   "fecha": "2026-11-30T10:57:28Z",
+   "duracion": "PT1M25S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "Gt-9zR_Q1eI",
    "titulo": "Is Russia building a nuclear bomb for space? It already happened in 1962 ☢️🛰️ #shorts",
    "fecha": "2026-11-30T00:13:25Z",
    "duracion": "PT1M35S",
    "estado": "public",
    "programado": null,
-   "vistas": 16,
+   "vistas": 18,
    "likes": 1,
    "comentarios": 0
   },
@@ -1230,7 +1259,7 @@
    "duracion": "PT1M30S",
    "estado": "public",
    "programado": null,
-   "vistas": 5,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0
   },
@@ -1296,7 +1325,7 @@
    "duracion": "PT1M41S",
    "estado": "public",
    "programado": null,
-   "vistas": 133,
+   "vistas": 140,
    "likes": 3,
    "comentarios": 4
   },
@@ -1329,7 +1358,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 1051,
+   "vistas": 1052,
    "likes": 17,
    "comentarios": 1
   },
@@ -1384,7 +1413,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 992,
+   "vistas": 993,
    "likes": 16,
    "comentarios": 0
   },
@@ -1623,6 +1652,6 @@
   "viewCount": "12411",
   "subscriberCount": "23",
   "hiddenSubscriberCount": false,
-  "videoCount": "36"
+  "videoCount": "37"
  }
 }

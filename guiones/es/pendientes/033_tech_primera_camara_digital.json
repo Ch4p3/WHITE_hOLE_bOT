@@ -1,0 +1,118 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "La primera cámara digital tardaba 23 segundos por foto 📷",
+ "descripcion": "Steven Sasson construyó la primera cámara digital en Kodak en 1975: 100 × 100 píxeles (0,01 megapíxeles), en blanco y negro, 23 segundos para grabar cada imagen en una cinta de casete, y 3,6 kilos.",
+ "hashtags": "#tecnologia #fotografia #historia #camaras #WhiteHole #reels",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Steven_Sasson",
+  "https://spectrum.ieee.org/first-digital-camera-history"
+ ],
+ "escenas": [
+  {
+   "texto": "La primera cámara digital de la historia necesitaba veintitrés segundos para guardar una sola foto.",
+   "visual": {
+    "tipo": "counter",
+    "to": 23,
+    "suffix": " s",
+    "label": "para guardar UNA foto",
+    "sync": "veintitrés"
+   }
+  },
+  {
+   "texto": "La construyó el ingeniero Steven Sasson, en Kodak, en mil novecientos setenta y cinco.",
+   "visual": {
+    "tipo": "card",
+    "title": "KODAK",
+    "tag": "1975",
+    "panel": {
+     "label": "La construyó el ingeniero Steven Sasson",
+     "value": "primera cámara digital",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "construyó",
+     "value_sync": "setenta"
+    }
+   }
+  },
+  {
+   "texto": "Tomaba fotos en blanco y negro de cien por cien píxeles. Cero coma cero uno megapíxeles.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "100 × 100 píxeles",
+      "sync": "cien",
+      "sub": "blanco y negro"
+     }
+    ],
+    "result": {
+     "value": 0.01,
+     "decimals": 2,
+     "suffix": " MP",
+     "label": "megapíxeles",
+     "sync": "cero"
+    }
+   }
+  },
+  {
+   "texto": "Compárala con la cámara de un celular de doce megapíxeles: tiene mil doscientas veces más píxeles.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1975",
+     "value": "0,01 MP",
+     "color": "grey",
+     "sync": "Compárala"
+    },
+    "right": {
+     "label": "CELULAR",
+     "value": "12 MP",
+     "color": "blue",
+     "sync": "celular"
+    },
+    "badge": {
+     "top": "",
+     "bottom": "×1.200",
+     "sync": "doscientas"
+    }
+   }
+  },
+  {
+   "texto": "Cada foto se grababa en una cinta de casete, y la cámara pesaba unos tres coma seis kilos.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "grababa en cinta de casete",
+    "word": "3,6 KG",
+    "size": 280,
+    "sub": "lo que pesaba la cámara",
+    "sync": "tres"
+   }
+  },
+  {
+   "texto": "Del casete a tu bolsillo. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "DEL",
+     "CASETE A",
+     "TU BOLSILLO."
+    ],
+    "syncs": [
+     null,
+     "casete",
+     "bolsillo"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

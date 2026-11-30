@@ -1,0 +1,105 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Cuando barajas, probablemente haces historia 🃏",
+ "descripcion": "Una baraja de 52 cartas se puede ordenar de 52! maneras, más de 8 × 10^67. Así que una baraja bien mezclada muy probablemente está en un orden que nunca había existido.",
+ "hashtags": "#matematicas #probabilidad #cartas #ciencia #WhiteHole #reels",
+ "fuentes": [
+  "https://math.hmc.edu/funfacts/making-history-by-card-shuffling/"
+ ],
+ "escenas": [
+  {
+   "texto": "Baraja bien unas cartas, y muy probablemente creaste un orden que nadie había visto nunca.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "baraja bien unas cartas…",
+    "word": "NUNCA VISTO",
+    "size": 190,
+    "sub": "en toda la historia",
+    "sync": "orden"
+   }
+  },
+  {
+   "texto": "Una baraja tiene cincuenta y dos cartas. Las formas de ordenarlas son cincuenta y dos factorial.",
+   "visual": {
+    "tipo": "formula",
+    "tex": "52! = 52 \\times 51 \\times 50 \\times \\cdots \\times 1",
+    "size": 50,
+    "sync": "formas",
+    "sub": "52 factorial",
+    "sub_sync": "factorial"
+   }
+  },
+  {
+   "texto": "Eso es más de ocho por diez a la sesenta y siete.",
+   "visual": {
+    "tipo": "formula",
+    "tex": "52! > 8 \\times 10^{67}",
+    "size": 80,
+    "sync": "ocho",
+    "sub": "un 8 con 67 ceros",
+    "sub_sync": "sesenta"
+   }
+  },
+  {
+   "texto": "Aunque ocho mil millones de personas barajaran una vez por segundo durante diez mil millones de años, no se acercarían.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "8.000 millones de personas",
+      "sync": "personas"
+     },
+     {
+      "text": "× 1 barajada por segundo",
+      "sync": "segundo"
+     },
+     {
+      "text": "× 10.000 millones de años",
+      "sync": "años"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Así que tu barajada probablemente es la primera de su tipo en la historia.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "UNA PRIMERA",
+     "VEZ"
+    ],
+    "colors": [
+     "white",
+     "blue"
+    ],
+    "sync": "primera"
+   }
+  },
+  {
+   "texto": "Cada buena barajada es casi seguro nueva. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "CADA",
+     "BARAJADA",
+     "ES NUEVA."
+    ],
+    "syncs": [
+     null,
+     "barajada",
+     "nueva"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

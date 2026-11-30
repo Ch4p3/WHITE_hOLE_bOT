@@ -1,0 +1,101 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "La primera página web se encendió en 1990 🌐",
+ "descripcion": "info.cern.ch fue la dirección del primer sitio web y servidor web del mundo, en la computadora NeXT de Tim Berners-Lee en el CERN. Se encendió en diciembre de 1990 y se anunció al público el 6 de agosto de 1991.",
+ "hashtags": "#internet #historia #web #tecnologia #WhiteHole #reels",
+ "fuentes": [
+  "https://web30.web.cern.ch/web-history.html",
+  "https://www.npr.org/2021/08/06/1025554426/a-look-back-at-the-very-first-website-ever-launched-30-years-later"
+ ],
+ "escenas": [
+  {
+   "texto": "La primera página web del mundo tenía una dirección muy simple: info punto cern punto c h.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "la primera web de la historia",
+    "word": "info.cern.ch",
+    "size": 170,
+    "sync": "dirección"
+   }
+  },
+  {
+   "texto": "Se encendió en el CERN en diciembre de mil novecientos noventa.",
+   "visual": {
+    "tipo": "card",
+    "title": "CERN",
+    "tag": "DIC 1990",
+    "panel": {
+     "label": "Primer sitio web y primer servidor web",
+     "value": "info.cern.ch",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "encendió",
+     "value_sync": "diciembre"
+    }
+   }
+  },
+  {
+   "texto": "Su creador, Tim Berners-Lee, la tenía en una sola computadora NeXT. Esa máquina fue el primer servidor web.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1 COMPUTADORA",
+    "size": 170,
+    "sub": "el primer servidor web",
+    "sync": "sola"
+   }
+  },
+  {
+   "texto": "Se anunció al público el seis de agosto de mil novecientos noventa y uno.",
+   "visual": {
+    "tipo": "title",
+    "pre": "anuncio público",
+    "lines": [
+     "6 AGO",
+     "1991"
+    ],
+    "colors": [
+     "white",
+     "blue"
+    ],
+    "sync": "agosto"
+   }
+  },
+  {
+   "texto": "Y en dos mil trece, el CERN lanzó un proyecto para restaurar esa primera web, en su dirección original.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "proyecto de restauración",
+    "word": "2013",
+    "size": 280,
+    "sub": "el CERN la restaura",
+    "sync": "trece"
+   }
+  },
+  {
+   "texto": "Todas las webs empezaron con esta. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TODO",
+     "EMPEZÓ",
+     "AQUÍ."
+    ],
+    "syncs": [
+     null,
+     "empezaron",
+     "esta"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

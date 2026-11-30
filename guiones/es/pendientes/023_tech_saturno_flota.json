@@ -1,0 +1,108 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Saturno flotaría en el agua 🪐",
+ "descripcion": "Saturno es unas 9 veces más ancho que la Tierra, pero es el único planeta del sistema solar con una densidad promedio menor que la del agua. En una bañera lo bastante grande, flotaría.",
+ "hashtags": "#espacio #saturno #nasa #ciencia #astronomia #WhiteHole #reels",
+ "fuentes": [
+  "https://science.nasa.gov/saturn/facts/"
+ ],
+ "escenas": [
+  {
+   "texto": "Saturno es un planeta gigante, pero es tan liviano para su tamaño que flotaría en el agua.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Saturno contra el agua",
+    "word": "FLOTA",
+    "size": 280,
+    "sync": "flotaría"
+   }
+  },
+  {
+   "texto": "Y es enorme de verdad: unas nueve veces más ancho que nuestro planeta.",
+   "visual": {
+    "tipo": "counter",
+    "to": 9,
+    "prefix": "×",
+    "label": "más ancho que la Tierra",
+    "sync": "nueve"
+   }
+  },
+  {
+   "texto": "Su ecuador mide unos ciento veinte mil quinientos kilómetros de lado a lado.",
+   "visual": {
+    "tipo": "counter",
+    "to": 120500,
+    "suffix": " km",
+    "label": "diámetro de Saturno",
+    "sync": "ciento"
+   }
+  },
+  {
+   "texto": "Pero está hecho sobre todo de hidrógeno y helio, así que su densidad promedio es menor que la del agua.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "AGUA",
+     "value": "1,0",
+     "sub": "densidad",
+     "color": "blue",
+     "sync": "densidad"
+    },
+    "right": {
+     "label": "SATURNO",
+     "value": "< 1",
+     "sub": "densidad promedio",
+     "color": "warm",
+     "sync": "menor"
+    },
+    "badge": {
+     "top": "",
+     "bottom": ">",
+     "sync": "agua"
+    }
+   }
+  },
+  {
+   "texto": "Es el único planeta del sistema solar así. En una bañera lo bastante grande, flotaría.",
+   "visual": {
+    "tipo": "title",
+    "pre": "menos denso que el agua:",
+    "lines": [
+     "EL ÚNICO",
+     "PLANETA"
+    ],
+    "colors": [
+     "white",
+     "warm"
+    ],
+    "sync": "único"
+   }
+  },
+  {
+   "texto": "Un gigante que flotaría. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "UN GIGANTE",
+     "QUE",
+     "FLOTARÍA."
+    ],
+    "syncs": [
+     null,
+     "que",
+     "flotaría"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

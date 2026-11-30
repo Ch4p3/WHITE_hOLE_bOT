@@ -1,0 +1,115 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "En Venus, un día dura más que un año 🪐",
+ "descripcion": "Venus tarda unos 243 días terrestres en girar una vez sobre sí mismo, pero solo 225 en darle la vuelta al Sol. Además gira al revés, así que allí el Sol sale por el oeste.",
+ "hashtags": "#espacio #venus #nasa #ciencia #astronomia #WhiteHole #reels",
+ "fuentes": [
+  "https://spaceplace.nasa.gov/all-about-venus/"
+ ],
+ "escenas": [
+  {
+   "texto": "En Venus, un día dura más que un año entero. Y se pone más raro.",
+   "visual": {
+    "tipo": "title",
+    "pre": "en Venus…",
+    "lines": [
+     "1 DÍA",
+     "> 1 AÑO"
+    ],
+    "colors": [
+     "white",
+     "warm"
+    ],
+    "sync": "día"
+   }
+  },
+  {
+   "texto": "Venus tarda unos doscientos cuarenta y tres días terrestres en girar una sola vez sobre sí mismo.",
+   "visual": {
+    "tipo": "counter",
+    "to": 243,
+    "suffix": " días",
+    "label": "un giro de Venus",
+    "sync": "doscientos"
+   }
+  },
+  {
+   "texto": "Pero le da la vuelta al Sol en solo doscientos veinticinco días.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Un giro (un día)",
+      "value": 243,
+      "value_text": "243 días",
+      "color": "warm",
+      "sync": "Pero"
+     },
+     {
+      "label": "Una vuelta al Sol (un año)",
+      "value": 225,
+      "value_text": "225 días",
+      "color": "blue",
+      "sync": "veinticinco"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Además gira al revés, así que el Sol sale por el oeste y se pone por el este.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "TIERRA",
+     "value": "ESTE",
+     "sub": "sale el Sol",
+     "color": "blue",
+     "sync": "gira"
+    },
+    "right": {
+     "label": "VENUS",
+     "value": "OESTE",
+     "sub": "sale el Sol",
+     "color": "warm",
+     "sync": "oeste"
+    }
+   }
+  },
+  {
+   "texto": "Y allí el Sol sale solo cada ciento diecisiete días terrestres, más o menos.",
+   "visual": {
+    "tipo": "counter",
+    "to": 117,
+    "suffix": " días",
+    "label": "entre amaneceres en Venus",
+    "sync": "ciento"
+   }
+  },
+  {
+   "texto": "Un planeta donde el año termina antes que el día. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "EL AÑO",
+     "TERMINA ANTES",
+     "QUE EL DÍA."
+    ],
+    "syncs": [
+     null,
+     "termina",
+     "día"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

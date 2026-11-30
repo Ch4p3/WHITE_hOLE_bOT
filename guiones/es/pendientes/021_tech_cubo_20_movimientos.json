@@ -1,0 +1,96 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Cualquier cubo de Rubik se resuelve en 20 movimientos 🧩",
+ "descripcion": "El cubo tiene 43.252.003.274.489.856.000 posiciones, y en 2010 un equipo demostró que todas se resuelven en 20 movimientos o menos, con unos 35 años-CPU de tiempo de computadora donados por Google.",
+ "hashtags": "#matematicas #cubodeRubik #computadoras #ciencia #WhiteHole #reels",
+ "fuentes": [
+  "https://cube20.org/"
+ ],
+ "escenas": [
+  {
+   "texto": "Cualquier cubo de Rubik revuelto se puede resolver en veinte movimientos o menos.",
+   "visual": {
+    "tipo": "counter",
+    "to": 20,
+    "label": "movimientos como máximo, SIEMPRE",
+    "sync": "veinte"
+   }
+  },
+  {
+   "texto": "Y eso que el cubo tiene cuarenta y tres trillones de posiciones posibles.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "43.252.003.274.489.856.000",
+    "size": 90,
+    "sub": "posiciones posibles",
+    "sync": "cuarenta"
+   }
+  },
+  {
+   "texto": "Revisando mil millones de posiciones por segundo, tardarías unos mil trescientos setenta años.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "43 trillones ÷ 1.000 millones/s",
+      "sync": "Revisando"
+     }
+    ],
+    "result": {
+     "value": 1370,
+     "prefix": "≈",
+     "suffix": " años",
+     "label": "para revisarlas todas",
+     "sync": "trescientos"
+    }
+   }
+  },
+  {
+   "texto": "En dos mil diez, un equipo demostró que veinte es el máximo real. Lo llaman el número de Dios.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "demostrado en 2010",
+    "word": "NÚMERO DE DIOS",
+    "size": 140,
+    "sub": "= 20",
+    "sync": "Dios"
+   }
+  },
+  {
+   "texto": "Necesitaron unos treinta y cinco años de tiempo de computadora, donados por Google.",
+   "visual": {
+    "tipo": "counter",
+    "to": 35,
+    "suffix": " años-CPU",
+    "label": "de tiempo de computadora donado",
+    "sync": "treinta"
+   }
+  },
+  {
+   "texto": "Trillones de posiciones, nunca más de veinte movimientos. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TRILLONES",
+     "DE POSICIONES.",
+     "MÁXIMO 20."
+    ],
+    "syncs": [
+     null,
+     "posiciones",
+     "veinte"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "El primer .com de la historia se registró en 1985 🌐",
+ "descripcion": "symbolics.com fue el primer dominio .com registrado, el 15 de marzo de 1985. Ese año solo seis empresas registraron uno. A mediados de 2025 había unos 158 millones de dominios .com.",
+ "hashtags": "#internet #historia #dominios #tecnologia #WhiteHole #reels",
+ "fuentes": [
+  "https://techcrunch.com/2009/08/27/25-years-later-first-registered-domain-name-changes-hands/",
+  "https://www.nasdaq.com/press-release/dnibcom-reports-internet-has-3717-million-domain-name-registrations-end-second"
+ ],
+ "escenas": [
+  {
+   "texto": "El primer punto com de la historia fue symbolics punto com.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "el primer .com de la historia",
+    "word": "symbolics.com",
+    "size": 150,
+    "sync": "symbolics"
+   }
+  },
+  {
+   "texto": "Lo registró una empresa de computadoras llamada Symbolics, el quince de marzo de mil novecientos ochenta y cinco. Unos seis años antes de que la web se lanzara.",
+   "visual": {
+    "tipo": "card",
+    "title": "SYMBOLICS",
+    "tag": "15 MAR 1985",
+    "panel": {
+     "label": "Primer dominio .com registrado",
+     "value": "el día uno",
+     "progress": 0.05,
+     "color": "warm",
+     "sync": "registró",
+     "value_sync": "marzo"
+    }
+   }
+  },
+  {
+   "texto": "En todo ese año, solo seis empresas se tomaron la molestia de tener un punto com.",
+   "visual": {
+    "tipo": "counter",
+    "to": 6,
+    "label": "empresas con un .com en 1985",
+    "sync": "seis"
+   }
+  },
+  {
+   "texto": "A mediados de dos mil veinticinco, había unos ciento cincuenta y ocho millones de dominios punto com.",
+   "visual": {
+    "tipo": "counter",
+    "to": 158,
+    "suffix": " M",
+    "label": "dominios .com (junio 2025)",
+    "sync": "ciento"
+   }
+  },
+  {
+   "texto": "De seis a ciento cincuenta y ocho millones, en cuarenta años.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1985",
+     "value": "6",
+     "sub": "empresas",
+     "color": "grey",
+     "sync": "seis"
+    },
+    "right": {
+     "label": "2025",
+     "value": "158 M",
+     "sub": "dominios .com",
+     "color": "blue",
+     "sync": "millones"
+    },
+    "badge": {
+     "top": "AÑOS",
+     "bottom": "40",
+     "sync": "cuarenta"
+    }
+   }
+  },
+  {
+   "texto": "Todos los punto com empezaron con uno. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TODO",
+     "EMPEZÓ",
+     "CON UNO."
+    ],
+    "syncs": [
+     null,
+     "empezaron",
+     "uno"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

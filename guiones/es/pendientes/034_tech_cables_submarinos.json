@@ -1,0 +1,111 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Internet cruza los océanos por cables, no por satélites 🌊",
+ "descripcion": "Los cables submarinos llevan más del 99 % de los datos entre continentes. TeleGeography estima más de 1,5 millones de km de cable en servicio y sigue más de 600 sistemas activos o planeados.",
+ "hashtags": "#internet #tecnologia #cables #oceano #WhiteHole #reels",
+ "fuentes": [
+  "https://resources.telegeography.com/2023-mythbusting-part-3",
+  "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+ ],
+ "escenas": [
+  {
+   "texto": "Más del noventa y nueve por ciento de los datos de internet entre continentes no viaja por el espacio. Viaja por cables en el fondo del mar.",
+   "visual": {
+    "tipo": "counter",
+    "to": 99,
+    "suffix": " %+",
+    "label": "de los datos entre continentes",
+    "note": "por cables submarinos",
+    "note_sync": "cables",
+    "sync": "noventa"
+   }
+  },
+  {
+   "texto": "No por satélites. Todos los satélites juntos llevan menos del uno por ciento.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "CABLES",
+     "value": "99 %+",
+     "color": "blue",
+     "sync": "No"
+    },
+    "right": {
+     "label": "SATÉLITES",
+     "value": "< 1 %",
+     "color": "grey",
+     "sync": "menos"
+    }
+   }
+  },
+  {
+   "texto": "Hay más de uno coma cinco millones de kilómetros de estos cables funcionando.",
+   "visual": {
+    "tipo": "counter",
+    "to": 1.5,
+    "decimals": 1,
+    "suffix": " M km",
+    "label": "de cable submarino en servicio",
+    "sync": "uno"
+   }
+  },
+  {
+   "texto": "Alcanzan para darle la vuelta a la Tierra más de treinta y siete veces.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "1.500.000 km",
+      "sync": "Alcanzan"
+     },
+     {
+      "text": "÷ 40.075 km (la Tierra)",
+      "sync": "vuelta"
+     }
+    ],
+    "result": {
+     "value": 37,
+     "suffix": "×",
+     "label": "vueltas a la Tierra",
+     "sync": "treinta"
+    }
+   }
+  },
+  {
+   "texto": "Y hay más de seiscientos sistemas de cable activos o planeados.",
+   "visual": {
+    "tipo": "counter",
+    "to": 600,
+    "suffix": "+",
+    "label": "cables activos o planeados",
+    "sync": "seiscientos"
+   }
+  },
+  {
+   "texto": "La nube vive en el fondo del mar. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "LA NUBE",
+     "ESTÁ BAJO",
+     "EL MAR."
+    ],
+    "syncs": [
+     null,
+     "fondo",
+     "mar"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Por qué nadie maneja un robot en Marte con control 🔴",
+ "descripcion": "Una señal de radio tarda unos 4 minutos en llegar a Marte cuando está más cerca y unos 24 cuando está más lejos. Por eso los ingenieros mandan las órdenes para el día siguiente y el robot elige solo rutas seguras.",
+ "hashtags": "#marte #nasa #espacio #robot #ciencia #WhiteHole #reels",
+ "fuentes": [
+  "https://www.nasa.gov/missions/tech-demonstration/space-communications-7-things-you-need-to-know",
+  "https://www.jpl.nasa.gov/videos/mars-in-a-minute-how-do-rovers-drive-on-mars/"
+ ],
+ "escenas": [
+  {
+   "texto": "Los robots en Marte no se manejan con un control. Te digo por qué.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "manejar en Marte",
+    "word": "SIN CONTROL",
+    "size": 180,
+    "sync": "control"
+   }
+  },
+  {
+   "texto": "Una señal de radio tarda unos cuatro minutos en llegar a Marte cuando está más cerca.",
+   "visual": {
+    "tipo": "counter",
+    "to": 4,
+    "suffix": " min",
+    "label": "de retraso, Marte más cerca",
+    "sync": "cuatro"
+   }
+  },
+  {
+   "texto": "Cuando Marte está más lejos, tarda unos veinticuatro minutos.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "MÁS CERCA",
+     "value": "4 min",
+     "sub": "≈56 M km",
+     "color": "blue",
+     "sync": "Cuando"
+    },
+    "right": {
+     "label": "MÁS LEJOS",
+     "value": "24 min",
+     "sub": "≈400 M km",
+     "color": "warm",
+     "sync": "veinticuatro"
+    },
+    "badge": {
+     "top": "",
+     "bottom": "×6",
+     "sync": "minutos"
+    }
+   }
+  },
+  {
+   "texto": "Así que una orden y su respuesta podrían tardar hasta cuarenta y ocho minutos, ida y vuelta.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "24 min hacia Marte",
+      "sync": "orden"
+     },
+     {
+      "text": "+ 24 min de vuelta",
+      "sync": "respuesta"
+     }
+    ],
+    "result": {
+     "value": 48,
+     "suffix": " min",
+     "label": "ida y vuelta",
+     "sync": "cuarenta"
+    }
+   }
+  },
+  {
+   "texto": "Por eso los ingenieros mandan las órdenes en la noche, diciéndole al robot a dónde ir al día siguiente.",
+   "visual": {
+    "tipo": "card",
+    "title": "ROBOT",
+    "tag": "PLAN DE MAÑANA",
+    "panel": {
+     "label": "Órdenes enviadas en la noche",
+     "value": "ve aquí mañana",
+     "progress": 0.7,
+     "color": "warm",
+     "sync": "ingenieros",
+     "value_sync": "siguiente"
+    }
+   }
+  },
+  {
+   "texto": "Y el robot también piensa solo: con sus cámaras detecta peligros y elige la ruta más segura.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "AUTOMÁTICO",
+    "size": 200,
+    "sub": "elige su propio camino",
+    "sync": "piensa"
+   }
+  },
+  {
+   "texto": "Manejar en Marte es planear un día antes. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PLANEA",
+     "UN DÍA",
+     "ANTES."
+    ],
+    "syncs": [
+     null,
+     "día",
+     "antes"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

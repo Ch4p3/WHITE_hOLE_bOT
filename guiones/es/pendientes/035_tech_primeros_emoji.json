@@ -1,0 +1,99 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Los emoji originales medían solo 12×12 píxeles 😀",
+ "descripcion": "En 1999, NTT DOCOMO lanzó el set de 176 emoji de Shigetaka Kurita, cada uno diseñado en una cuadrícula de 12 × 12 píxeles. Hoy el set está en la colección del MoMA. Unicode tenía 3.953 emoji en septiembre de 2025.",
+ "hashtags": "#emoji #diseño #historia #tecnologia #WhiteHole #reels",
+ "fuentes": [
+  "https://www.moma.org/collection/works/196070",
+  "https://emojipedia.org/stats"
+ ],
+ "escenas": [
+  {
+   "texto": "El set original de emoji tenía apenas ciento setenta y seis íconos.",
+   "visual": {
+    "tipo": "counter",
+    "to": 176,
+    "label": "emoji originales (1999)",
+    "sync": "ciento"
+   }
+  },
+  {
+   "texto": "Los diseñó Shigetaka Kurita para celulares japoneses, en mil novecientos noventa y nueve.",
+   "visual": {
+    "tipo": "card",
+    "title": "EMOJI",
+    "tag": "1999",
+    "panel": {
+     "label": "Diseño de Shigetaka Kurita · NTT DOCOMO",
+     "value": "176 íconos",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "diseñó",
+     "value_sync": "japoneses"
+    }
+   }
+  },
+  {
+   "texto": "Cada uno se dibujó en una cuadrícula diminuta de doce por doce píxeles.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "12 × 12",
+      "sync": "doce"
+     }
+    ],
+    "result": {
+     "value": 144,
+     "label": "píxeles por emoji",
+     "sync": "píxeles"
+    }
+   }
+  },
+  {
+   "texto": "Hoy, ese pequeño set original es parte de la colección del Museo de Arte Moderno de Nueva York.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "MoMA",
+    "size": 280,
+    "sub": "en la colección del museo",
+    "sync": "Museo"
+   }
+  },
+  {
+   "texto": "Y en septiembre de dos mil veinticinco, Unicode ya tenía tres mil novecientos cincuenta y tres emoji.",
+   "visual": {
+    "tipo": "counter",
+    "to": 3953,
+    "label": "emoji en Unicode (sept 2025)",
+    "sync": "tres"
+   }
+  },
+  {
+   "texto": "De ciento setenta y seis a casi cuatro mil. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "176",
+     "A",
+     "3.953."
+    ],
+    "syncs": [
+     null,
+     "casi",
+     "cuatro"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

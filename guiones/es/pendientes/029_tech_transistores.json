@@ -1,0 +1,118 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "De 2.300 transistores a 208 mil millones 🔬",
+ "descripcion": "El microprocesador Intel 4004 (1971) tenía 2.300 transistores. Los chips Blackwell de NVIDIA tienen 208 mil millones, unas 90 millones de veces más.",
+ "hashtags": "#tecnologia #chips #hardware #computadoras #WhiteHole #reels",
+ "fuentes": [
+  "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html",
+  "https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/"
+ ],
+ "escenas": [
+  {
+   "texto": "En mil novecientos setenta y uno, un procesador completo tenía apenas dos mil trescientos transistores.",
+   "visual": {
+    "tipo": "counter",
+    "to": 2300,
+    "label": "transistores · Intel 4004",
+    "note": "1971",
+    "note_sync": "setenta",
+    "sync": "dos"
+   }
+  },
+  {
+   "texto": "El Intel cuatro mil cuatro era del tamaño de una uña pequeña, con líneas de diez micras.",
+   "visual": {
+    "tipo": "card",
+    "title": "INTEL 4004",
+    "tag": "1971",
+    "panel": {
+     "label": "Ancho de los circuitos",
+     "value": "10 micras",
+     "progress": 0.35,
+     "color": "warm",
+     "sync": "uña",
+     "value_sync": "diez"
+    }
+   }
+  },
+  {
+   "texto": "Hoy, un chip Blackwell de NVIDIA tiene doscientos ocho mil millones de transistores.",
+   "visual": {
+    "tipo": "counter",
+    "to": 208,
+    "suffix": " mil millones",
+    "label": "transistores · NVIDIA Blackwell",
+    "sync": "doscientos"
+   }
+  },
+  {
+   "texto": "Haz la cuenta: son unas noventa millones de veces más transistores en un solo chip.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "208.000.000.000",
+      "sync": "Haz"
+     },
+     {
+      "text": "÷ 2.300",
+      "sync": "cuenta"
+     }
+    ],
+    "result": {
+     "value": 90,
+     "prefix": "≈",
+     "suffix": " millones ×",
+     "label": "más transistores",
+     "sync": "noventa"
+    }
+   }
+  },
+  {
+   "texto": "En unos cincuenta años, los chips pasaron de miles de interruptores a cientos de miles de millones.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1971",
+     "value": "2.300",
+     "sub": "transistores",
+     "color": "grey",
+     "sync": "miles"
+    },
+    "right": {
+     "label": "HOY",
+     "value": "208 mil M",
+     "sub": "transistores",
+     "color": "blue",
+     "sync": "cientos"
+    }
+   }
+  },
+  {
+   "texto": "De miles a miles de millones en una vida. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "DE MILES",
+     "A MILES",
+     "DE MILLONES."
+    ],
+    "syncs": [
+     null,
+     "miles",
+     "vida"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

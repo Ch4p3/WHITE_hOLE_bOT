@@ -1,0 +1,130 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "El primer disco duro pesaba más de una tonelada 💾",
+ "descripcion": "El IBM 350 RAMAC (1956) tenía cincuenta discos de 24 pulgadas, pesaba más de una tonelada y guardaba 5 millones de caracteres, unos 3,75 MB. Se alquilaba por 750 dólares al mes.",
+ "hashtags": "#tecnologia #historia #computadoras #discoduro #WhiteHole #reels",
+ "fuentes": [
+  "https://www.computerhistory.org/storageengine/first-commercial-hard-disk-drive-shipped/",
+  "https://www.tomshardware.com/pc-components/hdds/ibm-announced-the-worlds-first-hdd-the-3-75mb-ramac-350-disk-storage-unit-69-years-ago-today-unit-weighed-more-than-a-ton-50-platters-ran-at-1-200-rpm"
+ ],
+ "escenas": [
+  {
+   "texto": "El primer disco duro pesaba más de una tonelada, y guardaba menos de cuatro megabytes.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "el primer disco duro",
+    "word": "1 TONELADA",
+    "size": 200,
+    "sub": "para 3,75 MB",
+    "sync": "tonelada"
+   }
+  },
+  {
+   "texto": "IBM lo entregó en mil novecientos cincuenta y seis, como parte de la computadora RAMAC.",
+   "visual": {
+    "tipo": "card",
+    "title": "IBM 350",
+    "tag": "1956",
+    "panel": {
+     "label": "Primer disco duro comercial",
+     "value": "RAMAC",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "entregó",
+     "value_sync": "RAMAC"
+    }
+   }
+  },
+  {
+   "texto": "Por dentro tenía cincuenta discos de metal, de veinticuatro pulgadas, girando a mil doscientas vueltas por minuto.",
+   "visual": {
+    "tipo": "counter",
+    "to": 50,
+    "label": "discos de 24 pulgadas",
+    "note": "1.200 rpm",
+    "note_sync": "girando",
+    "sync": "cincuenta"
+   }
+  },
+  {
+   "texto": "Todo eso guardaba cinco millones de caracteres. Unos tres coma setenta y cinco megabytes.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "5.000.000 caracteres",
+      "sync": "cinco"
+     }
+    ],
+    "result": {
+     "value": 3.75,
+     "decimals": 2,
+     "suffix": " MB",
+     "label": "en total",
+     "sync": "tres"
+    }
+   }
+  },
+  {
+   "texto": "Las empresas lo alquilaban por setecientos cincuenta dólares al mes.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "$750",
+    "size": 280,
+    "sub": "al mes (alquiler)",
+    "sync": "setecientos"
+   }
+  },
+  {
+   "texto": "Hoy, una tarjeta de memoria de un terabyte cabe en la punta del dedo, y guarda más de doscientas sesenta mil veces más.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1956",
+     "value": "3,75 MB",
+     "sub": "más de 1 tonelada",
+     "color": "grey",
+     "sync": "Hoy"
+    },
+    "right": {
+     "label": "HOY",
+     "value": "1 TB",
+     "sub": "tarjeta de memoria",
+     "color": "blue",
+     "sync": "terabyte"
+    },
+    "badge": {
+     "top": "",
+     "bottom": "×266K",
+     "sync": "veces"
+    }
+   }
+  },
+  {
+   "texto": "De una tonelada a la punta del dedo. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "DE UNA",
+     "TONELADA",
+     "AL DEDO."
+    ],
+    "syncs": [
+     null,
+     "tonelada",
+     "dedo"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

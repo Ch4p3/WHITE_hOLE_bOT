@@ -1,0 +1,102 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Más o menos 1 de cada 10 claves es 1234 🔢",
+ "descripcion": "Un análisis de DataGenetics de 2012 sobre 3,4 millones de claves de 4 dígitos encontró que 1234 era el 10,7 % de todas, y que las 20 más comunes sumaban el 26,8 %. La menos usada fue 8068.",
+ "hashtags": "#ciberseguridad #seguridad #tecnologia #claves #WhiteHole #reels",
+ "fuentes": [
+  "https://www.schneier.com/blog/archives/2012/09/analysis_of_pin.html",
+  "https://www.npr.org/2012/09/20/161502081/your-pin-may-not-be-uncrackable-after-all"
+ ],
+ "escenas": [
+  {
+   "texto": "Más o menos una de cada diez claves de cuatro dígitos es la misma: uno, dos, tres, cuatro.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1234",
+    "size": 300,
+    "sub": "≈ 1 de cada 10 claves",
+    "sync": "misma"
+   }
+  },
+  {
+   "texto": "Una clave de cuatro dígitos tiene diez mil combinaciones posibles.",
+   "visual": {
+    "tipo": "counter",
+    "to": 10000,
+    "label": "claves posibles de 4 dígitos",
+    "sync": "diez"
+   }
+  },
+  {
+   "texto": "Pero un análisis de dos mil doce, con tres coma cuatro millones de claves reales, encontró que uno dos tres cuatro sola era el diez coma siete por ciento.",
+   "visual": {
+    "tipo": "counter",
+    "to": 10.7,
+    "decimals": 1,
+    "suffix": " %",
+    "label": "de las claves eran 1234",
+    "note": "3,4 millones de claves analizadas",
+    "note_sync": "análisis",
+    "sync": "sola"
+   }
+  },
+  {
+   "texto": "Las veinte claves más usadas sumaban casi el veintisiete por ciento de todas.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Las 20 más usadas",
+      "value": 26.8,
+      "value_text": "26,8 %",
+      "color": "warm",
+      "sync": "veinte"
+     },
+     {
+      "label": "Las otras 9.980",
+      "value": 73.2,
+      "value_text": "73,2 %",
+      "color": "grey",
+      "sync": "todas"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "¿Y la menos usada en ese estudio? Ocho, cero, seis, ocho.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "la menos usada en el estudio",
+    "word": "8068",
+    "size": 300,
+    "sync": "Ocho"
+   }
+  },
+  {
+   "texto": "Si tu clave está en esta lista, cámbiala. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "SI ESTÁ",
+     "EN LA LISTA,",
+     "CÁMBIALA."
+    ],
+    "syncs": [
+     null,
+     "lista",
+     "cámbiala"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

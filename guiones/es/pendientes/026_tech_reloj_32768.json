@@ -1,0 +1,106 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Tu reloj cuenta hasta 32.768 cada segundo ⌚",
+ "descripcion": "El cristal de cuarzo de un reloj vibra 32.768 veces por segundo. Es 2 elevado a la 15, así que dividirlo a la mitad 15 veces da exactamente un pulso por segundo.",
+ "hashtags": "#tecnologia #electronica #relojes #matematicas #WhiteHole #reels",
+ "fuentes": [
+  "https://ele.kyocera.com/en/technical/xtal_32khz"
+ ],
+ "escenas": [
+  {
+   "texto": "Un reloj de cuarzo cuenta hasta treinta y dos mil setecientos sesenta y ocho, cada segundo.",
+   "visual": {
+    "tipo": "counter",
+    "to": 32768,
+    "label": "vibraciones por segundo",
+    "sync": "treinta"
+   }
+  },
+  {
+   "texto": "Adentro hay un cristal de cuarzo diminuto. La electricidad lo hace vibrar justo a esa frecuencia.",
+   "visual": {
+    "tipo": "card",
+    "title": "CUARZO",
+    "tag": "32,768 kHz",
+    "panel": {
+     "label": "Un cristal diminuto que vibra",
+     "value": "32.768 Hz",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "cristal",
+     "value_sync": "frecuencia"
+    }
+   }
+  },
+  {
+   "texto": "¿Por qué un número tan raro? Porque es dos elevado a la quince.",
+   "visual": {
+    "tipo": "formula",
+    "tex": "2^{15} = 32768",
+    "size": 80,
+    "sync": "Porque",
+    "sub": "una potencia de dos",
+    "sub_sync": "quince"
+   }
+  },
+  {
+   "texto": "Divídelo a la mitad quince veces, y te queda exactamente un pulso por segundo.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "32.768 ÷ 2 ÷ 2 ÷ 2 …",
+      "sync": "Divídelo"
+     },
+     {
+      "text": "(15 veces)",
+      "color": "grey",
+      "sync": "quince"
+     }
+    ],
+    "result": {
+     "value": 1,
+     "suffix": " pulso/s",
+     "label": "un tic por segundo",
+     "sync": "pulso"
+    }
+   }
+  },
+  {
+   "texto": "Partir a la mitad es facilísimo para los circuitos digitales, así que ese pulso mueve el segundero.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "TIC",
+    "size": 300,
+    "sub": "1 pulso = 1 segundo",
+    "sync": "pulso"
+   }
+  },
+  {
+   "texto": "Treinta y dos mil vibraciones, un tic. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "32.768",
+     "VIBRACIONES,",
+     "UN TIC."
+    ],
+    "syncs": [
+     null,
+     "vibraciones",
+     "tic"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

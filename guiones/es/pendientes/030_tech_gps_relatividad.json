@@ -1,0 +1,119 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Sin la relatividad, tu GPS fallaría 10 km por día 🛰️",
+ "descripcion": "Los relojes de los satélites GPS se adelantan 45 microsegundos al día por la menor gravedad y se atrasan 7 por su velocidad. Sin corregirlo, esos 38 µs netos sumarían unos 10 km de error por día.",
+ "hashtags": "#gps #fisica #relatividad #ciencia #tecnologia #WhiteHole #reels",
+ "fuentes": [
+  "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps"
+ ],
+ "escenas": [
+  {
+   "texto": "Sin la relatividad de Einstein, tu G P S se equivocaría unos diez kilómetros más cada día.",
+   "visual": {
+    "tipo": "counter",
+    "to": 10,
+    "suffix": " km",
+    "label": "de error extra por día",
+    "sync": "diez"
+   }
+  },
+  {
+   "texto": "Los satélites G P S llevan relojes muy precisos, y esos relojes no marchan al mismo ritmo que los de la Tierra.",
+   "visual": {
+    "tipo": "card",
+    "title": "GPS",
+    "tag": "RELOJES ATÓMICOS",
+    "panel": {
+     "label": "Reloj del satélite vs reloj en tierra",
+     "value": "no van iguales",
+     "progress": 0.5,
+     "color": "warm",
+     "sync": "satélites",
+     "value_sync": "ritmo"
+    }
+   }
+  },
+  {
+   "texto": "Allá arriba la gravedad es menor, y eso los adelanta cuarenta y cinco microsegundos al día.",
+   "visual": {
+    "tipo": "counter",
+    "to": 45,
+    "prefix": "+",
+    "suffix": " µs",
+    "label": "al día · menos gravedad",
+    "sync": "cuarenta"
+   }
+  },
+  {
+   "texto": "Su velocidad los atrasa unos siete microsegundos.",
+   "visual": {
+    "tipo": "counter",
+    "to": 7,
+    "prefix": "−",
+    "suffix": " µs",
+    "label": "al día · velocidad",
+    "color": "warm",
+    "sync": "siete"
+   }
+  },
+  {
+   "texto": "Resultado: treinta y ocho microsegundos adelantados, todos los días.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "+45 µs",
+      "sync": "Resultado"
+     },
+     {
+      "text": "−7 µs",
+      "sync": "treinta"
+     }
+    ],
+    "result": {
+     "value": 38,
+     "prefix": "+",
+     "suffix": " µs",
+     "label": "al día",
+     "sync": "ocho"
+    }
+   }
+  },
+  {
+   "texto": "Parece poquísimo, pero el G P S funciona midiendo tiempos, así que los ingenieros corrigen los relojes.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "CORREGIDO",
+    "size": 210,
+    "sub": "por la relatividad",
+    "sync": "corrigen"
+   }
+  },
+  {
+   "texto": "La relatividad está en tu bolsillo. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "LA RELATIVIDAD",
+     "ESTÁ EN TU",
+     "BOLSILLO."
+    ],
+    "syncs": [
+     null,
+     "está",
+     "bolsillo"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

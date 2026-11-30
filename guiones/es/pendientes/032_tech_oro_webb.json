@@ -1,0 +1,109 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "El espejo dorado del Webb usa solo 50 gramos de oro ✨",
+ "descripcion": "El espejo de 6,6 metros del telescopio espacial James Webb tiene 18 segmentos cubiertos de oro. La capa mide unos 100 nanómetros y el oro total es de unos 50 gramos, más o menos lo que pesa una pelota de golf.",
+ "hashtags": "#espacio #nasa #jwst #telescopio #ciencia #WhiteHole #reels",
+ "fuentes": [
+  "https://science.nasa.gov/mission/webb/science-overview/science-explainers/telescope-overview"
+ ],
+ "escenas": [
+  {
+   "texto": "El enorme espejo dorado del telescopio James Webb usa apenas unos cincuenta gramos de oro.",
+   "visual": {
+    "tipo": "counter",
+    "to": 50,
+    "prefix": "≈",
+    "suffix": " g",
+    "label": "de oro en todos los espejos del Webb",
+    "sync": "cincuenta"
+   }
+  },
+  {
+   "texto": "Menos de dos onzas. Más o menos lo que pesa una pelota de golf.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1 PELOTA DE GOLF",
+    "size": 150,
+    "sub": "más o menos el mismo peso",
+    "sync": "golf"
+   }
+  },
+  {
+   "texto": "El espejo principal mide seis coma seis metros, y está hecho de dieciocho segmentos hexagonales.",
+   "visual": {
+    "tipo": "counter",
+    "to": 6.6,
+    "decimals": 1,
+    "suffix": " m",
+    "label": "espejo principal",
+    "note": "18 segmentos hexagonales",
+    "note_sync": "dieciocho",
+    "sync": "seis"
+   }
+  },
+  {
+   "texto": "Y la capa de oro mide apenas unos cien nanómetros de grosor.",
+   "visual": {
+    "tipo": "counter",
+    "to": 100,
+    "suffix": " nm",
+    "label": "grosor de la capa de oro",
+    "sync": "cien"
+   }
+  },
+  {
+   "texto": "Se usa oro porque refleja muy bien la luz infrarroja.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "INFRARROJO",
+    "size": 200,
+    "sub": "el oro lo refleja muy bien",
+    "sync": "infrarroja"
+   }
+  },
+  {
+   "texto": "Un parasol del tamaño de una cancha de tenis, con cinco capas, mantiene frío el telescopio.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "PARASOL",
+     "value": "5 capas",
+     "color": "blue",
+     "sync": "parasol"
+    },
+    "right": {
+     "label": "TAMAÑO",
+     "value": "cancha de tenis",
+     "color": "warm",
+     "sync": "tenis"
+    }
+   }
+  },
+  {
+   "texto": "Una pelota de golf de oro para ver el espacio como nunca. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "UNA PELOTA",
+     "DE ORO,",
+     "UNA NUEVA VISTA."
+    ],
+    "syncs": [
+     null,
+     "oro",
+     "nunca"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

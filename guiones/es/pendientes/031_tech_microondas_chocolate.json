@@ -1,0 +1,118 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Una chocolatina derretida llevó al horno microondas 🍫",
+ "descripcion": "En 1946, el ingeniero Percy Spencer notó que una chocolatina en su bolsillo se derritió cerca de un magnetrón. El primer microondas comercial, el Radarange de 1947, medía unos 1,8 m, pesaba unos 340 kg y costaba unos 5.000 dólares.",
+ "hashtags": "#inventos #historia #ciencia #tecnologia #WhiteHole #reels",
+ "fuentes": [
+  "https://spectrum.ieee.org/a-history-of-the-microwave-oven",
+  "https://en.wikipedia.org/wiki/Percy_Spencer",
+  "https://lemelson.mit.edu/resources/percy-spencer"
+ ],
+ "escenas": [
+  {
+   "texto": "El horno microondas empezó con una chocolatina derretida.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "DERRETIDA",
+    "size": 220,
+    "sub": "chocolatina → microondas",
+    "sync": "derretida"
+   }
+  },
+  {
+   "texto": "En mil novecientos cuarenta y seis, el ingeniero Percy Spencer estaba junto a un magnetrón, una pieza de radar, y el chocolate de su bolsillo se derritió.",
+   "visual": {
+    "tipo": "card",
+    "title": "MAGNETRÓN",
+    "tag": "1946",
+    "panel": {
+     "label": "Pieza de radar · ingeniero Percy Spencer",
+     "value": "chocolate derretido",
+     "progress": 0.8,
+     "color": "warm",
+     "sync": "magnetrón",
+     "value_sync": "chocolate"
+    }
+   }
+  },
+  {
+   "texto": "Entonces probó con granos de maíz. Explotaron. Las primeras palomitas de microondas.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "¡POP!",
+    "size": 300,
+    "sub": "las primeras palomitas",
+    "sync": "Explotaron"
+   }
+  },
+  {
+   "texto": "El primer microondas comercial, el Radarange, salió en mil novecientos cuarenta y siete.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "RADARANGE",
+     "1947"
+    ],
+    "colors": [
+     "white",
+     "blue"
+    ],
+    "sync": "Radarange"
+   }
+  },
+  {
+   "texto": "Medía casi dos metros de alto, y pesaba unos trescientos cuarenta kilos.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ALTURA",
+     "value": "≈1,8 m",
+     "color": "blue",
+     "sync": "metros"
+    },
+    "right": {
+     "label": "PESO",
+     "value": "≈340 kg",
+     "color": "warm",
+     "sync": "trescientos"
+    }
+   }
+  },
+  {
+   "texto": "Y costaba unos cinco mil dólares.",
+   "visual": {
+    "tipo": "counter",
+    "to": 5000,
+    "prefix": "≈$",
+    "label": "precio en 1947",
+    "sync": "cinco"
+   }
+  },
+  {
+   "texto": "Un accidente con un dulce, hoy en millones de cocinas. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "UN ACCIDENTE",
+     "CON UN DULCE,",
+     "HOY EN TODAS."
+    ],
+    "syncs": [
+     null,
+     "dulce",
+     "cocinas"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

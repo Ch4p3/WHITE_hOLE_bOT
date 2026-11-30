@@ -1,0 +1,114 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "El primer mensaje de texto fueron solo 2 palabras 📱",
+ "descripcion": "El 3 de diciembre de 1992, el ingeniero Neil Papworth, de 22 años, envió el primer SMS, \"Merry Christmas\" (Feliz Navidad), desde una computadora a un celular. Los primeros mensajes tenían un límite de 160 caracteres.",
+ "hashtags": "#tecnologia #historia #sms #celular #WhiteHole #reels",
+ "fuentes": [
+  "https://www.vodafone.com/news/technology/25-anniversary-text-message",
+  "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+ ],
+ "escenas": [
+  {
+   "texto": "El primer mensaje de texto de la historia fueron dos palabras en inglés: Merry Christmas. Feliz Navidad.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "el primer mensaje de texto",
+    "word": "MERRY CHRISTMAS",
+    "size": 150,
+    "sub": "«Feliz Navidad»",
+    "sync": "Merry"
+   }
+  },
+  {
+   "texto": "Lo envió el tres de diciembre de mil novecientos noventa y dos Neil Papworth, un ingeniero de veintidós años.",
+   "visual": {
+    "tipo": "card",
+    "title": "PRIMER SMS",
+    "tag": "3 DIC 1992",
+    "panel": {
+     "label": "Lo envió un ingeniero de 22 años",
+     "value": "Neil Papworth",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "envió",
+     "value_sync": "Neil"
+    }
+   }
+  },
+  {
+   "texto": "Lo mandó desde una computadora al celular de un colega, porque los teléfonos todavía no podían enviar mensajes.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ENVIADO DESDE",
+     "value": "PC",
+     "sub": "una computadora",
+     "color": "blue",
+     "sync": "computadora"
+    },
+    "right": {
+     "label": "RECIBIDO EN",
+     "value": "CELULAR",
+     "sub": "aún no podía responder",
+     "color": "warm",
+     "sync": "teléfonos"
+    }
+   }
+  },
+  {
+   "texto": "Los primeros mensajes de texto tenían un límite de ciento sesenta caracteres.",
+   "visual": {
+    "tipo": "counter",
+    "to": 160,
+    "label": "caracteres como máximo",
+    "sync": "ciento"
+   }
+  },
+  {
+   "texto": "Merry Christmas, con el espacio, usó apenas quince. Corto y al grano.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "LÍMITE",
+     "value": "160",
+     "sub": "caracteres",
+     "color": "grey",
+     "sync": "Merry"
+    },
+    "right": {
+     "label": "PRIMER SMS",
+     "value": "15",
+     "sub": "caracteres usados",
+     "color": "warm",
+     "sync": "quince"
+    }
+   }
+  },
+  {
+   "texto": "Dos palabras que empezaron los mensajes de texto. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "2 PALABRAS",
+     "QUE LO",
+     "EMPEZARON."
+    ],
+    "syncs": [
+     null,
+     "palabras",
+     "empezaron"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

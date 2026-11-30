@@ -1,0 +1,100 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "La NASA solo necesita 15 decimales de pi 🥧",
+ "descripcion": "Para su navegación interplanetaria más precisa, el JPL de la NASA usa pi con 15 decimales. Incluso para medir todo el universo conocido bastarían 37.",
+ "hashtags": "#ciencia #matematicas #nasa #pi #espacio #WhiteHole #reels",
+ "fuentes": [
+  "https://www.jpl.nasa.gov/edu/news/how-many-decimals-of-pi-do-we-really-need/"
+ ],
+ "escenas": [
+  {
+   "texto": "Las computadoras han calculado billones de decimales de pi. La NASA usa solo quince.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "billones de decimales conocidos…",
+    "word": "15",
+    "size": 300,
+    "sub": "decimales que usa la NASA",
+    "sync": "quince"
+   }
+  },
+  {
+   "texto": "Para su navegación interplanetaria más precisa, el J P L usa tres coma uno cuatro uno cinco nueve dos seis cinco tres cinco ocho nueve siete nueve tres.",
+   "visual": {
+    "tipo": "formula",
+    "tex": "\\pi \\approx 3{,}141592653589793",
+    "size": 60,
+    "sync": "navegación",
+    "sub": "15 decimales",
+    "sub_sync": "tres"
+   }
+  },
+  {
+   "texto": "La Voyager uno está a unos dieciséis mil millones de millas.",
+   "visual": {
+    "tipo": "counter",
+    "to": 16,
+    "suffix": " mil millones de mi",
+    "label": "distancia de la Voyager 1",
+    "sync": "dieciséis"
+   }
+  },
+  {
+   "texto": "Con un círculo de cuarenta mil millones de millas de ancho, y quince decimales, el error en su contorno es de poco más de un centímetro y medio.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "CÍRCULO",
+     "value": "40.000 M mi",
+     "sub": "de ancho",
+     "color": "blue",
+     "sync": "círculo"
+    },
+    "right": {
+     "label": "ERROR",
+     "value": "≈1,5 cm",
+     "sub": "media pulgada",
+     "color": "warm",
+     "sync": "error"
+    }
+   }
+  },
+  {
+   "texto": "Para medir todo el universo conocido con la precisión de un átomo de hidrógeno, bastarían treinta y siete decimales.",
+   "visual": {
+    "tipo": "counter",
+    "to": 37,
+    "label": "decimales para el universo conocido",
+    "note": "al ancho de un átomo de hidrógeno",
+    "note_sync": "hidrógeno",
+    "sync": "treinta"
+   }
+  },
+  {
+   "texto": "Billones de decimales, y quince alcanzan. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "BILLONES",
+     "CONOCIDOS.",
+     "BASTAN 15."
+    ],
+    "syncs": [
+     null,
+     "decimales",
+     "alcanzan"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

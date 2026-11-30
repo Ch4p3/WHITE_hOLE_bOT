@@ -1,0 +1,103 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Los astronautas ven 16 amaneceres cada día 🌅",
+ "descripcion": "La Estación Espacial Internacional da una vuelta a la Tierra cada 90 minutos, así que en 24 horas hace 16 órbitas y pasa por 16 amaneceres y 16 atardeceres.",
+ "hashtags": "#espacio #nasa #iss #ciencia #astronautas #WhiteHole #reels",
+ "fuentes": [
+  "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+ ],
+ "escenas": [
+  {
+   "texto": "Los astronautas de la Estación Espacial Internacional ven dieciséis amaneceres cada día. Te explico por qué.",
+   "visual": {
+    "tipo": "counter",
+    "to": 16,
+    "label": "amaneceres al día",
+    "note": "Estación Espacial Internacional",
+    "note_sync": "Estación",
+    "sync": "dieciséis"
+   }
+  },
+  {
+   "texto": "La estación le da la vuelta a la Tierra más o menos cada noventa minutos.",
+   "visual": {
+    "tipo": "counter",
+    "to": 90,
+    "suffix": " min",
+    "label": "una vuelta completa",
+    "sync": "noventa"
+   }
+  },
+  {
+   "texto": "Para lograrlo, avanza unos ocho kilómetros cada segundo.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "≈8 KM",
+    "size": 240,
+    "sub": "cada segundo",
+    "sync": "ocho"
+   }
+  },
+  {
+   "texto": "Así que en veinticuatro horas completa dieciséis órbitas, con un amanecer y un atardecer en cada una.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "24 horas ÷ 90 min",
+      "sync": "veinticuatro"
+     }
+    ],
+    "result": {
+     "value": 16,
+     "label": "órbitas = 16 amaneceres",
+     "sync": "dieciséis"
+    }
+   }
+  },
+  {
+   "texto": "Cada día y cada noche allá arriba duran apenas unos cuarenta y cinco minutos. Desayuno con sol, almuerzo a oscuras.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "DÍA",
+     "value": "≈45 min",
+     "color": "warm",
+     "sync": "día"
+    },
+    "right": {
+     "label": "NOCHE",
+     "value": "≈45 min",
+     "color": "blue",
+     "sync": "noche"
+    }
+   }
+  },
+  {
+   "texto": "Dieciséis mañanas, todos los días. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "16",
+     "MAÑANAS",
+     "AL DÍA."
+    ],
+    "syncs": [
+     null,
+     "mañanas",
+     "días"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

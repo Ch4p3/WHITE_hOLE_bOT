@@ -1,0 +1,127 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología",
+ "pilar": "tech",
+ "titulo": "Muchas computadoras creen que el tiempo se acaba en 2038 ⏳",
+ "descripcion": "Los sistemas que guardan el tiempo Unix en un número de 32 bits con signo llegan a su máximo a las 03:14:07 UTC del 19 de enero de 2038. Un segundo después, el contador da la vuelta al 13 de diciembre de 1901.",
+ "hashtags": "#tecnologia #programacion #computadoras #y2038 #WhiteHole #reels",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Year_2038_problem"
+ ],
+ "escenas": [
+  {
+   "texto": "El diecinueve de enero de dos mil treinta y ocho, algunas computadoras podrían saltar a mil novecientos uno.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "19 de enero de 2038…",
+    "word": "1901",
+    "size": 280,
+    "sub": "el tiempo salta atrás",
+    "sync": "saltar"
+   }
+  },
+  {
+   "texto": "Muchos sistemas cuentan el tiempo en segundos desde el uno de enero de mil novecientos setenta.",
+   "visual": {
+    "tipo": "card",
+    "title": "TIEMPO UNIX",
+    "tag": "DESDE 1970",
+    "panel": {
+     "label": "Segundos desde el 1 de enero de 1970",
+     "value": "+1 cada segundo",
+     "progress": 0.92,
+     "color": "blue",
+     "sync": "segundos",
+     "value_sync": "setenta"
+    }
+   }
+  },
+  {
+   "texto": "Si se guarda en treinta y dos bits, ese contador llega como máximo a dos mil ciento cuarenta y siete millones de segundos.",
+   "visual": {
+    "tipo": "counter",
+    "to": 2147483647,
+    "label": "máximo de segundos en 32 bits",
+    "note": "2³¹ − 1",
+    "note_sync": "millones",
+    "sync": "máximo"
+   }
+  },
+  {
+   "texto": "El último segundo que puede guardar son las tres, catorce minutos y siete segundos, hora universal.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "el último segundo que puede guardar",
+    "word": "03:14:07",
+    "size": 230,
+    "sub": "UTC · 19 ene 2038",
+    "sync": "último"
+   }
+  },
+  {
+   "texto": "Un segundo después, el número se vuelve negativo, y la fecha pasa al trece de diciembre de mil novecientos uno.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ANTES",
+     "value": "2038",
+     "sub": "03:14:07 UTC",
+     "color": "blue",
+     "sync": "Un"
+    },
+    "right": {
+     "label": "DESPUÉS",
+     "value": "1901",
+     "sub": "13 dic, 20:45:52",
+     "color": "warm",
+     "sync": "diciembre"
+    },
+    "badge": {
+     "top": "",
+     "bottom": "+1 s",
+     "sync": "negativo"
+    }
+   }
+  },
+  {
+   "texto": "La solución son sesenta y cuatro bits, que alcanzan para miles de millones de años. La mayoría de los sistemas nuevos ya los usan.",
+   "visual": {
+    "tipo": "title",
+    "pre": "la solución",
+    "lines": [
+     "64 BITS",
+     "= ARREGLADO"
+    ],
+    "colors": [
+     "blue",
+     "white"
+    ],
+    "sync": "sesenta"
+   }
+  },
+  {
+   "texto": "Un contador pequeño con una fecha límite enorme. Sígueme para más secretos de la tecnología.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "UN CONTADOR",
+     "PEQUEÑO,",
+     "FECHA LÍMITE."
+    ],
+    "syncs": [
+     null,
+     "pequeño",
+     "límite"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

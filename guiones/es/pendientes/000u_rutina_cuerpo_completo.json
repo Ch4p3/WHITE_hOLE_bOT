@@ -1,0 +1,139 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Rutinas",
+ "titulo": "Rutina de cuerpo completo en casa: 4 ejercicios, unos 15 minutos 🏠",
+ "descripcion": "Sentadilla, flexiones, puente y plancha. 3 series, 1 minuto de descanso, 2 o 3 veces por semana (la OMS pide fuerza al menos 2 días). Guárdala y escribe HECHO cuando la hagas 👇",
+ "hashtags": "#rutina #ejercicioencasa #cuerpocompleto #fitness #sinpesas #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://www.who.int/initiatives/behealthy/physical-activity",
+  "https://pubmed.ncbi.nlm.nih.gov/28834797/"
+ ],
+ "escenas": [
+  {
+   "texto": "Rutina de cuerpo completo en casa, sin pesas. Guárdala.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.4,
+    "pastilla": "RUTINA",
+    "titulo": "CUERPO COMPLETO",
+    "sub": "4 ejercicios · sin pesas",
+    "sub_sync": "pesas"
+   }
+  },
+  {
+   "texto": "Uno: sentadilla. Tres series de doce. Baja como si te sentaras en una silla.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.8,
+    "pastilla": "1 · 3 × 12",
+    "titulo": "SENTADILLA",
+    "sub": "como sentarte en una silla",
+    "sub_sync": "silla",
+    "brillo": [
+     "piernas",
+     "gluteos"
+    ],
+    "brillo_sync": "sentadilla"
+   }
+  },
+  {
+   "texto": "Dos: flexiones. Tres series de ocho. Si cuestan, con las rodillas en el piso.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.5,
+    "pastilla": "2 · 3 × 8",
+    "titulo": "FLEXIONES",
+    "sub": "o de rodillas",
+    "sub_sync": "rodillas",
+    "brillo": [
+     "pecho",
+     "brazos"
+    ],
+    "brillo_sync": "flexiones"
+   }
+  },
+  {
+   "texto": "Tres: puente de glúteo. Tres series de quince, apretando arriba.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "puente",
+    "ritmo": 1.5,
+    "colchoneta": true,
+    "pastilla": "3 · 3 × 15",
+    "titulo": "PUENTE",
+    "sub": "aprieta arriba",
+    "sub_sync": "apretando",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "puente"
+   }
+  },
+  {
+   "texto": "Cuatro: plancha. Tres veces treinta segundos, con el cuerpo recto.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "colchoneta": true,
+    "pastilla": "4 · 3 × 30 s",
+    "titulo": "PLANCHA",
+    "brillo": [
+     "abdomen"
+    ],
+    "brillo_sync": "plancha",
+    "cronometro": {
+     "hasta": 30,
+     "dur": 2.5,
+     "x": 820,
+     "y": 760,
+     "sync": "treinta"
+    }
+   }
+  },
+  {
+   "texto": "Descansa un minuto entre series. Hazla dos o tres veces por semana.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "feliz",
+    "titulo": "1 MIN DE DESCANSO",
+    "titulo_size": 100,
+    "sub": "2–3 veces por semana",
+    "sub_sync": "semana"
+   }
+  },
+  {
+   "texto": "¿Ya es fácil? Haz más repeticiones, baja más lento, o súmale una mochila con peso.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 2.2,
+    "pastilla": "EL TRUCO",
+    "titulo": "SÚBELE",
+    "sub": "más reps · lento · mochila",
+    "sub_sync": "repeticiones"
+   }
+  },
+  {
+   "texto": "Cuando la hagas, escribe HECHO en los comentarios.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿LA HACES HOY?",
+    "boton": "ESCRIBE HECHO",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

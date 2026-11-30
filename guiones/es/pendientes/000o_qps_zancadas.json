@@ -1,0 +1,118 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "¿Qué pasa si…?",
+ "titulo": "¿Qué pasa si haces zancadas todos los días? 🦵",
+ "descripcion": "Qué músculos trabajas, por qué te tambaleas al principio y cómo subirle cuando ya es fácil. ¿Cuántas haces seguidas? 👇",
+ "hashtags": "#zancadas #piernas #gluteos #ejercicio #quepasasi #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://www.who.int/initiatives/behealthy/physical-activity",
+  "https://pubmed.ncbi.nlm.nih.gov/28834797/"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasa si haces zancadas todos los días? Este ejercicio es más duro de lo que parece.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "zancada",
+    "ritmo": 1.5,
+    "titulo": "¿ZANCADAS DIARIAS?",
+    "contador": {
+     "hasta": 20,
+     "x": 300,
+     "y": 760,
+     "inicio": 1
+    }
+   }
+  },
+  {
+   "texto": "Trabajas los cuádriceps y los glúteos, pero con una pierna a la vez.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "zancada",
+    "ritmo": 1.6,
+    "titulo": "LO QUE TRABAJAS",
+    "etiquetas": [
+     {
+      "texto": "CUÁDRICEPS",
+      "parte": "piernas",
+      "lado": "der",
+      "dy": -260,
+      "sync": "cuádriceps"
+     },
+     {
+      "texto": "GLÚTEOS",
+      "parte": "gluteos",
+      "lado": "izq",
+      "dy": -260,
+      "sync": "glúteos"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Por eso también entrenas el equilibrio. Al principio te vas a tambalear, y es normal.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "zancada",
+    "ritmo": 1.8,
+    "titulo": "EQUILIBRIO",
+    "sub": "al principio tambaleas",
+    "sub_sync": "tambalear"
+   }
+  },
+  {
+   "texto": "Primera semana: agujetas, sobre todo en los glúteos. Bajar escaleras se siente.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "pastilla": "SEMANA 1",
+    "titulo": "AGUJETAS",
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "Ojo: no hace falta hacerlas todos los días. La Organización Mundial de la Salud recomienda fuerza al menos dos días por semana.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "¿TODOS LOS DÍAS?",
+    "sub": "OMS: fuerza 2+ días por semana",
+    "sub_sync": "Organización"
+   }
+  },
+  {
+   "texto": "Cuando diez por pierna sean fáciles, súbele: baja más lento, haz una pausa abajo, o carga una mochila.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "zancada",
+    "ritmo": 2.2,
+    "titulo": "SÚBELE",
+    "sub": "lento · pausa · mochila",
+    "sub_sync": "lento",
+    "brillo": [
+     "piernas",
+     "gluteos"
+    ],
+    "brillo_sync": "súbele"
+   }
+  },
+  {
+   "texto": "¿Cuántas haces seguidas sin parar? Escríbelo en los comentarios y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿CUÁNTAS HACES?",
+    "boton": "TU NÚMERO",
+    "boton_sync": "escríbelo"
+   }
+  }
+ ]
+}

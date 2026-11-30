@@ -1,0 +1,89 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Ciencia del ejercicio",
+ "titulo": "A los 90 años ganaron 174 % de fuerza en 8 semanas 💪",
+ "descripcion": "En 1990, diez residentes de un hogar de cuidado en Boston, de unos 90 años, entrenaron fuerza con supervisión 8 semanas: su fuerza subió en promedio 174 %. Nunca es tarde 👇",
+ "hashtags": "#fuerza #adultosmayores #ejercicio #nuncaestarde #ciencia #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/2342214/",
+  "https://www.hebrewseniorlife.org/blog/study-redefined-how-we-view-strength-training-and-aging"
+ ],
+ "escenas": [
+  {
+   "texto": "Diez personas de unos noventa años empezaron a entrenar con pesas. ¿Qué crees que pasó?",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "¿A LOS 90 AÑOS?",
+    "sub": "10 personas",
+    "sub_sync": "Diez"
+   }
+  },
+  {
+   "texto": "Fue un estudio de mil novecientos noventa, en un hogar de cuidado en Boston, con entrenamiento supervisado.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "pastilla": "ESTUDIO · 1990",
+    "titulo": "CON SUPERVISIÓN",
+    "sub": "hogar de cuidado en Boston",
+    "sub_sync": "Boston"
+   }
+  },
+  {
+   "texto": "En solo ocho semanas, la fuerza de sus piernas aumentó en promedio ciento setenta y cuatro por ciento.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "+174% DE FUERZA",
+    "titulo_sync": "ciento",
+    "sub": "en 8 semanas",
+    "sub_sync": "ocho",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "piernas"
+   }
+  },
+  {
+   "texto": "Y caminaban más rápido: cuarenta y ocho por ciento más en una prueba de marcha.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "ritmo": 0.9,
+    "titulo": "+48% AL CAMINAR",
+    "titulo_sync": "cuarenta",
+    "sub": "prueba de marcha",
+    "sub_sync": "prueba"
+   }
+  },
+  {
+   "texto": "Lo honesto: eran solo diez personas. Pero cambió la idea de que a cierta edad ya no se puede.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "LO HONESTO",
+    "sub": "solo 10 personas",
+    "sub_sync": "solo"
+   }
+  },
+  {
+   "texto": "Nunca es tarde para empezar. Compártelo con alguien que lo necesite, y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "NUNCA ES TARDE",
+    "boton": "COMPÁRTELO",
+    "boton_sync": "compártelo"
+   }
+  }
+ ]
+}

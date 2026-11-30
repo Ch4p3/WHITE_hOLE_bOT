@@ -1,0 +1,92 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Ciencia del ejercicio",
+ "titulo": "¿Pesas ligeras o pesadas para ganar músculo? 🏋️",
+ "descripcion": "Una revisión de estudios: con cargas bajas o altas el músculo creció parecido, si se llega cerca del fallo. La carga alta da más fuerza máxima. ¿Entrenas en casa o en el gym? 👇",
+ "hashtags": "#musculo #pesas #ejercicioencasa #fitness #ciencia #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/28834797/"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Para ganar músculo necesitas pesas pesadas? No necesariamente.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "¿LIGERAS O PESADAS?",
+    "titulo_size": 100
+   }
+  },
+  {
+   "texto": "Una revisión de estudios comparó cargas bajas, de muchas repeticiones, contra cargas altas, de pocas.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "pastilla": "LA CIENCIA",
+    "titulo": "MUCHAS REPS VS POCAS",
+    "titulo_size": 96,
+    "sub": "carga baja · carga alta",
+    "sub_sync": "bajas"
+   }
+  },
+  {
+   "texto": "El músculo creció parecido en los dos casos, siempre que se llegara cerca del fallo: cuando ya no puedes hacer otra repetición.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.6,
+    "titulo": "CRECIÓ PARECIDO",
+    "titulo_sync": "creció",
+    "sub": "si llegas cerca del fallo",
+    "sub_sync": "fallo",
+    "sudor": true,
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "fallo"
+   }
+  },
+  {
+   "texto": "La diferencia: con peso alto ganas más fuerza máxima.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "MÁS FUERZA MÁXIMA",
+    "titulo_size": 100,
+    "titulo_sync": "diferencia",
+    "sub": "con peso alto",
+    "sub_sync": "alto"
+   }
+  },
+  {
+   "texto": "Así que en casa, con tu propio peso o una mochila, también puedes crecer. La clave es llegar cerca del límite.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.3,
+    "pastilla": "EN CASA",
+    "titulo": "TAMBIÉN SIRVE",
+    "sub": "la clave: cerca del límite",
+    "sub_sync": "clave"
+   }
+  },
+  {
+   "texto": "¿Entrenas en casa o en el gimnasio? Escríbelo en los comentarios y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿CASA O GYM?",
+    "boton": "ESCRÍBELO",
+    "boton_sync": "escríbelo"
+   }
+  }
+ ]
+}

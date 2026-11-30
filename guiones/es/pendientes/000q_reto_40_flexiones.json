@@ -1,0 +1,98 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Retos",
+ "titulo": "¿Cuántas flexiones puedes hacer? Un estudio de Harvard se fijó en el 40 💪",
+ "descripcion": "En más de 1.100 bomberos, los que hacían más de 40 flexiones tuvieron 96 % menos problemas del corazón en 10 años que los que hacían menos de 10. Es una asociación, no una garantía. ¿Cuántas haces tú? 👇",
+ "hashtags": "#flexiones #reto #fitness #corazon #ejercicio #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://hsph.harvard.edu/news/push-up-capacity-cardiovascular-disease-events-men/",
+  "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2724778"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Cuántas flexiones seguidas puedes hacer? Un estudio de Harvard se fijó en ese número.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.0,
+    "titulo": "¿CUÁNTAS PUEDES?",
+    "contador": {
+     "hasta": 40,
+     "x": 540,
+     "y": 800
+    }
+   }
+  },
+  {
+   "texto": "Siguieron a más de mil bomberos, todos hombres, durante diez años.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "pastilla": "ESTUDIO",
+    "titulo": "1.104 BOMBEROS",
+    "sub": "seguidos 10 años",
+    "sub_sync": "diez"
+   }
+  },
+  {
+   "texto": "Los que hacían más de cuarenta flexiones tuvieron noventa y seis por ciento menos problemas del corazón que los que hacían menos de diez.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.2,
+    "titulo": "+40 FLEXIONES",
+    "sub": "−96% problemas del corazón",
+    "sub_sync": "noventa",
+    "brillo": [
+     "pecho"
+    ],
+    "brillo_sync": "corazón"
+   }
+  },
+  {
+   "texto": "Lo honesto: eran bomberos, solo hombres, y es una asociación. Hacer flexiones no garantiza nada, pero es una prueba sencilla de tu forma física.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "LO HONESTO",
+    "sub": "asociación, no garantía",
+    "sub_sync": "asociación",
+    "sello": {
+     "texto": "OJO",
+     "sync": "garantiza",
+     "x": 820,
+     "y": 800
+    }
+   }
+  },
+  {
+   "texto": "¿No llegas a diez? Empieza en la pared o con las rodillas en el piso, y suma una más cada semana.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.6,
+    "titulo": "¿NO LLEGAS A 10?",
+    "sub": "pared · rodillas · +1 por semana",
+    "sub_sync": "pared"
+   }
+  },
+  {
+   "texto": "Haz la prueba hoy, escribe tu número en los comentarios, y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "HAZ LA PRUEBA",
+    "boton": "TU NÚMERO",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

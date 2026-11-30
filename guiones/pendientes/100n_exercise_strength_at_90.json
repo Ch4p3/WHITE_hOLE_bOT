@@ -1,0 +1,90 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "Exercise science",
+ "titulo": "At age 90, they gained 174% strength in 8 weeks 💪",
+ "descripcion": "In 1990, ten nursing home residents around age 90 in Boston did supervised strength training for 8 weeks. Their strength rose 174% on average. It's never too late 👇",
+ "hashtags": "#strength #aging #exercise #nevertoolate #science #shorts",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/2342214/",
+  "https://www.hebrewseniorlife.org/blog/study-redefined-how-we-view-strength-training-and-aging"
+ ],
+ "escenas": [
+  {
+   "texto": "Ten people around ninety years old started lifting weights. What do you think happened?",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "AT AGE 90?",
+    "sub": "10 people",
+    "sub_sync": "Ten"
+   }
+  },
+  {
+   "texto": "It was a study from nineteen ninety, in a Boston nursing home, with supervised training.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "pastilla": "STUDY · 1990",
+    "titulo": "SUPERVISED",
+    "sub": "a Boston nursing home",
+    "sub_sync": "Boston"
+   }
+  },
+  {
+   "texto": "In just eight weeks, their leg strength went up by one hundred seventy four percent on average.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "+174% STRENGTH",
+    "titulo_sync": "hundred",
+    "sub": "in 8 weeks",
+    "sub_sync": "eight",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "leg"
+   }
+  },
+  {
+   "texto": "And they walked faster: forty eight percent faster on a walking test.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "ritmo": 0.9,
+    "titulo": "+48% WALKING SPEED",
+    "titulo_size": 100,
+    "titulo_sync": "forty",
+    "sub": "on a walking test",
+    "sub_sync": "test"
+   }
+  },
+  {
+   "texto": "The honest part: it was only ten people. But it changed the idea that at some age it's too late.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "THE HONEST PART",
+    "sub": "only 10 people",
+    "sub_sync": "only"
+   }
+  },
+  {
+   "texto": "It's never too late to start. Share this with someone who needs it, and save this video.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "NEVER TOO LATE",
+    "boton": "SHARE IT",
+    "boton_sync": "share"
+   }
+  }
+ ]
+}

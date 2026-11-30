@@ -1,0 +1,101 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Ciencia del ejercicio",
+ "titulo": "Pensar en el músculo lo hizo crecer más 🧠",
+ "descripcion": "En un estudio de 8 semanas con 30 hombres sin experiencia, quienes pensaban en apretar el músculo hicieron crecer más el bíceps (12,4 % vs 6,9 %). En las piernas no hubo diferencia. Pruébalo 👇",
+ "hashtags": "#menteymusculo #biceps #entrenamiento #fitness #ciencia #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/29533715/"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Pensar en el músculo mientras entrenas lo hace crecer más? Un estudio lo puso a prueba.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "¿MENTE Y MÚSCULO?",
+    "accesorio": {
+     "emoji": "🧠",
+     "sync": "Pensar",
+     "dx": 200,
+     "dy": -60,
+     "size": 130
+    }
+   }
+  },
+  {
+   "texto": "Treinta hombres sin experiencia entrenaron ocho semanas. A unos les dijeron: piensa en el músculo. A otros: piensa en mover el peso.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "pastilla": "ESTUDIO · 8 SEMANAS",
+    "titulo": "DOS GRUPOS",
+    "sub": "músculo vs mover el peso",
+    "sub_sync": "peso"
+   }
+  },
+  {
+   "texto": "En el bíceps, los que pensaban en el músculo crecieron doce coma cuatro por ciento. Los otros, seis coma nueve.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "12,4% VS 6,9%",
+    "titulo_sync": "doce",
+    "sub": "crecimiento del bíceps",
+    "sub_sync": "bíceps",
+    "brillo": [
+     "brazos"
+    ],
+    "brillo_sync": "bíceps"
+   }
+  },
+  {
+   "texto": "Pero en las piernas no hubo diferencia. Y era un estudio pequeño.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.5,
+    "titulo": "EN PIERNAS: IGUAL",
+    "titulo_size": 100,
+    "titulo_sync": "piernas",
+    "sub": "estudio pequeño",
+    "sub_sync": "pequeño"
+   }
+  },
+  {
+   "texto": "Pruébalo: en cada repetición, siente cómo se aprieta el músculo que estás trabajando.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.8,
+    "pastilla": "PRUÉBALO",
+    "titulo": "SIENTE EL MÚSCULO",
+    "titulo_size": 100,
+    "titulo_sync": "siente",
+    "brillo": [
+     "pecho",
+     "brazos"
+    ],
+    "brillo_sync": "aprieta"
+   }
+  },
+  {
+   "texto": "¿Tú piensas en el músculo o en el peso? Escríbelo en los comentarios y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿MÚSCULO O PESO?",
+    "boton": "ESCRÍBELO",
+    "boton_sync": "escríbelo"
+   }
+  }
+ ]
+}

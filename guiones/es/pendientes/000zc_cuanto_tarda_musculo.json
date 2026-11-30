@@ -1,0 +1,108 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Ciencia del ejercicio",
+ "titulo": "¿En cuánto tiempo empieza a crecer el músculo? ⏳",
+ "descripcion": "Las primeras semanas la fuerza sube sobre todo porque tu sistema nervioso aprende. En un estudio con resonancia, el muslo ya había crecido a los 20 días de entrenamiento intenso. Lo visible tarda más 👇",
+ "hashtags": "#musculo #entrenamiento #constancia #fitness #ciencia #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/17053104/"
+ ],
+ "escenas": [
+  {
+   "texto": "Empezaste a entrenar. ¿Cuándo empieza a crecer el músculo de verdad?",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "sentadilla",
+    "ritmo": 1.5,
+    "titulo": "¿CUÁNDO CRECE?",
+    "cronometro": {
+     "hasta": 20,
+     "dur": 2.5,
+     "x": 820,
+     "y": 760,
+     "texto": "?",
+     "sync": "cuándo"
+    }
+   }
+  },
+  {
+   "texto": "Las primeras semanas ganas fuerza rápido, pero sobre todo porque tu sistema nervioso aprende a usar el músculo.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "pensando",
+    "pastilla": "SEMANAS 1 Y 2",
+    "titulo": "APRENDE TU CEREBRO",
+    "titulo_size": 100,
+    "titulo_sync": "nervioso",
+    "accesorio": {
+     "emoji": "🧠",
+     "sync": "nervioso",
+     "dx": 190,
+     "dy": -40,
+     "size": 130
+    }
+   }
+  },
+  {
+   "texto": "Un estudio midió el muslo con resonancia: el músculo ya había crecido a los veinte días de entrenar.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "musculo",
+    "pastilla": "ESTUDIO",
+    "titulo": "CRECIÓ A LOS 20 DÍAS",
+    "titulo_size": 96,
+    "titulo_sync": "veinte",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "muslo"
+   }
+  },
+  {
+   "texto": "Ojo: era entrenamiento intenso, tres veces por semana, y con pocas personas.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "pensando",
+    "titulo": "OJO",
+    "sub": "intenso · pocas personas",
+    "sub_sync": "intenso"
+   }
+  },
+  {
+   "texto": "Lo que ves en el espejo tarda más, normalmente meses. Por eso la constancia gana.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "parado",
+    "titulo": "LA CONSTANCIA GANA",
+    "titulo_size": 100,
+    "titulo_sync": "constancia",
+    "sub": "lo visible: meses",
+    "sub_sync": "espejo"
+   }
+  },
+  {
+   "texto": "¿Cuánto tiempo llevas entrenando? Escríbelo en los comentarios y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿CUÁNTO LLEVAS?",
+    "boton": "ESCRÍBELO",
+    "boton_sync": "escríbelo"
+   }
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Ciencia del ejercicio",
+ "titulo": "¿Cuántas series por semana para que crezca el músculo? 📊",
+ "descripcion": "Una revisión de estudios: cada serie semanal extra sumó un poco de crecimiento (≈0,37 %), y con 10 o más series por músculo a la semana el crecimiento fue casi el doble que con menos de 5. Ejemplo de plan 👇",
+ "hashtags": "#series #musculo #entrenamiento #fitness #ciencia #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/27433992/"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Cuántas series a la semana necesita un músculo para crecer?",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "¿CUÁNTAS SERIES?",
+    "sub": "por semana, por músculo",
+    "sub_sync": "semana"
+   }
+  },
+  {
+   "texto": "Una revisión de estudios encontró que cada serie extra por semana sumaba un poquito más: cerca de cero coma treinta y siete por ciento.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.3,
+    "pastilla": "LA CIENCIA",
+    "titulo": "+1 SERIE ≈ +0,37%",
+    "titulo_sync": "extra"
+   }
+  },
+  {
+   "texto": "Con diez o más series por semana, el músculo creció casi el doble que con menos de cinco.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "10+ SERIES ≈ ×2",
+    "sub": "vs menos de 5",
+    "sub_sync": "cinco"
+   }
+  },
+  {
+   "texto": "Diez series semanales es una buena meta. Por ejemplo: cinco el lunes y cinco el jueves.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.6,
+    "pastilla": "EJEMPLO",
+    "titulo": "5 LUNES + 5 JUEVES",
+    "titulo_size": 100,
+    "titulo_sync": "cinco"
+   }
+  },
+  {
+   "texto": "Si estás empezando, menos también funciona. Sube poco a poco, mientras te recuperes bien.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "feliz",
+    "titulo": "POCO A POCO",
+    "sub": "si te recuperas bien",
+    "sub_sync": "recuperes"
+   }
+  },
+  {
+   "texto": "¿Cuántas series haces por músculo? Escribe el número y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿CUÁNTAS HACES?",
+    "boton": "TU NÚMERO",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

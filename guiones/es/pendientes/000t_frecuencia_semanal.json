@@ -1,0 +1,91 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Ciencia del ejercicio",
+ "titulo": "¿Cuántas veces por semana hay que entrenar cada músculo? 📅",
+ "descripcion": "Una revisión de estudios encontró más crecimiento entrenando cada músculo al menos 2 veces por semana que 1 sola. La OMS también pide fuerza 2 días o más. Un plan fácil 👇",
+ "hashtags": "#entrenamiento #fuerza #rutina #fitness #ciencia #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/27102172/",
+  "https://www.who.int/initiatives/behealthy/physical-activity"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Cuántas veces por semana deberías entrenar cada músculo? Una revisión de estudios lo comparó.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "pensando",
+    "titulo": "¿1 O 2 VECES?",
+    "sub": "por semana, cada músculo",
+    "sub_sync": "semana"
+   }
+  },
+  {
+   "texto": "Entrenar cada músculo al menos dos veces por semana dio más crecimiento que hacerlo una sola vez.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "musculo",
+    "pastilla": "LA CIENCIA",
+    "titulo": "2 VECES > 1 VEZ",
+    "titulo_sync": "dos"
+   }
+  },
+  {
+   "texto": "Y coincide con la Organización Mundial de la Salud: ejercicios de fuerza al menos dos días por semana.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "parado",
+    "pastilla": "OMS",
+    "titulo": "FUERZA 2+ DÍAS",
+    "sub": "cada semana",
+    "sub_sync": "semana"
+   }
+  },
+  {
+   "texto": "Un plan fácil: lunes y jueves, cuerpo completo. Sentadilla, flexiones, puente y plancha.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "sentadilla",
+    "ritmo": 1.6,
+    "pastilla": "LUNES Y JUEVES",
+    "titulo": "CUERPO COMPLETO",
+    "sub": "4 ejercicios",
+    "sub_sync": "Sentadilla"
+   }
+  },
+  {
+   "texto": "Los días de en medio, descansa o camina. Ahí te recuperas para la siguiente sesión.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "caminar",
+    "ritmo": 1.2,
+    "titulo": "DÍAS DE EN MEDIO",
+    "sub": "descansa o camina",
+    "sub_sync": "camina"
+   }
+  },
+  {
+   "texto": "¿Cuántos días entrenas tú? Escribe el número en los comentarios y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿CUÁNTOS DÍAS?",
+    "boton": "TU NÚMERO",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

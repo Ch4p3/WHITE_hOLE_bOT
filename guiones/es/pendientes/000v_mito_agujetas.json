@@ -1,0 +1,97 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Mitos del gym",
+ "titulo": "Si al otro día no te duele, ¿no sirvió? MITO ❌",
+ "descripcion": "Las agujetas no son una buena medida de cuánto crece el músculo, según una revisión científica. Qué medir en su lugar 👇",
+ "hashtags": "#agujetas #mitos #fitness #entrenamiento #ciencia #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://bretcontreras.com/wp-content/uploads/Is-Postexercise-Muscle-Soreness-a-Valid-Indicator-of-Muscular-Adaptations.pdf"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Si al otro día no te duele nada, el entrenamiento no sirvió? Eso es un mito.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "cansado",
+    "titulo": "¿NO DUELE = NO SIRVE?",
+    "titulo_size": 100,
+    "sello": {
+     "texto": "MITO",
+     "sync": "mito",
+     "x": 800,
+     "y": 800
+    }
+   }
+  },
+  {
+   "texto": "Ese dolor se llama agujetas, y suele aparecer uno o dos días después, sobre todo con ejercicios nuevos.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "cansado",
+    "titulo": "AGUJETAS",
+    "titulo_color": "warm",
+    "sub": "1 o 2 días después",
+    "sub_sync": "días",
+    "sudor": true
+   }
+  },
+  {
+   "texto": "Una revisión científica concluyó que las agujetas no son una buena medida de cuánto crece el músculo.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "pensando",
+    "pastilla": "LA CIENCIA",
+    "titulo": "NO MIDEN EL CRECIMIENTO",
+    "titulo_size": 90,
+    "titulo_sync": "concluyó"
+   }
+  },
+  {
+   "texto": "Con las semanas, el cuerpo se adapta y duele menos, aunque sigas avanzando.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "musculo",
+    "titulo": "DUELE MENOS",
+    "sub": "y sigues avanzando",
+    "sub_sync": "avanzando"
+   }
+  },
+  {
+   "texto": "Mejor mide esto: ¿haces más repeticiones o levantas más peso que hace un mes?",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "sentadilla",
+    "ritmo": 1.4,
+    "pastilla": "MIDE ESTO",
+    "titulo": "¿MÁS QUE HACE UN MES?",
+    "titulo_size": 96,
+    "sub": "más reps · más peso",
+    "sub_sync": "repeticiones"
+   }
+  },
+  {
+   "texto": "¿A ti te duele al otro día? Escribe SÍ o NO en los comentarios, y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿TE DUELE?",
+    "boton": "¿SÍ O NO?",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

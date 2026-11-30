@@ -1,0 +1,97 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Ciencia del ejercicio",
+ "titulo": "¿Cuánto descansar entre series: 1 minuto o 3? ⏱️",
+ "descripcion": "En un estudio con 21 hombres entrenados durante 8 semanas, descansar 3 minutos dio más fuerza y más músculo en las piernas que descansar 1. Lo que significa para ti 👇",
+ "hashtags": "#descanso #series #entrenamiento #fitness #ciencia #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/26605807/"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Cuánto deberías descansar entre series? ¿Un minuto o tres?",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "cansado",
+    "cara": "pensando",
+    "titulo": "¿1 O 3 MINUTOS?",
+    "cronometro": {
+     "hasta": 180,
+     "dur": 3.0,
+     "x": 820,
+     "y": 760
+    }
+   }
+  },
+  {
+   "texto": "Un estudio puso a hombres entrenados a hacer la misma rutina durante ocho semanas. Unos descansaban un minuto, otros tres.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "pensando",
+    "pastilla": "ESTUDIO",
+    "titulo": "MISMA RUTINA",
+    "sub": "8 semanas · 1 vs 3 min",
+    "sub_sync": "ocho"
+   }
+  },
+  {
+   "texto": "Los de tres minutos ganaron más fuerza, y más músculo en las piernas.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "musculo",
+    "titulo": "GANARON LOS DE 3",
+    "titulo_size": 100,
+    "titulo_sync": "tres",
+    "sub": "más fuerza · más pierna",
+    "sub_sync": "fuerza"
+   }
+  },
+  {
+   "texto": "La explicación más probable: descansando más, haces más repeticiones en la siguiente serie.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "sentadilla",
+    "ritmo": 1.4,
+    "titulo": "MÁS REPETICIONES",
+    "titulo_size": 100,
+    "sub": "en la siguiente serie",
+    "sub_sync": "siguiente"
+   }
+  },
+  {
+   "texto": "Lo honesto: fueron solo veintiún hombres. Y si vas con prisa, entrenar con menos descanso es mejor que no entrenar.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "pensando",
+    "titulo": "LO HONESTO",
+    "sub": "solo 21 hombres",
+    "sub_sync": "veintiún"
+   }
+  },
+  {
+   "texto": "¿Cuánto descansas tú? Escribe los minutos en los comentarios y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿CUÁNTO DESCANSAS?",
+    "titulo_size": 100,
+    "boton": "TUS MINUTOS",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

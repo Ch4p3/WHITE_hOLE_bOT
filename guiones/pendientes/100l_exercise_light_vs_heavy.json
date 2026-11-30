@@ -1,0 +1,91 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "Exercise science",
+ "titulo": "Light or heavy weights to build muscle? 🏋️",
+ "descripcion": "A meta-analysis found low loads and high loads built similar muscle when sets were taken close to failure. Heavy loads gave more maximal strength. Home or gym? 👇",
+ "hashtags": "#muscle #weights #homeworkout #fitness #science #shorts",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/28834797/"
+ ],
+ "escenas": [
+  {
+   "texto": "Do you need heavy weights to build muscle? Not necessarily.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "LIGHT OR HEAVY?"
+   }
+  },
+  {
+   "texto": "A review of studies compared light loads with lots of reps, against heavy loads with few reps.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "pastilla": "THE SCIENCE",
+    "titulo": "MANY REPS VS FEW",
+    "titulo_size": 100,
+    "sub": "light load · heavy load",
+    "sub_sync": "light"
+   }
+  },
+  {
+   "texto": "Muscle grew about the same in both, as long as sets went close to failure: when you can't do one more rep.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.6,
+    "titulo": "SIMILAR GROWTH",
+    "titulo_sync": "grew",
+    "sub": "if you get close to failure",
+    "sub_sync": "failure",
+    "sudor": true,
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "failure"
+   }
+  },
+  {
+   "texto": "The difference: heavy weights build more maximal strength.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "MORE MAX STRENGTH",
+    "titulo_size": 100,
+    "titulo_sync": "difference",
+    "sub": "with heavy loads",
+    "sub_sync": "heavy"
+   }
+  },
+  {
+   "texto": "So at home, with your bodyweight or a loaded backpack, you can grow too. The key is getting close to your limit.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.3,
+    "pastilla": "AT HOME",
+    "titulo": "IT WORKS TOO",
+    "sub": "the key: close to your limit",
+    "sub_sync": "key"
+   }
+  },
+  {
+   "texto": "Do you train at home or at the gym? Tell me in the comments, and save this video.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "HOME OR GYM?",
+    "boton": "TELL ME",
+    "boton_sync": "tell"
+   }
+  }
+ ]
+}

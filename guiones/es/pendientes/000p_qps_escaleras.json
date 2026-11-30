@@ -1,0 +1,112 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "¿Qué pasa si…?",
+ "titulo": "¿Qué pasa si subes escaleras todos los días? 🪜",
+ "descripcion": "Dos estudios sobre subir escaleras: uno pequeño con 'snacks' de ejercicio y uno enorme del Biobanco del Reino Unido. ¿Escaleras o ascensor? 👇",
+ "hashtags": "#escaleras #ejercicio #salud #cardio #quepasasi #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/30649897/",
+  "https://www.ukbiobank.ac.uk/publications/daily-stair-climbing-disease-susceptibility-and-risk-of-atherosclerotic-cardiovascular-disease-a-prospective-cohort-study/",
+  "https://cm.healio.com/news/cardiology/20230927/climbing-more-than-five-flights-of-stairs-daily-may-lower-heart-disease-risk-by-20"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasa si subes escaleras todos los días, en vez de usar el ascensor?",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "escalon",
+    "ritmo": 1.2,
+    "titulo": "¿ESCALERAS DIARIAS?"
+   }
+  },
+  {
+   "texto": "Un estudio de la Universidad McMaster probó algo simple: subir tres pisos rápido, sesenta escalones, tres veces al día.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "escalon",
+    "ritmo": 0.9,
+    "escala": 0.8,
+    "pastilla": "ESTUDIO",
+    "titulo": "3 PISOS · 3 VECES AL DÍA",
+    "titulo_size": 96,
+    "sub": "60 escalones, rápido",
+    "sub_sync": "sesenta",
+    "sudor": true
+   }
+  },
+  {
+   "texto": "Tres días por semana, durante seis semanas. Resultado: su capacidad aeróbica mejoró cerca de un cinco por ciento.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "musculo",
+    "pastilla": "6 SEMANAS",
+    "titulo": "+5% CAPACIDAD AERÓBICA",
+    "titulo_size": 96,
+    "titulo_sync": "Resultado"
+   }
+  },
+  {
+   "texto": "Lo honesto: eran jóvenes sedentarios, y un grupo pequeño. Pero muestra que unos pocos minutos suman.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "pensando",
+    "titulo": "LO HONESTO",
+    "sub": "estudio pequeño",
+    "sub_sync": "pequeño"
+   }
+  },
+  {
+   "texto": "Y en más de cuatrocientas mil personas del Reino Unido, subir más de cinco pisos al día se asoció con veinte por ciento menos riesgo de enfermedad del corazón.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "escalon",
+    "ritmo": 1.2,
+    "escala": 0.8,
+    "pastilla": "UK BIOBANK",
+    "titulo": "−20% DE RIESGO",
+    "titulo_sync": "veinte",
+    "sub": "más de 5 pisos al día",
+    "sub_sync": "cinco",
+    "brillo": [
+     "pecho"
+    ],
+    "brillo_sync": "corazón"
+   }
+  },
+  {
+   "texto": "Asociación no es prueba, pero la idea es clara: la escalera es un gimnasio gratis.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "titulo": "GIMNASIO GRATIS",
+    "titulo_sync": "gimnasio"
+   }
+  },
+  {
+   "texto": "¿Tú usas las escaleras o el ascensor? Escríbelo en los comentarios y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "parado",
+    "escala": 0.9,
+    "titulo": "¿ESCALERAS O ASCENSOR?",
+    "titulo_size": 96,
+    "boton": "ESCRÍBELO",
+    "boton_sync": "escríbelo"
+   }
+  }
+ ]
+}

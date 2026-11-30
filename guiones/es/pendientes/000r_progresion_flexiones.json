@@ -1,0 +1,115 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Rutinas",
+ "titulo": "¿No puedes hacer ni una flexión? Empieza por aquí 💪",
+ "descripcion": "La escalera para llegar a tu primera flexión: pared, manos en una mesa, rodillas y normal. Medido: en una flexión normal levantas cerca del 64 % de tu peso. ¿En qué paso estás? 👇",
+ "hashtags": "#flexiones #principiantes #ejercicioencasa #fitness #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://ojs.ub.uni-konstanz.de/cpa/article/view/4457",
+  "https://www.who.int/initiatives/behealthy/physical-activity"
+ ],
+ "escenas": [
+  {
+   "texto": "¿No puedes hacer ni una flexión? Tranquila, casi nadie empieza ahí. Sube esta escalera.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "flexion",
+    "ritmo": 1.4,
+    "titulo": "¿NI UNA FLEXIÓN?",
+    "sub": "sube esta escalera",
+    "sub_sync": "escalera"
+   }
+  },
+  {
+   "texto": "Un estudio midió la fuerza contra el piso: en una flexión normal levantas cerca del sesenta y cuatro por ciento de tu peso.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "flexion",
+    "ritmo": 1.4,
+    "pastilla": "MEDIDO",
+    "titulo": "≈64% DE TU PESO",
+    "titulo_sync": "sesenta",
+    "brillo": [
+     "pecho",
+     "brazos"
+    ],
+    "brillo_sync": "levantas"
+   }
+  },
+  {
+   "texto": "Paso uno: contra la pared. Casi no pesa. Tres series de diez.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "parado",
+    "pastilla": "PASO 1",
+    "titulo": "EN LA PARED",
+    "sub": "3 × 10",
+    "sub_sync": "Tres"
+   }
+  },
+  {
+   "texto": "Paso dos: con las manos en una mesa firme. Ahí levantas cerca del cuarenta y uno por ciento.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "flexion",
+    "ritmo": 1.4,
+    "pastilla": "PASO 2",
+    "titulo": "MANOS EN UNA MESA",
+    "titulo_size": 100,
+    "sub": "≈41% de tu peso",
+    "sub_sync": "cuarenta"
+   }
+  },
+  {
+   "texto": "Paso tres: con las rodillas en el piso, cerca del cuarenta y nueve por ciento.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "flexion",
+    "ritmo": 1.4,
+    "pastilla": "PASO 3",
+    "titulo": "DE RODILLAS",
+    "sub": "≈49% de tu peso",
+    "sub_sync": "cuarenta"
+   }
+  },
+  {
+   "texto": "Cuando hagas tres series de diez, pasa al siguiente paso. Y al final, la flexión normal.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "flexion",
+    "ritmo": 1.2,
+    "pastilla": "PASO 4",
+    "titulo": "¡LA NORMAL!",
+    "titulo_sync": "final",
+    "sub": "3 × 10 → siguiente paso",
+    "sub_sync": "siguiente"
+   }
+  },
+  {
+   "texto": "¿En qué paso estás? Escríbelo en los comentarios y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿EN QUÉ PASO ESTÁS?",
+    "titulo_size": 100,
+    "boton": "1, 2, 3 O 4",
+    "boton_sync": "escríbelo"
+   }
+  }
+ ]
+}

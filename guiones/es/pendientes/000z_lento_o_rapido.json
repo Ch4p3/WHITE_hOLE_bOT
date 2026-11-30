@@ -1,0 +1,91 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Ciencia del ejercicio",
+ "titulo": "¿Repeticiones lentas o rápidas para crecer? 🐢",
+ "descripcion": "Una revisión de estudios comparó repeticiones de medio segundo hasta 8 segundos: si se llegaba al fallo, el músculo creció parecido. La clave está en otro lado 👇",
+ "hashtags": "#repeticiones #musculo #entrenamiento #fitness #ciencia #WhiteHole #reels",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/25601394/"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Para que crezca el músculo hay que hacer las repeticiones lentísimas? Esto dice la ciencia.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "sentadilla",
+    "ritmo": 3.0,
+    "titulo": "¿LENTO O RÁPIDO?"
+   }
+  },
+  {
+   "texto": "Una revisión de estudios comparó repeticiones de medio segundo hasta ocho segundos.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "pensando",
+    "pastilla": "LA CIENCIA",
+    "titulo": "0,5 s → 8 s",
+    "sub": "por repetición",
+    "sub_sync": "ocho"
+   }
+  },
+  {
+   "texto": "Cuando se llegaba hasta el fallo, el crecimiento fue parecido, fueran rápidas o lentas.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "sentadilla",
+    "ritmo": 1.0,
+    "titulo": "CRECIÓ PARECIDO",
+    "titulo_sync": "crecimiento",
+    "sudor": true
+   }
+  },
+  {
+   "texto": "O sea: lo que más importa no es el reloj, sino llegar cerca del límite con buena técnica.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "musculo",
+    "titulo": "LA CLAVE",
+    "sub": "cerca del límite · buena técnica",
+    "sub_sync": "límite"
+   }
+  },
+  {
+   "texto": "Un buen punto de partida: controla el peso al bajar, sin dejarte caer, y sube con energía.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "sentadilla",
+    "ritmo": 2.0,
+    "pastilla": "CONSEJO",
+    "titulo": "BAJA CONTROLADO",
+    "titulo_size": 100,
+    "sub": "y sube con energía",
+    "sub_sync": "sube"
+   }
+  },
+  {
+   "texto": "¿Tú las haces lentas o rápidas? Escribe cuál en los comentarios y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿LENTAS O RÁPIDAS?",
+    "titulo_size": 100,
+    "boton": "ESCRIBE CUÁL",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

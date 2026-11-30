@@ -1,0 +1,112 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "What happens if you take the stairs every day? 🪜",
+ "descripcion": "Two stair studies: a small one on stair-climbing 'exercise snacks' and a huge UK Biobank cohort where climbing more than 5 flights a day was linked to 20% lower heart disease risk. Stairs or elevator? 👇",
+ "hashtags": "#stairs #fitness #health #cardio #whatif #shorts",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/30649897/",
+  "https://www.ukbiobank.ac.uk/publications/daily-stair-climbing-disease-susceptibility-and-risk-of-atherosclerotic-cardiovascular-disease-a-prospective-cohort-study/",
+  "https://cm.healio.com/news/cardiology/20230927/climbing-more-than-five-flights-of-stairs-daily-may-lower-heart-disease-risk-by-20"
+ ],
+ "escenas": [
+  {
+   "texto": "What happens if you take the stairs every day, instead of the elevator?",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "escalon",
+    "ritmo": 1.2,
+    "titulo": "STAIRS EVERY DAY?"
+   }
+  },
+  {
+   "texto": "A McMaster University study tested something simple: climb three flights fast, sixty steps, three times a day.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "escalon",
+    "ritmo": 0.9,
+    "escala": 0.8,
+    "pastilla": "STUDY",
+    "titulo": "3 FLIGHTS · 3 TIMES A DAY",
+    "titulo_size": 92,
+    "sub": "60 steps, fast",
+    "sub_sync": "sixty",
+    "sudor": true
+   }
+  },
+  {
+   "texto": "Three days a week, for six weeks. Result: their aerobic fitness improved by about five percent.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "musculo",
+    "pastilla": "6 WEEKS",
+    "titulo": "+5% AEROBIC FITNESS",
+    "titulo_size": 100,
+    "titulo_sync": "Result"
+   }
+  },
+  {
+   "texto": "The honest part: they were inactive young adults, and a small group. But a few minutes clearly add up.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "pensando",
+    "titulo": "THE HONEST PART",
+    "sub": "small study",
+    "sub_sync": "small"
+   }
+  },
+  {
+   "texto": "And in more than four hundred thousand people in the UK, climbing more than five flights a day was linked to twenty percent lower heart disease risk.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "escalon",
+    "ritmo": 1.2,
+    "escala": 0.8,
+    "pastilla": "UK BIOBANK",
+    "titulo": "−20% RISK",
+    "titulo_sync": "twenty",
+    "sub": "5+ flights a day",
+    "sub_sync": "five",
+    "brillo": [
+     "pecho"
+    ],
+    "brillo_sync": "heart"
+   }
+  },
+  {
+   "texto": "Linked doesn't mean proven, but the idea is clear: stairs are a free gym.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "titulo": "A FREE GYM",
+    "titulo_sync": "gym"
+   }
+  },
+  {
+   "texto": "Stairs or elevator? Tell me in the comments, and save this video.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "parado",
+    "escala": 0.9,
+    "titulo": "STAIRS OR ELEVATOR?",
+    "titulo_size": 100,
+    "boton": "TELL ME",
+    "boton_sync": "tell"
+   }
+  }
+ ]
+}

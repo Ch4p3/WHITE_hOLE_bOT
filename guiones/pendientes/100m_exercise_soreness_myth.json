@@ -1,0 +1,97 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "Fitness myths",
+ "titulo": "Not sore the next day? It still worked. MYTH ❌",
+ "descripcion": "Muscle soreness isn't a good measure of how much your muscles grow, according to a scientific review. What to track instead 👇",
+ "hashtags": "#soreness #fitnessmyths #workout #fitness #science #shorts",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://bretcontreras.com/wp-content/uploads/Is-Postexercise-Muscle-Soreness-a-Valid-Indicator-of-Muscular-Adaptations.pdf"
+ ],
+ "escenas": [
+  {
+   "texto": "If you're not sore the next day, did your workout fail? That's a myth.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "cansado",
+    "titulo": "NOT SORE = NO GAINS?",
+    "titulo_size": 100,
+    "sello": {
+     "texto": "MYTH",
+     "sync": "myth",
+     "x": 800,
+     "y": 800
+    }
+   }
+  },
+  {
+   "texto": "That pain is called delayed onset muscle soreness. It usually shows up a day or two later, especially after new exercises.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "cansado",
+    "titulo": "DOMS",
+    "titulo_color": "warm",
+    "sub": "1 or 2 days later",
+    "sub_sync": "day",
+    "sudor": true
+   }
+  },
+  {
+   "texto": "A scientific review concluded that soreness is not a good measure of how much your muscles grow.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "pensando",
+    "pastilla": "THE SCIENCE",
+    "titulo": "IT DOESN'T MEASURE GROWTH",
+    "titulo_size": 86,
+    "titulo_sync": "concluded"
+   }
+  },
+  {
+   "texto": "Over the weeks, your body adapts and it hurts less, even while you keep progressing.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "musculo",
+    "titulo": "LESS SORE",
+    "sub": "still progressing",
+    "sub_sync": "progressing"
+   }
+  },
+  {
+   "texto": "Track this instead: are you doing more reps, or lifting more weight, than a month ago?",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "sentadilla",
+    "ritmo": 1.4,
+    "pastilla": "TRACK THIS",
+    "titulo": "MORE THAN LAST MONTH?",
+    "titulo_size": 96,
+    "sub": "more reps · more weight",
+    "sub_sync": "reps"
+   }
+  },
+  {
+   "texto": "Do you get sore the next day? Comment YES or NO, and save this video.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "DO YOU GET SORE?",
+    "boton": "YES OR NO?",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

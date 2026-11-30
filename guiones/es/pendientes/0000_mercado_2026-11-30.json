@@ -8,8 +8,8 @@
  },
  "serie": "El mercado hoy",
  "pilar": "mercado",
- "titulo": "Plan de la semana: Bitcoin y Nvidia, y hasta dónde podrían llegar 📈 (30 nov)",
- "descripcion": "Serie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no es recomendación de inversión.\n\nNiveles de la semana (pivotes clásicos de la semana anterior) y proyecciones si se rompen:\n• Bitcoin: resistencia $63.900 → $67.800 · soporte $56.600 → $53.300 · RSI 28\n• Nvidia: resistencia $167,60 → $184,72 · soporte $137,27 → $124,06 · RSI 38\n\nRSI estimado si el precio llegara a cada objetivo en 7 días, en línea recta. Las proyecciones son escenarios, no predicciones: muestran hasta dónde suele mirar el mercado si se rompe un nivel.",
+ "titulo": "Plan de la semana: Bitcoin y Nvidia, hasta dónde podrían llegar 📈 (30 nov)",
+ "descripcion": "Serie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no es recomendación de inversión.\n\nNiveles de la semana (pivotes clásicos de la semana anterior) y proyección si se rompen:\n• Bitcoin: resistencia $63.900 → $67.800 · soporte $56.600 → $53.300 · MACD cruzó al alza · RSI 28\n• Nvidia: resistencia $167,60 → $184,72 · soporte $137,27 → $124,06 · MACD a punto de cruzar al alza · RSI 38\n\nRSI estimado si el precio llegara al objetivo en 7 días, en línea recta. Las proyecciones son escenarios, no predicciones.",
  "hashtags": "#bitcoin #nvidia #trading #bolsa #analisistecnico #criptomonedas #WhiteHole #reels",
  "fuentes": [
   "https://finance.yahoo.com/quote/BTC-USD/",
@@ -17,7 +17,7 @@
  ],
  "escenas": [
   {
-   "texto": "Plan de la semana para Bitcoin y Nvidia: hasta dónde podrían llegar si rompen, y qué diría el RSI.",
+   "texto": "Plan de la semana: Bitcoin y Nvidia, hasta dónde podrían llegar y qué dicen sus indicadores.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -197,7 +197,7 @@
    }
   },
   {
-   "texto": "Bitcoin está en cincuenta y nueve mil seiscientos dólares, por debajo de su media de cincuenta días, o sea, en tendencia de bajada.",
+   "texto": "Bitcoin está en cincuenta y nueve mil seiscientos dólares, debajo de su media de cincuenta días: tendencia de bajada.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -472,7 +472,7 @@
    }
   },
   {
-   "texto": "Si supera la resistencia de sesenta y tres mil novecientos dólares, la proyección es hacia sesenta y siete mil ochocientos dólares.",
+   "texto": "Si supera sesenta y tres mil novecientos, la proyección es hacia sesenta y siete mil ochocientos.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -645,7 +645,7 @@
      0,
      39
     ],
-    "pre": "BITCOIN · escenario de subida",
+    "pre": "BITCOIN · si sube",
     "titulo": "ROMPE $63.900 → $67.800",
     "precio_cabeza": false,
     "futuro": 8,
@@ -655,7 +655,7 @@
       "precio": 63877.95,
       "texto": "resistencia $63.900",
       "color": "green",
-      "sync": "resistencia"
+      "sync": "supera"
      },
      {
       "precio": 67796.42,
@@ -688,7 +688,8 @@
         "p": 2,
         "texto": "$67.800",
         "k": 1.0,
-        "size": 40
+        "size": 40,
+        "pos": "arriba"
        }
       ]
      }
@@ -696,7 +697,7 @@
    }
   },
   {
-   "texto": "Pero si pierde el soporte de cincuenta y seis mil seiscientos dólares, la proyección es hacia cincuenta y tres mil trescientos dólares.",
+   "texto": "Si pierde cincuenta y seis mil seiscientos, la proyección es hacia cincuenta y tres mil trescientos.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -869,7 +870,7 @@
      0,
      39
     ],
-    "pre": "BITCOIN · escenario de bajada",
+    "pre": "BITCOIN · si baja",
     "titulo": "PIERDE $56.600 → $53.300",
     "precio_cabeza": false,
     "futuro": 8,
@@ -879,7 +880,7 @@
       "precio": 56641.43,
       "texto": "soporte $56.600",
       "color": "warm",
-      "sync": "soporte",
+      "sync": "pierde",
       "abajo": true
      },
      {
@@ -923,13 +924,326 @@
    }
   },
   {
-   "texto": "El RSI mide la fuerza de las subidas y bajadas, de cero a cien. Debajo de treinta es sobreventa. El de Bitcoin está en veintiocho. Si cae a cincuenta y tres mil trescientos en una semana, bajaría a unos dieciocho: sobreventa extrema, donde suelen aparecer rebotes. Si sube a sesenta y siete mil ochocientos, llegaría a unos sesenta: aún sin sobrecompra.",
+   "texto": "Pero ojo: el MACD de Bitcoin cruzó al alza hace unos días. El impulso de corto plazo giró a favor de los compradores.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "22 oct",
+      81311.89
+     ],
+     [
+      "23 oct",
+      81074.19
+     ],
+     [
+      "24 oct",
+      80790.84
+     ],
+     [
+      "25 oct",
+      80024.01
+     ],
+     [
+      "26 oct",
+      80006.66
+     ],
+     [
+      "27 oct",
+      80805.08
+     ],
+     [
+      "28 oct",
+      81267.59
+     ],
+     [
+      "29 oct",
+      77775.11
+     ],
+     [
+      "30 oct",
+      77198.21
+     ],
+     [
+      "31 oct",
+      77434.75
+     ],
+     [
+      "1 nov",
+      78248.45
+     ],
+     [
+      "2 nov",
+      76677.3
+     ],
+     [
+      "3 nov",
+      77345.05
+     ],
+     [
+      "4 nov",
+      80405.29
+     ],
+     [
+      "5 nov",
+      75942.12
+     ],
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59625.07
+     ]
+    ],
+    "ymin": 51644.07,
+    "ymax": 84110.74,
+    "estatico": false,
+    "fuente": "Cierres diarios BITCOIN · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "BITCOIN · MACD (12, 26, 9)",
+    "titulo": "MACD: CRUZÓ AL ALZA",
+    "vel": 0.8,
+    "precio_cabeza": false,
+    "indicador": {
+     "tipo": "macd",
+     "macd": [
+      44.2779,
+      -69.3475,
+      -180.1835,
+      -326.1389,
+      -438.159,
+      -457.2389,
+      -430.0817,
+      -682.5055,
+      -918.5161,
+      -1074.088,
+      -1118.8237,
+      -1266.4573,
+      -1314.4243,
+      -1092.9042,
+      -1262.9297,
+      -1397.3194,
+      -1486.6348,
+      -1632.4389,
+      -1677.1351,
+      -1812.9408,
+      -1879.1885,
+      -2118.7992,
+      -2529.1731,
+      -3150.6271,
+      -3507.724,
+      -3783.3619,
+      -3953.1627,
+      -4193.2471,
+      -4420.1494,
+      -4795.0697,
+      -4930.8525,
+      -4895.8607,
+      -4808.7374,
+      -4802.4021,
+      -4692.4192,
+      -4543.4811,
+      -4425.1381,
+      -4325.462,
+      -4147.1756,
+      -3986.9082
+     ],
+     "senal": [
+      241.8762,
+      179.6315,
+      107.6685,
+      20.907,
+      -70.9062,
+      -148.1727,
+      -204.5545,
+      -300.1447,
+      -423.819,
+      -553.8728,
+      -666.863,
+      -786.7819,
+      -892.3103,
+      -932.4291,
+      -998.5292,
+      -1078.2873,
+      -1159.9568,
+      -1254.4532,
+      -1338.9896,
+      -1433.7798,
+      -1522.8615,
+      -1642.0491,
+      -1819.4739,
+      -2085.7045,
+      -2370.1084,
+      -2652.7591,
+      -2912.8398,
+      -3168.9213,
+      -3419.1669,
+      -3694.3475,
+      -3941.6485,
+      -4132.4909,
+      -4267.7402,
+      -4374.6726,
+      -4438.2219,
+      -4459.2738,
+      -4452.4466,
+      -4427.0497,
+      -4371.0749,
+      -4294.2415
+     ],
+     "hist": [
+      -197.5982,
+      -248.9789,
+      -287.852,
+      -347.0459,
+      -367.2528,
+      -309.0662,
+      -225.5271,
+      -382.3608,
+      -494.6971,
+      -520.2152,
+      -451.9607,
+      -479.6755,
+      -422.114,
+      -160.4751,
+      -264.4005,
+      -319.0321,
+      -326.678,
+      -377.9857,
+      -338.1455,
+      -379.161,
+      -356.3269,
+      -476.7502,
+      -709.6992,
+      -1064.9226,
+      -1137.6156,
+      -1130.6027,
+      -1040.3229,
+      -1024.3258,
+      -1000.9825,
+      -1100.7222,
+      -989.204,
+      -763.3698,
+      -540.9972,
+      -427.7295,
+      -254.1973,
+      -84.2073,
+      27.3086,
+      101.5877,
+      223.8993,
+      307.3333
+     ],
+     "texto": "MACD (12, 26, 9)",
+     "sync": "cruzó"
+    }
+   }
+  },
+  {
+   "texto": "Y su RSI, que va de cero a cien, está en veintiocho: sobreventa. Si aun así cayera a cincuenta y tres mil trescientos, bajaría a unos dieciocho, sobreventa extrema, zona típica de rebotes.",
    "visual": {
     "tipo": "ranking",
     "pre": "BITCOIN · RSI (14)",
     "titulo": "EL RSI EN CADA ESCENARIO",
     "vmax": 100,
     "ancho_etiqueta": 420,
+    "y": 600,
+    "alto_fila": 130,
     "items": [
      {
       "label": "Hoy",
@@ -951,17 +1265,15 @@
       "value": 59.5,
       "value_text": "≈60",
       "color": "green",
-      "sync": "llegaría"
+      "sync": "dieciocho"
      }
     ],
     "nota": "< 30 sobreventa · > 70 sobrecompra",
-    "nota_sync": "rebotes",
-    "y": 600,
-    "alto_fila": 130
+    "nota_sync": "rebotes"
    }
   },
   {
-   "texto": "Nvidia está en ciento cincuenta dólares, por debajo de su media de cincuenta días, o sea, en tendencia de bajada.",
+   "texto": "Nvidia está en ciento cincuenta dólares, también debajo de su media de cincuenta días.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -1236,7 +1548,7 @@
    }
   },
   {
-   "texto": "Si supera la resistencia de ciento sesenta y ocho dólares, la proyección es hacia ciento ochenta y cinco dólares.",
+   "texto": "Si supera ciento sesenta y ocho, la proyección es hacia ciento ochenta y cinco.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -1409,7 +1721,7 @@
      0,
      39
     ],
-    "pre": "NVIDIA · escenario de subida",
+    "pre": "NVIDIA · si sube",
     "titulo": "ROMPE $167,60 → $184,72",
     "precio_cabeza": false,
     "futuro": 8,
@@ -1419,7 +1731,7 @@
       "precio": 167.6,
       "texto": "resistencia $167,60",
       "color": "green",
-      "sync": "resistencia"
+      "sync": "supera"
      },
      {
       "precio": 184.72,
@@ -1452,7 +1764,8 @@
         "p": 2,
         "texto": "$184,72",
         "k": 1.0,
-        "size": 40
+        "size": 40,
+        "pos": "arriba"
        }
       ]
      }
@@ -1460,7 +1773,7 @@
    }
   },
   {
-   "texto": "Pero si pierde el soporte de ciento treinta y siete dólares, la proyección es hacia ciento veinticuatro dólares.",
+   "texto": "Si pierde ciento treinta y siete, la proyección es hacia ciento veinticuatro.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -1633,7 +1946,7 @@
      0,
      39
     ],
-    "pre": "NVIDIA · escenario de bajada",
+    "pre": "NVIDIA · si baja",
     "titulo": "PIERDE $137,27 → $124,06",
     "precio_cabeza": false,
     "futuro": 8,
@@ -1643,7 +1956,7 @@
       "precio": 137.27,
       "texto": "soporte $137,27",
       "color": "warm",
-      "sync": "soporte",
+      "sync": "pierde",
       "abajo": true
      },
      {
@@ -1687,45 +2000,318 @@
    }
   },
   {
-   "texto": "El RSI de Nvidia está en treinta y ocho. Si cae a ciento veinticuatro en una semana, entraría en sobreventa, cerca de veintinueve. Si sube a ciento ochenta y cinco, rondaría cincuenta y seis: con espacio antes de la sobrecompra.",
+   "texto": "Su MACD está a punto de cruzar al alza: las barras ya casi llegan a cero. Si cruza, apoyaría el escenario de subida.",
    "visual": {
-    "tipo": "ranking",
-    "pre": "NVIDIA · RSI (14)",
-    "titulo": "EL RSI EN CADA ESCENARIO",
-    "vmax": 100,
-    "ancho_etiqueta": 420,
-    "items": [
-     {
-      "label": "Hoy",
-      "value": 38.1,
-      "value_text": "38",
-      "color": "grey",
-      "sync": "treinta"
-     },
-     {
-      "label": "Si baja a $124",
-      "value": 28.8,
-      "value_text": "≈29",
-      "color": "warm",
-      "sync": "veintinueve",
-      "resaltar": true
-     },
-     {
-      "label": "Si sube a $185",
-      "value": 56.3,
-      "value_text": "≈56",
-      "color": "green",
-      "sync": "rondaría"
-     }
+    "tipo": "mercado",
+    "serie": [
+     [
+      "2 oct",
+      233.95
+     ],
+     [
+      "5 oct",
+      238.9
+     ],
+     [
+      "6 oct",
+      239.24
+     ],
+     [
+      "7 oct",
+      237.47
+     ],
+     [
+      "8 oct",
+      230.48
+     ],
+     [
+      "9 oct",
+      229.28
+     ],
+     [
+      "12 oct",
+      226.32
+     ],
+     [
+      "13 oct",
+      228.52
+     ],
+     [
+      "14 oct",
+      221.3
+     ],
+     [
+      "15 oct",
+      217.23
+     ],
+     [
+      "16 oct",
+      214.13
+     ],
+     [
+      "19 oct",
+      217.09
+     ],
+     [
+      "20 oct",
+      216.47
+     ],
+     [
+      "21 oct",
+      221.97
+     ],
+     [
+      "22 oct",
+      212.21
+     ],
+     [
+      "23 oct",
+      210.96
+     ],
+     [
+      "26 oct",
+      216.0
+     ],
+     [
+      "27 oct",
+      217.94
+     ],
+     [
+      "28 oct",
+      215.38
+     ],
+     [
+      "29 oct",
+      213.66
+     ],
+     [
+      "30 oct",
+      204.64
+     ],
+     [
+      "2 nov",
+      202.06
+     ],
+     [
+      "3 nov",
+      206.69
+     ],
+     [
+      "4 nov",
+      200.13
+     ],
+     [
+      "5 nov",
+      181.6
+     ],
+     [
+      "6 nov",
+      186.64
+     ],
+     [
+      "9 nov",
+      178.67
+     ],
+     [
+      "10 nov",
+      168.89
+     ],
+     [
+      "11 nov",
+      173.73
+     ],
+     [
+      "12 nov",
+      166.19
+     ],
+     [
+      "13 nov",
+      162.85
+     ],
+     [
+      "16 nov",
+      156.14
+     ],
+     [
+      "17 nov",
+      155.46
+     ],
+     [
+      "18 nov",
+      150.96
+     ],
+     [
+      "19 nov",
+      145.98
+     ],
+     [
+      "20 nov",
+      125.53
+     ],
+     [
+      "23 nov",
+      165.05
+     ],
+     [
+      "24 nov",
+      155.38
+     ],
+     [
+      "25 nov",
+      149.3
+     ],
+     [
+      "27 nov",
+      150.49
+     ]
     ],
-    "nota": "< 30 sobreventa · > 70 sobrecompra",
-    "nota_sync": "espacio",
-    "y": 600,
-    "alto_fila": 130
+    "ymin": 117.15,
+    "ymax": 250.76,
+    "estatico": false,
+    "fuente": "Cierres diarios NVIDIA · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "NVIDIA · MACD (12, 26, 9)",
+    "titulo": "MACD: A PUNTO DE CRUZAR",
+    "vel": 0.8,
+    "precio_cabeza": false,
+    "indicador": {
+     "tipo": "macd",
+     "macd": [
+      3.4886,
+      4.1727,
+      4.6883,
+      4.8976,
+      4.4481,
+      3.9496,
+      3.2779,
+      2.8897,
+      1.9767,
+      0.9142,
+      -0.1759,
+      -0.7919,
+      -1.315,
+      -1.271,
+      -2.0007,
+      -2.6493,
+      -2.7252,
+      -2.5988,
+      -2.6744,
+      -2.8404,
+      -3.6576,
+      -4.462,
+      -4.6721,
+      -5.3067,
+      -7.2216,
+      -8.2375,
+      -9.5754,
+      -11.2946,
+      -12.1268,
+      -13.2421,
+      -14.2314,
+      -15.3796,
+      -16.1581,
+      -16.943,
+      -17.762,
+      -19.8327,
+      -18.0764,
+      -17.2658,
+      -16.9189,
+      -16.3594
+     ],
+     "senal": [
+      2.6614,
+      2.9637,
+      3.3086,
+      3.6264,
+      3.7907,
+      3.8225,
+      3.7136,
+      3.5488,
+      3.2344,
+      2.7704,
+      2.1811,
+      1.5865,
+      1.0062,
+      0.5508,
+      0.0405,
+      -0.4975,
+      -0.943,
+      -1.2742,
+      -1.5542,
+      -1.8115,
+      -2.1807,
+      -2.637,
+      -3.044,
+      -3.4965,
+      -4.2415,
+      -5.0407,
+      -5.9477,
+      -7.0171,
+      -8.039,
+      -9.0796,
+      -10.11,
+      -11.1639,
+      -12.1627,
+      -13.1188,
+      -14.0474,
+      -15.2045,
+      -15.7789,
+      -16.0762,
+      -16.2448,
+      -16.2677
+     ],
+     "hist": [
+      0.8272,
+      1.2091,
+      1.3797,
+      1.2712,
+      0.6574,
+      0.1271,
+      -0.4357,
+      -0.6591,
+      -1.2577,
+      -1.8561,
+      -2.357,
+      -2.3784,
+      -2.3212,
+      -1.8218,
+      -2.0411,
+      -2.1518,
+      -1.7822,
+      -1.3247,
+      -1.1202,
+      -1.029,
+      -1.4769,
+      -1.8251,
+      -1.6281,
+      -1.8102,
+      -2.98,
+      -3.1968,
+      -3.6277,
+      -4.2776,
+      -4.0878,
+      -4.1624,
+      -4.1214,
+      -4.2157,
+      -3.9954,
+      -3.8242,
+      -3.7146,
+      -4.6282,
+      -2.2975,
+      -1.1895,
+      -0.6741,
+      -0.0917
+     ],
+     "texto": "MACD (12, 26, 9)",
+     "sync": "cruzar"
+    }
    }
   },
   {
-   "texto": "Mañana te digo si se está cumpliendo. Esto es educativo, no es recomendación de inversión. ¿Tú qué crees, sube o baja? Comenta.",
+   "texto": "El viernes vemos qué se cumplió. Esto es educativo, no es recomendación. ¿Sube o baja? Comenta.",
    "visual": {
     "tipo": "outro",
     "lines": [

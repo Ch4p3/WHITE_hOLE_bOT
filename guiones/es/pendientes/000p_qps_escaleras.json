@@ -44,13 +44,13 @@
    }
   },
   {
-   "texto": "Tres días por semana, durante seis semanas. Resultado: su capacidad aeróbica mejoró cerca de un cinco por ciento.",
+   "texto": "Tres días por semana, durante seis semanas. Resultado: su capacidad aeróbica mejoró. Poco, pero mejoró.",
    "visual": {
     "tipo": "monito",
     "personaje": "monita",
     "pose": "musculo",
     "pastilla": "6 SEMANAS",
-    "titulo": "+5% CAPACIDAD AERÓBICA",
+    "titulo": "MÁS CAPACIDAD AERÓBICA",
     "titulo_size": 96,
     "titulo_sync": "Resultado"
    }
@@ -67,7 +67,7 @@
    }
   },
   {
-   "texto": "Y en más de cuatrocientas mil personas del Reino Unido, subir más de cinco pisos al día se asoció con veinte por ciento menos riesgo de enfermedad del corazón.",
+   "texto": "Y en un estudio enorme del Reino Unido, subir más de cinco pisos al día se asoció con veinte por ciento menos riesgo de enfermedad del corazón.",
    "visual": {
     "tipo": "monito",
     "personaje": "monita",

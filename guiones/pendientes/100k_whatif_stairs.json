@@ -44,13 +44,13 @@
    }
   },
   {
-   "texto": "Three days a week, for six weeks. Result: their aerobic fitness improved by about five percent.",
+   "texto": "Three days a week, for six weeks. Result: their aerobic fitness went up. A modest gain, but real.",
    "visual": {
     "tipo": "monito",
     "personaje": "monita",
     "pose": "musculo",
     "pastilla": "6 WEEKS",
-    "titulo": "+5% AEROBIC FITNESS",
+    "titulo": "AEROBIC FITNESS ↑",
     "titulo_size": 100,
     "titulo_sync": "Result"
    }
@@ -67,7 +67,7 @@
    }
   },
   {
-   "texto": "And in more than four hundred thousand people in the UK, climbing more than five flights a day was linked to twenty percent lower heart disease risk.",
+   "texto": "And in a huge study of adults in the UK, climbing more than five flights a day was linked to twenty percent lower heart disease risk.",
    "visual": {
     "tipo": "monito",
     "personaje": "monita",

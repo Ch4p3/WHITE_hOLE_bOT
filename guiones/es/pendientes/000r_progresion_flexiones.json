@@ -8,7 +8,7 @@
  },
  "serie": "Rutinas",
  "titulo": "¿No puedes hacer ni una flexión? Empieza por aquí 💪",
- "descripcion": "La escalera para llegar a tu primera flexión: pared, manos en una mesa, rodillas y normal. Medido: en una flexión normal levantas cerca del 64 % de tu peso. ¿En qué paso estás? 👇",
+ "descripcion": "La escalera para llegar a tu primera flexión: pared, manos en una mesa, rodillas y normal. Un estudio de fuerzas contra el piso mostró que con las manos elevadas o de rodillas cargas menos peso. ¿En qué paso estás? 👇",
  "hashtags": "#flexiones #principiantes #ejercicioencasa #fitness #WhiteHole #reels",
  "pilar": "cuerpo",
  "fuentes": [
@@ -29,15 +29,15 @@
    }
   },
   {
-   "texto": "Un estudio midió la fuerza contra el piso: en una flexión normal levantas cerca del sesenta y cuatro por ciento de tu peso.",
+   "texto": "Un estudio midió la fuerza contra el piso: con las manos elevadas o de rodillas, cargas menos peso que en una flexión normal.",
    "visual": {
     "tipo": "monito",
     "personaje": "monita",
     "pose": "flexion",
     "ritmo": 1.4,
     "pastilla": "MEDIDO",
-    "titulo": "≈64% DE TU PESO",
-    "titulo_sync": "sesenta",
+    "titulo": "MENOS PESO",
+    "titulo_sync": "menos",
     "brillo": [
      "pecho",
      "brazos"
@@ -58,7 +58,7 @@
    }
   },
   {
-   "texto": "Paso dos: con las manos en una mesa firme. Ahí levantas cerca del cuarenta y uno por ciento.",
+   "texto": "Paso dos: con las manos en una mesa firme. Ya cargas más peso que en la pared.",
    "visual": {
     "tipo": "monito",
     "personaje": "monita",
@@ -67,12 +67,12 @@
     "pastilla": "PASO 2",
     "titulo": "MANOS EN UNA MESA",
     "titulo_size": 100,
-    "sub": "≈41% de tu peso",
-    "sub_sync": "cuarenta"
+    "sub": "más difícil que la pared",
+    "sub_sync": "cargas"
    }
   },
   {
-   "texto": "Paso tres: con las rodillas en el piso, cerca del cuarenta y nueve por ciento.",
+   "texto": "Paso tres: con las rodillas en el piso. Un poco más duro todavía.",
    "visual": {
     "tipo": "monito",
     "personaje": "monita",
@@ -80,8 +80,8 @@
     "ritmo": 1.4,
     "pastilla": "PASO 3",
     "titulo": "DE RODILLAS",
-    "sub": "≈49% de tu peso",
-    "sub_sync": "cuarenta"
+    "sub": "un paso más duro",
+    "sub_sync": "duro"
    }
   },
   {

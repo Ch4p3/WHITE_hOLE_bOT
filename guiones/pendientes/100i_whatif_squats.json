@@ -9,7 +9,10 @@
  "titulo": "What happens if you do 50 squats a day? 🦵",
  "descripcion": "Which muscles you train, why stairs hurt in week one, and what to do once it gets easy. Are you in? 👇",
  "hashtags": "#squats #legs #glutes #fitness #whatif #shorts",
- "fuentes": [],
+ "fuentes": [
+  "https://health.clevelandclinic.org/proper-squat-form",
+  "https://mayoclinic.com/health/squat/MM00724"
+ ],
  "escenas": [
   {
    "texto": "What happens if you do fifty squats every single day?",

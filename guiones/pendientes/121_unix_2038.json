@@ -2,6 +2,7 @@
  "titulo": "Many computers think time ends in 2038 ⏳",
  "descripcion": "Systems that store Unix time in a signed 32-bit number run out at 03:14:07 UTC on January 19, 2038. One second later, the counter wraps around to December 13, 1901.",
  "hashtags": "#y2038 #programming #computers #tech #shorts",
+ "pilar": "tech",
  "fuentes": [
   "https://en.wikipedia.org/wiki/Year_2038_problem"
  ],

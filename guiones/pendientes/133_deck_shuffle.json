@@ -2,6 +2,7 @@
  "titulo": "Your card shuffle is probably a first in history 🃏",
  "descripcion": "A 52-card deck can be ordered in 52! ways, more than 8 × 10^67. So a well-shuffled deck is quite likely in an order that has never appeared before.",
  "hashtags": "#math #cards #probability #science #shorts",
+ "pilar": "tech",
  "fuentes": [
   "https://math.hmc.edu/funfacts/making-history-by-card-shuffling/"
  ],

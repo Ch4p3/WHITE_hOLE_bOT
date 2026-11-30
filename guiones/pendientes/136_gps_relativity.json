@@ -2,6 +2,7 @@
  "titulo": "Without relativity, GPS would drift 10 km a day 🛰️",
  "descripcion": "GPS satellite clocks run 45 microseconds a day fast because of weaker gravity and 7 microseconds slow because of their speed. Uncorrected, that net 38 µs would add about 10 km of error per day.",
  "hashtags": "#gps #physics #relativity #science #shorts",
+ "pilar": "tech",
  "fuentes": [
   "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps"
  ],

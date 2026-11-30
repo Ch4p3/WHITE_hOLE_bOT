@@ -2,6 +2,7 @@
  "titulo": "About 1 in 10 PINs is 1234 🔢",
  "descripcion": "A 2012 DataGenetics analysis of 3.4 million four-digit PINs found 1234 made up 10.7% of them, and the top 20 PINs covered 26.8%. The least common was 8068.",
  "hashtags": "#cybersecurity #security #pin #tech #shorts",
+ "pilar": "tech",
  "fuentes": [
   "https://www.schneier.com/blog/archives/2012/09/analysis_of_pin.html",
   "https://www.npr.org/2012/09/20/161502081/your-pin-may-not-be-uncrackable-after-all"

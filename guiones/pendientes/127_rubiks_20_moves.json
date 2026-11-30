@@ -2,6 +2,7 @@
  "titulo": "Any Rubik's Cube can be solved in 20 moves 🧩",
  "descripcion": "The cube has 43,252,003,274,489,856,000 positions, yet in 2010 a team proved every one can be solved in 20 moves or fewer, using about 35 CPU-years of computer time donated by Google.",
  "hashtags": "#rubikscube #math #puzzle #computers #shorts",
+ "pilar": "tech",
  "fuentes": [
   "https://cube20.org/"
  ],

@@ -2,6 +2,7 @@
  "titulo": "Your watch counts to 32,768 every second ⌚",
  "descripcion": "Quartz watch crystals vibrate 32,768 times per second. That's 2 to the 15th power, so halving it 15 times gives exactly one pulse per second.",
  "hashtags": "#watch #electronics #math #tech #shorts",
+ "pilar": "tech",
  "fuentes": [
   "https://ele.kyocera.com/en/technical/xtal_32khz"
  ],

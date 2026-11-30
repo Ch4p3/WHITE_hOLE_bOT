@@ -1,0 +1,142 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Rutinas",
+ "pilar": "cuerpo",
+ "titulo": "5 minutos antes de salir: rutina express sin sudar mucho ⏰",
+ "descripcion": "Para los días sin tiempo: sentadillas, flexiones en la pared, zancadas y plancha, 1 minuto cada uno. Suma minutos de actividad: la OMS recomienda 150 a 300 minutos de actividad moderada por semana. Guárdala 👇",
+ "hashtags": "#rutina #5minutos #ejercicioencasa #sinpesas #mañana #WhiteHole #reels",
+ "fuentes": [
+  "https://www.who.int/initiatives/behealthy/physical-activity",
+  "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Sin tiempo? Cinco minutos antes de salir de casa. Un minuto por ejercicio. Guárdala.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "pastilla": "EXPRESS",
+    "titulo": "5 MINUTOS",
+    "sub": "1 minuto por ejercicio",
+    "sub_sync": "minuto",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Minuto uno: sentadillas, a tu ritmo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.8,
+    "pastilla": "MIN 1",
+    "titulo": "SENTADILLAS",
+    "brillo": [
+     "piernas",
+     "gluteos"
+    ],
+    "brillo_sync": "sentadillas",
+    "cronometro": {
+     "hasta": 60,
+     "dur": 2.0,
+     "x": 820,
+     "y": 760,
+     "sync": "uno"
+    },
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Minuto dos: flexiones contra la pared.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "pastilla": "MIN 2",
+    "titulo": "FLEXIÓN EN LA PARED",
+    "titulo_size": 96,
+    "brillo": [
+     "pecho",
+     "brazos"
+    ],
+    "brillo_sync": "flexiones",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Minuto tres: zancadas, alternando piernas.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "zancada",
+    "ritmo": 1.5,
+    "pastilla": "MIN 3",
+    "titulo": "ZANCADAS",
+    "brillo": [
+     "gluteos",
+     "piernas"
+    ],
+    "brillo_sync": "zancadas",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Minuto cuatro: plancha. Si cuesta, con las rodillas apoyadas.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "colchoneta": true,
+    "pastilla": "MIN 4",
+    "titulo": "PLANCHA",
+    "brillo": [
+     "abdomen"
+    ],
+    "brillo_sync": "plancha",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Minuto cinco: puente de glúteo, despacio.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "puente",
+    "ritmo": 1.3,
+    "colchoneta": true,
+    "pastilla": "MIN 5",
+    "titulo": "PUENTE",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "puente",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "No reemplaza un entrenamiento completo, pero suma. Y cinco minutos es mejor que cero.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "MEJOR QUE CERO",
+    "sub": "todo suma",
+    "sub_sync": "suma",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "¿La haces mañana antes de salir? Escribe YO y guárdala.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿MAÑANA LA HACES?",
+    "titulo_size": 100,
+    "boton": "ESCRIBE YO",
+    "boton_sync": "escribe",
+    "personaje": "monita"
+   }
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Rutinas",
+ "pilar": "cuerpo",
+ "titulo": "Rutina de brazos y pecho en casa, sin pesas 💪",
+ "descripcion": "Flexión inclinada, flexión de rodillas, flexión normal y plancha alta. 3 series, 1 minuto de descanso, 2 días por semana. Elige la variante que puedas hacer bien. Guárdala 👇",
+ "hashtags": "#rutina #brazos #pecho #flexiones #ejercicioencasa #sinpesas #WhiteHole #reels",
+ "fuentes": [
+  "https://www.who.int/initiatives/behealthy/physical-activity",
+  "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ ],
+ "escenas": [
+  {
+   "texto": "Rutina de brazos y pecho, sin pesas. Solo necesitas el piso y una mesa. Guárdala.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.4,
+    "pastilla": "RUTINA",
+    "titulo": "BRAZOS Y PECHO",
+    "sub": "sin pesas",
+    "sub_sync": "pesas"
+   }
+  },
+  {
+   "texto": "Uno: flexión inclinada, con las manos en una mesa firme. Tres series de diez.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.3,
+    "pastilla": "1 · 3 × 10",
+    "titulo": "MANOS EN UNA MESA",
+    "titulo_size": 96,
+    "sub": "la más fácil",
+    "sub_sync": "mesa",
+    "brillo": [
+     "pecho",
+     "brazos"
+    ],
+    "brillo_sync": "flexión"
+   }
+  },
+  {
+   "texto": "Dos: flexión con las rodillas en el piso. Tres series de ocho.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.5,
+    "pastilla": "2 · 3 × 8",
+    "titulo": "DE RODILLAS",
+    "brillo": [
+     "pecho",
+     "brazos"
+    ],
+    "brillo_sync": "rodillas"
+   }
+  },
+  {
+   "texto": "Tres: flexión normal, las que puedas con buena técnica. Tres series.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.7,
+    "pastilla": "3 · 3 × máx",
+    "titulo": "NORMAL",
+    "sub": "buena técnica primero",
+    "sub_sync": "técnica",
+    "brillo": [
+     "pecho",
+     "brazos",
+     "hombros"
+    ],
+    "brillo_sync": "normal"
+   }
+  },
+  {
+   "texto": "Cuatro: plancha alta, con los brazos estirados. Treinta segundos.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "colchoneta": true,
+    "pastilla": "4 · 30 s",
+    "titulo": "PLANCHA ALTA",
+    "brillo": [
+     "hombros",
+     "abdomen"
+    ],
+    "brillo_sync": "plancha",
+    "cronometro": {
+     "hasta": 30,
+     "dur": 2.5,
+     "x": 820,
+     "y": 760,
+     "sync": "treinta"
+    }
+   }
+  },
+  {
+   "texto": "Descansa un minuto entre series. Hazla dos días por semana.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "feliz",
+    "titulo": "1 MIN DE DESCANSO",
+    "titulo_size": 100,
+    "sub": "2 días por semana",
+    "sub_sync": "semana"
+   }
+  },
+  {
+   "texto": "¿Cuántas flexiones normales haces? Escribe tu número y guarda el video.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "escala": 0.9,
+    "titulo": "¿CUÁNTAS HACES?",
+    "boton": "ESCRIBE TU NÚMERO",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

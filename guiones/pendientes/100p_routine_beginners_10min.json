@@ -1,0 +1,121 @@
+{
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ },
+ "serie": "Routines",
+ "pilar": "cuerpo",
+ "titulo": "Never worked out? Start with this 10-minute routine 🟢 #shorts",
+ "descripcion": "Chair squats, wall push-ups, glute bridges and a kneeling plank. 2 rounds, 2-3 days a week (the WHO recommends muscle-strengthening at least 2 days a week). Save it and comment DONE 👇",
+ "hashtags": "#beginnerworkout #homeworkout #noequipment #fitness #shorts",
+ "fuentes": [
+  "https://www.who.int/initiatives/behealthy/physical-activity",
+  "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ ],
+ "escenas": [
+  {
+   "texto": "Never worked out? This one's for you. Ten minutes, no equipment. Save it.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "pastilla": "BEGINNERS",
+    "titulo": "START HERE",
+    "sub": "10 min · no equipment",
+    "sub_sync": "equipment"
+   }
+  },
+  {
+   "texto": "One: sit down and stand up from a chair, no hands. Ten times.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.4,
+    "pastilla": "1 · 10 reps",
+    "titulo": "CHAIR SQUAT",
+    "sub": "no hands",
+    "sub_sync": "hands",
+    "brillo": [
+     "piernas",
+     "gluteos"
+    ],
+    "brillo_sync": "chair"
+   }
+  },
+  {
+   "texto": "Two: push-ups against a wall. Ten times, body straight.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "pastilla": "2 · 10 reps",
+    "titulo": "WALL PUSH-UP",
+    "sub": "body straight",
+    "sub_sync": "straight",
+    "brillo": [
+     "pecho",
+     "brazos"
+    ],
+    "brillo_sync": "wall"
+   }
+  },
+  {
+   "texto": "Three: glute bridge. Twelve times, squeeze at the top.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "puente",
+    "ritmo": 1.4,
+    "colchoneta": true,
+    "pastilla": "3 · 12 reps",
+    "titulo": "GLUTE BRIDGE",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "bridge"
+   }
+  },
+  {
+   "texto": "Four: plank on your knees. Twenty seconds.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "colchoneta": true,
+    "pastilla": "4 · 20 s",
+    "titulo": "KNEELING PLANK",
+    "brillo": [
+     "abdomen"
+    ],
+    "brillo_sync": "plank",
+    "cronometro": {
+     "hasta": 20,
+     "dur": 2.0,
+     "x": 820,
+     "y": 760,
+     "sync": "twenty"
+    }
+   }
+  },
+  {
+   "texto": "Rest a minute, then do it all again. Two or three days a week.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "feliz",
+    "titulo": "2 ROUNDS",
+    "sub": "2–3 days a week",
+    "sub_sync": "week"
+   }
+  },
+  {
+   "texto": "Finished it? Comment DONE below.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "DOING IT TODAY?",
+    "boton": "COMMENT DONE",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

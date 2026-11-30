@@ -1,0 +1,127 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Rutinas",
+ "pilar": "cuerpo",
+ "titulo": "Rutina para principiantes: 10 minutos, sin pesas 🟢",
+ "descripcion": "Si nunca has entrenado, empieza aquí: sentadilla a una silla, flexión en la pared, puente y plancha de rodillas. 2 vueltas, 2 o 3 días por semana (la OMS recomienda fuerza al menos 2 días). Guárdala y escribe HECHO 👇",
+ "hashtags": "#rutina #principiantes #ejercicioencasa #sinpesas #fitness #WhiteHole #reels",
+ "fuentes": [
+  "https://www.who.int/initiatives/behealthy/physical-activity",
+  "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Nunca has entrenado? Esta rutina es para ti. Diez minutos, sin pesas. Guárdala.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "pastilla": "PRINCIPIANTES",
+    "titulo": "EMPIEZA AQUÍ",
+    "sub": "10 min · sin pesas",
+    "sub_sync": "pesas"
+   }
+  },
+  {
+   "texto": "Uno: siéntate y levántate de una silla, sin usar las manos. Diez veces.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.4,
+    "pastilla": "1 · 10 reps",
+    "titulo": "SILLA",
+    "sub": "sin usar las manos",
+    "sub_sync": "manos",
+    "brillo": [
+     "piernas",
+     "gluteos"
+    ],
+    "brillo_sync": "silla"
+   }
+  },
+  {
+   "texto": "Dos: flexiones contra la pared. Diez veces, con el cuerpo recto.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "pastilla": "2 · 10 reps",
+    "titulo": "FLEXIÓN EN LA PARED",
+    "titulo_size": 96,
+    "sub": "cuerpo recto",
+    "sub_sync": "recto",
+    "brillo": [
+     "pecho",
+     "brazos"
+    ],
+    "brillo_sync": "pared"
+   }
+  },
+  {
+   "texto": "Tres: puente de glúteo. Doce veces, apretando arriba un segundo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "puente",
+    "ritmo": 1.4,
+    "colchoneta": true,
+    "pastilla": "3 · 12 reps",
+    "titulo": "PUENTE",
+    "sub": "aprieta arriba",
+    "sub_sync": "apretando",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "puente"
+   }
+  },
+  {
+   "texto": "Cuatro: plancha con las rodillas apoyadas. Veinte segundos.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "colchoneta": true,
+    "pastilla": "4 · 20 s",
+    "titulo": "PLANCHA",
+    "sub": "rodillas apoyadas",
+    "sub_sync": "rodillas",
+    "brillo": [
+     "abdomen"
+    ],
+    "brillo_sync": "plancha",
+    "cronometro": {
+     "hasta": 20,
+     "dur": 2.0,
+     "x": 820,
+     "y": 760,
+     "sync": "veinte"
+    }
+   }
+  },
+  {
+   "texto": "Descansa un minuto y repite todo otra vez. Dos o tres días por semana.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "feliz",
+    "titulo": "2 VUELTAS",
+    "sub": "2–3 días por semana",
+    "sub_sync": "semana"
+   }
+  },
+  {
+   "texto": "¿La terminaste? Escribe HECHO en los comentarios.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿LA HACES HOY?",
+    "boton": "ESCRIBE HECHO",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

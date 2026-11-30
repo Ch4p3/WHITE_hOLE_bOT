@@ -1,0 +1,128 @@
+{
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1.05
+ },
+ "serie": "Routines",
+ "pilar": "cuerpo",
+ "titulo": "Glute workout PART 3: one leg at a time 🍑🔥 #shorts",
+ "descripcion": "For when parts 1 and 2 feel easy: reverse lunge, step-up, single-leg bridge and slow squat. 3 sets per side, 1 minute rest, 2-3 times a week. Save it and comment DONE 👇",
+ "hashtags": "#glutes #workout #homeworkout #legday #fitness #shorts",
+ "fuentes": [
+  "https://www.who.int/initiatives/behealthy/physical-activity",
+  "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ ],
+ "escenas": [
+  {
+   "texto": "Glute workout, part three: one leg at a time. For when the first two feel easy. Save it.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "zancada",
+    "ritmo": 1.3,
+    "pastilla": "PART 3",
+    "titulo": "ONE-LEG GLUTES",
+    "sub": "harder",
+    "sub_sync": "easy",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "glute",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "One: reverse lunge. Three sets of ten per leg.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "zancada",
+    "ritmo": 1.5,
+    "pastilla": "1 · 3 × 10 each",
+    "titulo": "REVERSE LUNGE",
+    "brillo": [
+     "gluteos",
+     "piernas"
+    ],
+    "brillo_sync": "lunge",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Two: step up onto a sturdy chair or step, pushing through your heel. Ten per leg.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "escalon",
+    "ritmo": 1.2,
+    "escala": 0.8,
+    "pastilla": "2 · 3 × 10 each",
+    "titulo": "STEP-UP",
+    "sub": "push through the heel",
+    "sub_sync": "heel",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "step",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Three: single leg glute bridge. Twelve per side, squeeze at the top.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "puente",
+    "ritmo": 1.4,
+    "colchoneta": true,
+    "pastilla": "3 · 3 × 12 each",
+    "titulo": "ONE-LEG BRIDGE",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "bridge",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Four: slow squat, three seconds on the way down. Three sets of ten.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 0.9,
+    "pastilla": "4 · 3 × 10",
+    "titulo": "SLOW SQUAT",
+    "sub": "3 seconds down",
+    "sub_sync": "seconds",
+    "brillo": [
+     "gluteos",
+     "piernas"
+    ],
+    "brillo_sync": "squat",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Rest one minute between sets. Two or three times a week.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "feliz",
+    "titulo": "1 MIN REST",
+    "sub": "2–3 times a week",
+    "sub_sync": "week",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Done parts one and two? Comment DONE and save this one.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "DOING IT TODAY?",
+    "boton": "COMMENT DONE",
+    "boton_sync": "comment",
+    "personaje": "monita"
+   }
+  }
+ ]
+}

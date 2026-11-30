@@ -1,0 +1,168 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "titulo": "Meds you took years ago still change your gut 🦠 #shorts",
+ "descripcion": "University of Tartu study of 2,509 people in the Estonian Biobank: nearly half of 186 drugs left gut-microbiome changes that lasted for years, and for some the effect added up with repeated use. Never stop a treatment without talking to your doctor. Images: Wikimedia Commons.",
+ "hashtags": "#health #gut #microbiome #antibiotics #science #shorts",
+ "fuentes": [
+  "https://www.sciencedaily.com/releases/2025/10/251008030953.htm",
+  "https://doi.org/10.1128/msystems.00541-25",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12542764/",
+  "https://www.cdc.gov/antibiotic-use/about/index.html"
+ ],
+ "escenas": [
+  {
+   "texto": "A pill you took years ago could still be changing the bacteria in your gut today.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:E coli at 10000x, original.jpg",
+    "titulo": "YOUR GUT REMEMBERS",
+    "titulo_sync": "gut",
+    "chip": "E. coli bacteria, 10,000x",
+    "chip_sync": "bacteria",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "Scientists at the University of Tartu, in Estonia, found this in a study published in October twenty twenty five.",
+   "visual": {
+    "tipo": "captura",
+    "src": "medicinas_sciencedaily.png",
+    "recorte": [
+     0,
+     0.03507242489270386,
+     1,
+     0.09361587982832618
+    ],
+    "resaltar": [
+     0.02,
+     0.37,
+     0.98,
+     0.57
+    ],
+    "resaltar_sync": "found",
+    "pre": "the study",
+    "titulo": "MEDS THAT LEAVE A MARK",
+    "fuente": "ScienceDaily · Oct 9, 2025",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "They matched five years of prescription records with stool samples from two thousand five hundred nine people.",
+   "visual": {
+    "tipo": "captura",
+    "src": "medicinas_pmc.png",
+    "recorte": [
+     0,
+     0.156278393603489,
+     1,
+     0.1789932763946938
+    ],
+    "resaltar": [
+     0.02,
+     0.03,
+     0.98,
+     0.34
+    ],
+    "resaltar_sync": "thousand",
+    "pre": "how they measured it",
+    "titulo": "2,509 PEOPLE",
+    "fuente": "mSystems journal · Sep 2025",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "The result: nearly half of the one hundred eighty six drugs left changes that lasted for years. And not just antibiotics: antidepressants, beta blockers, stomach acid reducers and anti anxiety drugs too.",
+   "visual": {
+    "tipo": "captura",
+    "src": "medicinas_pmc.png",
+    "recorte": [
+     0,
+     0.156278393603489,
+     1,
+     0.1789932763946938
+    ],
+    "resaltar": [
+     0.02,
+     0.47,
+     0.98,
+     0.99
+    ],
+    "resaltar_sync": "half",
+    "pre": "the result",
+    "titulo": "NEARLY HALF LEAVE A MARK",
+    "fuente": "mSystems journal · Sep 2025",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "And for some drugs the effect adds up: the more times you repeat the treatment, the bigger the change.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Bottle of Doxycycline (37280175550).jpg",
+    "titulo": "IT ADDS UP",
+    "titulo_sync": "adds",
+    "chip": "more courses, more change",
+    "chip_sync": "repeat",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "So what do you do? First: never stop a treatment on your own. Talk to your doctor.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "most important",
+    "word": "DON'T STOP IT",
+    "sub": "talk to your doctor",
+    "sync": "stop",
+    "color": "warm",
+    "size": 160
+   }
+  },
+  {
+   "texto": "And second: antibiotics don't work on the flu or a cold, because those are viruses. Only take them when a doctor prescribes them.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "FLU & COLDS",
+     "value": "VIRUS",
+     "sub": "antibiotics don't work",
+     "color": "warm",
+     "sync": "flu"
+    },
+    "right": {
+     "label": "ANTIBIOTICS",
+     "value": "BACTERIA",
+     "sub": "prescription only",
+     "color": "blue",
+     "sync": "doctor"
+    }
+   }
+  },
+  {
+   "texto": "Save this for the next time someone offers you an antibiotic for the flu. Subscribe for more science with sources.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "SAVE IT",
+     "AND SHARE IT"
+    ],
+    "syncs": [
+     null,
+     "save"
+    ],
+    "button": "SUBSCRIBE",
+    "button_sync": "subscribe"
+   }
+  }
+ ]
+}

@@ -1,6 +1,60 @@
 {
- "generado": "2026-11-29 18:16 UTC",
+ "generado": "2026-11-30 00:45 UTC",
  "facebook": [
+  {
+   "id": "976244798619745",
+   "tipo": "video_reels",
+   "fecha": "2026-11-30T00:13:27+0000",
+   "duracion": 52.466,
+   "texto": "Haz esto y tu celular va más rápido (2 minutos) ⚡📱",
+   "link": "/reel/976244798619745/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 57,
+    "fb_reels_total_plays": 60,
+    "fb_reels_replay_count": 3,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1422674469633852",
+   "tipo": "video_reels",
+   "fecha": "2026-11-29T21:16:02+0000",
+   "duracion": 39.4,
+   "texto": "¿Qué pasa si haces 50 sentadillas al día? 🦵",
+   "link": "/reel/1422674469633852/",
+   "metricas": {
+    "post_video_avg_time_watched": 7170,
+    "post_video_view_time": 1470045,
+    "blue_reels_play_count": 206,
+    "fb_reels_total_plays": 232,
+    "fb_reels_replay_count": 26,
+    "post_video_followers": 0
+   },
+   "likes": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "3559886194183616",
+   "tipo": "video_reels",
+   "fecha": "2026-11-29T18:22:31+0000",
+   "duracion": 83.333,
+   "texto": "¿Rusia prepara una bomba nuclear para el espacio? Ya pasó en 1962 ☢️🛰️",
+   "link": "/reel/3559886194183616/",
+   "metricas": {
+    "post_video_avg_time_watched": 13131,
+    "post_video_view_time": 3125287,
+    "blue_reels_play_count": 238,
+    "fb_reels_total_plays": 260,
+    "fb_reels_replay_count": 22,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "2679452525841948",
    "tipo": "video_reels",
@@ -9,10 +63,10 @@
    "texto": "¿Qué pasa si haces 50 puentes de glúteo al día durante un mes? 🍑",
    "link": "/reel/2679452525841948/",
    "metricas": {
-    "post_video_avg_time_watched": 10107,
-    "post_video_view_time": 1920356,
-    "blue_reels_play_count": 192,
-    "fb_reels_total_plays": 215,
+    "post_video_avg_time_watched": 9783,
+    "post_video_view_time": 1976248,
+    "blue_reels_play_count": 202,
+    "fb_reels_total_plays": 225,
     "fb_reels_replay_count": 23,
     "post_video_followers": 0
    },
@@ -27,14 +81,14 @@
    "texto": "¿Cuánto tiempo deberías aguantar la plancha? ⏱️",
    "link": "/reel/1667541428086964/",
    "metricas": {
-    "post_video_avg_time_watched": 5852,
-    "post_video_view_time": 1340151,
-    "blue_reels_play_count": 230,
-    "fb_reels_total_plays": 249,
-    "fb_reels_replay_count": 19,
+    "post_video_avg_time_watched": 6423,
+    "post_video_view_time": 1580206,
+    "blue_reels_play_count": 247,
+    "fb_reels_total_plays": 272,
+    "fb_reels_replay_count": 25,
     "post_video_followers": 1
    },
-   "likes": 1,
+   "likes": 2,
    "comentarios": 0
   },
   {
@@ -63,11 +117,11 @@
    "texto": "Google por dentro (1/3): ¿de dónde sale su plata? 💵",
    "link": "/reel/3200305830159336/",
    "metricas": {
-    "post_video_avg_time_watched": 8115,
-    "post_video_view_time": 24192491,
-    "blue_reels_play_count": 2986,
-    "fb_reels_total_plays": 3141,
-    "fb_reels_replay_count": 155,
+    "post_video_avg_time_watched": 8117,
+    "post_video_view_time": 24378243,
+    "blue_reels_play_count": 3003,
+    "fb_reels_total_plays": 3159,
+    "fb_reels_replay_count": 156,
     "post_video_followers": 2
    },
    "likes": 18,
@@ -81,11 +135,11 @@
    "texto": "¿Sentadilla o puente de glúteo: cuál da más cola? 🍑",
    "link": "/reel/1507517358237141/",
    "metricas": {
-    "post_video_avg_time_watched": 7345,
-    "post_video_view_time": 36394801,
-    "blue_reels_play_count": 4956,
-    "fb_reels_total_plays": 5522,
-    "fb_reels_replay_count": 566,
+    "post_video_avg_time_watched": 7336,
+    "post_video_view_time": 36462041,
+    "blue_reels_play_count": 4970,
+    "fb_reels_total_plays": 5538,
+    "fb_reels_replay_count": 568,
     "post_video_followers": 7
    },
    "likes": 39,
@@ -99,11 +153,11 @@
    "texto": "¿Qué pasa si caminas 30 minutos al día? 🚶",
    "link": "/reel/1751141113387691/",
    "metricas": {
-    "post_video_avg_time_watched": 7466,
-    "post_video_view_time": 37183527,
-    "blue_reels_play_count": 4981,
-    "fb_reels_total_plays": 5492,
-    "fb_reels_replay_count": 511,
+    "post_video_avg_time_watched": 7454,
+    "post_video_view_time": 37257191,
+    "blue_reels_play_count": 4998,
+    "fb_reels_total_plays": 5511,
+    "fb_reels_replay_count": 513,
     "post_video_followers": 11
    },
    "likes": 53,
@@ -135,6 +189,24 @@
     "post_video_followers": 0
    },
    "likes": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "1428244132725051",
+   "tipo": "video_reels",
+   "fecha": "2026-11-28T02:15:19+0000",
+   "duracion": 382.433,
+   "texto": "Cómo quebró el Imperio español: la plata que no alcanzó",
+   "link": "/reel/1428244132725051/",
+   "metricas": {
+    "post_video_avg_time_watched": 5405,
+    "post_video_view_time": 1021696,
+    "blue_reels_play_count": 219,
+    "fb_reels_total_plays": 225,
+    "fb_reels_replay_count": 6,
+    "post_video_followers": 0
+   },
+   "likes": 0,
    "comentarios": 0
   },
   {
@@ -181,10 +253,10 @@
    "texto": "¿Quieres pararte de manos? Empieza con esta flexión 🤸 (parte 1)",
    "link": "/reel/1662371042032903/",
    "metricas": {
-    "post_video_avg_time_watched": 8957,
-    "post_video_view_time": 15685243,
-    "blue_reels_play_count": 1751,
-    "fb_reels_total_plays": 1918,
+    "post_video_avg_time_watched": 8949,
+    "post_video_view_time": 15687770,
+    "blue_reels_play_count": 1753,
+    "fb_reels_total_plays": 1920,
     "fb_reels_replay_count": 167,
     "post_video_followers": 3
    },
@@ -235,10 +307,10 @@
    "texto": "Nvidia onda por onda, PARTE 1: ¿la caída respetó a Elliott? 📉",
    "link": "/reel/1329851475933666/",
    "metricas": {
-    "post_video_avg_time_watched": 11120,
-    "post_video_view_time": 14868429,
-    "blue_reels_play_count": 1337,
-    "fb_reels_total_plays": 1452,
+    "post_video_avg_time_watched": 11116,
+    "post_video_view_time": 14873630,
+    "blue_reels_play_count": 1338,
+    "fb_reels_total_plays": 1453,
     "fb_reels_replay_count": 115,
     "post_video_followers": 1
    },
@@ -397,10 +469,10 @@
    "texto": "Si naciste con poca cola, ¿puedes tener más? 🍑",
    "link": "/reel/1336238215304334/",
    "metricas": {
-    "post_video_avg_time_watched": 7820,
-    "post_video_view_time": 4019833,
-    "blue_reels_play_count": 514,
-    "fb_reels_total_plays": 585,
+    "post_video_avg_time_watched": 7807,
+    "post_video_view_time": 4021002,
+    "blue_reels_play_count": 515,
+    "fb_reels_total_plays": 586,
     "fb_reels_replay_count": 71,
     "post_video_followers": 1
    },
@@ -554,20 +626,71 @@
  ],
  "instagram": [
   {
+   "id": "18109099391197109",
+   "fecha": "2026-11-30T00:14:30+0000",
+   "tipo": "REELS",
+   "texto": "Haz esto y tu celular va más rápido (2 minutos) ⚡📱\n\n5 ajustes que puedes hacer hoy:\n1) Borra o descarga las apps que no usas (iPhone: Ajuste",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgWF4lFqtKr/",
+   "metricas": {
+    "views": 2,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18117027521464854",
+   "fecha": "2026-11-29T21:17:02+0000",
+   "tipo": "REELS",
+   "texto": "¿Qué pasa si haces 50 sentadillas al día? 🦵\n\nQué músculos trabajas, por qué duelen las escaleras la primera semana y qué hacer cuando ya se ",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgVxln3BbpC/",
+   "metricas": {
+    "views": 114,
+    "reach": 110,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5352
+   }
+  },
+  {
+   "id": "18083217929725440",
+   "fecha": "2026-11-29T18:25:30+0000",
+   "tipo": "REELS",
+   "texto": "¿Rusia prepara una bomba nuclear para el espacio? Ya pasó en 1962 ☢️🛰️\n\nLa Agencia de Inteligencia de Defensa de EE. UU. (DIA) publicó el 26",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgVd6SnBZHs/",
+   "metricas": {
+    "views": 1,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3094
+   }
+  },
+  {
    "id": "18109970701982594",
    "fecha": "2026-11-29T15:15:51+0000",
    "tipo": "REELS",
    "texto": "¿Qué pasa si haces 50 puentes de glúteo al día durante un mes? 🍑\n\nSemana a semana: por qué arde, por qué de repente te cuesta menos, y la tr",
-   "likes": 11,
+   "likes": 26,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgVIQMRhO5U/",
    "metricas": {
-    "views": 353,
-    "reach": 269,
-    "saved": 4,
+    "views": 988,
+    "reach": 869,
+    "saved": 16,
     "shares": 2,
-    "total_interactions": 17,
-    "ig_reels_avg_watch_time": 10723
+    "total_interactions": 44,
+    "ig_reels_avg_watch_time": 11460
    }
   },
   {
@@ -575,16 +698,16 @@
    "fecha": "2026-11-29T12:29:14+0000",
    "tipo": "REELS",
    "texto": "¿Cuánto tiempo deberías aguantar la plancha? ⏱️\n\nEl récord mundial es de casi 10 horas… pero tú no necesitas eso. Lo que de verdad importa e",
-   "likes": 35,
+   "likes": 46,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgU1JVmNP6Q/",
    "metricas": {
-    "views": 962,
-    "reach": 769,
-    "saved": 6,
-    "shares": 0,
-    "total_interactions": 41,
-    "ig_reels_avg_watch_time": 13065
+    "views": 1279,
+    "reach": 1127,
+    "saved": 8,
+    "shares": 1,
+    "total_interactions": 55,
+    "ig_reels_avg_watch_time": 13137
    }
   },
   {
@@ -596,12 +719,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgTg_gcBVxY/",
    "metricas": {
-    "views": 4,
-    "reach": 3,
+    "views": 5,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3805
+    "ig_reels_avg_watch_time": 3473
    }
   },
   {
@@ -614,11 +737,11 @@
    "link": "https://www.instagram.com/reel/DgTM17xN5vU/",
    "metricas": {
     "views": 110,
-    "reach": 106,
+    "reach": 107,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 8501
+    "ig_reels_avg_watch_time": 8438
    }
   },
   {
@@ -631,11 +754,11 @@
    "link": "https://www.instagram.com/reel/DgS4vXjob66/",
    "metricas": {
     "views": 119,
-    "reach": 109,
+    "reach": 110,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6619
+    "ig_reels_avg_watch_time": 6598
    }
   },
   {
@@ -648,11 +771,11 @@
    "link": "https://www.instagram.com/reel/DgSjisqzRlK/",
    "metricas": {
     "views": 240,
-    "reach": 216,
+    "reach": 217,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 8142
+    "ig_reels_avg_watch_time": 8111
    }
   },
   {
@@ -665,11 +788,11 @@
    "link": "https://www.instagram.com/reel/DgSQO2ahm57/",
    "metricas": {
     "views": 17,
-    "reach": 12,
+    "reach": 13,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 27996
+    "ig_reels_avg_watch_time": 26341
    }
   },
   {
@@ -682,11 +805,11 @@
    "link": "https://www.instagram.com/reel/DgQ8cUDvcxJ/",
    "metricas": {
     "views": 134,
-    "reach": 115,
+    "reach": 116,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 11262
+    "ig_reels_avg_watch_time": 11183
    }
   },
   {
@@ -699,11 +822,11 @@
    "link": "https://www.instagram.com/reel/DgQn96Qh3jP/",
    "metricas": {
     "views": 242,
-    "reach": 208,
+    "reach": 209,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 14445
+    "ig_reels_avg_watch_time": 14388
    }
   },
   {
@@ -716,11 +839,11 @@
    "link": "https://www.instagram.com/reel/DgQUENrSBbH/",
    "metricas": {
     "views": 132,
-    "reach": 119,
+    "reach": 120,
     "saved": 2,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 8464
+    "ig_reels_avg_watch_time": 8627
    }
   },
   {
@@ -733,11 +856,11 @@
    "link": "https://www.instagram.com/reel/DgP-fr4A79v/",
    "metricas": {
     "views": 91,
-    "reach": 76,
+    "reach": 77,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 10408
+    "ig_reels_avg_watch_time": 10330
    }
   },
   {
@@ -745,16 +868,16 @@
    "fecha": "2026-11-27T12:28:26+0000",
    "tipo": "REELS",
    "texto": "Nvidia PARTE 2: ¿hasta dónde subiría si se cumple Elliott? 🎯\n\nAnálisis educativo con precios reales (Yahoo Finance). No es recomendación de ",
-   "likes": 43,
+   "likes": 44,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgPrasivP1v/",
    "metricas": {
-    "views": 2541,
-    "reach": 2044,
-    "saved": 28,
+    "views": 2577,
+    "reach": 2082,
+    "saved": 29,
     "shares": 8,
-    "total_interactions": 82,
-    "ig_reels_avg_watch_time": 29587
+    "total_interactions": 84,
+    "ig_reels_avg_watch_time": 29502
    }
   },
   {
@@ -783,11 +906,11 @@
    "link": "https://www.instagram.com/reel/DgOXb1tyCu2/",
    "metricas": {
     "views": 181,
-    "reach": 144,
+    "reach": 145,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 21169
+    "ig_reels_avg_watch_time": 21038
    }
   },
   {
@@ -816,11 +939,11 @@
    "link": "https://www.instagram.com/reel/DgODC9qBnKo/",
    "metricas": {
     "views": 128,
-    "reach": 104,
+    "reach": 105,
     "saved": 2,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 11061
+    "ig_reels_avg_watch_time": 10969
    }
   },
   {
@@ -849,11 +972,11 @@
    "link": "https://www.instagram.com/reel/DgNvLxGB_pH/",
    "metricas": {
     "views": 134,
-    "reach": 117,
+    "reach": 118,
     "saved": 6,
     "shares": 1,
     "total_interactions": 11,
-    "ig_reels_avg_watch_time": 9240
+    "ig_reels_avg_watch_time": 9379
    }
   },
   {
@@ -866,11 +989,11 @@
    "link": "https://www.instagram.com/reel/DgNZ4eXgIK1/",
    "metricas": {
     "views": 134,
-    "reach": 123,
+    "reach": 124,
     "saved": 1,
     "shares": 2,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6722
+    "ig_reels_avg_watch_time": 6691
    }
   },
   {
@@ -1079,13 +1202,46 @@
  ],
  "youtube": [
   {
+   "id": "Gt-9zR_Q1eI",
+   "titulo": "Is Russia building a nuclear bomb for space? It already happened in 1962 ☢️🛰️ #shorts",
+   "fecha": "2026-11-30T00:13:25Z",
+   "duracion": "PT1M35S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 2,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "otZlLi4HQ24",
+   "titulo": "How the Spanish Empire Went Broke: The Silver That Wasn't Enough",
+   "fecha": "2026-11-30T00:00:06Z",
+   "duracion": "PT6M55S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "tJrGP_1iaAw",
+   "titulo": "Inside Google (2/3): chips, Nobels, robotaxis & quantum 🧬 #shorts",
+   "fecha": "2026-11-29T18:20:32Z",
+   "duracion": "PT1M30S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 3,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "r2PPmtSwwJw",
    "titulo": "What happens if you walk 30 minutes a day? 🚶",
    "fecha": "2026-11-29T12:26:10Z",
    "duracion": "PT52S",
    "estado": "public",
    "programado": null,
-   "vistas": 12,
+   "vistas": 45,
    "likes": 2,
    "comentarios": 0
   },
@@ -1107,7 +1263,7 @@
    "duracion": "PT1M33S",
    "estado": "public",
    "programado": null,
-   "vistas": 11,
+   "vistas": 23,
    "likes": 0,
    "comentarios": 0
   },
@@ -1118,7 +1274,7 @@
    "duracion": "PT1M23S",
    "estado": "public",
    "programado": null,
-   "vistas": 24,
+   "vistas": 34,
    "likes": 1,
    "comentarios": 0
   },
@@ -1129,7 +1285,7 @@
    "duracion": "PT1M24S",
    "estado": "public",
    "programado": null,
-   "vistas": 53,
+   "vistas": 57,
    "likes": 0,
    "comentarios": 0
   },
@@ -1140,8 +1296,8 @@
    "duracion": "PT1M41S",
    "estado": "public",
    "programado": null,
-   "vistas": 114,
-   "likes": 1,
+   "vistas": 124,
+   "likes": 3,
    "comentarios": 4
   },
   {
@@ -1162,19 +1318,8 @@
    "duracion": "PT1M14S",
    "estado": "public",
    "programado": null,
-   "vistas": 65,
+   "vistas": 68,
    "likes": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "otZlLi4HQ24",
-   "titulo": "How the Spanish Empire Went Broke: The Silver That Wasn't Enough",
-   "fecha": "2026-11-28T02:17:56Z",
-   "duracion": "PT6M55S",
-   "estado": "private",
-   "programado": "2026-11-30T00:00:00Z",
-   "vistas": 0,
-   "likes": 0,
    "comentarios": 0
   },
   {
@@ -1184,7 +1329,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 1048,
+   "vistas": 1051,
    "likes": 17,
    "comentarios": 1
   },
@@ -1195,7 +1340,7 @@
    "duracion": "PT32S",
    "estado": "public",
    "programado": null,
-   "vistas": 130,
+   "vistas": 134,
    "likes": 2,
    "comentarios": 0
   },
@@ -1206,7 +1351,7 @@
    "duracion": "PT1M32S",
    "estado": "public",
    "programado": null,
-   "vistas": 260,
+   "vistas": 263,
    "likes": 6,
    "comentarios": 4
   },
@@ -1228,7 +1373,7 @@
    "duracion": "PT1M40S",
    "estado": "public",
    "programado": null,
-   "vistas": 147,
+   "vistas": 149,
    "likes": 1,
    "comentarios": 0
   },
@@ -1239,7 +1384,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 961,
+   "vistas": 987,
    "likes": 16,
    "comentarios": 0
   },
@@ -1283,7 +1428,7 @@
    "duracion": "PT47S",
    "estado": "public",
    "programado": null,
-   "vistas": 1058,
+   "vistas": 1059,
    "likes": 18,
    "comentarios": 0
   },
@@ -1305,7 +1450,7 @@
    "duracion": "PT38S",
    "estado": "public",
    "programado": null,
-   "vistas": 1103,
+   "vistas": 1104,
    "likes": 14,
    "comentarios": 3
   },
@@ -1382,7 +1527,7 @@
    "duracion": "PT8M8S",
    "estado": "public",
    "programado": null,
-   "vistas": 5,
+   "vistas": 6,
    "likes": 1,
    "comentarios": 1
   },
@@ -1437,7 +1582,7 @@
    "duracion": "PT36S",
    "estado": "public",
    "programado": null,
-   "vistas": 1294,
+   "vistas": 1295,
    "likes": 25,
    "comentarios": 2
   },
@@ -1472,12 +1617,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 38,
-  "media_count": 35
+  "media_count": 38
  },
  "youtube_canal": {
   "viewCount": "12257",
   "subscriberCount": "23",
   "hiddenSubscriberCount": false,
-  "videoCount": "33"
+  "videoCount": "36"
  }
 }

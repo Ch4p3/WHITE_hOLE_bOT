@@ -9,7 +9,7 @@
  "serie": "El mercado hoy",
  "pilar": "mercado",
  "titulo": "Plan de la semana: Bitcoin y Nvidia, y hasta dónde podrían llegar 📈 (30 nov)",
- "descripcion": "Serie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no es recomendación de inversión.\n\nNiveles de la semana (pivotes clásicos de la semana anterior) y proyecciones si se rompen:\n• Bitcoin: resistencia $63.900 → $67.800 · soporte $56.600 → $53.300 · RSI 28\n• Nvidia: resistencia $167,60 → $184,72 · soporte $137,27 → $124,06 · RSI 38\n\nLas proyecciones son escenarios, no predicciones: muestran hasta dónde suele mirar el mercado si se rompe un nivel.",
+ "descripcion": "Serie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no es recomendación de inversión.\n\nNiveles de la semana (pivotes clásicos de la semana anterior) y proyecciones si se rompen:\n• Bitcoin: resistencia $63.900 → $67.800 · soporte $56.600 → $53.300 · RSI 28\n• Nvidia: resistencia $167,60 → $184,72 · soporte $137,27 → $124,06 · RSI 38\n\nRSI estimado si el precio llegara a cada objetivo en 7 días, en línea recta. Las proyecciones son escenarios, no predicciones: muestran hasta dónde suele mirar el mercado si se rompe un nivel.",
  "hashtags": "#bitcoin #nvidia #trading #bolsa #analisistecnico #criptomonedas #WhiteHole #reels",
  "fuentes": [
   "https://finance.yahoo.com/quote/BTC-USD/",
@@ -17,7 +17,7 @@
  ],
  "escenas": [
   {
-   "texto": "Plan de la semana para Bitcoin y Nvidia: dónde están, hasta dónde podrían llegar si rompen, y qué dice el RSI.",
+   "texto": "Plan de la semana para Bitcoin y Nvidia: hasta dónde podrían llegar si rompen, y qué diría el RSI.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -197,7 +197,7 @@
    }
   },
   {
-   "texto": "Bitcoin está en cincuenta y nueve mil seiscientos dólares, por debajo de su media de cincuenta días, o sea, en tendencia de bajada. La línea naranja es la media de veinte días y la gris la de cincuenta.",
+   "texto": "Bitcoin está en cincuenta y nueve mil seiscientos dólares, por debajo de su media de cincuenta días, o sea, en tendencia de bajada.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -923,229 +923,41 @@
    }
   },
   {
-   "texto": "El RSI mide qué tan rápido subió o bajó el precio, de cero a cien. El de Bitcoin está en veintiocho, por debajo de treinta, zona de sobreventa: cayó muy rápido, y desde ahí suelen venir rebotes, aunque no siempre.",
+   "texto": "El RSI mide la fuerza de las subidas y bajadas, de cero a cien. Debajo de treinta es sobreventa. El de Bitcoin está en veintiocho. Si cae a cincuenta y tres mil trescientos en una semana, bajaría a unos dieciocho: sobreventa extrema, donde suelen aparecer rebotes. Si sube a sesenta y siete mil ochocientos, llegaría a unos sesenta: aún sin sobrecompra.",
    "visual": {
-    "tipo": "mercado",
-    "serie": [
-     [
-      "22 oct",
-      81311.89
-     ],
-     [
-      "23 oct",
-      81074.19
-     ],
-     [
-      "24 oct",
-      80790.84
-     ],
-     [
-      "25 oct",
-      80024.01
-     ],
-     [
-      "26 oct",
-      80006.66
-     ],
-     [
-      "27 oct",
-      80805.08
-     ],
-     [
-      "28 oct",
-      81267.59
-     ],
-     [
-      "29 oct",
-      77775.11
-     ],
-     [
-      "30 oct",
-      77198.21
-     ],
-     [
-      "31 oct",
-      77434.75
-     ],
-     [
-      "1 nov",
-      78248.45
-     ],
-     [
-      "2 nov",
-      76677.3
-     ],
-     [
-      "3 nov",
-      77345.05
-     ],
-     [
-      "4 nov",
-      80405.29
-     ],
-     [
-      "5 nov",
-      75942.12
-     ],
-     [
-      "6 nov",
-      75746.93
-     ],
-     [
-      "7 nov",
-      75747.58
-     ],
-     [
-      "8 nov",
-      74584.65
-     ],
-     [
-      "9 nov",
-      75223.15
-     ],
-     [
-      "10 nov",
-      73720.12
-     ],
-     [
-      "11 nov",
-      73964.47
-     ],
-     [
-      "12 nov",
-      71342.97
-     ],
-     [
-      "13 nov",
-      68249.27
-     ],
-     [
-      "14 nov",
-      64128.05
-     ],
-     [
-      "15 nov",
-      65305.06
-     ],
-     [
-      "16 nov",
-      64855.84
-     ],
-     [
-      "17 nov",
-      64893.95
-     ],
-     [
-      "18 nov",
-      62987.27
-     ],
-     [
-      "19 nov",
-      61901.82
-     ],
-     [
-      "20 nov",
-      58798.98
-     ],
-     [
-      "21 nov",
-      60094.09
-     ],
-     [
-      "22 nov",
-      61161.91
-     ],
-     [
-      "23 nov",
-      61210.98
-     ],
-     [
-      "24 nov",
-      59747.77
-     ],
-     [
-      "25 nov",
-      60378.2
-     ],
-     [
-      "26 nov",
-      60494.71
-     ],
-     [
-      "27 nov",
-      59866.37
-     ],
-     [
-      "28 nov",
-      59321.42
-     ],
-     [
-      "29 nov",
-      59959.48
-     ],
-     [
-      "30 nov",
-      59625.07
-     ]
+    "tipo": "ranking",
+    "pre": "BITCOIN · RSI (14)",
+    "titulo": "EL RSI EN CADA ESCENARIO",
+    "vmax": 100,
+    "ancho_etiqueta": 420,
+    "items": [
+     {
+      "label": "Hoy",
+      "value": 28.4,
+      "value_text": "28",
+      "color": "grey",
+      "sync": "veintiocho"
+     },
+     {
+      "label": "Si baja a $53.300",
+      "value": 17.9,
+      "value_text": "≈18",
+      "color": "warm",
+      "sync": "dieciocho",
+      "resaltar": true
+     },
+     {
+      "label": "Si sube a $67.800",
+      "value": 59.5,
+      "value_text": "≈60",
+      "color": "green",
+      "sync": "llegaría"
+     }
     ],
-    "ymin": 51644.07,
-    "ymax": 84110.74,
-    "estatico": false,
-    "fuente": "Cierres diarios BITCOIN · Yahoo Finance",
-    "fechas": [
-     0,
-     39
-    ],
-    "pre": "BITCOIN · RSI",
-    "titulo": "RSI 28: SOBREVENTA",
-    "vel": 0.8,
-    "precio_cabeza": false,
-    "indicador": {
-     "tipo": "rsi",
-     "valores": [
-      46.0137,
-      45.2074,
-      44.2129,
-      41.5489,
-      41.488,
-      45.4511,
-      47.6625,
-      35.8453,
-      34.3311,
-      35.5336,
-      39.6288,
-      35.0049,
-      38.3,
-      50.6485,
-      38.5353,
-      38.106,
-      38.1085,
-      35.3852,
-      38.0047,
-      34.4628,
-      35.515,
-      29.9581,
-      24.9889,
-      20.1856,
-      24.6408,
-      24.0882,
-      24.2434,
-      21.8373,
-      20.5848,
-      17.4957,
-      22.7094,
-      26.8159,
-      27.0078,
-      24.9101,
-      27.5221,
-      28.0205,
-      26.9445,
-      26.0116,
-      29.1066,
-      28.4353
-     ],
-     "texto": "RSI (14)"
-    }
+    "nota": "< 30 sobreventa · > 70 sobrecompra",
+    "nota_sync": "rebotes",
+    "y": 600,
+    "alto_fila": 130
    }
   },
   {
@@ -1875,229 +1687,41 @@
    }
   },
   {
-   "texto": "El de Nvidia está en treinta y ocho, por debajo de cincuenta: mandan los vendedores, pero sin pánico.",
+   "texto": "El RSI de Nvidia está en treinta y ocho. Si cae a ciento veinticuatro en una semana, entraría en sobreventa, cerca de veintinueve. Si sube a ciento ochenta y cinco, rondaría cincuenta y seis: con espacio antes de la sobrecompra.",
    "visual": {
-    "tipo": "mercado",
-    "serie": [
-     [
-      "2 oct",
-      233.95
-     ],
-     [
-      "5 oct",
-      238.9
-     ],
-     [
-      "6 oct",
-      239.24
-     ],
-     [
-      "7 oct",
-      237.47
-     ],
-     [
-      "8 oct",
-      230.48
-     ],
-     [
-      "9 oct",
-      229.28
-     ],
-     [
-      "12 oct",
-      226.32
-     ],
-     [
-      "13 oct",
-      228.52
-     ],
-     [
-      "14 oct",
-      221.3
-     ],
-     [
-      "15 oct",
-      217.23
-     ],
-     [
-      "16 oct",
-      214.13
-     ],
-     [
-      "19 oct",
-      217.09
-     ],
-     [
-      "20 oct",
-      216.47
-     ],
-     [
-      "21 oct",
-      221.97
-     ],
-     [
-      "22 oct",
-      212.21
-     ],
-     [
-      "23 oct",
-      210.96
-     ],
-     [
-      "26 oct",
-      216.0
-     ],
-     [
-      "27 oct",
-      217.94
-     ],
-     [
-      "28 oct",
-      215.38
-     ],
-     [
-      "29 oct",
-      213.66
-     ],
-     [
-      "30 oct",
-      204.64
-     ],
-     [
-      "2 nov",
-      202.06
-     ],
-     [
-      "3 nov",
-      206.69
-     ],
-     [
-      "4 nov",
-      200.13
-     ],
-     [
-      "5 nov",
-      181.6
-     ],
-     [
-      "6 nov",
-      186.64
-     ],
-     [
-      "9 nov",
-      178.67
-     ],
-     [
-      "10 nov",
-      168.89
-     ],
-     [
-      "11 nov",
-      173.73
-     ],
-     [
-      "12 nov",
-      166.19
-     ],
-     [
-      "13 nov",
-      162.85
-     ],
-     [
-      "16 nov",
-      156.14
-     ],
-     [
-      "17 nov",
-      155.46
-     ],
-     [
-      "18 nov",
-      150.96
-     ],
-     [
-      "19 nov",
-      145.98
-     ],
-     [
-      "20 nov",
-      125.53
-     ],
-     [
-      "23 nov",
-      165.05
-     ],
-     [
-      "24 nov",
-      155.38
-     ],
-     [
-      "25 nov",
-      149.3
-     ],
-     [
-      "27 nov",
-      150.49
-     ]
+    "tipo": "ranking",
+    "pre": "NVIDIA · RSI (14)",
+    "titulo": "EL RSI EN CADA ESCENARIO",
+    "vmax": 100,
+    "ancho_etiqueta": 420,
+    "items": [
+     {
+      "label": "Hoy",
+      "value": 38.1,
+      "value_text": "38",
+      "color": "grey",
+      "sync": "treinta"
+     },
+     {
+      "label": "Si baja a $124",
+      "value": 28.8,
+      "value_text": "≈29",
+      "color": "warm",
+      "sync": "veintinueve",
+      "resaltar": true
+     },
+     {
+      "label": "Si sube a $185",
+      "value": 56.3,
+      "value_text": "≈56",
+      "color": "green",
+      "sync": "rondaría"
+     }
     ],
-    "ymin": 117.15,
-    "ymax": 250.76,
-    "estatico": false,
-    "fuente": "Cierres diarios NVIDIA · Yahoo Finance",
-    "fechas": [
-     0,
-     39
-    ],
-    "pre": "NVIDIA · RSI",
-    "titulo": "RSI 38: DEBILIDAD",
-    "vel": 0.8,
-    "precio_cabeza": false,
-    "indicador": {
-     "tipo": "rsi",
-     "valores": [
-      62.8974,
-      66.901,
-      67.1631,
-      64.3082,
-      54.4624,
-      52.9633,
-      49.3544,
-      51.9737,
-      43.9417,
-      40.1728,
-      37.5323,
-      41.4871,
-      40.903,
-      47.9096,
-      39.0596,
-      38.0891,
-      44.1178,
-      46.286,
-      43.8673,
-      42.2691,
-      35.056,
-      33.3053,
-      39.1757,
-      34.5373,
-      25.3918,
-      30.7622,
-      27.403,
-      23.9474,
-      28.7369,
-      25.9908,
-      24.8577,
-      22.7151,
-      22.5034,
-      21.1019,
-      19.6438,
-      15.0462,
-      42.8726,
-      39.4662,
-      37.4514,
-      38.1173
-     ],
-     "texto": "RSI (14)"
-    }
+    "nota": "< 30 sobreventa · > 70 sobrecompra",
+    "nota_sync": "espacio",
+    "y": 600,
+    "alto_fila": 130
    }
   },
   {

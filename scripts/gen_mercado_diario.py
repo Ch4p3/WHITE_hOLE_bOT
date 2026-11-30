@@ -152,6 +152,40 @@ def niveles(a, paso, sync_r=None, sync_s=None):
             dict(precio=round(n["S1"], 2), texto=f"soporte {dinero_txt(n['S1'], paso)}", color="warm", sync=sync_s)]
 
 
+def escenas_proyeccion(a, nombre, NOMBRE, paso, fut=8):
+    """Lunes: escenario de subida y de bajada dibujados (pivotes R1→R2 y S1→S2) + lectura del MACD."""
+    n = a["niv"]; T = lambda x: dinero_txt(x, paso); V = lambda x: dinero_voz(x, paso)
+    vals = [q[1] for q in a["serie"]] + [n["R2"], n["S2"]]; lo, hi = min(vals), max(vals)
+    rg = dict(ymin=round(lo - (hi - lo) * 0.06, 2), ymax=round(hi + (hi - lo) * 0.10, 2), precio_cabeza=False, futuro=fut, futuro_txt="proyección (sin fechas)")
+    esc = []
+    for arriba in (True, False):
+        lv, obj, c, s = (n["R1"], n["R2"], "green", "supera") if arriba else (n["S1"], n["S2"], "warm", "pierde")
+        f1, f2 = (1.004, 0.993) if arriba else (0.996, 1.007)
+        pts = [[2, round(lv * f1, 2)], [3, round(lv * f2, 2)], [fut - 1, round(obj, 2)]]
+        etiqueta = "resistencia" if arriba else "soporte"
+        texto = (f"Si supera {V(lv)}, la proyección es hacia {V(obj)}." if arriba else f"Si pierde {V(lv)}, la proyección es hacia {V(obj)}.")
+        esc.append(dict(texto=texto, visual=grafico(a, NOMBRE, paso, pre=f"{NOMBRE} · si {'sube' if arriba else 'baja'}",
+                        titulo=f"{'ROMPE' if arriba else 'PIERDE'} {T(lv)} → {T(obj)}", **rg,
+                        niveles=[dict(precio=round(lv, 2), texto=f"{etiqueta} {T(lv)}", color=c, sync=s, abajo=not arriba),
+                                 dict(precio=round(obj, 2), texto=f"objetivo {T(obj)}", color=c, sync="hacia", abajo=not arriba)],
+                        proyecciones=[dict(puntos=pts, color=c, sync=s, dur=2.2,
+                                           etiquetas=[dict(p=2, texto=T(obj), k=1.0, size=40, pos="arriba" if arriba else "abajo")])])))
+    h = [x for x in a["hist"] if x is not None]
+    cruce_reciente = len(h) >= 6 and h[-1] > 0 and min(h[-6:]) < 0
+    if cruce_reciente:
+        tit, frase = "MACD: CRUZÓ AL ALZA", "el MACD cruzó al alza hace pocos días: el impulso de corto plazo giró a favor de los compradores"
+    elif h and h[-1] < 0 and len(h) >= 3 and h[-1] > h[-2] > h[-3] and abs(h[-1]) < abs(min(h[-20:])) * 0.15:
+        tit, frase = "MACD: A PUNTO DE CRUZAR", "el MACD está a punto de cruzar al alza: las barras ya casi llegan a cero. Si cruza, apoyaría el escenario de subida"
+    elif len(h) >= 6 and h[-1] < 0 and max(h[-6:]) > 0:
+        tit, frase = "MACD: CRUZÓ A LA BAJA", "el MACD cruzó a la baja hace pocos días: el impulso se pasó a los vendedores"
+    else:
+        tit, frase, _ = estado_macd(a)
+    esc.append(dict(texto=f"En {nombre}, {frase}.",
+                    visual=grafico(a, NOMBRE, paso, pre=f"{NOMBRE} · MACD (12, 26, 9)", titulo=tit, estatico=False, vel=0.8, precio_cabeza=False,
+                                   indicador=dict(tipo="macd", macd=a["macd"], senal=a["senal"], hist=a["hist"], texto="MACD (12, 26, 9)"))))
+    return esc
+
+
 def escenas_activo(dia, a, nombre, NOMBRE, paso, primero):
     n = a["niv"]; esc = []
     precio_v, precio_t = dinero_voz(a["precio"], paso), dinero_txt(a["precio"], paso)
@@ -160,10 +194,7 @@ def escenas_activo(dia, a, nombre, NOMBRE, paso, primero):
                         visual=grafico(a, NOMBRE, paso, pre=f"{NOMBRE} · ahora", titulo=precio_t, estatico=False, vel=0.8,
                                        lineas=[dict(valores=a["ma20"], color="warm", texto="media 20", dy=-26),
                                                dict(valores=a["ma50"], color="grey", texto="media 50", dy=26)])))
-        esc.append(dict(texto=f"El plan de la semana: resistencia en {dinero_voz(n['R1'], paso)}. Si la supera, el siguiente nivel es {dinero_voz(n['R2'], paso)}. "
-                              f"Soporte en {dinero_voz(n['S1'], paso)}. Si lo pierde, puede buscar {dinero_voz(n['S2'], paso)}.",
-                        visual=grafico(a, NOMBRE, paso, pre=f"{NOMBRE} · plan de la semana", titulo="2 PRECIOS CLAVE", precio_cabeza=False,
-                                       niveles=niveles(a, paso, "resistencia", "soporte"))))
+        esc += escenas_proyeccion(a, nombre, NOMBRE, paso)
     elif dia in (1, 2, 3):  # seguimiento
         ver_t, ver_v, ver_c = veredicto(a, paso)
         esc.append(dict(texto=f"{nombre}: el lunes marcamos la resistencia en {dinero_voz(n['R1'], paso)} y el soporte en {dinero_voz(n['S1'], paso)}. Hoy está en {precio_v}, y {ver_v}.",

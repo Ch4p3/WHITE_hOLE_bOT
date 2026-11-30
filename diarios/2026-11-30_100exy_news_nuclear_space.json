@@ -1,0 +1,221 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "News",
+ "titulo": "Is Russia building a nuclear bomb for space? It already happened in 1962 ☢️🛰️ #shorts",
+ "descripcion": "The U.S. Defense Intelligence Agency (DIA) released \"Challenges to Security in Space 2026\" on October 26, 2026: it says Russia is developing a satellite designed to carry a nuclear weapon, despite the 1967 Outer Space Treaty, which could disable thousands of satellites. The precedent: Starfish Prime (U.S., July 9, 1962), a detonation 400 km above the Pacific; in Hawaii, about 1,450 km away, some 300 streetlights went out, and at least six satellites failed from the radiation, including Telstar 1. Today there are 17,099 active satellites (Jonathan McDowell's catalog, Oct 26, 2026). Russia denies it: Putin said in February 2024 Russia is \"categorically opposed\" to nuclear weapons in space, and the Kremlin accused Washington of using the issue for political ends. In April 2024 Russia vetoed a U.S.-Japan U.N. Security Council resolution reaffirming the ban (13 in favor, Russia against, China abstaining); Moscow said it should cover all weapons in space, not just weapons of mass destruction. The treaty was signed by the Soviet Union; Russia inherited it as the continuing state. We present both sides; this is not independent confirmation. Images: U.S. government and NASA (public domain); Telstar 1 replica (Wikimedia Commons, CC BY 4.0).",
+ "hashtags": "#news #space #russia #satellites #starlink #gps #shorts",
+ "fuentes": [
+  "https://www.pbs.org/newshour/world/russia-vetoes-un-resolution-on-preventing-nuclear-arms-race-in-space",
+  "https://defence-industry.eu/defense-intelligence-agency-says-russian-nuclear-satellite-program-could-threaten-thousands-of-spacecraft/",
+  "https://www.pbs.org/newshour/world/putin-denies-u-s-claims-that-russia-intends-to-deploy-nuclear-weapons-in-space",
+  "https://en.wikipedia.org/wiki/Starfish_Prime",
+  "https://planet4589.org/space/con/conlist.html",
+  "https://www.reuters.com/business/aerospace-defense/russian-satellite-linked-nuclear-weapon-program-appears-out-control-us-analysts-2025-04-25/"
+ ],
+ "escenas": [
+  {
+   "texto": "A nuclear bomb in space. None has gone off since nineteen sixty two, and the United States says Russia is preparing one.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "U.S. REPORT · OCTOBER 2026",
+    "word": "A NUCLEAR BOMB",
+    "sub": "in space?",
+    "sync": "bomb",
+    "color": "warm",
+    "size": 150,
+    "sub_sync": "russia"
+   }
+  },
+  {
+   "texto": "The Defense Intelligence Agency says Russia is developing a satellite designed to carry a nuclear weapon, able to disable thousands of spacecraft.",
+   "visual": {
+    "tipo": "captura",
+    "src": "nuclear_dia_die.png",
+    "recorte": [
+     0,
+     0.07591969835931928,
+     1,
+     0.10241516355854478
+    ],
+    "resaltar": [
+     0.02,
+     0.02,
+     0.98,
+     0.42
+    ],
+    "resaltar_sync": "satellite",
+    "pre": "what the report says",
+    "titulo": "THOUSANDS OF SATELLITES",
+    "fuente": "DIA, Oct 2026 (via Defence Industry Europe)",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "That's despite the nineteen sixty seven Outer Space Treaty, signed by the Soviet Union and inherited by Russia, which bans nuclear weapons in orbit.",
+   "visual": {
+    "tipo": "captura",
+    "src": "nuclear_dia_die.png",
+    "recorte": [
+     0,
+     0.13120350555385712,
+     1,
+     0.15209416080709262
+    ],
+    "resaltar": [
+     0.02,
+     0.0,
+     0.98,
+     0.56
+    ],
+    "resaltar_sync": "treaty",
+    "pre": "what the treaty bans",
+    "titulo": "THE 1967 TREATY",
+    "fuente": "DIA, Oct 2026 (via Defence Industry Europe)",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "It already happened once. On July ninth, nineteen sixty two, the U.S. set off a bomb four hundred kilometers above the Pacific.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Operation Dominic Starfish-Prime nuclear test from plane.jpg",
+    "titulo": "STARFISH PRIME",
+    "titulo_sync": "july",
+    "chip": "Jul 9, 1962 · photo: U.S. government",
+    "chip_sync": "four",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "In Hawaii, almost fifteen hundred kilometers away, the sky turned red and about three hundred streetlights went out.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Starfish5.JPG",
+    "titulo": "HONOLULU, THAT NIGHT",
+    "titulo_sync": "hawaii",
+    "chip": "~1,450 km from the blast",
+    "chip_sync": "streetlights",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 110
+   }
+  },
+  {
+   "texto": "Up above, radiation got trapped and at least six satellites failed. Including Telstar, which carried the first live TV between the U.S. and Europe.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Telstar 1 replica.jpg",
+    "titulo": "TELSTAR 1",
+    "titulo_sync": "telstar",
+    "chip": "damaged by Starfish Prime's radiation",
+    "chip_sync": "radiation",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "Back then there were hardly any satellites. Today there are more than seventeen thousand active ones.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "active satellites today",
+    "word": "17,099",
+    "sub": "Jonathan McDowell's catalog · Oct 26, 2026",
+    "sync": "seventeen",
+    "color": "blue",
+    "size": 210,
+    "sub_sync": "active"
+   }
+  },
+  {
+   "texto": "Your GPS, your calls, the weather forecast and even bank transactions depend on them.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Black Marble Americas.jpg",
+    "titulo": "IT ALL GOES THROUGH SPACE",
+    "titulo_sync": "gps",
+    "chip": "GPS · communications · weather · payments",
+    "chip_sync": "bank",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 110
+   }
+  },
+  {
+   "texto": "Russia denies it. Putin said in twenty twenty four that they have always been categorically opposed to nuclear weapons in space.",
+   "visual": {
+    "tipo": "captura",
+    "src": "nuclear_putin_pbs.png",
+    "recorte": [
+     0,
+     0.25029298509961495,
+     1,
+     0.2687091913611251
+    ],
+    "resaltar": [
+     0.02,
+     0.0,
+     0.98,
+     0.98
+    ],
+    "resaltar_sync": "categorically",
+    "pre": "Russia's answer",
+    "titulo": "\"CATEGORICALLY OPPOSED\"",
+    "fuente": "Associated Press via PBS · Feb 20, 2024",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "In twenty twenty four, the U.S. and Japan asked the U.N. to reaffirm that ban. Russia vetoed it, saying all weapons should be banned, not just nuclear ones.",
+   "visual": {
+    "tipo": "captura",
+    "src": "nuclear_veto_pbs.png",
+    "recorte": [
+     0,
+     0.11780438104941417,
+     1,
+     0.1369077941925624
+    ],
+    "resaltar": [
+     0.02,
+     0.0,
+     0.98,
+     0.98
+    ],
+    "resaltar_sync": "vetoed",
+    "pre": "U.N., April 2024",
+    "titulo": "RUSSIA VETOED IT",
+    "fuente": "Associated Press via PBS · Apr 24, 2024",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "What do you think: a real warning or an exaggeration? Comment.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "REAL THREAT",
+     "OR",
+     "EXAGGERATION?"
+    ],
+    "syncs": [
+     "warning",
+     null,
+     "exaggeration"
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ],
+ "fecha": "2026-11-29",
+ "turno": "19:15"
+}

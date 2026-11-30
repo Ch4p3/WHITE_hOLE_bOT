@@ -1,0 +1,253 @@
+{
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ },
+ "velocidad": 0.95,
+ "serie": "Markets",
+ "pilar": "dinero",
+ "fecha": "2026-11-30",
+ "turno": "13:15",
+ "titulo": "Big week: jobs report, the Fed and Nvidia in the Senate 📅 (Nov 30 – Dec 4) #shorts",
+ "descripcion": "The week ahead (all times ET): Tue Dec 1, JOLTS job openings (BLS) and ISM manufacturing; Wed Dec 2, ADP private payrolls; Thu Dec 3 at 10:00, Senate Banking Committee hearing \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" with Jensen Huang; Fri Dec 4 at 8:30, November jobs report (BLS). October added 165,000 jobs (Reuters); consensus for November is around 90,000. The Fed meets Dec 8-9; in a Reuters poll (Nov 6-10), all 101 economists expected a 25 bp hike to 4.00%-4.25%. Fed blackout period: Nov 28 - Dec 10. Bitcoin: 8 straight red weeks, weekly close ≈ $59,954 (Nov 29), −22.6% since Oct 31 (Yahoo Finance). Nvidia: $150.49 close on Nov 27, +19.9% on the week, −26.5% in November (Yahoo Finance). Educational content, not investment advice.",
+ "hashtags": "#stocks #fed #bitcoin #nvidia #investing #economy #shorts",
+ "fuentes": [
+  "https://www.federalreserve.gov/newsevents/2026-December.htm",
+  "https://www.atlantafed.org/news-and-events/press-room/blackout-periods",
+  "https://www.bls.gov/schedule/2026/12_sched.htm",
+  "https://finance.yahoo.com/economy/policy/articles/fed-raise-rates-once-more-124512933.html",
+  "https://www.investing.com/news/economy-news/traders-raise-bets-of-fed-rate-hike-after-jobs-report-5008229",
+  "https://www.banking.senate.gov/hearings",
+  "https://justthenews.com/government/congress/senate-banking-committee-schedules-jensen-huang-testimony-december-3",
+  "https://finance.yahoo.com/quote/BTC-USD/",
+  "https://finance.yahoo.com/quote/NVDA/"
+ ],
+ "escenas": [
+  {
+   "texto": "Big week: the jobs report lands Friday, and nine days later the Fed could raise rates.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "week of Nov 30 – Dec 4",
+    "word": "BIG WEEK",
+    "size": 220,
+    "sub": "jobs · Fed · Nvidia",
+    "sub2": "educational, not advice",
+    "sync": "week"
+   }
+  },
+  {
+   "texto": "The schedule: Tuesday, job openings and factories. Wednesday, private payrolls. Thursday, Nvidia's CEO in the Senate. Friday, the big one.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "ALL TIMES ET",
+    "titulo": "THE SCHEDULE",
+    "items": [
+     {
+      "texto": "Tue 1 · JOLTS + ISM factories",
+      "emoji": "🏭",
+      "sync": "Tuesday"
+     },
+     {
+      "texto": "Wed 2 · ADP private payrolls",
+      "emoji": "👷",
+      "sync": "Wednesday"
+     },
+     {
+      "texto": "Thu 3 · 10:00 · Nvidia CEO in the Senate",
+      "emoji": "🏛️",
+      "sync": "Thursday"
+     },
+     {
+      "texto": "Fri 4 · 8:30 · November jobs report",
+      "emoji": "📊",
+      "sync": "Friday"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Friday at eight thirty: November jobs. October added one hundred sixty five thousand, more than double the forecast. Now, about ninety thousand is expected.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "OCTOBER",
+     "value": "165,000",
+     "sub": "2x+ what was expected",
+     "color": "green",
+     "sync": "October"
+    },
+    "right": {
+     "label": "NOVEMBER",
+     "value": "≈90,000",
+     "sub": "forecast",
+     "color": "warm",
+     "sync": "ninety"
+    },
+    "badge": {
+     "top": "FRI 4",
+     "bottom": "8:30",
+     "sync": "eight"
+    }
+   }
+  },
+  {
+   "texto": "Why it matters: the Fed decides on Wednesday, December ninth.",
+   "visual": {
+    "tipo": "captura",
+    "src": "sem_fed_dic.png",
+    "recorte": [
+     0,
+     0.545,
+     0.385,
+     0.768
+    ],
+    "resaltar": [
+     0.02,
+     0.58,
+     0.98,
+     0.94
+    ],
+    "resaltar_sync": "decides",
+    "pre": "the Fed's official calendar",
+    "titulo": "FED: DEC 8–9",
+    "fuente": "federalreserve.gov",
+    "alto_max": 760
+   }
+  },
+  {
+   "texto": "And the expectation is a hike: in a Reuters poll, all one hundred one economists see rates going to four to four point two five percent.",
+   "visual": {
+    "tipo": "card",
+    "title": "FED ↑",
+    "tag": "REUTERS POLL · NOV",
+    "panel": {
+     "label": "101 of 101 economists expect a hike",
+     "value": "4.00% – 4.25%",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "Reuters",
+     "value_sync": "four"
+    }
+   }
+  },
+  {
+   "texto": "Also, Fed officials are in their quiet period until December tenth. No speeches.",
+   "visual": {
+    "tipo": "captura",
+    "src": "sem_blackout_atl.png",
+    "recorte": [
+     0,
+     0.26,
+     0.3,
+     0.51
+    ],
+    "resaltar": [
+     0.02,
+     0.88,
+     0.98,
+     0.975
+    ],
+    "resaltar_sync": "quiet",
+    "pre": "Fed blackout periods",
+    "titulo": "QUIET UNTIL DEC 10",
+    "fuente": "Atlanta Fed",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Bitcoin closed its eighth straight red week, near sixty thousand dollars, down twenty two percent since October thirty first.",
+   "visual": {
+    "tipo": "counter",
+    "to": 8,
+    "label": "red weeks in a row · Bitcoin",
+    "note": "≈ $60,000 · −22% since Oct 31",
+    "note_sync": "twenty",
+    "color": "warm",
+    "sync": "eighth"
+   }
+  },
+  {
+   "texto": "Nvidia closed at one hundred fifty dollars: up almost twenty percent on the week, but down twenty six percent in November.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "THE WEEK",
+     "value": "+19.9%",
+     "sub": "Nov 20 → Nov 27",
+     "color": "green",
+     "sync": "Nvidia"
+    },
+    "right": {
+     "label": "NOVEMBER",
+     "value": "−26.5%",
+     "sub": "close: $150.49",
+     "color": "warm",
+     "sync": "November"
+    }
+   }
+  },
+  {
+   "texto": "And Thursday at ten, C E O Jensen Huang testifies before the Senate on chip export controls.",
+   "visual": {
+    "tipo": "captura",
+    "src": "sem_senado_hearings.png",
+    "recorte": [
+     0.34,
+     0.205,
+     0.66,
+     0.515
+    ],
+    "resaltar": [
+     0.04,
+     0.855,
+     0.96,
+     0.935
+    ],
+    "resaltar_sync": "ten",
+    "pre": "Senate Banking Committee",
+    "titulo": "THURSDAY · 10:00 ET",
+    "fuente": "banking.senate.gov",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "How to read it: strong jobs make a hike more likely, which tends to weigh on bitcoin and tech. Weak jobs, the opposite.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "STRONG JOBS",
+     "value": "↑ rates",
+     "sub": "tends to weigh on risk",
+     "color": "warm",
+     "sync": "strong"
+    },
+    "right": {
+     "label": "WEAK JOBS",
+     "value": "↓ pressure",
+     "sub": "the opposite",
+     "color": "green",
+     "sync": "weak"
+    }
+   }
+  },
+  {
+   "texto": "Educational, not investment advice. Which number are you watching? Tell me in the comments.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "JOBS,",
+     "THE FED",
+     "& NVIDIA."
+    ],
+    "syncs": [
+     null,
+     "educational",
+     "number"
+    ],
+    "button": "COMMENT",
+    "button_sync": "tell"
+   }
+  }
+ ]
+}

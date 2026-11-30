@@ -1,0 +1,254 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Mercado",
+ "pilar": "dinero",
+ "fecha": "2026-11-30",
+ "turno": "10:15",
+ "titulo": "Semana clave: empleo, la Fed y Nvidia en el Senado 📅 (30 nov – 4 dic)",
+ "descripcion": "Agenda de la semana (hora de Nueva York, igual a la de Colombia): martes 1, vacantes de empleo (JOLTS, BLS) e industria (ISM); miércoles 2, empleo privado (ADP); jueves 3 a las 10:00, audiencia del Comité Bancario del Senado «Protecting America's AI Advantage: Oversight of U.S. Export Controls», con Jensen Huang; viernes 4 a las 8:30, informe de empleo de noviembre (BLS). En octubre se crearon 165.000 empleos (Reuters); el consenso para noviembre ronda los 90.000. La Fed se reúne el 8 y 9 de diciembre; en la encuesta de Reuters del 6 al 10 de noviembre, los 101 economistas esperan una subida de 0,25 puntos, a 4,00 %–4,25 %. Periodo de silencio de la Fed: 28 nov – 10 dic. Bitcoin: 8 semanas seguidas en rojo, cierre semanal ≈ $59.954 (29 nov) y −22,6 % desde el 31 de octubre (Yahoo Finance). Nvidia: cierre de $150,49 el 27 nov; +19,9 % en la semana y −26,5 % en noviembre (Yahoo Finance). Contenido educativo, no es recomendación de inversión.",
+ "hashtags": "#bolsa #fed #bitcoin #nvidia #economia #inversion #WhiteHole #reels",
+ "fuentes": [
+  "https://www.federalreserve.gov/newsevents/2026-December.htm",
+  "https://www.atlantafed.org/news-and-events/press-room/blackout-periods",
+  "https://www.bls.gov/schedule/2026/12_sched.htm",
+  "https://finance.yahoo.com/economy/policy/articles/fed-raise-rates-once-more-124512933.html",
+  "https://www.investing.com/news/economy-news/traders-raise-bets-of-fed-rate-hike-after-jobs-report-5008229",
+  "https://www.banking.senate.gov/hearings",
+  "https://justthenews.com/government/congress/senate-banking-committee-schedules-jensen-huang-testimony-december-3",
+  "https://finance.yahoo.com/quote/BTC-USD/",
+  "https://finance.yahoo.com/quote/NVDA/"
+ ],
+ "escenas": [
+  {
+   "texto": "Esta semana se decide mucho: el viernes sale el empleo, y nueve días después la Fed podría subir las tasas.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "semana del 30 nov al 4 dic",
+    "word": "SEMANA CLAVE",
+    "size": 170,
+    "sub": "empleo · Fed · Nvidia",
+    "sub2": "contenido educativo",
+    "sync": "decide"
+   }
+  },
+  {
+   "texto": "La agenda: martes, vacantes e industria. Miércoles, empleo privado. Jueves, Nvidia en el Senado. Y el viernes, el gran dato.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "HORA DE NUEVA YORK = COLOMBIA",
+    "titulo": "LA AGENDA",
+    "items": [
+     {
+      "texto": "Mar 1 · Vacantes (JOLTS) e industria (ISM)",
+      "emoji": "🏭",
+      "sync": "martes"
+     },
+     {
+      "texto": "Mié 2 · Empleo privado (ADP)",
+      "emoji": "👷",
+      "sync": "miércoles"
+     },
+     {
+      "texto": "Jue 3 · 10:00 · Nvidia en el Senado",
+      "emoji": "🏛️",
+      "sync": "jueves"
+     },
+     {
+      "texto": "Vie 4 · 8:30 · Informe de empleo",
+      "emoji": "📊",
+      "sync": "viernes"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "El viernes a las ocho y media sale el empleo. En octubre fueron ciento sesenta y cinco mil, más del doble de lo esperado. Ahora se esperan unos noventa mil.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "OCTUBRE",
+     "value": "165.000",
+     "sub": "más del doble de lo esperado",
+     "color": "green",
+     "sync": "octubre"
+    },
+    "right": {
+     "label": "NOVIEMBRE",
+     "value": "≈90.000",
+     "sub": "lo que se espera",
+     "color": "warm",
+     "sync": "noventa"
+    },
+    "badge": {
+     "top": "VIE 4",
+     "bottom": "8:30",
+     "sync": "ocho"
+    }
+   }
+  },
+  {
+   "texto": "¿Por qué importa? Porque la Fed decide el miércoles nueve de diciembre.",
+   "visual": {
+    "tipo": "captura",
+    "src": "sem_fed_dic.png",
+    "recorte": [
+     0,
+     0.545,
+     0.385,
+     0.768
+    ],
+    "resaltar": [
+     0.02,
+     0.58,
+     0.98,
+     0.94
+    ],
+    "resaltar_sync": "decide",
+    "pre": "calendario oficial de la Fed",
+    "titulo": "FED: 8 Y 9 DE DICIEMBRE",
+    "fuente": "federalreserve.gov",
+    "alto_max": 760
+   }
+  },
+  {
+   "texto": "Y se espera una subida: en una encuesta de Reuters, los ciento un economistas esperan llevar la tasa a entre cuatro y cuatro coma veinticinco por ciento.",
+   "visual": {
+    "tipo": "card",
+    "title": "FED ↑",
+    "tag": "ENCUESTA REUTERS · NOV",
+    "panel": {
+     "label": "101 de 101 economistas esperan una subida",
+     "value": "4,00 % – 4,25 %",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "encuesta",
+     "value_sync": "cuatro"
+    }
+   }
+  },
+  {
+   "texto": "Y esta semana la Fed no da discursos: está en silencio hasta el diez de diciembre.",
+   "visual": {
+    "tipo": "captura",
+    "src": "sem_blackout_atl.png",
+    "recorte": [
+     0,
+     0.26,
+     0.3,
+     0.51
+    ],
+    "resaltar": [
+     0.02,
+     0.88,
+     0.98,
+     0.975
+    ],
+    "resaltar_sync": "silencio",
+    "pre": "periodos de silencio de la Fed",
+    "titulo": "SILENCIO HASTA EL 10",
+    "fuente": "Fed de Atlanta",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Bitcoin cerró su octava semana seguida en rojo, cerca de sesenta mil dólares: veintidós por ciento menos que el treinta y uno de octubre.",
+   "visual": {
+    "tipo": "counter",
+    "to": 8,
+    "label": "semanas seguidas en rojo · Bitcoin",
+    "note": "≈ $60.000 · −22 % desde el 31 oct",
+    "note_sync": "veintidós",
+    "color": "warm",
+    "sync": "octava"
+   }
+  },
+  {
+   "texto": "Nvidia cerró en ciento cincuenta dólares: casi veinte por ciento arriba en la semana, pero veintiséis abajo en noviembre.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "LA SEMANA",
+     "value": "+19,9 %",
+     "sub": "del 20 al 27 nov",
+     "color": "green",
+     "sync": "Nvidia"
+    },
+    "right": {
+     "label": "NOVIEMBRE",
+     "value": "−26,5 %",
+     "sub": "cierre: $150,49",
+     "color": "warm",
+     "sync": "noviembre"
+    }
+   }
+  },
+  {
+   "texto": "Y el jueves a las diez, su jefe, Jensen Huang, testifica en el Senado sobre la exportación de chips.",
+   "visual": {
+    "tipo": "captura",
+    "src": "sem_senado_hearings.png",
+    "recorte": [
+     0.34,
+     0.205,
+     0.66,
+     0.515
+    ],
+    "resaltar": [
+     0.04,
+     0.855,
+     0.96,
+     0.935
+    ],
+    "resaltar_sync": "diez",
+    "pre": "Comité Bancario del Senado",
+    "titulo": "JUEVES 3 · 10:00",
+    "fuente": "banking.senate.gov",
+    "alto_max": 820
+   }
+  },
+  {
+   "texto": "Cómo leerlo: un empleo fuerte hace más probable la subida, y eso suele pesar sobre Bitcoin y las tecnológicas. Uno débil, al revés.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "EMPLEO FUERTE",
+     "value": "↑ tasas",
+     "sub": "suele pesar en riesgo",
+     "color": "warm",
+     "sync": "fuerte"
+    },
+    "right": {
+     "label": "EMPLEO DÉBIL",
+     "value": "↓ presión",
+     "sub": "al revés",
+     "color": "green",
+     "sync": "débil"
+    }
+   }
+  },
+  {
+   "texto": "Los niveles de Bitcoin y Nvidia están en el plan de esta mañana. Esto es educativo, no es recomendación. ¿Qué dato te importa más? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "EMPLEO,",
+     "FED",
+     "Y NVIDIA."
+    ],
+    "syncs": [
+     null,
+     "educativo",
+     "dato"
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ]
+}

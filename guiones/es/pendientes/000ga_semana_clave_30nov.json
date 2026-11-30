@@ -9,7 +9,7 @@
  "serie": "Mercado",
  "pilar": "dinero",
  "fecha": "2026-11-30",
- "turno": "10:15",
+ "turno": "07:15",
  "titulo": "Semana clave: empleo, la Fed y Nvidia en el Senado 📅 (30 nov – 4 dic)",
  "descripcion": "Agenda de la semana (hora de Nueva York, igual a la de Colombia): martes 1, vacantes de empleo (JOLTS, BLS) e industria (ISM); miércoles 2, empleo privado (ADP); jueves 3 a las 10:00, audiencia del Comité Bancario del Senado «Protecting America's AI Advantage: Oversight of U.S. Export Controls», con Jensen Huang; viernes 4 a las 8:30, informe de empleo de noviembre (BLS). En octubre se crearon 165.000 empleos (Reuters); el consenso para noviembre ronda los 90.000. La Fed se reúne el 8 y 9 de diciembre; en la encuesta de Reuters del 6 al 10 de noviembre, los 101 economistas esperan una subida de 0,25 puntos, a 4,00 %–4,25 %. Periodo de silencio de la Fed: 28 nov – 10 dic. Bitcoin: 8 semanas seguidas en rojo, cierre semanal ≈ $59.954 (29 nov) y −22,6 % desde el 31 de octubre (Yahoo Finance). Nvidia: cierre de $150,49 el 27 nov; +19,9 % en la semana y −26,5 % en noviembre (Yahoo Finance). Contenido educativo, no es recomendación de inversión.",
  "hashtags": "#bolsa #fed #bitcoin #nvidia #economia #inversion #WhiteHole #reels",
@@ -26,7 +26,7 @@
  ],
  "escenas": [
   {
-   "texto": "Esta semana se decide mucho: el viernes sale el empleo, y nueve días después la Fed podría subir las tasas.",
+   "texto": "Esta semana se decide mucho: el viernes se publica el informe de empleo, y nueve días después la Fed podría subir las tasas.",
    "visual": {
     "tipo": "bigword",
     "pre": "semana del 30 nov al 4 dic",
@@ -68,7 +68,7 @@
    }
   },
   {
-   "texto": "El viernes a las ocho y media sale el empleo. En octubre fueron ciento sesenta y cinco mil, más del doble de lo esperado. Ahora se esperan unos noventa mil.",
+   "texto": "El viernes a las ocho y media se publica el informe de empleo. En octubre se crearon ciento sesenta y cinco mil empleos, más del doble de lo esperado. Ahora se esperan unos noventa mil.",
    "visual": {
     "tipo": "versus",
     "left": {
@@ -233,7 +233,7 @@
    }
   },
   {
-   "texto": "Los niveles de Bitcoin y Nvidia están en el plan de esta mañana. Esto es educativo, no es recomendación. ¿Qué dato te importa más? Comenta.",
+   "texto": "Los niveles de Bitcoin y Nvidia, en el video que sale en un rato. Esto es educativo, no es recomendación. ¿Qué dato te importa más? Comenta.",
    "visual": {
     "tipo": "outro",
     "lines": [

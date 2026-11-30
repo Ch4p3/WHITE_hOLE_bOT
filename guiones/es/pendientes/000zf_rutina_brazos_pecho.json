@@ -120,7 +120,7 @@
     "pose": "musculo",
     "escala": 0.9,
     "titulo": "¿CUÁNTAS HACES?",
-    "boton": "ESCRIBE TU NÚMERO",
+    "boton": "TU NÚMERO",
     "boton_sync": "escribe"
    }
   }

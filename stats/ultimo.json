@@ -1,6 +1,24 @@
 {
- "generado": "2026-11-30 10:59 UTC",
+ "generado": "2026-11-30 14:23 UTC",
  "facebook": [
+  {
+   "id": "2879093735795882",
+   "tipo": "video_reels",
+   "fecha": "2026-11-30T12:26:34+0000",
+   "duracion": 69.7,
+   "texto": "Plan de la semana: Bitcoin y Nvidia, hasta dónde podrían llegar 📈 (30 nov)",
+   "link": "/reel/2879093735795882/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1531542832149808",
    "tipo": "video_reels",
@@ -27,10 +45,10 @@
    "texto": "Haz esto y tu celular va más rápido (2 minutos) ⚡📱",
    "link": "/reel/976244798619745/",
    "metricas": {
-    "post_video_avg_time_watched": 5006,
-    "post_video_view_time": 1141500,
-    "blue_reels_play_count": 229,
-    "fb_reels_total_plays": 250,
+    "post_video_avg_time_watched": 4926,
+    "post_video_view_time": 1152736,
+    "blue_reels_play_count": 234,
+    "fb_reels_total_plays": 255,
     "fb_reels_replay_count": 21,
     "post_video_followers": 0
    },
@@ -45,11 +63,11 @@
    "texto": "¿Qué pasa si haces 50 sentadillas al día? 🦵",
    "link": "/reel/1422674469633852/",
    "metricas": {
-    "post_video_avg_time_watched": 8619,
-    "post_video_view_time": 1887718,
-    "blue_reels_play_count": 219,
-    "fb_reels_total_plays": 250,
-    "fb_reels_replay_count": 31,
+    "post_video_avg_time_watched": 8766,
+    "post_video_view_time": 1928669,
+    "blue_reels_play_count": 220,
+    "fb_reels_total_plays": 252,
+    "fb_reels_replay_count": 32,
     "post_video_followers": 0
    },
    "likes": 4,
@@ -63,8 +81,8 @@
    "texto": "¿Rusia prepara una bomba nuclear para el espacio? Ya pasó en 1962 ☢️🛰️",
    "link": "/reel/3559886194183616/",
    "metricas": {
-    "post_video_avg_time_watched": 12988,
-    "post_video_view_time": 3143180,
+    "post_video_avg_time_watched": 12944,
+    "post_video_view_time": 3145593,
     "blue_reels_play_count": 243,
     "fb_reels_total_plays": 265,
     "fb_reels_replay_count": 22,
@@ -135,10 +153,10 @@
    "texto": "Google por dentro (1/3): ¿de dónde sale su plata? 💵",
    "link": "/reel/3200305830159336/",
    "metricas": {
-    "post_video_avg_time_watched": 8124,
-    "post_video_view_time": 24422083,
-    "blue_reels_play_count": 3006,
-    "fb_reels_total_plays": 3162,
+    "post_video_avg_time_watched": 8122,
+    "post_video_view_time": 24422901,
+    "blue_reels_play_count": 3007,
+    "fb_reels_total_plays": 3163,
     "fb_reels_replay_count": 156,
     "post_video_followers": 2
    },
@@ -153,11 +171,11 @@
    "texto": "¿Sentadilla o puente de glúteo: cuál da más cola? 🍑",
    "link": "/reel/1507517358237141/",
    "metricas": {
-    "post_video_avg_time_watched": 7338,
-    "post_video_view_time": 36560245,
-    "blue_reels_play_count": 4982,
-    "fb_reels_total_plays": 5554,
-    "fb_reels_replay_count": 572,
+    "post_video_avg_time_watched": 7342,
+    "post_video_view_time": 36601638,
+    "blue_reels_play_count": 4985,
+    "fb_reels_total_plays": 5558,
+    "fb_reels_replay_count": 573,
     "post_video_followers": 7
    },
    "likes": 40,
@@ -171,10 +189,10 @@
    "texto": "¿Qué pasa si caminas 30 minutos al día? 🚶",
    "link": "/reel/1751141113387691/",
    "metricas": {
-    "post_video_avg_time_watched": 7461,
-    "post_video_view_time": 37353719,
-    "blue_reels_play_count": 5006,
-    "fb_reels_total_plays": 5523,
+    "post_video_avg_time_watched": 7462,
+    "post_video_view_time": 37379111,
+    "blue_reels_play_count": 5010,
+    "fb_reels_total_plays": 5527,
     "fb_reels_replay_count": 517,
     "post_video_followers": 11
    },
@@ -217,10 +235,10 @@
    "texto": "Cómo quebró el Imperio español: la plata que no alcanzó",
    "link": "/reel/1428244132725051/",
    "metricas": {
-    "post_video_avg_time_watched": 6933,
-    "post_video_view_time": 1560018,
-    "blue_reels_play_count": 226,
-    "fb_reels_total_plays": 233,
+    "post_video_avg_time_watched": 6834,
+    "post_video_view_time": 1565099,
+    "blue_reels_play_count": 229,
+    "fb_reels_total_plays": 236,
     "fb_reels_replay_count": 7,
     "post_video_followers": 0
    },
@@ -469,14 +487,14 @@
    "texto": "El ejercicio que más trabaja la cola NO es la sentadilla 🍑",
    "link": "/reel/29331672863160829/",
    "metricas": {
-    "post_video_avg_time_watched": 11393,
-    "post_video_view_time": 5833674,
-    "blue_reels_play_count": 513,
-    "fb_reels_total_plays": 625,
-    "fb_reels_replay_count": 112,
+    "post_video_avg_time_watched": 11376,
+    "post_video_view_time": 5859009,
+    "blue_reels_play_count": 516,
+    "fb_reels_total_plays": 631,
+    "fb_reels_replay_count": 115,
     "post_video_followers": 1
    },
-   "likes": 6,
+   "likes": 7,
    "comentarios": 0
   },
   {
@@ -541,10 +559,10 @@
    "texto": "Números primos: el misterio de 2.300 años que ahora persigue la IA",
    "link": "/reel/1689056032605401/",
    "metricas": {
-    "post_video_avg_time_watched": 19294,
-    "post_video_view_time": 4881608,
-    "blue_reels_play_count": 253,
-    "fb_reels_total_plays": 269,
+    "post_video_avg_time_watched": 19221,
+    "post_video_view_time": 4882293,
+    "blue_reels_play_count": 255,
+    "fb_reels_total_plays": 271,
     "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
@@ -644,6 +662,40 @@
  ],
  "instagram": [
   {
+   "id": "18649780519055439",
+   "fecha": "2026-11-30T12:28:46+0000",
+   "tipo": "REELS",
+   "texto": "Plan de la semana: Bitcoin y Nvidia, hasta dónde podrían llegar 📈 (30 nov)\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance)",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgXZ6RuxWo0/",
+   "metricas": {
+    "views": 36,
+    "reach": 34,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8728
+   }
+  },
+  {
+   "id": "18128040322926858",
+   "fecha": "2026-11-30T11:40:27+0000",
+   "tipo": "REELS",
+   "texto": "Semana clave: empleo, la Fed y Nvidia en el Senado 📅 (30 nov – 4 dic)\n\nAgenda de la semana (hora de Nueva York, igual a la de Colombia): mar",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgXUWDDihgg/",
+   "metricas": {
+    "views": 10,
+    "reach": 6,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 18535
+   }
+  },
+  {
    "id": "18109099391197109",
    "fecha": "2026-11-30T00:14:30+0000",
    "tipo": "REELS",
@@ -652,12 +704,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgWF4lFqtKr/",
    "metricas": {
-    "views": 98,
-    "reach": 86,
+    "views": 110,
+    "reach": 100,
     "saved": 3,
     "shares": 1,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 8068
+    "ig_reels_avg_watch_time": 7631
    }
   },
   {
@@ -703,12 +755,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgVIQMRhO5U/",
    "metricas": {
-    "views": 1156,
-    "reach": 1051,
+    "views": 1158,
+    "reach": 1054,
     "saved": 21,
     "shares": 3,
     "total_interactions": 52,
-    "ig_reels_avg_watch_time": 11333
+    "ig_reels_avg_watch_time": 11319
    }
   },
   {
@@ -720,12 +772,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgU1JVmNP6Q/",
    "metricas": {
-    "views": 1279,
-    "reach": 1129,
+    "views": 1280,
+    "reach": 1131,
     "saved": 8,
     "shares": 1,
     "total_interactions": 55,
-    "ig_reels_avg_watch_time": 13130
+    "ig_reels_avg_watch_time": 13120
    }
   },
   {
@@ -890,12 +942,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgPrasivP1v/",
    "metricas": {
-    "views": 2588,
-    "reach": 2090,
+    "views": 2598,
+    "reach": 2104,
     "saved": 29,
     "shares": 8,
     "total_interactions": 85,
-    "ig_reels_avg_watch_time": 29564
+    "ig_reels_avg_watch_time": 29598
    }
   },
   {
@@ -1220,13 +1272,24 @@
  ],
  "youtube": [
   {
+   "id": "AoVFb2kqUkk",
+   "titulo": "Meds you took years ago still change your gut 🦠 #shorts",
+   "fecha": "2026-11-30T12:25:40Z",
+   "duracion": "PT1M6S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "0I-kH-2DHME",
    "titulo": "Big week: jobs report, the Fed and Nvidia in the Senate 📅 (Nov 30 – Dec 4) #shorts",
    "fecha": "2026-11-30T10:57:28Z",
    "duracion": "PT1M25S",
    "estado": "public",
    "programado": null,
-   "vistas": 0,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -1237,7 +1300,7 @@
    "duracion": "PT1M35S",
    "estado": "public",
    "programado": null,
-   "vistas": 18,
+   "vistas": 19,
    "likes": 1,
    "comentarios": 0
   },
@@ -1259,7 +1322,7 @@
    "duracion": "PT1M30S",
    "estado": "public",
    "programado": null,
-   "vistas": 7,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0
   },
@@ -1292,7 +1355,7 @@
    "duracion": "PT1M33S",
    "estado": "public",
    "programado": null,
-   "vistas": 29,
+   "vistas": 31,
    "likes": 0,
    "comentarios": 0
   },
@@ -1303,7 +1366,7 @@
    "duracion": "PT1M23S",
    "estado": "public",
    "programado": null,
-   "vistas": 39,
+   "vistas": 40,
    "likes": 1,
    "comentarios": 0
   },
@@ -1325,7 +1388,7 @@
    "duracion": "PT1M41S",
    "estado": "public",
    "programado": null,
-   "vistas": 140,
+   "vistas": 143,
    "likes": 3,
    "comentarios": 4
   },
@@ -1380,7 +1443,7 @@
    "duracion": "PT1M32S",
    "estado": "public",
    "programado": null,
-   "vistas": 264,
+   "vistas": 265,
    "likes": 6,
    "comentarios": 4
   },
@@ -1424,7 +1487,7 @@
    "duracion": "PT26S",
    "estado": "public",
    "programado": null,
-   "vistas": 1058,
+   "vistas": 1059,
    "likes": 14,
    "comentarios": 0
   },
@@ -1646,12 +1709,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 38,
-  "media_count": 38
+  "media_count": 40
  },
  "youtube_canal": {
   "viewCount": "12411",
   "subscriberCount": "23",
   "hiddenSubscriberCount": false,
-  "videoCount": "37"
+  "videoCount": "38"
  }
 }

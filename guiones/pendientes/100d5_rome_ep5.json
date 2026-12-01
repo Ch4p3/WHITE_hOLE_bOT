@@ -19,7 +19,7 @@
  ],
  "escenas": [
   {
-   "texto": "The year three seventy eight, Adrianople. The Goths crush a Roman army, and Emperor Valens dies in battle.",
+   "texto": "Three seventy eight, Adrianople. The Goths crush a Roman army, and Emperor Valens dies in battle.",
    "visual": {
     "tipo": "bigword",
     "pre": "HOW ROME FELL · EPISODE 5",
@@ -47,7 +47,7 @@
    }
   },
   {
-   "texto": "In four ten, Alaric's Visigoths sack Rome for three days. No enemy had taken the city in about eight hundred years.",
+   "texto": "In four ten, Alaric's Visigoths sack Rome. No enemy had taken the city in about eight hundred years.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Visigoths sack Rome.jpg",
@@ -61,7 +61,7 @@
    }
   },
   {
-   "texto": "But the hardest blow came in Africa. In four thirty nine, the Vandals take Carthage, one of the West's big sources of taxes and of the grain that fed Italy.",
+   "texto": "But the hardest blow came in Africa. In four thirty nine, the Vandals take Carthage, a key source of the West's taxes and grain.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Punic Ruins, Carthage.jpg",
@@ -89,7 +89,7 @@
    }
   },
   {
-   "texto": "And in four seventy six, the general Odoacer deposes the last Western emperor: a teenager named Romulus Augustulus.",
+   "texto": "In four seventy six, Odoacer deposes the last Western emperor: a teenager, Romulus Augustulus.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Gold Solidus of Romulus Augustulus.jpg",
@@ -104,7 +104,7 @@
    }
   },
   {
-   "texto": "But the other half of the empire lived on. Tomorrow: the thousand years almost nobody talks about.",
+   "texto": "But the eastern half lived on. Tomorrow: the thousand years almost nobody talks about.",
    "visual": {
     "tipo": "outro",
     "lines": [

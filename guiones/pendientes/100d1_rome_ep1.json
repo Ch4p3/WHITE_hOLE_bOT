@@ -19,7 +19,7 @@
  ],
  "escenas": [
   {
-   "texto": "Rome didn't fall in a day. It took centuries, and it started with something that fit in your hand: this coin.",
+   "texto": "Rome didn't fall in a day. It started with something that fit in your hand: this coin.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Silver Denarius of Augustus (MANTIS).jpg",
@@ -46,7 +46,7 @@
    }
   },
   {
-   "texto": "But the army was the empire's biggest bill. And emperors found a trick: melt coins, add copper, mint more. Nero did it in the year sixty four.",
+   "texto": "But the army was the empire's biggest bill. The trick: melt coins, add copper, mint more. Nero did it in AD sixty four.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Silver Denarius of Nero, Rome (MANTIS).jpg",
@@ -60,7 +60,7 @@
    }
   },
   {
-   "texto": "Look at what happened over the next two centuries. Each dot is a measured coin.",
+   "texto": "Look at the next two centuries. Each dot is a measured coin.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Fineness of early Roman Imperial silver coins.png",
@@ -80,7 +80,7 @@
    }
   },
   {
-   "texto": "The Severan emperors grew the army by about a quarter and doubled a legionary's pay. And there was no new silver to pay for it.",
+   "texto": "The Severan emperors grew the army by about a quarter and doubled a legionary's pay, with no new silver.",
    "visual": {
     "tipo": "versus",
     "left": {
@@ -112,7 +112,7 @@
    }
   },
   {
-   "texto": "More coins, less value. Prices rose, and the empire fell into fifty years of chaos. Tomorrow: twenty six emperors in fifty years.",
+   "texto": "More coins, less value. Prices rose and chaos followed. Tomorrow: twenty six emperors in fifty years.",
    "visual": {
     "tipo": "outro",
     "lines": [

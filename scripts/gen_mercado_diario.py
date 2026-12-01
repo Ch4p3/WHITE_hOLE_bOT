@@ -278,6 +278,7 @@ if __name__ == "__main__":
     a = ap.parse_args()
     hoy = dt.date.fromisoformat(a.fecha) if a.fecha else (dt.datetime.utcnow() - dt.timedelta(hours=5)).date()
     g = generar(a.datos, hoy)
+    if g: g["redes"] = ["instagram"]      # en Facebook no arranca (0–4 vistas); en Instagram sí
     if not g: print("Fin de semana: no hay video de mercado."); sys.exit(0)
     os.makedirs(a.salida, exist_ok=True)
     out = os.path.join(a.salida, f"0000_mercado_{hoy.isoformat()}.json")

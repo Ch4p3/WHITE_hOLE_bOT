@@ -9,7 +9,7 @@
  "serie": "El mercado hoy",
  "pilar": "dinero",
  "titulo": "Bitcoin en diciembre: los niveles que importan 📊 (parte 2)",
- "descripcion": "Parte 2: niveles para diciembre. Doble piso de cierres en ~US$58.500 (30 jun y 20 nov 2026); mínimo intradía de noviembre US$55.150 (21 nov). Fibonacci de la caída desde el cierre del 21 sep (US$86.603) al 20 nov (US$58.799): 23,6 % ≈ US$65.400, 38,2 % ≈ US$69.400. MACD(12,26,9) cruzó sobre su señal el 27 nov; media de 50 días (≈US$72.800) a menos de US$2.000 de la de 200 (≈US$71.500). Decisión de la Fed: 9 de diciembre. Desde feb 2025, el índice de miedo y codicia llegó a ≤10 siete veces: a 90 días, 3 subidas y 4 caídas (BlockchainReporter). Cálculos propios con datos de Yahoo Finance. Educativo, no es recomendación.",
+ "descripcion": "Parte 2: niveles para diciembre. Doble piso de cierres en ~US$58.500 (30 jun y 20 nov 2026); mínimo intradía de noviembre US$55.150 (21 nov). Fibonacci de la caída desde el cierre del 21 sep (US$86.603) al 20 nov (US$58.799): 23,6 % ≈ US$65.400, 38,2 % ≈ US$69.400. MACD(12,26,9) cruzó sobre su señal el 27 nov; media de 50 días (≈US$72.800) a menos de US$1.500 de la de 200 (≈US$71.500). Decisión de la Fed: 9 de diciembre. Desde feb 2025, el índice de miedo y codicia llegó a ≤10 siete veces: a 90 días, 3 subidas y 4 caídas (BlockchainReporter). Cálculos propios con datos de Yahoo Finance. Educativo, no es recomendación.",
  "fecha": "2026-12-02",
  "turno": "19:15",
  "hashtags": "#bitcoin #btc #criptomonedas #fibonacci #WhiteHole #reels",
@@ -4232,7 +4232,7 @@
    }
   },
   {
-   "texto": "Pero la media de cincuenta días está a punto de cruzar por debajo de la de doscientos. El famoso cruce de la muerte. Están a menos de dos mil dólares.",
+   "texto": "Pero la media de cincuenta días está a punto de cruzar por debajo de la de doscientos. El famoso cruce de la muerte. Están a menos de mil quinientos dólares.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -5585,7 +5585,7 @@
    }
   },
   {
-   "texto": "Dos escenarios. Uno: el doble piso aguanta y rebota hacia sesenta y cinco o sesenta y nueve mil. Dos: pierde los cincuenta y cinco mil y busca más abajo. Esto es educativo, no una recomendación. ¿Tú cuál ves? Comenta.",
+   "texto": "Dos escenarios. Uno: el doble piso aguanta y rebota hacia sesenta y cinco o sesenta y nueve mil. Dos: pierde los cincuenta y cinco mil y busca más abajo. Esto es educativo, no una recomendación. ¿Tú cuál ves? Comenta UNO o DOS.",
    "visual": {
     "tipo": "versus",
     "left": {

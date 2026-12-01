@@ -154,8 +154,13 @@ def verificar(ruta, es):
             errores.append(f"el número del título '{n}' no aparece en el video")
     if not g.get("fuentes"):
         avisos.append("no tiene fuentes")
-    if len(texto_voz.split()) > (245 if es else 260):
-        avisos.append(f"texto largo ({len(texto_voz.split())} palabras): puede pasar de 90 s")
+    n_pal = len(texto_voz.split())
+    if es and n_pal > 245:
+        avisos.append(f"texto largo ({n_pal} palabras): puede pasar de 90 s")
+    if not es and n_pal > 135:      # YouTube: los Shorts de más de ~55 s casi no se ven (mediana 50 vistas vs 459)
+        errores.append(f"Short de YouTube muy largo ({n_pal} palabras ≈ {n_pal * 0.41:.0f} s): recortar a ≤ 125 palabras o partirlo")
+    elif not es and n_pal > 125:
+        avisos.append(f"Short de YouTube algo largo ({n_pal} palabras ≈ {n_pal * 0.41:.0f} s)")
     return errores, avisos
 
 def tomar(pend_dir, es, token=None, chat=None):
@@ -283,8 +288,10 @@ def main():
         f.write(f"{hoy}_{os.path.basename(guion)[:-5]}")
     print("Enviado a Telegram y movido a publicados.")
 
-def reel_es():
-    """Reel en español para la Página de Facebook (uno por corrida), si config facebook.reels_es = true."""
+def reel_es(_otra=True):
+    """Reel en español para la Página de Facebook (uno por corrida), si config facebook.reels_es = true.
+    Si el guion trae "redes" sin "facebook" (p. ej. el mercado de la mañana: solo Instagram),
+    se publica solo en Instagram y se toma el siguiente guion para Facebook + Instagram."""
     conf = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("facebook", {})
     if not conf.get("reels_es") or not facebook.creds_disponibles():
         return
@@ -296,16 +303,20 @@ def reel_es():
     cfg = json.load(open(guion, encoding="utf-8"))
     video = os.path.join(OUT, "reel_es.mp4")
     print("Generando Reel en español:", os.path.basename(guion))
+    redes = cfg.get("redes", ["facebook", "instagram"])
     try:
         render(guion, video, VOZ, "White Hole")
         texto = (cfg.get("titulo", "") + "\n\n" + cfg.get("descripcion", "") + "\n\n" +
                  cfg.get("hashtags", "") + "\n\nFuentes:\n" + "\n".join(cfg.get("fuentes", [])))
-        fid, est = facebook.publicar(video, texto, cfg.get("titulo"))
-        print("✅ Reel en Facebook:", fid, est)
+        if "facebook" in redes:
+            fid, est = facebook.publicar(video, texto, cfg.get("titulo"))
+            print("✅ Reel en Facebook:", fid, est)
+        else:
+            print("Facebook: este guion va solo a", redes)
     except Exception as e:
         print("⚠️ No se pudo publicar el Reel en español:", str(e)[:300])
         return
-    if json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("instagram", {}).get("reels_es"):
+    if "instagram" in redes and json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("instagram", {}).get("reels_es"):
         try:
             ig_txt = cfg.get("titulo", "") + "\n\n" + cfg.get("descripcion", "") + "\n\n" + cfg.get("hashtags", "")
             print("✅ Reel en Instagram:", instagram.reel_local(video, ig_txt))
@@ -332,6 +343,9 @@ def reel_es():
             print("⚠️ No se pudo enviar la copia para TikTok:", str(e)[:200])
     os.makedirs(PUB_ES, exist_ok=True)
     shutil.move(guion, os.path.join(PUB_ES, f"{datetime.date.today().isoformat()}_{os.path.basename(guion)}"))
+    if "facebook" not in redes and _otra:
+        print("Tomando otro guion para Facebook…")
+        reel_es(_otra=False)
 
 if __name__ == "__main__":
     if os.environ.get("SOLO_ES") == "1":      # turnos extra: solo el Reel en español (FB + IG)

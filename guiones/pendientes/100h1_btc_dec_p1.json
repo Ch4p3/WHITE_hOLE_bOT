@@ -21,7 +21,7 @@
  ],
  "escenas": [
   {
-   "texto": "Bitcoin just closed its worst November since twenty eighteen: down twenty three percent. And that's not the only strange stat.",
+   "texto": "Bitcoin just closed its worst November since twenty eighteen: down twenty three percent.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -1864,7 +1864,7 @@
    }
   },
   {
-   "texto": "On October sixth last year it hit its all-time high: one hundred twenty four thousand seven hundred dollars at the close. Today it's around fifty nine thousand five hundred. Down fifty two percent.",
+   "texto": "Its all-time closing high: one hundred twenty four thousand seven hundred dollars, last October. Today: about fifty nine thousand five hundred. Down fifty two percent.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -3718,7 +3718,7 @@
    }
   },
   {
-   "texto": "These are the worst Novembers since twenty fourteen. This one came in second.",
+   "texto": "The worst Novembers since twenty fourteen. This one came second.",
    "visual": {
     "tipo": "ranking",
     "pre": "Bitcoin's November drop",
@@ -3768,7 +3768,7 @@
    }
   },
   {
-   "texto": "And it's had eight red weekly closes in a row. The longest streak in its history was nine, in twenty twenty two.",
+   "texto": "Eight red weekly closes in a row. The record is nine, in twenty twenty two.",
    "visual": {
     "tipo": "ranking",
     "pre": "red weeks in a row",
@@ -3794,7 +3794,7 @@
       "value": 6,
       "value_text": "6 weeks",
       "color": "grey",
-      "sync": "history"
+      "sync": "record"
      }
     ],
     "nota": "Source: BTC-USD weekly closes, Yahoo Finance (since 2014)",
@@ -3804,7 +3804,7 @@
    }
   },
   {
-   "texto": "Fear is maxed out. The Fear and Greed Index dropped to ten out of a hundred on November fifteenth and sixteenth. Extreme fear.",
+   "texto": "Fear is maxed out. The Fear and Greed Index fell to ten out of a hundred in mid November. Extreme fear.",
    "visual": {
     "tipo": "bigword",
     "pre": "Fear & Greed Index",
@@ -3817,7 +3817,7 @@
    }
   },
   {
-   "texto": "And the RSI, which measures how fast price is falling, hit seventeen point five on November twentieth. Below thirty is considered oversold.",
+   "texto": "The RSI, which measures how hard price is falling, hit seventeen point five on November twentieth. Below thirty is oversold.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -4922,7 +4922,7 @@
    }
   },
   {
-   "texto": "Does that mean it bottomed? Not necessarily. In part two: what the chart says for December.",
+   "texto": "Does that mean it bottomed? Not necessarily. Part two: what the chart says for December.",
    "visual": {
     "tipo": "outro",
     "lines": [

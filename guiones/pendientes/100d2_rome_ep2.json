@@ -18,7 +18,7 @@
  ],
  "escenas": [
   {
-   "texto": "The year two thirty five. Emperor Severus Alexander is murdered by his own soldiers. The crisis of the third century begins.",
+   "texto": "The year two thirty five. Emperor Severus Alexander is murdered by his own soldiers. The crisis begins.",
    "visual": {
     "tipo": "bigword",
     "pre": "HOW ROME FELL · EPISODE 2",
@@ -31,7 +31,7 @@
    }
   },
   {
-   "texto": "In about fifty years, at least twenty six men claimed the title of emperor. Many were murdered.",
+   "texto": "In about fifty years, at least twenty six men claimed the throne. Many were murdered.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Aureus Laelianus.jpg",
@@ -46,7 +46,7 @@
    }
   },
   {
-   "texto": "Every new emperor owed his throne to the army, and had to pay it. More bonuses, more coins, less silver.",
+   "texto": "Every new emperor owed his throne to the army, and had to pay it. More coins, less silver.",
    "visual": {
     "tipo": "lista",
     "titulo": "THE SPIRAL",
@@ -75,34 +75,34 @@
    }
   },
   {
-   "texto": "Then came an epidemic, the Plague of Cyprian, from about two forty nine to two sixty two. Fewer people, fewer soldiers, fewer taxes.",
+   "texto": "Then came the Plague of Cyprian. Fewer people, fewer soldiers, fewer taxes.",
    "visual": {
     "tipo": "bigword",
     "pre": "c. 249 – 262",
     "word": "THE PLAGUE",
     "sub": "of Cyprian",
-    "sync": "epidemic",
+    "sync": "plague",
     "color": "warm",
     "size": 220,
     "sub_sync": "taxes"
    }
   },
   {
-   "texto": "In two sixty, the unthinkable: Emperor Valerian was captured by the Persians. He died a prisoner.",
+   "texto": "In two sixty, the unthinkable: Emperor Valerian was captured by the Persians.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Relief of Shapur I capturing Valerian.jpg",
     "titulo": "EMPEROR CAPTURED",
     "titulo_sync": "captured",
     "chip": "Persian rock relief at Naqsh-e Rustam",
-    "chip_sync": "prisoner",
+    "chip_sync": "persians",
     "chip_color": "warm",
     "brillo": 0.85,
     "tsize": 110
    }
   },
   {
-   "texto": "The empire split in three. In the west, a Gallic Empire with its own emperor, Postumus, and its own coins. In the east, Palmyra.",
+   "texto": "The empire split in three: a Gallic Empire in the west, with its own coins. Palmyra in the east.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Golden coin of Postumus.png",
@@ -117,7 +117,7 @@
    }
   },
   {
-   "texto": "Aurelian reunited it around two seventy four, and built new walls around Rome itself. A year later, he was murdered.",
+   "texto": "Aurelian reunited it and built new walls around Rome. A year later, he was murdered.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:Celio - le mura tra porta san Sebastiano e porta Ardeatina 2004.JPG",
@@ -131,7 +131,7 @@
    }
   },
   {
-   "texto": "How do you fix something like that? Tomorrow: the emperor who made overcharging a capital crime.",
+   "texto": "How do you fix that? Tomorrow: the emperor who made overcharging a capital crime.",
    "visual": {
     "tipo": "outro",
     "lines": [

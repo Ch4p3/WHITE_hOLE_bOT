@@ -34,7 +34,7 @@
    }
   },
   {
-   "texto": "So he split power among four emperors. It's called the Tetrarchy, and there's still a statue of them in Venice.",
+   "texto": "So he split power among four emperors: the Tetrarchy. A statue of them still stands in Venice.",
    "visual": {
     "tipo": "foto",
     "src": "commons:File:0 Venise, les Tétrarques de la basilique San Marco (2).JPG",
@@ -48,7 +48,7 @@
    }
   },
   {
-   "texto": "He also built a giant state. A writer of the time says his army reached almost three hundred ninety thousand soldiers.",
+   "texto": "He also built a giant state. A writer of the time puts his army near three hundred ninety thousand.",
    "visual": {
     "tipo": "counter",
     "pre": "Diocletian's army",
@@ -61,7 +61,7 @@
    }
   },
   {
-   "texto": "All that cost money, and prices kept rising. In three oh one came his answer: the Edict on Maximum Prices, with caps on over a thousand goods.",
+   "texto": "All that cost money, and prices kept rising. In three oh one: the Edict on Maximum Prices, caps on over a thousand goods.",
    "visual": {
     "tipo": "counter",
     "pre": "AD 301: Edict on Maximum Prices",
@@ -74,7 +74,7 @@
    }
   },
   {
-   "texto": "The priciest item: a pound of purple silk, a hundred fifty thousand denarii. And overcharging could cost you your life.",
+   "texto": "The priciest item: purple silk, a hundred fifty thousand denarii a pound. Overcharging could cost your life.",
    "visual": {
     "tipo": "bigword",
     "pre": "breaking the edict",
@@ -87,7 +87,7 @@
    }
   },
   {
-   "texto": "Did it work? No. It was enforced unevenly, nobody respected the limits, and by three oh five it was mostly ignored.",
+   "texto": "Did it work? No. Nobody respected the limits, and by three oh five it was mostly ignored.",
    "visual": {
     "tipo": "bigword",
     "pre": "did it work?",
@@ -100,7 +100,7 @@
    }
   },
   {
-   "texto": "Because the problem wasn't the merchants. It was the money. Tomorrow: the coin that lasted seven hundred years.",
+   "texto": "The problem wasn't the merchants. It was the money. Tomorrow: the coin that lasted seven hundred years.",
    "visual": {
     "tipo": "outro",
     "lines": [

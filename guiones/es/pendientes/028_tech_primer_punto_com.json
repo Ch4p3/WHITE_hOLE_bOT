@@ -87,7 +87,7 @@
    }
   },
   {
-   "texto": "Todos los punto com empezaron con uno. Sígueme para más secretos de la tecnología.",
+   "texto": "Todos los punto com empezaron con uno. ¿Tienes tu propio punto com? Comenta SÍ o NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -100,8 +100,8 @@
      "empezaron",
      "uno"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

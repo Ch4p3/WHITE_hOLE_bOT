@@ -82,7 +82,7 @@
    }
   },
   {
-   "texto": "Dieciséis mañanas, todos los días. Sígueme para más secretos de la tecnología.",
+   "texto": "Dieciséis mañanas, todos los días. ¿Te gustaría ver dieciséis amaneceres al día? Comenta SÍ o NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -95,8 +95,8 @@
      "mañanas",
      "días"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

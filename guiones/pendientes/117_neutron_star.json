@@ -77,7 +77,7 @@
    }
   },
   {
-   "texto": "A city sized star, heavier than the Sun. Follow for more space facts.",
+   "texto": "A city sized star, heavier than the Sun. Sugar cube or spin? Comment the wilder one.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -89,7 +89,9 @@
      null,
      "heavier",
      "Sun"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

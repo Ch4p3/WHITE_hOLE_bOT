@@ -72,7 +72,7 @@
    }
   },
   {
-   "texto": "Trillions of digits, and fifteen are enough. Follow for more tech secrets.",
+   "texto": "Trillions of digits, and fifteen are enough. How many pi digits do you know? Comment them.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -84,7 +84,9 @@
      null,
      "digits",
      "enough"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

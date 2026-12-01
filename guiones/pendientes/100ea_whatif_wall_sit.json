@@ -1,0 +1,131 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "serie": "What if",
+ "titulo": "What happens if you wall sit for 2 minutes? 🧱 #shorts",
+ "hashtags": "#wallsit #bloodpressure #isometric #fitness #whatif #shorts",
+ "fuentes": [
+  "https://bjsm.bmj.com/content/57/20/1317",
+  "https://link.springer.com/article/10.1007/s00421-016-3501-0"
+ ],
+ "descripcion": "The exercise type that lowered blood pressure the most in an analysis of 270 trials (Edwards et al., British Journal of Sports Medicine, 2023): isometric training, with the wall squat ranked first among its variants (difference not conclusive). Study protocol: 4 × 2 min, 2 min rest, 3 times a week (Wiles et al., 2017). If you have high blood pressure or take medication, check with your doctor.",
+ "escenas": [
+  {
+   "texto": "What happens if you sit against a wall, no chair, for two minutes?",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "NO CHAIR",
+    "sub": "back against the wall",
+    "sub_sync": "wall",
+    "personaje": "monita",
+    "fija": 0.9,
+    "pared": true,
+    "temblor": 0.5,
+    "cronometro": {
+     "hasta": 120,
+     "dur": 3,
+     "x": 820,
+     "y": 760
+    }
+   }
+  },
+  {
+   "texto": "An analysis of two hundred seventy trials, with almost sixteen thousand people, compared every type of exercise for lowering blood pressure.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "270 TRIALS",
+    "sub": "15,827 people · BJSM 2023",
+    "sub_sync": "sixteen",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "The winner: isometric exercise, holding a position without moving. On average, eight points off the top number, four off the bottom.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "WINNER: ISOMETRIC",
+    "sub": "−8 / −4 mmHg on average",
+    "sub_sync": "eight",
+    "personaje": "monita",
+    "fija": 0.9,
+    "pared": true,
+    "temblor": 1,
+    "esfuerzo": 1,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "And the wall sit ranked first among them, though the gap wasn't conclusive.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "THE WALL SIT, #1",
+    "sub": "gap not conclusive",
+    "sub_sync": "conclusive",
+    "personaje": "monita",
+    "fija": 0.9,
+    "pared": true,
+    "temblor": 0.6,
+    "brillo": [
+     "piernas",
+     "gluteos"
+    ],
+    "brillo_sync": "wall"
+   }
+  },
+  {
+   "texto": "The studies used four rounds of two minutes, two minutes rest, three times a week.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "4 × 2 MINUTES",
+    "sub": "3 times a week",
+    "sub_sync": "three",
+    "personaje": "monita",
+    "fija": 0.9,
+    "pared": true,
+    "temblor": 0.8,
+    "titulo_color": "blue",
+    "cronometro": {
+     "hasta": 120,
+     "dur": 2.5,
+     "x": 820,
+     "y": 760,
+     "sync": "four"
+    }
+   }
+  },
+  {
+   "texto": "High blood pressure or on medication? Check with your doctor first.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "HEADS UP",
+    "sub": "ask your doctor",
+    "sub_sync": "doctor",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "How long can you hold it? Comment your seconds.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "HOW LONG?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1.0
+ }
+}

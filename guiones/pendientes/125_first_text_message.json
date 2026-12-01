@@ -85,7 +85,7 @@
    }
   },
   {
-   "texto": "Two words that started texting. Follow for more tech secrets.",
+   "texto": "Two words that started texting. What was your first text message? Comment it.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -97,7 +97,9 @@
      null,
      "started",
      "texting"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

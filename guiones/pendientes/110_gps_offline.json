@@ -76,7 +76,7 @@
    }
   },
   {
-   "texto": "So your map may need data, but your location doesn't. Follow for more tech secrets.",
+   "texto": "So your map may need data, but your location doesn't. Knew GPS works offline? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -88,7 +88,9 @@
      null,
      "data",
      "location"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ]

@@ -78,12 +78,13 @@
    }
   },
   {
-   "texto": "La historia completa de los números primos está en nuestra página. Síguenos para más.",
+   "texto": "¿Sabías que RSA tiene fecha de vencimiento? Comenta SÍ o NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
-     "VIDEO COMPLETO",
-     "EN LA PÁGINA"
+     "TU RESPUESTA,",
+     "EN LOS",
+     "COMENTARIOS"
     ],
     "colors": [
      "white",
@@ -91,10 +92,11 @@
     ],
     "syncs": [
      null,
-     "página"
+     null,
+     "comenta"
     ],
-    "button": "SÍGUENOS",
-    "button_sync": "síguenos"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

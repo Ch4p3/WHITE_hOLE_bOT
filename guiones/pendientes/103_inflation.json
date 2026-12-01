@@ -127,7 +127,7 @@
    }
   },
   {
-   "texto": "Money sitting still is slowly melting. Follow for more money explained simply.",
+   "texto": "Money sitting still is slowly melting. Which price jumped most for you? Comment it.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -139,7 +139,9 @@
      null,
      "sitting",
      "melting"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

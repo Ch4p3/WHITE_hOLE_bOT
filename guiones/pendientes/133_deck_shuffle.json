@@ -77,7 +77,7 @@
    }
   },
   {
-   "texto": "Every good shuffle is quite likely brand new. Follow for more tech secrets.",
+   "texto": "Every good shuffle is quite likely brand new. How many times do you shuffle? Comment your number.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -89,7 +89,9 @@
      null,
      "shuffle",
      "new"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

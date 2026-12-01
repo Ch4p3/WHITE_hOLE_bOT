@@ -94,7 +94,7 @@
    }
   },
   {
-   "texto": "Un planeta donde el año termina antes que el día. Sígueme para más secretos de la tecnología.",
+   "texto": "Un planeta donde el año termina antes que el día. ¿Más raro el día larguísimo o el Sol al revés? Comenta.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -107,8 +107,8 @@
      "termina",
      "día"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

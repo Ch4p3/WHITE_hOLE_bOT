@@ -89,7 +89,7 @@
    }
   },
   {
-   "texto": "That's why math calls it undefined. Not infinity, just a question with no answer. Follow for more math that makes sense.",
+   "texto": "That's why math calls it undefined. Not infinity, just a question with no answer. Did your teacher say infinity? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -101,7 +101,9 @@
      "infinity",
      "question",
      "undefined"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ]

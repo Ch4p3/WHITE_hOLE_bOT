@@ -81,7 +81,7 @@
    }
   },
   {
-   "texto": "Si tu clave está en esta lista, cámbiala. Sígueme para más secretos de la tecnología.",
+   "texto": "Si tu clave está en esta lista, cámbiala. ¿La tuya está? No la escribas: comenta SÍ o NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -94,8 +94,8 @@
      "lista",
      "cámbiala"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

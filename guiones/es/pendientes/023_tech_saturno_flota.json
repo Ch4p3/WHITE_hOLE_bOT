@@ -87,7 +87,7 @@
    }
   },
   {
-   "texto": "Un gigante que flotaría. Sígueme para más secretos de la tecnología.",
+   "texto": "Un gigante que flotaría. ¿Sabías que Saturno flotaría en el agua? Comenta SÍ o NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -100,8 +100,8 @@
      "que",
      "flotaría"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

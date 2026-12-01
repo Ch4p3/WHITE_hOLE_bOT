@@ -99,7 +99,7 @@
    }
   },
   {
-   "texto": "A tiny counter with a big deadline. Follow for more tech secrets.",
+   "texto": "A tiny counter with a big deadline. Heard of this bug before? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -111,7 +111,9 @@
      null,
      "counter",
      "deadline"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

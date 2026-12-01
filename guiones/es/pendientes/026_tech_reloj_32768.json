@@ -85,7 +85,7 @@
    }
   },
   {
-   "texto": "Treinta y dos mil vibraciones, un tic. Sígueme para más secretos de la tecnología.",
+   "texto": "Treinta y dos mil vibraciones, un tic. ¿Usas reloj de cuarzo? Comenta SÍ o NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -98,8 +98,8 @@
      "vibraciones",
      "tic"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

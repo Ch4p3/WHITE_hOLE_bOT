@@ -81,7 +81,7 @@
    }
   },
   {
-   "texto": "Incognito is for hiding things from people who use your device. Not from the internet. Follow for more tech truths.",
+   "texto": "Incognito is for hiding things from people who use your device. Not from the internet. Thought incognito hid you? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -93,7 +93,9 @@
      null,
      "device",
      "internet"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ]

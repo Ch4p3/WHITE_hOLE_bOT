@@ -1,0 +1,130 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "titulo": "¿Qué pasa si te sientas contra la pared 2 minutos? 🧱",
+ "hashtags": "#sentadilla #presionarterial #isometrico #ejercicio #quepasasi #WhiteHole #reels",
+ "fuentes": [
+  "https://bjsm.bmj.com/content/57/20/1317",
+  "https://link.springer.com/article/10.1007/s00421-016-3501-0"
+ ],
+ "descripcion": "El ejercicio que más bajó la presión arterial en un análisis de 270 ensayos (Edwards et al., British Journal of Sports Medicine, 2023): el isométrico, con la sentadilla en la pared de primera entre sus variantes (diferencia no concluyente). Protocolo de los estudios: 4 × 2 min, 2 min de descanso, 3 veces por semana (Wiles et al., 2017). Si tienes la presión alta o tomas medicamentos, consúltalo con tu médico.",
+ "escenas": [
+  {
+   "texto": "¿Qué pasa si te sientas contra la pared, sin silla, dos minutos?",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "SIN SILLA",
+    "sub": "espalda en la pared",
+    "sub_sync": "pared",
+    "personaje": "monita",
+    "fija": 0.9,
+    "pared": true,
+    "temblor": 0.5,
+    "cronometro": {
+     "hasta": 120,
+     "dur": 3,
+     "x": 820,
+     "y": 760
+    }
+   }
+  },
+  {
+   "texto": "Un análisis de doscientos setenta ensayos, con casi dieciséis mil personas, comparó todos los tipos de ejercicio para bajar la presión arterial.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "270 ENSAYOS",
+    "sub": "15.827 personas · BJSM 2023",
+    "sub_sync": "dieciséis",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Ganó el ejercicio isométrico: aguantar una posición sin moverte. En promedio bajó la presión ocho puntos la alta y cuatro la baja.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "GANÓ: ISOMÉTRICO",
+    "sub": "−8 / −4 mmHg en promedio",
+    "sub_sync": "ocho",
+    "personaje": "monita",
+    "fija": 0.9,
+    "pared": true,
+    "temblor": 1,
+    "esfuerzo": 1,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "Y entre los isométricos, la sentadilla en la pared quedó de primera, aunque la diferencia con los otros no fue concluyente.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "LA PARED, DE PRIMERA",
+    "sub": "diferencia no concluyente",
+    "sub_sync": "concluyente",
+    "personaje": "monita",
+    "fija": 0.9,
+    "pared": true,
+    "temblor": 0.6,
+    "brillo": [
+     "piernas",
+     "gluteos"
+    ],
+    "brillo_sync": "pared"
+   }
+  },
+  {
+   "texto": "Así lo hacían en los estudios: cuatro series de dos minutos, con dos de descanso, tres veces por semana.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "4 × 2 MINUTOS",
+    "sub": "3 veces por semana",
+    "sub_sync": "tres",
+    "personaje": "monita",
+    "fija": 0.9,
+    "pared": true,
+    "temblor": 0.8,
+    "titulo_color": "blue",
+    "cronometro": {
+     "hasta": 120,
+     "dur": 2.5,
+     "x": 820,
+     "y": 760,
+     "sync": "cuatro"
+    }
+   }
+  },
+  {
+   "texto": "Si tienes la presión alta o tomas medicamentos, primero consúltalo con tu médico.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "OJO",
+    "sub": "habla con tu médico",
+    "sub_sync": "médico",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "¿Cuánto aguantas tú en la pared? Escribe tus segundos en los comentarios.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTO AGUANTAS?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "escribe"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ }
+}

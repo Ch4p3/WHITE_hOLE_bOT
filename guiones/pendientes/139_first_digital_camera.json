@@ -90,7 +90,7 @@
    }
   },
   {
-   "texto": "From cassette tape to your pocket. Follow for more tech secrets.",
+   "texto": "From cassette tape to your pocket. What was your first digital camera? Comment it.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -102,7 +102,9 @@
      null,
      "tape",
      "pocket"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

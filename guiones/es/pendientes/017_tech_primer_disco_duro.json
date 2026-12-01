@@ -109,7 +109,7 @@
    }
   },
   {
-   "texto": "De una tonelada a la punta del dedo. Sígueme para más secretos de la tecnología.",
+   "texto": "De una tonelada a la punta del dedo. ¿Cuántos gigas tiene tu celular? Escríbelo en los comentarios.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -122,8 +122,8 @@
      "tonelada",
      "dedo"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "escríbelo"
    }
   }
  ]

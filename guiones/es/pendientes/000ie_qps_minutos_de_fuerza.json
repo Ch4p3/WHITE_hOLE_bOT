@@ -1,0 +1,101 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "titulo": "¿Cuánta fuerza necesitas a la semana para vivir más? 💪",
+ "hashtags": "#fuerza #pesas #salud #longevidad #quepasasi #WhiteHole #reels",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/35228201/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9209691/"
+ ],
+ "descripcion": "Momma et al., British Journal of Sports Medicine 2022 (metaanálisis de estudios de cohorte): los ejercicios de fuerza se asociaron con 10–17 % menos riesgo de muerte por cualquier causa, enfermedad cardiovascular y cáncer. El mayor beneficio (≈10–20 %) apareció con 30–60 min a la semana, sin evidencia concluyente de beneficio extra por encima de una hora. Combinados con ejercicio aeróbico: 40 % menos riesgo de muerte por cualquier causa. Son estudios de observación.",
+ "escenas": [
+  {
+   "texto": "¿Cuánto entrenamiento de fuerza necesitas para vivir más? Menos de lo que crees.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "¿CUÁNTA FUERZA?"
+   }
+  },
+  {
+   "texto": "Investigadores de Japón juntaron los estudios disponibles sobre fuerza y salud.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "METAANÁLISIS",
+    "sub": "BJSM 2022",
+    "sub_sync": "japón"
+   }
+  },
+  {
+   "texto": "Quienes hacían ejercicios de fuerza tuvieron entre diez y diecisiete por ciento menos riesgo de morir por cualquier causa, del corazón o de cáncer.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "titulo": "−10 a 17 % RIESGO",
+    "sub": "muerte · corazón · cáncer",
+    "sub_sync": "diez",
+    "colchoneta": true,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "El punto óptimo: entre treinta y sesenta minutos a la semana. Más de una hora no mostró un beneficio extra claro.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "puente",
+    "titulo": "30–60 MIN / SEMANA",
+    "sub": "más no fue claramente mejor",
+    "sub_sync": "treinta",
+    "colchoneta": true,
+    "titulo_color": "blue",
+    "cronometro": {
+     "hasta": 60,
+     "dur": 2.5,
+     "x": 540,
+     "y": 800,
+     "sync": "sesenta"
+    }
+   }
+  },
+  {
+   "texto": "Y sumada al ejercicio aeróbico, el riesgo de morir fue cuarenta por ciento menor. Ojo: son estudios de observación.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "+ AERÓBICO: −40 %",
+    "sub": "estudios de observación",
+    "sub_sync": "observación",
+    "ritmo": 1.2
+   }
+  },
+  {
+   "texto": "Treinta minutos son dos sesiones de quince: flexiones, sentadillas y puentes, en tu casa.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "2 × 15 MINUTOS",
+    "sub": "flexiones · sentadillas · puentes",
+    "sub_sync": "flexiones",
+    "ritmo": 1.0
+   }
+  },
+  {
+   "texto": "¿Cuántos minutos de fuerza haces a la semana? Escribe tu número.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTOS MINUTOS?",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "escribe"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ }
+}

@@ -77,7 +77,7 @@
    }
   },
   {
-   "texto": "So it's not magic. It's one clever trick. Follow for more math that finally makes sense.",
+   "texto": "So it's not magic. It's one clever trick. Did school ever explain where it comes from? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -89,7 +89,9 @@
      null,
      "one",
      "clever"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ]

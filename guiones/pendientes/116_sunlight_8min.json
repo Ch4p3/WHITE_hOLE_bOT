@@ -78,7 +78,7 @@
    }
   },
   {
-   "texto": "The Sun you see is always eight minutes old. Follow for more space facts.",
+   "texto": "The Sun you see is always eight minutes old. Knew about the eight minutes? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -90,7 +90,9 @@
      null,
      "eight",
      "old"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

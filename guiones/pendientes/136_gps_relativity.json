@@ -91,7 +91,7 @@
    }
   },
   {
-   "texto": "Relativity is in your pocket. Follow for more tech secrets.",
+   "texto": "Relativity is in your pocket. Knew GPS needed Einstein? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -103,7 +103,9 @@
      null,
      "your",
      "pocket"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

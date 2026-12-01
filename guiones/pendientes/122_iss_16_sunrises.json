@@ -75,7 +75,7 @@
    }
   },
   {
-   "texto": "Sixteen mornings, every day. Follow for more tech secrets.",
+   "texto": "Sixteen mornings, every day. Want sixteen sunrises a day? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -87,7 +87,9 @@
      null,
      "mornings",
      "every"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

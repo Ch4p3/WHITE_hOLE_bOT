@@ -80,7 +80,7 @@
    }
   },
   {
-   "texto": "A giant that would float. Follow for more tech secrets.",
+   "texto": "A giant that would float. Knew Saturn could float? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -92,7 +92,9 @@
      null,
      "would",
      "float"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

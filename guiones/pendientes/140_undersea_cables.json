@@ -83,7 +83,7 @@
    }
   },
   {
-   "texto": "The cloud lives at the bottom of the sea. Follow for more tech secrets.",
+   "texto": "The cloud lives at the bottom of the sea. Thought the internet used satellites? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -95,7 +95,9 @@
      null,
      "bottom",
      "sea"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

@@ -84,7 +84,7 @@
    }
   },
   {
-   "texto": "So, free up space and replace a tired battery. It can feel like a new phone. Follow for more tech secrets.",
+   "texto": "So, free up space and replace a tired battery. It can feel like a new phone. How old is your phone? Comment below.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -96,7 +96,9 @@
      null,
      "replace",
      "battery"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ]

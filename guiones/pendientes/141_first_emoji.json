@@ -71,7 +71,7 @@
    }
   },
   {
-   "texto": "From one hundred seventy six to almost four thousand. Follow for more tech secrets.",
+   "texto": "From one hundred seventy six to almost four thousand. What's your most used emoji? Comment it.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -83,7 +83,9 @@
      null,
      "to",
      "four"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

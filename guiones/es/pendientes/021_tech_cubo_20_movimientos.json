@@ -75,7 +75,7 @@
    }
   },
   {
-   "texto": "Trillones de posiciones, nunca más de veinte movimientos. Sígueme para más secretos de la tecnología.",
+   "texto": "Trillones de posiciones, nunca más de veinte movimientos. ¿Cuál es tu mejor tiempo con el cubo? Escríbelo abajo.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -88,8 +88,8 @@
      "posiciones",
      "veinte"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "escríbelo"
    }
   }
  ]

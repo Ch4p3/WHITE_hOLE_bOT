@@ -86,12 +86,13 @@
    }
   },
   {
-   "texto": "El video completo está en nuestra página. Síguenos para más.",
+   "texto": "¿Creías que tu chatbot te recordaba? Comenta SÍ o NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
-     "VIDEO COMPLETO",
-     "EN LA PÁGINA"
+     "TU RESPUESTA,",
+     "EN LOS",
+     "COMENTARIOS"
     ],
     "colors": [
      "white",
@@ -99,10 +100,11 @@
     ],
     "syncs": [
      null,
-     "página"
+     null,
+     "comenta"
     ],
-    "button": "SÍGUENOS",
-    "button_sync": "síguenos"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

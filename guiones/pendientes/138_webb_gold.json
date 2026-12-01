@@ -81,7 +81,7 @@
    }
   },
   {
-   "texto": "A golf ball of gold, for a whole new view of space. Follow for more tech secrets.",
+   "texto": "A golf ball of gold, for a whole new view of space. Thought it was solid gold? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -93,7 +93,9 @@
      null,
      "gold",
      "view"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

@@ -97,7 +97,7 @@
    }
   },
   {
-   "texto": "But remember, it's built from past prices. It shows where the market has been, not where it's going. Follow for more trading basics.",
+   "texto": "But remember, it's built from past prices. It shows where the market has been, not where it's going. Fifty day or two hundred day? Comment your favorite.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -109,7 +109,9 @@
      null,
      "past",
      "going"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ]

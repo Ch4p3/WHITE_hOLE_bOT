@@ -112,7 +112,7 @@
    }
   },
   {
-   "texto": "Your battery isn't broken. It's just bad at guessing. Follow for more phone secrets.",
+   "texto": "Your battery isn't broken. It's just bad at guessing. What's your battery health right now? Comment the number.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -124,7 +124,9 @@
      null,
      "bad",
      "guessing"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ]

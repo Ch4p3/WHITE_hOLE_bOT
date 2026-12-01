@@ -98,7 +98,7 @@
    }
   },
   {
-   "texto": "La relatividad está en tu bolsillo. Sígueme para más secretos de la tecnología.",
+   "texto": "La relatividad está en tu bolsillo. ¿Sabías esto de Einstein? Comenta SÍ o NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -111,8 +111,8 @@
      "está",
      "bolsillo"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

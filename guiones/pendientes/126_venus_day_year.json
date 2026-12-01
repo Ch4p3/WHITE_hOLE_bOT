@@ -87,7 +87,7 @@
    }
   },
   {
-   "texto": "A planet where the year ends before the day. Follow for more tech secrets.",
+   "texto": "A planet where the year ends before the day. Weirder: the long day or the backwards Sun? Comment.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -99,7 +99,9 @@
      null,
      "ends",
      "day"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

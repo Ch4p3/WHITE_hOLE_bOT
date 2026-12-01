@@ -77,7 +77,7 @@
    }
   },
   {
-   "texto": "The webcam was invented because of coffee. Follow for more tech secrets.",
+   "texto": "The webcam was invented because of coffee. Watch a coffee pot online? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -89,7 +89,9 @@
      null,
      "because",
      "coffee"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

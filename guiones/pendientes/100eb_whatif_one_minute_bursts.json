@@ -1,0 +1,96 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "serie": "What if",
+ "titulo": "What happens if you run for the bus? 🏃 (the 1 minute that counts) #shorts",
+ "hashtags": "#health #fitness #stairs #walking #whatif #shorts",
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9800274/",
+  "https://www.ukbiobank.ac.uk/publications/association-of-wearable-device-measured-vigorous-intermittent-lifestyle-physical-activity-with-mortality/"
+ ],
+ "descripcion": "Stamatakis et al., Nature Medicine 2022: 25,241 UK Biobank adults who did no exercise, measured with activity trackers and followed ~6.9 years. With about 3 daily bursts of vigorous activity lasting 1–2 minutes (fast stairs, rushing walks), all-cause mortality risk was 38–40% lower and cardiovascular mortality 48–49% lower. Observational study: it shows an association, not proof of cause.",
+ "escenas": [
+  {
+   "texto": "Running for the bus might be worth more than you think.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "RUNNING FOR THE BUS?",
+    "ritmo": 1.6,
+    "sudor": true
+   }
+  },
+  {
+   "texto": "A study tracked over twenty five thousand people who didn't exercise, using activity trackers.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "25,241 PEOPLE",
+    "sub": "no exercise · Nature Medicine 2022",
+    "sub_sync": "twenty"
+   }
+  },
+  {
+   "texto": "Some had short bursts of effort in their day: fast stairs, rushing walks.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "escalon",
+    "titulo": "BURSTS OF EFFORT",
+    "sub": "stairs · fast walking",
+    "sub_sync": "stairs",
+    "ritmo": 1.5
+   }
+  },
+  {
+   "texto": "About three bursts a day, one or two minutes each, came with a roughly forty percent lower risk of death over almost seven years.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "3 × 1–2 MINUTES",
+    "sub": "−38 to 40% risk of death",
+    "sub_sync": "forty",
+    "ritmo": 1.6,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "And almost half the risk of dying from heart disease.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "HEART: −48%",
+    "brillo": [
+     "pecho"
+    ],
+    "brillo_sync": "heart"
+   }
+  },
+  {
+   "texto": "It's observational: it shows a link, not proof of cause.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "HEADS UP",
+    "sub": "link ≠ cause",
+    "sub_sync": "link"
+   }
+  },
+  {
+   "texto": "Tomorrow, take the stairs fast three times. You in? Comment IN.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "YOU IN?",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ }
+}

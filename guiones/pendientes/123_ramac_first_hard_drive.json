@@ -102,7 +102,7 @@
    }
   },
   {
-   "texto": "From a ton to a fingertip. Follow for more tech secrets.",
+   "texto": "From a ton to a fingertip. How much storage does your phone have? Comment it.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -114,7 +114,9 @@
      null,
      "ton",
      "fingertip"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

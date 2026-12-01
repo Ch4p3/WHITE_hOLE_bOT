@@ -90,7 +90,7 @@
    }
   },
   {
-   "texto": "La nube vive en el fondo del mar. Sígueme para más secretos de la tecnología.",
+   "texto": "La nube vive en el fondo del mar. ¿Creías que internet viajaba por satélite? Comenta SÍ o NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -103,8 +103,8 @@
      "fondo",
      "mar"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

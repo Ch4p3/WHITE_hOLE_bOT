@@ -65,12 +65,12 @@ def pose(kind, t, p):
     per = float(p.get("ritmo", 1.15))
 
     if kind == "sentadilla":
-        k = _osc(t, per)
+        k = float(p["fija"]) if p.get("fija") is not None else _osc(t, per)      # fija: postura quieta (0.9 ≈ sentadilla en la pared)
         A = (30, -34)
         hip = (-15 - 125 * k, -300 + 150 * k)
         c1, c2 = _ik(hip, A, 150, 150, 1), _ik(hip, A, 150, 150, -1)
         knee = c1 if c1[0] > c2[0] else c2
-        th = math.radians(8 + 32 * k)
+        th = math.radians(2 if p.get("pared") else 8 + 32 * k)      # pared: espalda recta contra la pared
         d = (math.sin(th), -math.cos(th))
         S = _add(hip, d, 205)
         hand = _add(S, (math.cos(math.radians(8 - 20 * k)), math.sin(math.radians(8 - 20 * k))), 180)
@@ -520,6 +520,9 @@ def v_monito(img, d, t, sc, p, M):
             x = 90 + i * 120 - off
             if 90 <= x <= M.W - 150:
                 d.line([x, top + gy + 2, x + 60, top + gy + 2], fill=(70, 90, 140), width=6)
+    if p.get("pared") and kind == "sentadilla":      # la pared detrás de la espalda
+        xw = cx + (P["hip"][0] - 38) * s
+        d.rounded_rectangle([xw - 34, top + gy - 690 * s, xw, top + gy], 6, fill=(40, 52, 88), outline=(70, 90, 140), width=3)
     pen = _Pen(cx, gy, s)
     pen.chica = p.get("personaje") == "monita"
     if p.get("colchoneta"):

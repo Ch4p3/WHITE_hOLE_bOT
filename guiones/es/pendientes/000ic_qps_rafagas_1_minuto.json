@@ -1,0 +1,95 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "titulo": "¿Qué pasa si corres para alcanzar el bus? 🏃 (1 minuto que cuenta)",
+ "hashtags": "#salud #ejercicio #caminar #escaleras #quepasasi #WhiteHole #reels",
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9800274/",
+  "https://www.ukbiobank.ac.uk/publications/association-of-wearable-device-measured-vigorous-intermittent-lifestyle-physical-activity-with-mortality/"
+ ],
+ "descripcion": "Stamatakis et al., Nature Medicine 2022: 25.241 adultos del UK Biobank que no hacían ejercicio, medidos con reloj de actividad y seguidos ~6,9 años. Con unas 3 ráfagas al día de esfuerzo intenso de 1–2 minutos (subir escaleras rápido, caminar a toda prisa), el riesgo de muerte por cualquier causa fue 38–40 % menor y por enfermedad cardiovascular 48–49 % menor. Es un estudio de observación: muestra asociación, no prueba causa.",
+ "escenas": [
+  {
+   "texto": "Correr para alcanzar el bus podría valer más de lo que crees.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "¿CORRES AL BUS?",
+    "ritmo": 1.6,
+    "sudor": true
+   }
+  },
+  {
+   "texto": "Un estudio midió con relojes de actividad a más de veinticinco mil personas que no hacían ejercicio.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "25.241 PERSONAS",
+    "sub": "sin ejercicio · Nature Medicine 2022",
+    "sub_sync": "veinticinco"
+   }
+  },
+  {
+   "texto": "Algunas tenían ráfagas cortas de esfuerzo en su día: subir escaleras rápido, caminar a toda prisa.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "escalon",
+    "titulo": "RÁFAGAS DE ESFUERZO",
+    "sub": "escaleras · caminar rápido",
+    "sub_sync": "escaleras",
+    "ritmo": 1.5
+   }
+  },
+  {
+   "texto": "Con unas tres ráfagas al día, de uno o dos minutos, su riesgo de morir fue cerca de cuarenta por ciento menor en casi siete años.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "3 × 1–2 MINUTOS",
+    "sub": "−38 a 40 % riesgo de muerte",
+    "sub_sync": "cuarenta",
+    "ritmo": 1.6,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "Y casi la mitad de riesgo de morir por enfermedad del corazón.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "CORAZÓN: −48 %",
+    "brillo": [
+     "pecho"
+    ],
+    "brillo_sync": "corazón"
+   }
+  },
+  {
+   "texto": "Ojo: es un estudio de observación. Muestra una relación, no prueba que una cosa cause la otra.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "OJO",
+    "sub": "relación ≠ causa",
+    "sub_sync": "relación"
+   }
+  },
+  {
+   "texto": "Mañana sube las escaleras rápido tres veces. ¿Te apuntas? Escribe YO.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿TE APUNTAS?",
+    "escala": 0.9,
+    "boton": "ESCRIBE YO",
+    "boton_sync": "escribe"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ }
+}

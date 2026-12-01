@@ -78,7 +78,7 @@
    }
   },
   {
-   "texto": "Our farthest messenger is still talking to us. Follow for more space facts.",
+   "texto": "Our farthest messenger is still talking to us. What song would you put on the record? Comment.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -90,7 +90,9 @@
      null,
      "still",
      "talking"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

@@ -90,7 +90,7 @@
    }
   },
   {
-   "texto": "Thousands to billions in one lifetime. Follow for more tech secrets.",
+   "texto": "Thousands to billions in one lifetime. How many transistors in your phone? Comment your guess.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -102,7 +102,9 @@
      null,
      "to",
      "billions"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

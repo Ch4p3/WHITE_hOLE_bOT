@@ -97,7 +97,7 @@
    }
   },
   {
-   "texto": "Del casete a tu bolsillo. Sígueme para más secretos de la tecnología.",
+   "texto": "Del casete a tu bolsillo. ¿Recuerdas tu primera cámara digital? Comenta cuál fue.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -110,8 +110,8 @@
      "casete",
      "bolsillo"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

@@ -90,7 +90,7 @@
    }
   },
   {
-   "texto": "So it won't crash the plane. It just makes the pilots' job harder. Turn it on. Follow for more.",
+   "texto": "So it won't crash the plane. It just makes the pilots' job harder. Turn it on. Do you always? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -102,7 +102,9 @@
      null,
      "harder",
      "Turn"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ]

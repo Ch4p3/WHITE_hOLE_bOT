@@ -68,7 +68,7 @@
    }
   },
   {
-   "texto": "Quintillions of positions, never more than twenty moves. Follow for more tech secrets.",
+   "texto": "Quintillions of positions, never more than twenty moves. What's your best cube time? Comment it.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -80,7 +80,9 @@
      null,
      "positions",
      "twenty"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

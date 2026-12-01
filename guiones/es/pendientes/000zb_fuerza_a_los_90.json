@@ -75,14 +75,14 @@
    }
   },
   {
-   "texto": "Nunca es tarde para empezar. Compártelo con alguien que lo necesite, y guarda el video.",
+   "texto": "Nunca es tarde para empezar. ¿A qué edad empezaste a entrenar? Escríbela abajo, y guarda el video.",
    "visual": {
     "tipo": "monito",
     "pose": "saludo",
     "escala": 0.9,
     "titulo": "NUNCA ES TARDE",
-    "boton": "COMPÁRTELO",
-    "boton_sync": "compártelo"
+    "boton": "COMENTA",
+    "boton_sync": "escríbela"
    }
   }
  ]

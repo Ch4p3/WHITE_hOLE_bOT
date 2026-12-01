@@ -90,7 +90,7 @@
    }
   },
   {
-   "texto": "A snack accident, now in millions of kitchens. Follow for more tech secrets.",
+   "texto": "A snack accident, now in millions of kitchens. Do you make microwave popcorn? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -102,7 +102,9 @@
      null,
      "accident",
      "kitchens"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

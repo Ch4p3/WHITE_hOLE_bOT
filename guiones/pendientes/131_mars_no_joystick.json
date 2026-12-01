@@ -103,7 +103,7 @@
    }
   },
   {
-   "texto": "Driving on Mars means planning a day ahead. Follow for more tech secrets.",
+   "texto": "Driving on Mars means planning a day ahead. Could you handle that delay? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -115,7 +115,9 @@
      null,
      "day",
      "ahead"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

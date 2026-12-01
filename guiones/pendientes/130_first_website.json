@@ -73,7 +73,7 @@
    }
   },
   {
-   "texto": "Every website started with this one. Follow for more tech secrets.",
+   "texto": "Every website started with this one. What's the first website you remember visiting? Comment it.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -85,7 +85,9 @@
      null,
      "started",
      "one"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

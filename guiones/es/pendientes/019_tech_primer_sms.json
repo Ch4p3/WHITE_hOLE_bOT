@@ -93,7 +93,7 @@
    }
   },
   {
-   "texto": "Dos palabras que empezaron los mensajes de texto. Sígueme para más secretos de la tecnología.",
+   "texto": "Dos palabras que empezaron los mensajes de texto. ¿Cuál fue tu primer mensaje de texto? Cuéntalo en los comentarios.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -106,8 +106,8 @@
      "palabras",
      "empezaron"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "cuéntalo"
    }
   }
  ]

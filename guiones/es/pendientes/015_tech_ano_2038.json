@@ -106,7 +106,7 @@
    }
   },
   {
-   "texto": "Un contador pequeño con una fecha límite enorme. Sígueme para más secretos de la tecnología.",
+   "texto": "Un contador pequeño con una fecha límite enorme. ¿Habías oído de este problema? Comenta SÍ o NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -119,8 +119,8 @@
      "pequeño",
      "límite"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

@@ -79,7 +79,7 @@
    }
   },
   {
-   "texto": "One email started a problem we still fight every day. Follow for more internet history.",
+   "texto": "One email started a problem we still fight every day. How many spam emails today? Comment your number.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -91,7 +91,9 @@
      null,
      "still",
      "every"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

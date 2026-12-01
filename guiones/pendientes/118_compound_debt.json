@@ -105,7 +105,7 @@
    }
   },
   {
-   "texto": "Pay the full balance when you can, and compounding stops working against you. Follow for more money explained.",
+   "texto": "Pay the full balance when you can, and compounding stops working against you. Do you pay in full? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -117,7 +117,9 @@
      null,
      "full",
      "balance"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ]

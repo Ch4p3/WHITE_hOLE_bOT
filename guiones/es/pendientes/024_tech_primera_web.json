@@ -80,7 +80,7 @@
    }
   },
   {
-   "texto": "Todas las webs empezaron con esta. Sígueme para más secretos de la tecnología.",
+   "texto": "Todas las webs empezaron con esta. ¿Recuerdas la primera página web que visitaste? Escríbela abajo.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -93,8 +93,8 @@
      "empezaron",
      "esta"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "escríbela"
    }
   }
  ]

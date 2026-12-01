@@ -74,7 +74,7 @@
    }
   },
   {
-   "texto": "If your PIN is on this list, change it. Follow for more tech secrets.",
+   "texto": "If your PIN is on this list, change it. Is yours on it? Comment only YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -86,7 +86,9 @@
      null,
      "list",
      "change"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

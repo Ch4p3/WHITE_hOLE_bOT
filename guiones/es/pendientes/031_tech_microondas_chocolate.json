@@ -97,7 +97,7 @@
    }
   },
   {
-   "texto": "Un accidente con un dulce, hoy en millones de cocinas. Sígueme para más secretos de la tecnología.",
+   "texto": "Un accidente con un dulce, hoy en millones de cocinas. ¿Haces palomitas en el microondas? Comenta SÍ o NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -110,8 +110,8 @@
      "dulce",
      "cocinas"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

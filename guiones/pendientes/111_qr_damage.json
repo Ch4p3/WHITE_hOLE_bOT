@@ -86,7 +86,7 @@
    }
   },
   {
-   "texto": "The same math protects CDs, satellite signals and space probes. Follow for more hidden tech.",
+   "texto": "The same math protects CDs, satellite signals and space probes. Ever scanned a torn QR? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -98,7 +98,9 @@
      null,
      "satellite",
      "probes"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ]

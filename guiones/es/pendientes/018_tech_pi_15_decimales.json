@@ -79,7 +79,7 @@
    }
   },
   {
-   "texto": "Billones de decimales, y quince alcanzan. Sígueme para más secretos de la tecnología.",
+   "texto": "Billones de decimales, y quince alcanzan. ¿Cuántos decimales de pi te sabes? Escríbelos en los comentarios.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -92,8 +92,8 @@
      "decimales",
      "alcanzan"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "escríbelos"
    }
   }
  ]

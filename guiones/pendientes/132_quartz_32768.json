@@ -78,7 +78,7 @@
    }
   },
   {
-   "texto": "Thirty two thousand vibrations, one tick. Follow for more tech secrets.",
+   "texto": "Thirty two thousand vibrations, one tick. Own a quartz watch? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -90,7 +90,9 @@
      null,
      "vibrations",
      "tick"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ],

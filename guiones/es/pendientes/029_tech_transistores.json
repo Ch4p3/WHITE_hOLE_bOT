@@ -97,7 +97,7 @@
    }
   },
   {
-   "texto": "De miles a miles de millones en una vida. Sígueme para más secretos de la tecnología.",
+   "texto": "De miles a miles de millones en una vida. ¿Cuántos transistores crees que tiene tu celular? Escribe tu número.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -110,8 +110,8 @@
      "miles",
      "vida"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "escribe"
    }
   }
  ]

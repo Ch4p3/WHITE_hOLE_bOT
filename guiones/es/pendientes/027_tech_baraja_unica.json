@@ -84,7 +84,7 @@
    }
   },
   {
-   "texto": "Cada buena barajada es casi seguro nueva. Sígueme para más secretos de la tecnología.",
+   "texto": "Cada buena barajada es casi seguro nueva. ¿Cuántas veces barajas antes de repartir? Escribe tu número.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -97,8 +97,8 @@
      "barajada",
      "nueva"
     ],
-    "button": "SÍGUEME",
-    "button_sync": "sígueme"
+    "button": "COMENTA",
+    "button_sync": "escribe"
    }
   }
  ]

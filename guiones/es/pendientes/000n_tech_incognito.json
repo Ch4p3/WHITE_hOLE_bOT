@@ -113,7 +113,7 @@
    }
   },
   {
-   "texto": "Privado para tu familia, no para internet. Comparte esto con quien cree que el incógnito lo protege de todo.",
+   "texto": "Privado para tu familia, no para internet. ¿Creías que el incógnito te escondía? Comenta SÍ o NO, y guarda el video.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -126,8 +126,8 @@
      "familia",
      "internet"
     ],
-    "button": "COMPÁRTELO",
-    "button_sync": "comparte"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

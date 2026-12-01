@@ -74,12 +74,13 @@
    }
   },
   {
-   "texto": "El video completo está en nuestra página. Síguenos para más.",
+   "texto": "¿Tú pagas casi siempre con tarjeta o en efectivo? Comenta TARJETA o EFECTIVO.",
    "visual": {
     "tipo": "outro",
     "lines": [
-     "VIDEO COMPLETO",
-     "EN LA PÁGINA"
+     "TU RESPUESTA,",
+     "EN LOS",
+     "COMENTARIOS"
     ],
     "colors": [
      "white",
@@ -87,10 +88,11 @@
     ],
     "syncs": [
      null,
-     "página"
+     null,
+     "comenta"
     ],
-    "button": "SÍGUENOS",
-    "button_sync": "síguenos"
+    "button": "COMENTA",
+    "button_sync": "comenta"
    }
   }
  ]

@@ -103,7 +103,7 @@
    }
   },
   {
-   "texto": "And it resets every morning, so it tells you the story of today only. Follow for more trading explained.",
+   "texto": "And it resets every morning, so it tells you the story of today only. Do you use VWAP? Comment YES or NO.",
    "visual": {
     "tipo": "outro",
     "lines": [
@@ -115,7 +115,9 @@
      null,
      "resets",
      "morning"
-    ]
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
    }
   }
  ]

@@ -9,7 +9,7 @@
  "serie": "El mercado hoy",
  "pilar": "dinero",
  "titulo": "Bitcoin: su peor noviembre desde 2018 📉 (parte 1)",
- "descripcion": "Bitcoin cierra su peor noviembre desde 2018 (−23,2 %, cierres mensuales BTC-USD de Yahoo Finance desde 2014). Máximo histórico al cierre: US$124.752 (6 oct 2025); hoy ≈ US$59.500 (−52 %). 8 semanas seguidas cerrando en rojo; el récord es 9 (abr–may 2022). El índice de miedo y codicia (alternative.me) llegó a 10 el 15 y 16 de nov. RSI(14) diario: 17,5 el 20 de nov. Cálculos propios con datos de Yahoo Finance. Educativo, no es recomendación.",
+ "descripcion": "Bitcoin cierra su peor noviembre desde 2018 (−23,1 %, cierres mensuales BTC-USD de Yahoo Finance desde 2014). Máximo histórico al cierre: US$124.752 (6 oct 2025); cierre de noviembre US$59.542 (−52 %). 8 semanas seguidas cerrando en rojo; el récord es 9 (abr–may 2022). El índice de miedo y codicia (alternative.me) llegó a 10 el 15 y 16 de nov. RSI(14) diario: 17,5 el 20 de nov. Cálculos propios con datos de Yahoo Finance. Educativo, no es recomendación.",
  "fecha": "2026-12-01",
  "turno": "19:15",
  "hashtags": "#bitcoin #btc #criptomonedas #trading #WhiteHole #reels",
@@ -1843,7 +1843,11 @@
      ],
      [
       "29 nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 nov 26",
+      59542.0
      ]
     ],
     "fuente": "Cierres diarios BTC-USD · Yahoo Finance",
@@ -1852,7 +1856,7 @@
     "fechas": [
      0,
      181,
-     454
+     455
     ],
     "pre": "BITCOIN · PARTE 1",
     "titulo": "−23 % EN NOVIEMBRE",
@@ -3682,7 +3686,11 @@
      ],
      [
       "29 nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 nov 26",
+      59542.0
      ]
     ],
     "fuente": "Cierres diarios BTC-USD · Yahoo Finance",
@@ -3691,7 +3699,7 @@
     "fechas": [
      0,
      181,
-     454
+     455
     ],
     "pre": "desde el máximo histórico",
     "titulo": "−52 %",
@@ -3725,8 +3733,8 @@
      },
      {
       "label": "2026",
-      "value": 23.2,
-      "value_text": "−23,2 %",
+      "value": 23.1,
+      "value_text": "−23,1 %",
       "color": "warm",
       "sync": "este",
       "resaltar": true
@@ -4663,7 +4671,11 @@
      ],
      [
       "29 nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 nov 26",
+      59542.0
      ]
     ],
     "fuente": "Cierres diarios BTC-USD · Yahoo Finance",
@@ -4672,7 +4684,7 @@
     "fechas": [
      0,
      92,
-     212
+     213
     ],
     "pre": "RSI (14)",
     "titulo": "RSI: 17,5",
@@ -4893,7 +4905,8 @@
       28.0,
       26.9,
       26.0,
-      26.8
+      29.1,
+      28.3
      ],
      "texto": "RSI (14)"
     },

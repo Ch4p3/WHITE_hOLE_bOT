@@ -9,7 +9,7 @@
  "serie": "El mercado hoy",
  "pilar": "dinero",
  "titulo": "Bitcoin en diciembre: los niveles que importan 📊 (parte 2)",
- "descripcion": "Parte 2: niveles para diciembre. Doble piso de cierres en ~US$58.500 (30 jun y 20 nov 2026); mínimo intradía de noviembre US$55.150 (21 nov). Fibonacci de la caída desde el cierre del 21 sep (US$86.603) al 20 nov (US$58.799): 23,6 % ≈ US$65.400, 38,2 % ≈ US$69.400. MACD(12,26,9) cruzó sobre su señal el 27 nov; media de 50 días (≈US$73.300) a menos de US$2.000 de la de 200 (≈US$71.600). Decisión de la Fed: 9 de diciembre. Desde feb 2025, el índice de miedo y codicia llegó a ≤10 siete veces: a 90 días, 3 subidas y 4 caídas (BlockchainReporter). Cálculos propios con datos de Yahoo Finance. Educativo, no es recomendación.",
+ "descripcion": "Parte 2: niveles para diciembre. Doble piso de cierres en ~US$58.500 (30 jun y 20 nov 2026); mínimo intradía de noviembre US$55.150 (21 nov). Fibonacci de la caída desde el cierre del 21 sep (US$86.603) al 20 nov (US$58.799): 23,6 % ≈ US$65.400, 38,2 % ≈ US$69.400. MACD(12,26,9) cruzó sobre su señal el 27 nov; media de 50 días (≈US$72.800) a menos de US$2.000 de la de 200 (≈US$71.500). Decisión de la Fed: 9 de diciembre. Desde feb 2025, el índice de miedo y codicia llegó a ≤10 siete veces: a 90 días, 3 subidas y 4 caídas (BlockchainReporter). Cálculos propios con datos de Yahoo Finance. Educativo, no es recomendación.",
  "fecha": "2026-12-02",
  "turno": "19:15",
  "hashtags": "#bitcoin #btc #criptomonedas #fibonacci #WhiteHole #reels",
@@ -875,7 +875,11 @@
      ],
      [
       "29 nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 nov 26",
+      59542.0
      ]
     ],
     "fuente": "Cierres diarios BTC-USD · Yahoo Finance",
@@ -884,7 +888,7 @@
     "fechas": [
      0,
      92,
-     212
+     213
     ],
     "pre": "BITCOIN · PARTE 2",
     "titulo": "¿QUÉ VIENE?",
@@ -1746,7 +1750,11 @@
      ],
      [
       "29 nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 nov 26",
+      59542.0
      ]
     ],
     "fuente": "Cierres diarios BTC-USD · Yahoo Finance",
@@ -1755,7 +1763,7 @@
     "fechas": [
      0,
      92,
-     212
+     213
     ],
     "pre": "los pisos",
     "titulo": "DOBLE PISO: ~58.500",
@@ -2650,7 +2658,11 @@
      ],
      [
       "29 nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 nov 26",
+      59542.0
      ]
     ],
     "fuente": "Cierres diarios BTC-USD · Yahoo Finance",
@@ -2659,7 +2671,7 @@
     "fechas": [
      0,
      92,
-     212
+     213
     ],
     "pre": "Fibonacci de la caída desde septiembre",
     "titulo": "TECHOS: 65.400 Y 69.400",
@@ -3546,7 +3558,11 @@
      ],
      [
       "29 nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 nov 26",
+      59542.0
      ]
     ],
     "fuente": "Cierres diarios BTC-USD · Yahoo Finance",
@@ -3555,7 +3571,7 @@
     "fechas": [
      0,
      92,
-     212
+     213
     ],
     "pre": "MACD (12, 26, 9)",
     "titulo": "EL MACD GIRA",
@@ -3776,7 +3792,8 @@
       -4543.0,
       -4425.0,
       -4325.0,
-      -4185.0
+      -4147.0,
+      -3994.0
      ],
      "senal": [
       1717.0,
@@ -3991,7 +4008,8 @@
       -4459.0,
       -4452.0,
       -4427.0,
-      -4379.0
+      -4371.0,
+      -4296.0
      ],
      "hist": [
       -174.0,
@@ -4206,7 +4224,8 @@
       -84.0,
       27.0,
       102.0,
-      194.0
+      224.0,
+      302.0
      ],
      "texto": "MACD (12, 26, 9)"
     }
@@ -5067,7 +5086,11 @@
      ],
      [
       "29 nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 nov 26",
+      59542.0
      ]
     ],
     "fuente": "Cierres diarios BTC-USD · Yahoo Finance",
@@ -5076,7 +5099,7 @@
     "fechas": [
      0,
      92,
-     212
+     213
     ],
     "pre": "medias móviles",
     "titulo": "¿CRUCE DE LA MUERTE?",
@@ -5297,7 +5320,8 @@
        74679.0,
        74242.0,
        73778.0,
-       73309.0
+       73319.0,
+       72836.0
       ],
       "color": "warm",
       "texto": "media 50",
@@ -5517,7 +5541,8 @@
        71920.0,
        71811.0,
        71705.0,
-       71606.0
+       71609.0,
+       71501.0
       ],
       "color": "grey",
       "texto": "media 200",

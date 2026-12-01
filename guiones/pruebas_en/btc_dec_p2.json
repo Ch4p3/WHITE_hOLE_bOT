@@ -9,7 +9,7 @@
  "serie": "Markets",
  "pilar": "dinero",
  "titulo": "Bitcoin in December: the levels that matter 📊 (part 2) #shorts",
- "descripcion": "Part 2: levels for December. Double closing floor near $58,500 (Jun 30 and Nov 20, 2026); November intraday low $55,150 (Nov 21). Fibonacci of the drop from the Sep 21 close ($86,603) to Nov 20 ($58,799): 23.6% ≈ $65,400, 38.2% ≈ $69,400. MACD(12,26,9) crossed above its signal on Nov 27; the 50-day average (≈$73,300) is less than $2,000 from the 200-day (≈$71,600). Fed decision: December 9. Since Feb 2025, the Fear & Greed Index hit ≤10 seven times: 90 days later, 3 up and 4 down (BlockchainReporter). Our own calculations from Yahoo Finance data. Educational, not advice.",
+ "descripcion": "Part 2: levels for December. Double closing floor near $58,500 (Jun 30 and Nov 20, 2026); November intraday low $55,150 (Nov 21). Fibonacci of the drop from the Sep 21 close ($86,603) to Nov 20 ($58,799): 23.6% ≈ $65,400, 38.2% ≈ $69,400. MACD(12,26,9) crossed above its signal on Nov 27; the 50-day average (≈$72,800) is less than $2,000 from the 200-day (≈$71,500). Fed decision: December 9. Since Feb 2025, the Fear & Greed Index hit ≤10 seven times: 90 days later, 3 up and 4 down (BlockchainReporter). Our own calculations from Yahoo Finance data. Educational, not advice.",
  "fecha": "2026-12-02",
  "turno": "19:15",
  "hashtags": "#bitcoin #btc #crypto #fibonacci #shorts",
@@ -875,7 +875,11 @@
      ],
      [
       "29 Nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 Nov 26",
+      59542.0
      ]
     ],
     "fuente": "Daily closes BTC-USD · Yahoo Finance",
@@ -884,7 +888,7 @@
     "fechas": [
      0,
      92,
-     212
+     213
     ],
     "pre": "BITCOIN · PART 2",
     "titulo": "WHAT'S NEXT?",
@@ -1746,7 +1750,11 @@
      ],
      [
       "29 Nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 Nov 26",
+      59542.0
      ]
     ],
     "fuente": "Daily closes BTC-USD · Yahoo Finance",
@@ -1755,7 +1763,7 @@
     "fechas": [
      0,
      92,
-     212
+     213
     ],
     "pre": "the floors",
     "titulo": "DOUBLE FLOOR: ~58,500",
@@ -2650,7 +2658,11 @@
      ],
      [
       "29 Nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 Nov 26",
+      59542.0
      ]
     ],
     "fuente": "Daily closes BTC-USD · Yahoo Finance",
@@ -2659,7 +2671,7 @@
     "fechas": [
      0,
      92,
-     212
+     213
     ],
     "pre": "Fibonacci of the drop since September",
     "titulo": "CEILINGS: 65,400 & 69,400",
@@ -3546,7 +3558,11 @@
      ],
      [
       "29 Nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 Nov 26",
+      59542.0
      ]
     ],
     "fuente": "Daily closes BTC-USD · Yahoo Finance",
@@ -3555,7 +3571,7 @@
     "fechas": [
      0,
      92,
-     212
+     213
     ],
     "pre": "MACD (12, 26, 9)",
     "titulo": "THE MACD TURNS",
@@ -3776,7 +3792,8 @@
       -4543.0,
       -4425.0,
       -4325.0,
-      -4185.0
+      -4147.0,
+      -3994.0
      ],
      "senal": [
       1717.0,
@@ -3991,7 +4008,8 @@
       -4459.0,
       -4452.0,
       -4427.0,
-      -4379.0
+      -4371.0,
+      -4296.0
      ],
      "hist": [
       -174.0,
@@ -4206,7 +4224,8 @@
       -84.0,
       27.0,
       102.0,
-      194.0
+      224.0,
+      302.0
      ],
      "texto": "MACD (12, 26, 9)"
     }
@@ -5067,7 +5086,11 @@
      ],
      [
       "29 Nov 26",
-      59489.0
+      59959.0
+     ],
+     [
+      "30 Nov 26",
+      59542.0
      ]
     ],
     "fuente": "Daily closes BTC-USD · Yahoo Finance",
@@ -5076,7 +5099,7 @@
     "fechas": [
      0,
      92,
-     212
+     213
     ],
     "pre": "moving averages",
     "titulo": "DEATH CROSS?",
@@ -5297,7 +5320,8 @@
        74679.0,
        74242.0,
        73778.0,
-       73309.0
+       73319.0,
+       72836.0
       ],
       "color": "warm",
       "texto": "50-day",
@@ -5517,7 +5541,8 @@
        71920.0,
        71811.0,
        71705.0,
-       71606.0
+       71609.0,
+       71501.0
       ],
       "color": "grey",
       "texto": "200-day",

@@ -1,6 +1,78 @@
 {
- "generado": "2026-11-30 14:23 UTC",
+ "generado": "2026-12-01 04:23 UTC",
  "facebook": [
+  {
+   "id": "2334427697480164",
+   "tipo": "video_reels",
+   "fecha": "2026-12-01T00:11:55+0000",
+   "duracion": 79.266,
+   "texto": "Google por dentro (2/3): chips, Nobel, taxis solos y cuántica 🧬",
+   "link": "/reel/2334427697480164/",
+   "metricas": {
+    "post_video_avg_time_watched": 2844,
+    "post_video_view_time": 179199,
+    "blue_reels_play_count": 66,
+    "fb_reels_total_plays": 67,
+    "fb_reels_replay_count": 1,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1148049761410428",
+   "tipo": "video_reels",
+   "fecha": "2026-11-30T21:15:59+0000",
+   "duracion": 77.933,
+   "texto": "Samsung: ×6 y luego −53%. ¿Qué dice el gráfico? 📉 (parte 2)",
+   "link": "/reel/1148049761410428/",
+   "metricas": {
+    "post_video_avg_time_watched": 4679,
+    "post_video_view_time": 449247,
+    "blue_reels_play_count": 96,
+    "fb_reels_total_plays": 100,
+    "fb_reels_replay_count": 4,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1662827908724937",
+   "tipo": "video_reels",
+   "fecha": "2026-11-30T18:22:30+0000",
+   "duracion": 73.166,
+   "texto": "¿Samsung con PER de 3? Respondemos a un comentario 📊",
+   "link": "/reel/1662827908724937/",
+   "metricas": {
+    "post_video_avg_time_watched": 8669,
+    "post_video_view_time": 996983,
+    "blue_reels_play_count": 119,
+    "fb_reels_total_plays": 132,
+    "fb_reels_replay_count": 13,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1159118523536016",
+   "tipo": "video_reels",
+   "fecha": "2026-11-30T15:14:25+0000",
+   "duracion": 49.1,
+   "texto": "¿Qué pasa si caminas 2 minutos después de comer? 🚶‍♀️",
+   "link": "/reel/1159118523536016/",
+   "metricas": {
+    "post_video_avg_time_watched": 7929,
+    "post_video_view_time": 2101222,
+    "blue_reels_play_count": 268,
+    "fb_reels_total_plays": 297,
+    "fb_reels_replay_count": 29,
+    "post_video_followers": 0
+   },
+   "likes": 2,
+   "comentarios": 0
+  },
   {
    "id": "2879093735795882",
    "tipo": "video_reels",
@@ -27,10 +99,10 @@
    "texto": "Semana clave: empleo, la Fed y Nvidia en el Senado 📅 (30 nov – 4 dic)",
    "link": "/reel/1531542832149808/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 1107,
+    "post_video_view_time": 3323,
+    "blue_reels_play_count": 3,
+    "fb_reels_total_plays": 3,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -45,11 +117,11 @@
    "texto": "Haz esto y tu celular va más rápido (2 minutos) ⚡📱",
    "link": "/reel/976244798619745/",
    "metricas": {
-    "post_video_avg_time_watched": 4926,
-    "post_video_view_time": 1152736,
-    "blue_reels_play_count": 234,
-    "fb_reels_total_plays": 255,
-    "fb_reels_replay_count": 21,
+    "post_video_avg_time_watched": 4827,
+    "post_video_view_time": 1173082,
+    "blue_reels_play_count": 243,
+    "fb_reels_total_plays": 265,
+    "fb_reels_replay_count": 22,
     "post_video_followers": 0
    },
    "likes": 1,
@@ -63,10 +135,10 @@
    "texto": "¿Qué pasa si haces 50 sentadillas al día? 🦵",
    "link": "/reel/1422674469633852/",
    "metricas": {
-    "post_video_avg_time_watched": 8766,
-    "post_video_view_time": 1928669,
-    "blue_reels_play_count": 220,
-    "fb_reels_total_plays": 252,
+    "post_video_avg_time_watched": 8729,
+    "post_video_view_time": 1929307,
+    "blue_reels_play_count": 221,
+    "fb_reels_total_plays": 253,
     "fb_reels_replay_count": 32,
     "post_video_followers": 0
    },
@@ -81,10 +153,10 @@
    "texto": "¿Rusia prepara una bomba nuclear para el espacio? Ya pasó en 1962 ☢️🛰️",
    "link": "/reel/3559886194183616/",
    "metricas": {
-    "post_video_avg_time_watched": 12944,
-    "post_video_view_time": 3145593,
-    "blue_reels_play_count": 243,
-    "fb_reels_total_plays": 265,
+    "post_video_avg_time_watched": 12857,
+    "post_video_view_time": 3150042,
+    "blue_reels_play_count": 245,
+    "fb_reels_total_plays": 267,
     "fb_reels_replay_count": 22,
     "post_video_followers": 0
    },
@@ -99,10 +171,10 @@
    "texto": "¿Qué pasa si haces 50 puentes de glúteo al día durante un mes? 🍑",
    "link": "/reel/2679452525841948/",
    "metricas": {
-    "post_video_avg_time_watched": 9826,
-    "post_video_view_time": 2014506,
-    "blue_reels_play_count": 205,
-    "fb_reels_total_plays": 228,
+    "post_video_avg_time_watched": 9783,
+    "post_video_view_time": 2015393,
+    "blue_reels_play_count": 206,
+    "fb_reels_total_plays": 229,
     "fb_reels_replay_count": 23,
     "post_video_followers": 0
    },
@@ -117,14 +189,32 @@
    "texto": "¿Cuánto tiempo deberías aguantar la plancha? ⏱️",
    "link": "/reel/1667541428086964/",
    "metricas": {
-    "post_video_avg_time_watched": 6110,
-    "post_video_view_time": 1698675,
-    "blue_reels_play_count": 278,
-    "fb_reels_total_plays": 305,
+    "post_video_avg_time_watched": 6092,
+    "post_video_view_time": 1699674,
+    "blue_reels_play_count": 279,
+    "fb_reels_total_plays": 306,
     "fb_reels_replay_count": 27,
     "post_video_followers": 1
    },
    "likes": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "1842749973679550",
+   "tipo": "video_reels",
+   "fecha": "2026-11-29T06:25:01+0000",
+   "duracion": 222.666,
+   "texto": "¿Qué le pasa a tu cuerpo si haces 20 flexiones al día? (según la ciencia)",
+   "link": "/reel/1842749973679550/",
+   "metricas": {
+    "post_video_avg_time_watched": 13769,
+    "post_video_view_time": 1831385,
+    "blue_reels_play_count": 138,
+    "fb_reels_total_plays": 140,
+    "fb_reels_replay_count": 2,
+    "post_video_followers": 0
+   },
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -136,9 +226,9 @@
    "link": "/reel/4621222831494366/",
    "metricas": {
     "post_video_avg_time_watched": 5013,
-    "post_video_view_time": 1077828,
-    "blue_reels_play_count": 215,
-    "fb_reels_total_plays": 232,
+    "post_video_view_time": 1088034,
+    "blue_reels_play_count": 217,
+    "fb_reels_total_plays": 234,
     "fb_reels_replay_count": 17,
     "post_video_followers": 1
    },
@@ -153,11 +243,11 @@
    "texto": "Google por dentro (1/3): ¿de dónde sale su plata? 💵",
    "link": "/reel/3200305830159336/",
    "metricas": {
-    "post_video_avg_time_watched": 8122,
-    "post_video_view_time": 24422901,
-    "blue_reels_play_count": 3007,
-    "fb_reels_total_plays": 3163,
-    "fb_reels_replay_count": 156,
+    "post_video_avg_time_watched": 8116,
+    "post_video_view_time": 24455296,
+    "blue_reels_play_count": 3013,
+    "fb_reels_total_plays": 3171,
+    "fb_reels_replay_count": 158,
     "post_video_followers": 2
    },
    "likes": 18,
@@ -171,11 +261,11 @@
    "texto": "¿Sentadilla o puente de glúteo: cuál da más cola? 🍑",
    "link": "/reel/1507517358237141/",
    "metricas": {
-    "post_video_avg_time_watched": 7342,
-    "post_video_view_time": 36601638,
-    "blue_reels_play_count": 4985,
-    "fb_reels_total_plays": 5558,
-    "fb_reels_replay_count": 573,
+    "post_video_avg_time_watched": 7333,
+    "post_video_view_time": 36665443,
+    "blue_reels_play_count": 5000,
+    "fb_reels_total_plays": 5576,
+    "fb_reels_replay_count": 576,
     "post_video_followers": 7
    },
    "likes": 40,
@@ -189,11 +279,11 @@
    "texto": "¿Qué pasa si caminas 30 minutos al día? 🚶",
    "link": "/reel/1751141113387691/",
    "metricas": {
-    "post_video_avg_time_watched": 7462,
-    "post_video_view_time": 37379111,
-    "blue_reels_play_count": 5010,
-    "fb_reels_total_plays": 5527,
-    "fb_reels_replay_count": 517,
+    "post_video_avg_time_watched": 7448,
+    "post_video_view_time": 37436148,
+    "blue_reels_play_count": 5027,
+    "fb_reels_total_plays": 5547,
+    "fb_reels_replay_count": 520,
     "post_video_followers": 11
    },
    "likes": 53,
@@ -235,10 +325,10 @@
    "texto": "Cómo quebró el Imperio español: la plata que no alcanzó",
    "link": "/reel/1428244132725051/",
    "metricas": {
-    "post_video_avg_time_watched": 6834,
-    "post_video_view_time": 1565099,
-    "blue_reels_play_count": 229,
-    "fb_reels_total_plays": 236,
+    "post_video_avg_time_watched": 6729,
+    "post_video_view_time": 1574784,
+    "blue_reels_play_count": 234,
+    "fb_reels_total_plays": 241,
     "fb_reels_replay_count": 7,
     "post_video_followers": 0
    },
@@ -253,10 +343,10 @@
    "texto": "Tencent hizo la IA hasta 4 veces más rápida 🚀 (y lo regaló)",
    "link": "/reel/1187174406971792/",
    "metricas": {
-    "post_video_avg_time_watched": 5174,
-    "post_video_view_time": 1024645,
-    "blue_reels_play_count": 198,
-    "fb_reels_total_plays": 205,
+    "post_video_avg_time_watched": 5152,
+    "post_video_view_time": 1025294,
+    "blue_reels_play_count": 199,
+    "fb_reels_total_plays": 206,
     "fb_reels_replay_count": 7,
     "post_video_followers": 0
    },
@@ -289,10 +379,10 @@
    "texto": "¿Quieres pararte de manos? Empieza con esta flexión 🤸 (parte 1)",
    "link": "/reel/1662371042032903/",
    "metricas": {
-    "post_video_avg_time_watched": 8970,
-    "post_video_view_time": 15761284,
-    "blue_reels_play_count": 1757,
-    "fb_reels_total_plays": 1926,
+    "post_video_avg_time_watched": 8966,
+    "post_video_view_time": 15763247,
+    "blue_reels_play_count": 1758,
+    "fb_reels_total_plays": 1927,
     "fb_reels_replay_count": 169,
     "post_video_followers": 3
    },
@@ -325,10 +415,10 @@
    "texto": "Nvidia PARTE 2: ¿hasta dónde subiría si se cumple Elliott? 🎯",
    "link": "/reel/1131734616524404/",
    "metricas": {
-    "post_video_avg_time_watched": 13059,
-    "post_video_view_time": 143652,
-    "blue_reels_play_count": 11,
-    "fb_reels_total_plays": 11,
+    "post_video_avg_time_watched": 12003,
+    "post_video_view_time": 144038,
+    "blue_reels_play_count": 12,
+    "fb_reels_total_plays": 12,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -343,10 +433,10 @@
    "texto": "Nvidia onda por onda, PARTE 1: ¿la caída respetó a Elliott? 📉",
    "link": "/reel/1329851475933666/",
    "metricas": {
-    "post_video_avg_time_watched": 11116,
-    "post_video_view_time": 14873630,
-    "blue_reels_play_count": 1338,
-    "fb_reels_total_plays": 1453,
+    "post_video_avg_time_watched": 11111,
+    "post_video_view_time": 14878830,
+    "blue_reels_play_count": 1339,
+    "fb_reels_total_plays": 1454,
     "fb_reels_replay_count": 115,
     "post_video_followers": 1
    },
@@ -487,10 +577,10 @@
    "texto": "El ejercicio que más trabaja la cola NO es la sentadilla 🍑",
    "link": "/reel/29331672863160829/",
    "metricas": {
-    "post_video_avg_time_watched": 11376,
-    "post_video_view_time": 5859009,
-    "blue_reels_play_count": 516,
-    "fb_reels_total_plays": 631,
+    "post_video_avg_time_watched": 11386,
+    "post_video_view_time": 5943583,
+    "blue_reels_play_count": 522,
+    "fb_reels_total_plays": 637,
     "fb_reels_replay_count": 115,
     "post_video_followers": 1
    },
@@ -541,11 +631,11 @@
    "texto": "¿Qué pasa si haces 20 flexiones al día durante un mes? 💪",
    "link": "/reel/1469747385348512/",
    "metricas": {
-    "post_video_avg_time_watched": 8999,
-    "post_video_view_time": 2015850,
-    "blue_reels_play_count": 224,
-    "fb_reels_total_plays": 242,
-    "fb_reels_replay_count": 18,
+    "post_video_avg_time_watched": 8959,
+    "post_video_view_time": 2024939,
+    "blue_reels_play_count": 226,
+    "fb_reels_total_plays": 245,
+    "fb_reels_replay_count": 19,
     "post_video_followers": 1
    },
    "likes": 1,
@@ -559,8 +649,8 @@
    "texto": "Números primos: el misterio de 2.300 años que ahora persigue la IA",
    "link": "/reel/1689056032605401/",
    "metricas": {
-    "post_video_avg_time_watched": 19221,
-    "post_video_view_time": 4882293,
+    "post_video_avg_time_watched": 19150,
+    "post_video_view_time": 4883258,
     "blue_reels_play_count": 255,
     "fb_reels_total_plays": 271,
     "fb_reels_replay_count": 16,
@@ -662,6 +752,74 @@
  ],
  "instagram": [
   {
+   "id": "18192566194415041",
+   "fecha": "2026-12-01T00:13:56+0000",
+   "tipo": "REELS",
+   "texto": "Google por dentro (2/3): chips, Nobel, taxis solos y cuántica 🧬\n\nLas 7 magníficas por dentro · Google, parte 2 de 3: en qué investiga.\n\n🧬 De",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgYql_uPm17/",
+   "metricas": {
+    "views": 11,
+    "reach": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 16810
+   }
+  },
+  {
+   "id": "18028816379865197",
+   "fecha": "2026-11-30T21:18:02+0000",
+   "tipo": "REELS",
+   "texto": "Samsung: ×6 y luego −53%. ¿Qué dice el gráfico? 📉 (parte 2)\n\nParte 2 de nuestra respuesta a @samuelkim3203: el gráfico de Samsung Electronic",
+   "likes": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgYWdd4hSPw/",
+   "metricas": {
+    "views": 67,
+    "reach": 62,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 8610
+   }
+  },
+  {
+   "id": "18132753205697350",
+   "fecha": "2026-11-30T18:24:29+0000",
+   "tipo": "REELS",
+   "texto": "¿Samsung con PER de 3? Respondemos a un comentario 📊\n\nRespuesta al comentario de @samuelkim3203 («Samsung pe 3 or less») en nuestro video de",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgYCmV7tJoa/",
+   "metricas": {
+    "views": 13,
+    "reach": 12,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2085
+   }
+  },
+  {
+   "id": "18131385664849587",
+   "fecha": "2026-11-30T15:15:22+0000",
+   "tipo": "REELS",
+   "texto": "¿Qué pasa si caminas 2 minutos después de comer? 🚶‍♀️\n\nUn metaanálisis de 7 estudios (Buffey y colegas, Sports Medicine, 2022) encontró que ",
+   "likes": 2,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgXs-3wASL5/",
+   "metricas": {
+    "views": 126,
+    "reach": 114,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 5743
+   }
+  },
+  {
    "id": "18649780519055439",
    "fecha": "2026-11-30T12:28:46+0000",
    "tipo": "REELS",
@@ -670,12 +828,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgXZ6RuxWo0/",
    "metricas": {
-    "views": 36,
-    "reach": 34,
+    "views": 105,
+    "reach": 89,
     "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8728
+    "shares": 1,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 9235
    }
   },
   {
@@ -687,12 +845,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgXUWDDihgg/",
    "metricas": {
-    "views": 10,
-    "reach": 6,
+    "views": 42,
+    "reach": 36,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 18535
+    "ig_reels_avg_watch_time": 15054
    }
   },
   {
@@ -704,12 +862,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgWF4lFqtKr/",
    "metricas": {
-    "views": 110,
-    "reach": 100,
+    "views": 119,
+    "reach": 109,
     "saved": 3,
     "shares": 1,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 7631
+    "ig_reels_avg_watch_time": 7223
    }
   },
   {
@@ -721,12 +879,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgVxln3BbpC/",
    "metricas": {
-    "views": 114,
-    "reach": 110,
+    "views": 115,
+    "reach": 111,
     "saved": 1,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5339
+    "ig_reels_avg_watch_time": 5328
    }
   },
   {
@@ -755,12 +913,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgVIQMRhO5U/",
    "metricas": {
-    "views": 1158,
-    "reach": 1054,
+    "views": 1163,
+    "reach": 1056,
     "saved": 21,
     "shares": 3,
     "total_interactions": 52,
-    "ig_reels_avg_watch_time": 11319
+    "ig_reels_avg_watch_time": 11307
    }
   },
   {
@@ -908,12 +1066,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgQUENrSBbH/",
    "metricas": {
-    "views": 132,
+    "views": 134,
     "reach": 120,
     "saved": 2,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 8627
+    "ig_reels_avg_watch_time": 8571
    }
   },
   {
@@ -942,12 +1100,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgPrasivP1v/",
    "metricas": {
-    "views": 2598,
-    "reach": 2104,
+    "views": 2635,
+    "reach": 2124,
     "saved": 29,
     "shares": 8,
     "total_interactions": 85,
-    "ig_reels_avg_watch_time": 29598
+    "ig_reels_avg_watch_time": 29501
    }
   },
   {
@@ -1008,12 +1166,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgODC9qBnKo/",
    "metricas": {
-    "views": 128,
+    "views": 130,
     "reach": 105,
     "saved": 2,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 10969
+    "ig_reels_avg_watch_time": 10932
    }
   },
   {
@@ -1272,13 +1430,46 @@
  ],
  "youtube": [
   {
+   "id": "mnQtTitK8Yk",
+   "titulo": "Why you can't sell at the price you see 📉",
+   "fecha": "2026-12-01T00:11:08Z",
+   "duracion": "PT43S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 5,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "VAygFBm-HMA",
+   "titulo": "What happens to your body if you do 20 push-ups a day? (backed by science)",
+   "fecha": "2026-11-30T23:00:04Z",
+   "duracion": "PT3M56S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1pZEGBq7T3M",
+   "titulo": "Inside Google (3/3): is it winning AI? Is the stock cheap? 🏆 #shorts",
+   "fecha": "2026-11-30T18:19:58Z",
+   "duracion": "PT1M19S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 11,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "AoVFb2kqUkk",
    "titulo": "Meds you took years ago still change your gut 🦠 #shorts",
    "fecha": "2026-11-30T12:25:40Z",
    "duracion": "PT1M6S",
    "estado": "public",
    "programado": null,
-   "vistas": 0,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0
   },
@@ -1289,8 +1480,8 @@
    "duracion": "PT1M25S",
    "estado": "public",
    "programado": null,
-   "vistas": 3,
-   "likes": 0,
+   "vistas": 15,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -1300,7 +1491,7 @@
    "duracion": "PT1M35S",
    "estado": "public",
    "programado": null,
-   "vistas": 19,
+   "vistas": 34,
    "likes": 1,
    "comentarios": 0
   },
@@ -1322,7 +1513,7 @@
    "duracion": "PT1M30S",
    "estado": "public",
    "programado": null,
-   "vistas": 8,
+   "vistas": 11,
    "likes": 0,
    "comentarios": 0
   },
@@ -1333,19 +1524,8 @@
    "duracion": "PT52S",
    "estado": "public",
    "programado": null,
-   "vistas": 63,
+   "vistas": 84,
    "likes": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "VAygFBm-HMA",
-   "titulo": "What happens to your body if you do 20 push-ups a day? (backed by science)",
-   "fecha": "2026-11-29T06:17:51Z",
-   "duracion": "PT3M56S",
-   "estado": "private",
-   "programado": "2026-11-30T23:00:00Z",
-   "vistas": 0,
-   "likes": 0,
    "comentarios": 0
   },
   {
@@ -1355,7 +1535,7 @@
    "duracion": "PT1M33S",
    "estado": "public",
    "programado": null,
-   "vistas": 31,
+   "vistas": 32,
    "likes": 0,
    "comentarios": 0
   },
@@ -1377,7 +1557,7 @@
    "duracion": "PT1M24S",
    "estado": "public",
    "programado": null,
-   "vistas": 59,
+   "vistas": 60,
    "likes": 0,
    "comentarios": 0
   },
@@ -1388,7 +1568,7 @@
    "duracion": "PT1M41S",
    "estado": "public",
    "programado": null,
-   "vistas": 143,
+   "vistas": 170,
    "likes": 3,
    "comentarios": 4
   },
@@ -1421,7 +1601,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 1052,
+   "vistas": 1051,
    "likes": 17,
    "comentarios": 1
   },
@@ -1454,7 +1634,7 @@
    "duracion": "PT7M28S",
    "estado": "public",
    "programado": null,
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0
   },
@@ -1476,7 +1656,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 993,
+   "vistas": 947,
    "likes": 16,
    "comentarios": 0
   },
@@ -1487,7 +1667,7 @@
    "duracion": "PT26S",
    "estado": "public",
    "programado": null,
-   "vistas": 1059,
+   "vistas": 1057,
    "likes": 14,
    "comentarios": 0
   },
@@ -1520,7 +1700,7 @@
    "duracion": "PT47S",
    "estado": "public",
    "programado": null,
-   "vistas": 1059,
+   "vistas": 1060,
    "likes": 18,
    "comentarios": 0
   },
@@ -1542,7 +1722,7 @@
    "duracion": "PT38S",
    "estado": "public",
    "programado": null,
-   "vistas": 1104,
+   "vistas": 1108,
    "likes": 14,
    "comentarios": 3
   },
@@ -1575,7 +1755,7 @@
    "duracion": "PT7M49S",
    "estado": "public",
    "programado": null,
-   "vistas": 2,
+   "vistas": 3,
    "likes": 1,
    "comentarios": 0
   },
@@ -1696,7 +1876,7 @@
    "duracion": "PT24S",
    "estado": "public",
    "programado": null,
-   "vistas": 714,
+   "vistas": 717,
    "likes": 9,
    "comentarios": 3
   }
@@ -1709,12 +1889,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 38,
-  "media_count": 40
+  "media_count": 44
  },
  "youtube_canal": {
-  "viewCount": "12411",
-  "subscriberCount": "23",
+  "viewCount": "12590",
+  "subscriberCount": "24",
   "hiddenSubscriberCount": false,
-  "videoCount": "38"
+  "videoCount": "41"
  }
 }

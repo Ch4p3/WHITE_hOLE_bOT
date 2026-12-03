@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03 16:51 UTC",
+ "generado": "2026-12-03 17:13 UTC",
  "facebook": [
   {
    "id": "1698150721654387",
@@ -9,8 +9,8 @@
    "texto": "¿Cuántas flexiones puedes hacer? Un estudio de Harvard se fijó en el 40 💪",
    "link": "/reel/1698150721654387/",
    "metricas": {
-    "post_video_avg_time_watched": 6426,
-    "post_video_view_time": 1021865,
+    "post_video_avg_time_watched": 6890,
+    "post_video_view_time": 1391863,
     "blue_reels_play_count": 203,
     "fb_reels_total_plays": 226,
     "fb_reels_replay_count": 23,
@@ -45,8 +45,8 @@
    "texto": "Bitcoin en diciembre: los niveles que importan 📊 (parte 2)",
    "link": "/reel/2334204197425837/",
    "metricas": {
-    "post_video_avg_time_watched": 5799,
-    "post_video_view_time": 1142532,
+    "post_video_avg_time_watched": 5757,
+    "post_video_view_time": 1145830,
     "blue_reels_play_count": 199,
     "fb_reels_total_plays": 205,
     "fb_reels_replay_count": 6,
@@ -976,12 +976,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgfbXnHtCWu/",
    "metricas": {
-    "views": 172,
-    "reach": 136,
+    "views": 181,
+    "reach": 154,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 12005
+    "ig_reels_avg_watch_time": 12023
    }
   },
   {
@@ -1010,12 +1010,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgfIJbPzSni/",
    "metricas": {
-    "views": 31,
-    "reach": 24,
+    "views": 34,
+    "reach": 27,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9667
+    "ig_reels_avg_watch_time": 10142
    }
   },
   {
@@ -1024,15 +1024,15 @@
    "tipo": "REELS",
    "texto": "Bitcoin en diciembre: los niveles que importan 📊 (parte 2)\n\nParte 2: niveles para diciembre. Doble piso de cierres en ~US$58.500 (30 jun y 2",
    "likes": 3,
-   "comentarios": 2,
+   "comentarios": 4,
    "link": "https://www.instagram.com/reel/Dgd0OZ2Igk4/",
    "metricas": {
-    "views": 390,
-    "reach": 322,
+    "views": 394,
+    "reach": 324,
     "saved": 2,
     "shares": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 27881
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 27757
    },
    "lista_comentarios": [
     {
@@ -1045,7 +1045,10 @@
      "id": "18085300307534079",
      "usuario": "zonlab_478",
      "texto": "Hoy cayó a 52😢😢🔥",
-     "respuestas": []
+     "respuestas": [
+      "whi.tehole1: ¡Así es! 😮 Hoy perdió el mínimo de noviembre (55.150) y en el día llegó a tocar unos 50.900: justo el escenario 2 del video. Gracias por comentar 🙌 ¿Crees que recupera los 55 mil o sigue bajando?",
+      "zonlab_478: @whi.tehole1 BTC está fuerte, quedará en rojo asimilando su entorno por mucho rato. Ahora los que si tendrán un leve levantamiento es sol y eth, le gente o entiende que uno es método de reserva y lo otro son de liquides."
+     ]
     }
    ]
   },
@@ -1058,7 +1061,7 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgdgJVlzSwy/",
    "metricas": {
-    "views": 123,
+    "views": 124,
     "reach": 113,
     "saved": 1,
     "shares": 1,
@@ -1347,12 +1350,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgWF4lFqtKr/",
    "metricas": {
-    "views": 120,
+    "views": 121,
     "reach": 110,
     "saved": 3,
     "shares": 1,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 7197
+    "ig_reels_avg_watch_time": 7145
    }
   },
   {
@@ -1921,7 +1924,7 @@
    "duracion": "PT31S",
    "estado": "public",
    "programado": null,
-   "vistas": 7,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0
   },
@@ -1932,7 +1935,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 23,
+   "vistas": 26,
    "likes": 0,
    "comentarios": 0
   },
@@ -1954,7 +1957,7 @@
    "duracion": "PT36S",
    "estado": "public",
    "programado": null,
-   "vistas": 25,
+   "vistas": 26,
    "likes": 1,
    "comentarios": 0
   },
@@ -1987,7 +1990,7 @@
    "duracion": "PT37S",
    "estado": "public",
    "programado": null,
-   "vistas": 378,
+   "vistas": 379,
    "likes": 9,
    "comentarios": 0
   },
@@ -2405,7 +2408,7 @@
    "duracion": "PT22S",
    "estado": "public",
    "programado": null,
-   "vistas": 18,
+   "vistas": 19,
    "likes": 2,
    "comentarios": 0
   },

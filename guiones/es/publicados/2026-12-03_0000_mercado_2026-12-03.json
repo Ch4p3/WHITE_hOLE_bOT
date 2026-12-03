@@ -1,0 +1,1158 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "El mercado hoy",
+ "titulo": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + medias móviles 📊",
+ "descripcion": "Serie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no es recomendación de inversión.\n\nNiveles de la semana (pivotes clásicos de la semana anterior):\n• Bitcoin: resistencia $63.900 · soporte $56.600 · siguientes $67.800 / $53.300\n• Nvidia: resistencia $167,60 · soporte $137,27 · siguientes $184,72 / $124,06",
+ "hashtags": "#bitcoin #nvidia #trading #bolsa #analisistecnico #criptomonedas #WhiteHole #reels",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/BTC-USD/",
+  "https://finance.yahoo.com/quote/NVDA/"
+ ],
+ "escenas": [
+  {
+   "texto": "Bitcoin y Nvidia, jueves tres de diciembre: ¿se está cumpliendo el plan del lunes? Y hoy te explico las medias móviles con el gráfico real.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "25 oct",
+      80024.01
+     ],
+     [
+      "26 oct",
+      80006.66
+     ],
+     [
+      "27 oct",
+      80805.08
+     ],
+     [
+      "28 oct",
+      81267.59
+     ],
+     [
+      "29 oct",
+      77775.11
+     ],
+     [
+      "30 oct",
+      77198.21
+     ],
+     [
+      "31 oct",
+      77434.75
+     ],
+     [
+      "1 nov",
+      78248.45
+     ],
+     [
+      "2 nov",
+      76677.3
+     ],
+     [
+      "3 nov",
+      77345.05
+     ],
+     [
+      "4 nov",
+      80405.29
+     ],
+     [
+      "5 nov",
+      75942.12
+     ],
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59535.66
+     ],
+     [
+      "1 dic",
+      59621.58
+     ],
+     [
+      "2 dic",
+      58867.99
+     ],
+     [
+      "3 dic",
+      51970.87
+     ]
+    ],
+    "ymin": 49627.1324,
+    "ymax": 84197.262,
+    "estatico": false,
+    "fuente": "Cierres diarios BITCOIN · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "EL MERCADO HOY · JUEVES 3 DIC",
+    "titulo": "¿SE ESTÁ CUMPLIENDO?",
+    "vel": 0.9,
+    "precio_cabeza": false
+   }
+  },
+  {
+   "texto": "Bitcoin: el lunes marcamos la resistencia en sesenta y tres mil novecientos dólares y el soporte en cincuenta y seis mil seiscientos dólares. Hoy está en cincuenta y dos mil dólares, y perdió el soporte: bajó hasta cincuenta y un mil doscientos dólares. Se cumplió el escenario de bajada.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "25 oct",
+      80024.01
+     ],
+     [
+      "26 oct",
+      80006.66
+     ],
+     [
+      "27 oct",
+      80805.08
+     ],
+     [
+      "28 oct",
+      81267.59
+     ],
+     [
+      "29 oct",
+      77775.11
+     ],
+     [
+      "30 oct",
+      77198.21
+     ],
+     [
+      "31 oct",
+      77434.75
+     ],
+     [
+      "1 nov",
+      78248.45
+     ],
+     [
+      "2 nov",
+      76677.3
+     ],
+     [
+      "3 nov",
+      77345.05
+     ],
+     [
+      "4 nov",
+      80405.29
+     ],
+     [
+      "5 nov",
+      75942.12
+     ],
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59535.66
+     ],
+     [
+      "1 dic",
+      59621.58
+     ],
+     [
+      "2 dic",
+      58867.99
+     ],
+     [
+      "3 dic",
+      51970.87
+     ]
+    ],
+    "ymin": 49627.1324,
+    "ymax": 84197.262,
+    "estatico": true,
+    "fuente": "Cierres diarios BITCOIN · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "BITCOIN · ¿se cumplió?",
+    "titulo": "ESCENARIO BAJISTA ✓",
+    "precio_cabeza": true,
+    "niveles": [
+     {
+      "precio": 63877.95,
+      "texto": "resistencia $63.900",
+      "color": "green",
+      "sync": "resistencia"
+     },
+     {
+      "precio": 56641.43,
+      "texto": "soporte $56.600",
+      "color": "warm",
+      "sync": "soporte"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Las medias móviles suavizan el precio. Cuando la rápida, de veinte días, está encima de la lenta, de cincuenta, la tendencia de fondo es de subida. En Bitcoin, la media de veinte va por debajo de la de cincuenta: el fondo sigue bajista.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "25 oct",
+      80024.01
+     ],
+     [
+      "26 oct",
+      80006.66
+     ],
+     [
+      "27 oct",
+      80805.08
+     ],
+     [
+      "28 oct",
+      81267.59
+     ],
+     [
+      "29 oct",
+      77775.11
+     ],
+     [
+      "30 oct",
+      77198.21
+     ],
+     [
+      "31 oct",
+      77434.75
+     ],
+     [
+      "1 nov",
+      78248.45
+     ],
+     [
+      "2 nov",
+      76677.3
+     ],
+     [
+      "3 nov",
+      77345.05
+     ],
+     [
+      "4 nov",
+      80405.29
+     ],
+     [
+      "5 nov",
+      75942.12
+     ],
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59535.66
+     ],
+     [
+      "1 dic",
+      59621.58
+     ],
+     [
+      "2 dic",
+      58867.99
+     ],
+     [
+      "3 dic",
+      51970.87
+     ]
+    ],
+    "ymin": 49627.1324,
+    "ymax": 84197.262,
+    "estatico": false,
+    "fuente": "Cierres diarios BITCOIN · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "BITCOIN · medias móviles",
+    "titulo": "FONDO BAJISTA",
+    "vel": 0.8,
+    "precio_cabeza": false,
+    "lineas": [
+     {
+      "valores": [
+       82255.8734,
+       81978.3281,
+       81854.7855,
+       81834.348,
+       81595.7875,
+       81310.0867,
+       80997.8508,
+       80822.1453,
+       80501.2539,
+       80290.3816,
+       80203.573,
+       79925.6391,
+       79643.8781,
+       79330.377,
+       78966.9324,
+       78581.0398,
+       78066.4473,
+       77699.0762,
+       77212.5152,
+       76585.4371,
+       75790.6393,
+       75055.5596,
+       74258.0979,
+       73439.4158,
+       72700.0236,
+       71935.2041,
+       71003.4156,
+       70095.6975,
+       69319.9281,
+       68513.225,
+       67480.3488,
+       66702.1525,
+       65939.5416,
+       65145.4812,
+       64382.3199,
+       63619.1367,
+       62909.9139,
+       62192.7695,
+       61569.0207,
+       60755.1006
+      ],
+      "color": "warm",
+      "texto": "media 20",
+      "dy": -26
+     },
+     {
+      "valores": [
+       81804.7231,
+       81797.8553,
+       81831.6398,
+       81888.22,
+       81878.5317,
+       81891.1334,
+       81896.3525,
+       81915.9122,
+       81912.695,
+       81896.3283,
+       81992.1839,
+       81988.02,
+       81974.8831,
+       81871.8055,
+       81738.8248,
+       81620.4356,
+       81362.7797,
+       81118.6234,
+       80857.8227,
+       80535.2269,
+       80137.0895,
+       79755.0616,
+       79363.0168,
+       78990.8435,
+       78578.1402,
+       78145.0996,
+       77624.0172,
+       77135.9548,
+       76663.9214,
+       76158.535,
+       75637.7584,
+       75134.1712,
+       74678.5468,
+       74242.3475,
+       73777.8495,
+       73318.7947,
+       72835.9185,
+       72393.0989,
+       71908.5562,
+       71316.7238
+      ],
+      "color": "grey",
+      "texto": "media 50",
+      "dy": 26
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Nvidia: el lunes marcamos la resistencia en ciento sesenta y ocho dólares y el soporte en ciento treinta y siete dólares. Hoy está en ciento cincuenta y dos dólares, y sigue atrapado entre el soporte y la resistencia. Ninguno de los dos escenarios se ha activado todavía.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "7 oct",
+      237.47
+     ],
+     [
+      "8 oct",
+      230.48
+     ],
+     [
+      "9 oct",
+      229.28
+     ],
+     [
+      "12 oct",
+      226.32
+     ],
+     [
+      "13 oct",
+      228.52
+     ],
+     [
+      "14 oct",
+      221.3
+     ],
+     [
+      "15 oct",
+      217.23
+     ],
+     [
+      "16 oct",
+      214.13
+     ],
+     [
+      "19 oct",
+      217.09
+     ],
+     [
+      "20 oct",
+      216.47
+     ],
+     [
+      "21 oct",
+      221.97
+     ],
+     [
+      "22 oct",
+      212.21
+     ],
+     [
+      "23 oct",
+      210.96
+     ],
+     [
+      "26 oct",
+      216.0
+     ],
+     [
+      "27 oct",
+      217.94
+     ],
+     [
+      "28 oct",
+      215.38
+     ],
+     [
+      "29 oct",
+      213.66
+     ],
+     [
+      "30 oct",
+      204.64
+     ],
+     [
+      "2 nov",
+      202.06
+     ],
+     [
+      "3 nov",
+      206.69
+     ],
+     [
+      "4 nov",
+      200.13
+     ],
+     [
+      "5 nov",
+      181.6
+     ],
+     [
+      "6 nov",
+      186.64
+     ],
+     [
+      "9 nov",
+      178.67
+     ],
+     [
+      "10 nov",
+      168.89
+     ],
+     [
+      "11 nov",
+      173.73
+     ],
+     [
+      "12 nov",
+      166.19
+     ],
+     [
+      "13 nov",
+      162.85
+     ],
+     [
+      "16 nov",
+      156.14
+     ],
+     [
+      "17 nov",
+      155.46
+     ],
+     [
+      "18 nov",
+      150.96
+     ],
+     [
+      "19 nov",
+      145.98
+     ],
+     [
+      "20 nov",
+      125.53
+     ],
+     [
+      "23 nov",
+      165.05
+     ],
+     [
+      "24 nov",
+      155.38
+     ],
+     [
+      "25 nov",
+      149.3
+     ],
+     [
+      "27 nov",
+      150.49
+     ],
+     [
+      "30 nov",
+      152.55
+     ],
+     [
+      "1 dic",
+      156.67
+     ],
+     [
+      "2 dic",
+      151.72
+     ]
+    ],
+    "ymin": 116.5748,
+    "ymax": 248.664,
+    "estatico": true,
+    "fuente": "Cierres diarios NVIDIA · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "NVIDIA · ¿se cumplió?",
+    "titulo": "EN EL RANGO",
+    "precio_cabeza": true,
+    "niveles": [
+     {
+      "precio": 167.6,
+      "texto": "resistencia $167,60",
+      "color": "green",
+      "sync": "resistencia"
+     },
+     {
+      "precio": 137.27,
+      "texto": "soporte $137,27",
+      "color": "warm",
+      "sync": "soporte"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "En Nvidia, la media de veinte va por debajo de la de cincuenta: el fondo sigue bajista.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "7 oct",
+      237.47
+     ],
+     [
+      "8 oct",
+      230.48
+     ],
+     [
+      "9 oct",
+      229.28
+     ],
+     [
+      "12 oct",
+      226.32
+     ],
+     [
+      "13 oct",
+      228.52
+     ],
+     [
+      "14 oct",
+      221.3
+     ],
+     [
+      "15 oct",
+      217.23
+     ],
+     [
+      "16 oct",
+      214.13
+     ],
+     [
+      "19 oct",
+      217.09
+     ],
+     [
+      "20 oct",
+      216.47
+     ],
+     [
+      "21 oct",
+      221.97
+     ],
+     [
+      "22 oct",
+      212.21
+     ],
+     [
+      "23 oct",
+      210.96
+     ],
+     [
+      "26 oct",
+      216.0
+     ],
+     [
+      "27 oct",
+      217.94
+     ],
+     [
+      "28 oct",
+      215.38
+     ],
+     [
+      "29 oct",
+      213.66
+     ],
+     [
+      "30 oct",
+      204.64
+     ],
+     [
+      "2 nov",
+      202.06
+     ],
+     [
+      "3 nov",
+      206.69
+     ],
+     [
+      "4 nov",
+      200.13
+     ],
+     [
+      "5 nov",
+      181.6
+     ],
+     [
+      "6 nov",
+      186.64
+     ],
+     [
+      "9 nov",
+      178.67
+     ],
+     [
+      "10 nov",
+      168.89
+     ],
+     [
+      "11 nov",
+      173.73
+     ],
+     [
+      "12 nov",
+      166.19
+     ],
+     [
+      "13 nov",
+      162.85
+     ],
+     [
+      "16 nov",
+      156.14
+     ],
+     [
+      "17 nov",
+      155.46
+     ],
+     [
+      "18 nov",
+      150.96
+     ],
+     [
+      "19 nov",
+      145.98
+     ],
+     [
+      "20 nov",
+      125.53
+     ],
+     [
+      "23 nov",
+      165.05
+     ],
+     [
+      "24 nov",
+      155.38
+     ],
+     [
+      "25 nov",
+      149.3
+     ],
+     [
+      "27 nov",
+      150.49
+     ],
+     [
+      "30 nov",
+      152.55
+     ],
+     [
+      "1 dic",
+      156.67
+     ],
+     [
+      "2 dic",
+      151.72
+     ]
+    ],
+    "ymin": 116.5748,
+    "ymax": 248.664,
+    "estatico": false,
+    "fuente": "Cierres diarios NVIDIA · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "NVIDIA · medias móviles",
+    "titulo": "FONDO BAJISTA",
+    "vel": 0.8,
+    "precio_cabeza": false,
+    "lineas": [
+     {
+      "valores": [
+       225.5785,
+       226.1845,
+       226.734,
+       227.502,
+       228.3195,
+       228.6895,
+       228.584,
+       228.177,
+       227.6625,
+       227.0425,
+       226.8655,
+       226.247,
+       225.5415,
+       224.8985,
+       224.435,
+       223.785,
+       222.925,
+       221.4595,
+       219.6175,
+       217.99,
+       216.123,
+       213.679,
+       211.547,
+       209.1645,
+       206.183,
+       203.8045,
+       201.2525,
+       198.6885,
+       195.641,
+       192.5905,
+       189.04,
+       185.7285,
+       181.457,
+       178.9095,
+       175.7815,
+       172.4775,
+       169.319,
+       166.7145,
+       164.445,
+       161.6965
+      ],
+      "color": "warm",
+      "texto": "media 20",
+      "dy": -26
+     },
+     {
+      "valores": [
+       220.5832,
+       221.3926,
+       222.0774,
+       222.5888,
+       223.0264,
+       223.2136,
+       223.1738,
+       223.0766,
+       222.9392,
+       222.9176,
+       223.007,
+       222.7694,
+       222.4826,
+       222.2994,
+       222.158,
+       222.0708,
+       221.9928,
+       221.7486,
+       221.4954,
+       221.4596,
+       221.2012,
+       220.64,
+       219.8132,
+       219.0356,
+       217.9978,
+       217.1236,
+       215.9592,
+       214.6472,
+       213.1628,
+       211.7574,
+       210.3032,
+       208.8556,
+       207.0004,
+       206.0822,
+       204.9464,
+       203.6544,
+       202.2774,
+       200.883,
+       199.4688,
+       197.9258
+      ],
+      "color": "grey",
+      "texto": "media 50",
+      "dy": 26
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Mañana seguimos. Esto es educativo, no es recomendación de inversión. ¿Qué acción quieres que analice? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "EDUCATIVO,",
+     "NO ES",
+     "RECOMENDACIÓN"
+    ],
+    "syncs": [
+     null,
+     null,
+     null
+    ],
+    "button": "¿QUÉ ANALIZO?",
+    "button_sync": "comenta"
+   }
+  }
+ ],
+ "redes": [
+  "instagram"
+ ]
+}

@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-03 03:04 UTC",
+ "generado": "2026-12-03 16:51 UTC",
  "facebook": [
+  {
+   "id": "1698150721654387",
+   "tipo": "video_reels",
+   "fecha": "2026-12-03T15:14:24+0000",
+   "duracion": 35.333,
+   "texto": "¿Cuántas flexiones puedes hacer? Un estudio de Harvard se fijó en el 40 💪",
+   "link": "/reel/1698150721654387/",
+   "metricas": {
+    "post_video_avg_time_watched": 6426,
+    "post_video_view_time": 1021865,
+    "blue_reels_play_count": 203,
+    "fb_reels_total_plays": 226,
+    "fb_reels_replay_count": 23,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "2348445445992977",
+   "tipo": "video_reels",
+   "fecha": "2026-12-03T12:30:16+0000",
+   "duracion": 42.566,
+   "texto": "¿Qué pasa si subes escaleras todos los días? 🪜",
+   "link": "/reel/2348445445992977/",
+   "metricas": {
+    "post_video_avg_time_watched": 7522,
+    "post_video_view_time": 1737627,
+    "blue_reels_play_count": 231,
+    "fb_reels_total_plays": 251,
+    "fb_reels_replay_count": 20,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "2334204197425837",
    "tipo": "video_reels",
@@ -9,11 +45,11 @@
    "texto": "Bitcoin en diciembre: los niveles que importan 📊 (parte 2)",
    "link": "/reel/2334204197425837/",
    "metricas": {
-    "post_video_avg_time_watched": 4564,
-    "post_video_view_time": 378813,
-    "blue_reels_play_count": 113,
-    "fb_reels_total_plays": 114,
-    "fb_reels_replay_count": 1,
+    "post_video_avg_time_watched": 5799,
+    "post_video_view_time": 1142532,
+    "blue_reels_play_count": 199,
+    "fb_reels_total_plays": 205,
+    "fb_reels_replay_count": 6,
     "post_video_followers": 0
    },
    "likes": 1,
@@ -27,10 +63,10 @@
    "texto": "¿Qué pasa si haces zancadas todos los días? 🦵",
    "link": "/reel/1181443361129219/",
    "metricas": {
-    "post_video_avg_time_watched": 4609,
-    "post_video_view_time": 732975,
-    "blue_reels_play_count": 161,
-    "fb_reels_total_plays": 169,
+    "post_video_avg_time_watched": 4635,
+    "post_video_view_time": 890000,
+    "blue_reels_play_count": 192,
+    "fb_reels_total_plays": 200,
     "fb_reels_replay_count": 8,
     "post_video_followers": 0
    },
@@ -45,11 +81,11 @@
    "texto": "26 emperadores en 50 años 👑 (Cómo cayó Roma 2/6)",
    "link": "/reel/1511336820869861/",
    "metricas": {
-    "post_video_avg_time_watched": 8203,
-    "post_video_view_time": 1919683,
-    "blue_reels_play_count": 235,
-    "fb_reels_total_plays": 262,
-    "fb_reels_replay_count": 27,
+    "post_video_avg_time_watched": 8773,
+    "post_video_view_time": 2132037,
+    "blue_reels_play_count": 243,
+    "fb_reels_total_plays": 274,
+    "fb_reels_replay_count": 31,
     "post_video_followers": 1
    },
    "likes": 1,
@@ -81,11 +117,11 @@
    "texto": "¿Cuánta fuerza necesitas a la semana para vivir más? 💪",
    "link": "/reel/1670451434469952/",
    "metricas": {
-    "post_video_avg_time_watched": 4853,
-    "post_video_view_time": 9706,
-    "blue_reels_play_count": 2,
-    "fb_reels_total_plays": 2,
-    "fb_reels_replay_count": 0,
+    "post_video_avg_time_watched": 5525,
+    "post_video_view_time": 16575,
+    "blue_reels_play_count": 3,
+    "fb_reels_total_plays": 5,
+    "fb_reels_replay_count": 2,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -99,10 +135,10 @@
    "texto": "Bitcoin: su peor noviembre desde 2018 📉 (parte 1)",
    "link": "/reel/1154311824112828/",
    "metricas": {
-    "post_video_avg_time_watched": 2507,
-    "post_video_view_time": 5014,
-    "blue_reels_play_count": 2,
-    "fb_reels_total_plays": 2,
+    "post_video_avg_time_watched": 2209,
+    "post_video_view_time": 8837,
+    "blue_reels_play_count": 4,
+    "fb_reels_total_plays": 4,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -135,10 +171,10 @@
    "texto": "La moneda de Roma pasó de 98 % de plata a 2 % 🏛️ (Cómo cayó Roma 1/6)",
    "link": "/reel/1146674244952907/",
    "metricas": {
-    "post_video_avg_time_watched": 7250,
-    "post_video_view_time": 1551668,
-    "blue_reels_play_count": 214,
-    "fb_reels_total_plays": 233,
+    "post_video_avg_time_watched": 7207,
+    "post_video_view_time": 1556878,
+    "blue_reels_play_count": 216,
+    "fb_reels_total_plays": 235,
     "fb_reels_replay_count": 19,
     "post_video_followers": 0
    },
@@ -189,10 +225,10 @@
    "texto": "Google por dentro (2/3): chips, Nobel, taxis solos y cuántica 🧬",
    "link": "/reel/2334427697480164/",
    "metricas": {
-    "post_video_avg_time_watched": 4533,
-    "post_video_view_time": 439793,
-    "blue_reels_play_count": 97,
-    "fb_reels_total_plays": 98,
+    "post_video_avg_time_watched": 4500,
+    "post_video_view_time": 441051,
+    "blue_reels_play_count": 98,
+    "fb_reels_total_plays": 99,
     "fb_reels_replay_count": 1,
     "post_video_followers": 1
    },
@@ -387,10 +423,10 @@
    "texto": "¿Qué le pasa a tu cuerpo si haces 20 flexiones al día? (según la ciencia)",
    "link": "/reel/1842749973679550/",
    "metricas": {
-    "post_video_avg_time_watched": 15443,
-    "post_video_view_time": 3119622,
-    "blue_reels_play_count": 202,
-    "fb_reels_total_plays": 204,
+    "post_video_avg_time_watched": 15371,
+    "post_video_view_time": 3120494,
+    "blue_reels_play_count": 203,
+    "fb_reels_total_plays": 205,
     "fb_reels_replay_count": 2,
     "post_video_followers": 0
    },
@@ -441,10 +477,10 @@
    "texto": "¿Sentadilla o puente de glúteo: cuál da más cola? 🍑",
    "link": "/reel/1507517358237141/",
    "metricas": {
-    "post_video_avg_time_watched": 7324,
-    "post_video_view_time": 36673228,
-    "blue_reels_play_count": 5007,
-    "fb_reels_total_plays": 5583,
+    "post_video_avg_time_watched": 7322,
+    "post_video_view_time": 36680006,
+    "blue_reels_play_count": 5009,
+    "fb_reels_total_plays": 5585,
     "fb_reels_replay_count": 576,
     "post_video_followers": 7
    },
@@ -459,10 +495,10 @@
    "texto": "¿Qué pasa si caminas 30 minutos al día? 🚶",
    "link": "/reel/1751141113387691/",
    "metricas": {
-    "post_video_avg_time_watched": 7440,
-    "post_video_view_time": 37544482,
-    "blue_reels_play_count": 5046,
-    "fb_reels_total_plays": 5570,
+    "post_video_avg_time_watched": 7441,
+    "post_video_view_time": 37563749,
+    "blue_reels_play_count": 5048,
+    "fb_reels_total_plays": 5572,
     "fb_reels_replay_count": 524,
     "post_video_followers": 11
    },
@@ -932,21 +968,86 @@
  ],
  "instagram": [
   {
+   "id": "18038524901670489",
+   "fecha": "2026-12-03T15:15:17+0000",
+   "tipo": "REELS",
+   "texto": "¿Cuántas flexiones puedes hacer? Un estudio de Harvard se fijó en el 40 💪\n\nEn más de 1.100 bomberos, los que hacían más de 40 flexiones tuvi",
+   "likes": 2,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgfbXnHtCWu/",
+   "metricas": {
+    "views": 172,
+    "reach": 136,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 12005
+   }
+  },
+  {
+   "id": "18114982031232825",
+   "fecha": "2026-12-03T12:31:25+0000",
+   "tipo": "REELS",
+   "texto": "¿Qué pasa si subes escaleras todos los días? 🪜\n\nDos estudios sobre subir escaleras: uno pequeño con 'snacks' de ejercicio y uno enorme del B",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgfImuQhkis/",
+   "metricas": {
+    "views": 115,
+    "reach": 108,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7414
+   }
+  },
+  {
+   "id": "18124235692763500",
+   "fecha": "2026-12-03T12:27:40+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + medias móviles 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido ed",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgfIJbPzSni/",
+   "metricas": {
+    "views": 31,
+    "reach": 24,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 9667
+   }
+  },
+  {
    "id": "18131380876952709",
    "fecha": "2026-12-03T00:14:30+0000",
    "tipo": "REELS",
    "texto": "Bitcoin en diciembre: los niveles que importan 📊 (parte 2)\n\nParte 2: niveles para diciembre. Doble piso de cierres en ~US$58.500 (30 jun y 2",
-   "likes": 0,
-   "comentarios": 0,
+   "likes": 3,
+   "comentarios": 2,
    "link": "https://www.instagram.com/reel/Dgd0OZ2Igk4/",
    "metricas": {
-    "views": 22,
-    "reach": 18,
-    "saved": 0,
+    "views": 390,
+    "reach": 322,
+    "saved": 2,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 24432
-   }
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 27881
+   },
+   "lista_comentarios": [
+    {
+     "id": "17921149800470209",
+     "usuario": "zonlab_478",
+     "texto": null,
+     "respuestas": []
+    },
+    {
+     "id": "18085300307534079",
+     "usuario": "zonlab_478",
+     "texto": "Hoy cayó a 52😢😢🔥",
+     "respuestas": []
+    }
+   ]
   },
   {
    "id": "18134554900870015",
@@ -957,12 +1058,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgdgJVlzSwy/",
    "metricas": {
-    "views": 116,
-    "reach": 106,
+    "views": 123,
+    "reach": 113,
     "saved": 1,
     "shares": 1,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 11945
+    "ig_reels_avg_watch_time": 11607
    }
   },
   {
@@ -974,12 +1075,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgdL8gsT64q/",
    "metricas": {
-    "views": 17,
-    "reach": 13,
+    "views": 46,
+    "reach": 39,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7554
+    "ig_reels_avg_watch_time": 13284
    }
   },
   {
@@ -991,12 +1092,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgc2hwPT0wZ/",
    "metricas": {
-    "views": 2,
-    "reach": 2,
+    "views": 4,
+    "reach": 4,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 19174
+    "ig_reels_avg_watch_time": 10017
    }
   },
   {
@@ -1008,12 +1109,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgcjxz-vw76/",
    "metricas": {
-    "views": 137,
-    "reach": 122,
+    "views": 139,
+    "reach": 124,
     "saved": 1,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6334
+    "ig_reels_avg_watch_time": 6555
    }
   },
   {
@@ -1025,12 +1126,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgcjUhQzAEx/",
    "metricas": {
-    "views": 58,
-    "reach": 48,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 12479
+    "views": 121,
+    "reach": 107,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 14835
    }
   },
   {
@@ -1315,7 +1416,7 @@
    "link": "https://www.instagram.com/reel/DgU1JVmNP6Q/",
    "metricas": {
     "views": 1280,
-    "reach": 1131,
+    "reach": 1133,
     "saved": 8,
     "shares": 1,
     "total_interactions": 55,
@@ -1484,12 +1585,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgPrasivP1v/",
    "metricas": {
-    "views": 2709,
-    "reach": 2175,
-    "saved": 30,
+    "views": 2728,
+    "reach": 2190,
+    "saved": 31,
     "shares": 9,
-    "total_interactions": 88,
-    "ig_reels_avg_watch_time": 29573
+    "total_interactions": 89,
+    "ig_reels_avg_watch_time": 29576
    }
   },
   {
@@ -1814,13 +1915,24 @@
  ],
  "youtube": [
   {
+   "id": "oo-r-zSHJuc",
+   "titulo": "Only have weekends to work out? Good news 📅 #shorts",
+   "fecha": "2026-12-03T12:25:40Z",
+   "duracion": "PT31S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 7,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "iSmawn9QjPQ",
    "titulo": "Bitcoin in December: the levels that matter 📊 (part 2) #shorts",
    "fecha": "2026-12-03T00:11:24Z",
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 8,
+   "vistas": 23,
    "likes": 0,
    "comentarios": 0
   },
@@ -1831,7 +1943,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 8,
+   "vistas": 14,
    "likes": 0,
    "comentarios": 0
   },
@@ -1842,7 +1954,7 @@
    "duracion": "PT36S",
    "estado": "public",
    "programado": null,
-   "vistas": 20,
+   "vistas": 25,
    "likes": 1,
    "comentarios": 0
   },
@@ -1853,7 +1965,7 @@
    "duracion": "PT52S",
    "estado": "public",
    "programado": null,
-   "vistas": 39,
+   "vistas": 41,
    "likes": 3,
    "comentarios": 0
   },
@@ -1864,7 +1976,7 @@
    "duracion": "PT47S",
    "estado": "public",
    "programado": null,
-   "vistas": 5,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0
   },
@@ -1875,7 +1987,7 @@
    "duracion": "PT37S",
    "estado": "public",
    "programado": null,
-   "vistas": 366,
+   "vistas": 378,
    "likes": 9,
    "comentarios": 0
   },
@@ -1886,7 +1998,7 @@
    "duracion": "PT43S",
    "estado": "public",
    "programado": null,
-   "vistas": 18,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0
   },
@@ -1974,7 +2086,7 @@
    "duracion": "PT52S",
    "estado": "public",
    "programado": null,
-   "vistas": 84,
+   "vistas": 83,
    "likes": 2,
    "comentarios": 0
   },
@@ -2007,7 +2119,7 @@
    "duracion": "PT1M24S",
    "estado": "public",
    "programado": null,
-   "vistas": 63,
+   "vistas": 64,
    "likes": 0,
    "comentarios": 0
   },
@@ -2106,7 +2218,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 955,
+   "vistas": 958,
    "likes": 17,
    "comentarios": 0
   },
@@ -2117,7 +2229,7 @@
    "duracion": "PT26S",
    "estado": "public",
    "programado": null,
-   "vistas": 1062,
+   "vistas": 1063,
    "likes": 14,
    "comentarios": 0
   },
@@ -2172,7 +2284,7 @@
    "duracion": "PT38S",
    "estado": "public",
    "programado": null,
-   "vistas": 1125,
+   "vistas": 1127,
    "likes": 14,
    "comentarios": 3
   },
@@ -2216,7 +2328,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 1312,
+   "vistas": 1313,
    "likes": 18,
    "comentarios": 2
   },
@@ -2260,7 +2372,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 7,
+   "vistas": 8,
    "likes": 1,
    "comentarios": 0
   },
@@ -2338,13 +2450,13 @@
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
-  "followers_count": 44,
-  "media_count": 56
+  "followers_count": 46,
+  "media_count": 59
  },
  "youtube_canal": {
-  "viewCount": "12960",
+  "viewCount": "13098",
   "subscriberCount": "26",
   "hiddenSubscriberCount": false,
-  "videoCount": "47"
+  "videoCount": "48"
  }
 }

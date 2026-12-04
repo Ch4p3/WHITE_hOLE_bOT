@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-04 15:20 UTC",
+ "generado": "2026-12-04 22:43 UTC",
  "facebook": [
+  {
+   "id": "1003838626132114",
+   "tipo": "video_reels",
+   "fecha": "2026-12-04T21:15:09+0000",
+   "duracion": 42.3,
+   "texto": "Bitcoin no para: tocó US$50.100, lo más bajo desde 2024 📉",
+   "link": "/reel/1003838626132114/",
+   "metricas": {
+    "post_video_avg_time_watched": 32156,
+    "post_video_view_time": 64313,
+    "blue_reels_play_count": 2,
+    "fb_reels_total_plays": 4,
+    "fb_reels_replay_count": 2,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1710685763924851",
+   "tipo": "video_reels",
+   "fecha": "2026-12-04T18:20:18+0000",
+   "duracion": 50.033,
+   "texto": "Pena de muerte por cobrar caro 🏛️ (Cómo cayó Roma 3/6)",
+   "link": "/reel/1710685763924851/",
+   "metricas": {
+    "post_video_avg_time_watched": 6707,
+    "post_video_view_time": 1489055,
+    "blue_reels_play_count": 222,
+    "fb_reels_total_plays": 242,
+    "fb_reels_replay_count": 20,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "1583288757167433",
    "tipo": "video_reels",
@@ -9,11 +45,11 @@
    "texto": "¿Cuántas veces por semana hay que entrenar cada músculo? 📅",
    "link": "/reel/1583288757167433/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
+    "post_video_avg_time_watched": 5613,
+    "post_video_view_time": 50521,
+    "blue_reels_play_count": 9,
+    "fb_reels_total_plays": 10,
+    "fb_reels_replay_count": 1,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -27,8 +63,8 @@
    "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪",
    "link": "/reel/1723015222721937/",
    "metricas": {
-    "post_video_avg_time_watched": 4863,
-    "post_video_view_time": 919273,
+    "post_video_avg_time_watched": 5015,
+    "post_video_view_time": 968005,
     "blue_reels_play_count": 193,
     "fb_reels_total_plays": 207,
     "fb_reels_replay_count": 14,
@@ -45,11 +81,11 @@
    "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉",
    "link": "/reel/2089750408392857/",
    "metricas": {
-    "post_video_avg_time_watched": 7438,
-    "post_video_view_time": 1576892,
-    "blue_reels_play_count": 214,
-    "fb_reels_total_plays": 237,
-    "fb_reels_replay_count": 23,
+    "post_video_avg_time_watched": 7352,
+    "post_video_view_time": 1654295,
+    "blue_reels_play_count": 226,
+    "fb_reels_total_plays": 250,
+    "fb_reels_replay_count": 24,
     "post_video_followers": 1
    },
    "likes": 1,
@@ -99,10 +135,10 @@
    "texto": "Bitcoin en diciembre: los niveles que importan 📊 (parte 2)",
    "link": "/reel/2334204197425837/",
    "metricas": {
-    "post_video_avg_time_watched": 5712,
-    "post_video_view_time": 1148143,
-    "blue_reels_play_count": 201,
-    "fb_reels_total_plays": 207,
+    "post_video_avg_time_watched": 6198,
+    "post_video_view_time": 1270730,
+    "blue_reels_play_count": 205,
+    "fb_reels_total_plays": 211,
     "fb_reels_replay_count": 6,
     "post_video_followers": 0
    },
@@ -225,10 +261,10 @@
    "texto": "La moneda de Roma pasó de 98 % de plata a 2 % 🏛️ (Cómo cayó Roma 1/6)",
    "link": "/reel/1146674244952907/",
    "metricas": {
-    "post_video_avg_time_watched": 7207,
-    "post_video_view_time": 1556878,
-    "blue_reels_play_count": 216,
-    "fb_reels_total_plays": 235,
+    "post_video_avg_time_watched": 7174,
+    "post_video_view_time": 1556973,
+    "blue_reels_play_count": 217,
+    "fb_reels_total_plays": 236,
     "fb_reels_replay_count": 19,
     "post_video_followers": 0
    },
@@ -549,11 +585,11 @@
    "texto": "¿Qué pasa si caminas 30 minutos al día? 🚶",
    "link": "/reel/1751141113387691/",
    "metricas": {
-    "post_video_avg_time_watched": 7438,
-    "post_video_view_time": 37565384,
-    "blue_reels_play_count": 5050,
-    "fb_reels_total_plays": 5574,
-    "fb_reels_replay_count": 524,
+    "post_video_avg_time_watched": 7439,
+    "post_video_view_time": 37584241,
+    "blue_reels_play_count": 5052,
+    "fb_reels_total_plays": 5577,
+    "fb_reels_replay_count": 525,
     "post_video_followers": 11
    },
    "likes": 54,
@@ -649,10 +685,10 @@
    "texto": "¿Quieres pararte de manos? Empieza con esta flexión 🤸 (parte 1)",
    "link": "/reel/1662371042032903/",
    "metricas": {
-    "post_video_avg_time_watched": 8943,
-    "post_video_view_time": 15766736,
-    "blue_reels_play_count": 1763,
-    "fb_reels_total_plays": 1932,
+    "post_video_avg_time_watched": 8938,
+    "post_video_view_time": 15768030,
+    "blue_reels_play_count": 1764,
+    "fb_reels_total_plays": 1933,
     "fb_reels_replay_count": 169,
     "post_video_followers": 3
    },
@@ -1022,20 +1058,54 @@
  ],
  "instagram": [
   {
+   "id": "17915311674665858",
+   "fecha": "2026-12-04T21:16:10+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin no para: tocó US$50.100, lo más bajo desde 2024 📉\n\nBitcoin llegó a US$50.785 el 3 de diciembre de 2026 (−13,7 % desde la apertura, c",
+   "likes": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgipdnssWVZ/",
+   "metricas": {
+    "views": 138,
+    "reach": 111,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 12766
+   }
+  },
+  {
+   "id": "18000202578012749",
+   "fecha": "2026-12-04T18:21:59+0000",
+   "tipo": "REELS",
+   "texto": "Pena de muerte por cobrar caro 🏛️ (Cómo cayó Roma 3/6)\n\nCómo cayó Roma, capítulo 3 de 6: El remedio que salió mal. Serie corta: un capítulo ",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgiVgqdMYgE/",
+   "metricas": {
+    "views": 4,
+    "reach": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 14542
+   }
+  },
+  {
    "id": "18128971214475807",
    "fecha": "2026-12-04T15:15:59+0000",
    "tipo": "REELS",
    "texto": "¿Cuántas veces por semana hay que entrenar cada músculo? 📅\n\nUna revisión de estudios encontró más crecimiento entrenando cada músculo al men",
-   "likes": 0,
+   "likes": 4,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgiAPC-qeWx/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
-    "saved": 0,
+    "views": 116,
+    "reach": 110,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 7768
    }
   },
   {
@@ -1043,18 +1113,24 @@
    "fecha": "2026-12-04T12:30:14+0000",
    "tipo": "REELS",
    "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪\n\nLa escalera para llegar a tu primera flexión: pared, manos en una mesa, rodillas y norm",
-   "likes": 4,
-   "comentarios": 2,
+   "likes": 10,
+   "comentarios": 3,
    "link": "https://www.instagram.com/reel/DghtRSLoB8S/",
    "metricas": {
-    "views": 160,
-    "reach": 136,
-    "saved": 1,
+    "views": 340,
+    "reach": 289,
+    "saved": 3,
     "shares": 1,
-    "total_interactions": 8,
-    "ig_reels_avg_watch_time": 9658
+    "total_interactions": 18,
+    "ig_reels_avg_watch_time": 9537
    },
    "lista_comentarios": [
+    {
+     "id": "18136060222667327",
+     "usuario": "algis_072010",
+     "texto": "Aja pero la técnica tiene q ser la del vídeo 🤔",
+     "respuestas": []
+    },
     {
      "id": "18357429349249274",
      "usuario": "francisco_rivera8242",
@@ -1074,12 +1150,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dghs4UzBCHa/",
    "metricas": {
-    "views": 45,
-    "reach": 38,
+    "views": 119,
+    "reach": 85,
     "saved": 1,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7916
+    "ig_reels_avg_watch_time": 11466
    }
   },
   {
@@ -1088,15 +1164,15 @@
    "tipo": "REELS",
    "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉\n\nBTC vs ETH vs SOL en la caída. Idea de @zonlab_478 🙌 Hoy 3 dic 2026 (datos a las 13:15 Bogo",
    "likes": 3,
-   "comentarios": 2,
+   "comentarios": 3,
    "link": "https://www.instagram.com/reel/DggYysFAh4h/",
    "metricas": {
-    "views": 160,
+    "views": 165,
     "reach": 141,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 14936
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 16222
    },
    "lista_comentarios": [
     {
@@ -1104,7 +1180,8 @@
      "usuario": "zonlab_478",
      "texto": "Tengo Sol y ETH, será posible que el mundo cripto se está desangrando? Lo que fue un proyecto de descentralización  con futuro se convertirá en la mayor laguna de sangre. Me parece poco probable pero esto está raro.",
      "respuestas": [
-      "whi.tehole1: @zonlab_478 Te entiendo, se siente raro 😅 Pero así suelen sentirse los mercados bajistas: es cuando más gente pierde la esperanza. Para darte contexto, no es recomendación: en el bajista de 2022 ETH llegó a caer 79 % y SOL 96 % desde su máximo; hoy van −67 % y −75 %. Y el RSI diario de ETH y SOL está en sobreventa. Eso no marca el piso, pero sí dice que la caída está muy estirada. Aquí toca paciencia y mirar los indicadores con calma 📊 ¿Las tienes para largo plazo o para trading?"
+      "whi.tehole1: @zonlab_478 Te entiendo, se siente raro 😅 Pero así suelen sentirse los mercados bajistas: es cuando más gente pierde la esperanza. Para darte contexto, no es recomendación: en el bajista de 2022 ETH llegó a caer 79 % y SOL 96 % desde su máximo; hoy van −67 % y −75 %. Y el RSI diario de ETH y SOL está en sobreventa. Eso no marca el piso, pero sí dice que la caída está muy estirada. Aquí toca paciencia y mirar los indicadores con calma 📊 ¿Las tienes para largo plazo o para trading?",
+      "zonlab_478: @whi.tehole1 eth tengo en Holding y sol ya la tengo descentralizada con márgenes altos de apy en Kamino, osea dentro de sol. Sol es un gran proyecto puedo esperar con calma su recuperación, es un excelente componente."
      ]
     }
    ]
@@ -1118,12 +1195,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgfbXnHtCWu/",
    "metricas": {
-    "views": 532,
-    "reach": 466,
+    "views": 535,
+    "reach": 475,
     "saved": 1,
     "shares": 0,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 12757
+    "ig_reels_avg_watch_time": 12776
    }
   },
   {
@@ -1136,7 +1213,7 @@
    "link": "https://www.instagram.com/reel/DgfImuQhkis/",
    "metricas": {
     "views": 117,
-    "reach": 110,
+    "reach": 111,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -1152,12 +1229,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgfIJbPzSni/",
    "metricas": {
-    "views": 238,
-    "reach": 211,
+    "views": 239,
+    "reach": 212,
     "saved": 1,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 15677
+    "ig_reels_avg_watch_time": 15609
    }
   },
   {
@@ -1851,7 +1928,7 @@
    "link": "https://www.instagram.com/reel/DgNZ4eXgIK1/",
    "metricas": {
     "views": 134,
-    "reach": 124,
+    "reach": 125,
     "saved": 1,
     "shares": 2,
     "total_interactions": 4,
@@ -1968,12 +2045,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgKhFWksBar/",
    "metricas": {
-    "views": 178,
+    "views": 179,
     "reach": 154,
     "saved": 1,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 12204
+    "ig_reels_avg_watch_time": 12136
    }
   },
   {
@@ -2064,14 +2141,25 @@
  ],
  "youtube": [
   {
+   "id": "u4NEKs-_rM0",
+   "titulo": "Death penalty for high prices 🏛️ (How Rome Fell 3/6) #shorts",
+   "fecha": "2026-12-04T18:19:50Z",
+   "duracion": "PT52S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "Frt2ksqjANU",
    "titulo": "How much strength training do you need to live longer? 💪 #shorts",
    "fecha": "2026-12-04T12:25:31Z",
    "duracion": "PT41S",
    "estado": "public",
    "programado": null,
-   "vistas": 12,
-   "likes": 0,
+   "vistas": 31,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -2081,7 +2169,7 @@
    "duracion": "PT36S",
    "estado": "public",
    "programado": null,
-   "vistas": 20,
+   "vistas": 27,
    "likes": 0,
    "comentarios": 0
   },
@@ -2092,7 +2180,7 @@
    "duracion": "PT52S",
    "estado": "public",
    "programado": null,
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0
   },
@@ -2103,7 +2191,7 @@
    "duracion": "PT31S",
    "estado": "public",
    "programado": null,
-   "vistas": 13,
+   "vistas": 16,
    "likes": 0,
    "comentarios": 0
   },
@@ -2114,7 +2202,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 58,
+   "vistas": 66,
    "likes": 0,
    "comentarios": 0
   },
@@ -2125,7 +2213,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 16,
+   "vistas": 18,
    "likes": 0,
    "comentarios": 0
   },
@@ -2147,7 +2235,7 @@
    "duracion": "PT52S",
    "estado": "public",
    "programado": null,
-   "vistas": 43,
+   "vistas": 42,
    "likes": 3,
    "comentarios": 0
   },
@@ -2400,7 +2488,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 967,
+   "vistas": 969,
    "likes": 17,
    "comentarios": 0
   },
@@ -2510,7 +2598,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 1319,
+   "vistas": 1323,
    "likes": 18,
    "comentarios": 2
   },
@@ -2587,7 +2675,7 @@
    "duracion": "PT22S",
    "estado": "public",
    "programado": null,
-   "vistas": 19,
+   "vistas": 18,
    "likes": 2,
    "comentarios": 0
   },
@@ -2632,13 +2720,13 @@
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
-  "followers_count": 47,
-  "media_count": 63
+  "followers_count": 48,
+  "media_count": 65
  },
  "youtube_canal": {
-  "viewCount": "13226",
+  "viewCount": "13282",
   "subscriberCount": "26",
   "hiddenSubscriberCount": false,
-  "videoCount": "51"
+  "videoCount": "52"
  }
 }

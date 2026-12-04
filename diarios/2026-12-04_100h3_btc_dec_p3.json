@@ -1,0 +1,70 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "Markets",
+ "pilar": "dinero",
+ "titulo": "Bitcoin in December: the Fed and 2 scenarios 📊 (part 3) #shorts",
+ "descripcion": "Part 3: the Fed and two scenarios. Double closing floor near $58,500 (Jun 30 and Nov 20, 2026); November intraday low $55,150 (Nov 21). Fibonacci of the drop from the Sep 21 close ($86,603) to Nov 20 ($58,799): 23.6% ≈ $65,400, 38.2% ≈ $69,400. MACD(12,26,9) crossed above its signal on Nov 27; the 50-day average (≈$72,800) is less than $1,500 from the 200-day (≈$71,500). Fed decision: December 9. Since Feb 2025, the Fear & Greed Index hit ≤10 seven times: 90 days later, 3 up and 4 down (BlockchainReporter). Our own calculations from Yahoo Finance data. Educational, not advice. Update Dec 3, 2026: BTC broke below November's $55,150 low; intraday low ≈ $50,903 (Yahoo Finance).",
+ "fecha": "2026-12-03",
+ "turno": "19:15",
+ "hashtags": "#bitcoin #btc #crypto #fed #shorts",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/BTC-USD/history/",
+  "https://alternative.me/crypto/fear-and-greed-index/",
+  "https://blockchainreporter.net/crypto-fear-and-greed-10-bitcoin-record/",
+  "https://www.federalreserve.gov/newsevents/2026-december.htm"
+ ],
+ "escenas": [
+  {
+   "texto": "Part three. On December ninth, the US Federal Reserve decides on rates. That day could move everything.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Fed rate decision",
+    "word": "DECEMBER 9",
+    "sub": "Source: Federal Reserve calendar",
+    "sync": "ninth",
+    "sub_sync": "federal",
+    "color": "blue",
+    "size": 170
+   }
+  },
+  {
+   "texto": "What about extreme fear? Since February twenty twenty five, the index hit ten or lower seven times. Ninety days later, Bitcoin was up in three and down in four.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "UP",
+     "value": "3 TIMES",
+     "sub": "as much as +27.5%",
+     "color": "green",
+     "sync": "up"
+    },
+    "right": {
+     "label": "DOWN",
+     "value": "4 TIMES",
+     "sub": "as much as −25.9%",
+     "color": "warm",
+     "sync": "down"
+    }
+   }
+  },
+  {
+   "texto": "Update: today, December third, Bitcoin lost fifty five thousand and touched about fifty thousand nine hundred. Scenario two is playing out. This is educational, not advice. Will it win back fifty five thousand? Comment YES or NO.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "UPDATE · DEC 3",
+    "word": "SCENARIO 2",
+    "sub": "intraday low ≈ $50,900 · Yahoo Finance",
+    "sync": "lost",
+    "sub_sync": "touched",
+    "color": "warm",
+    "size": 170
+   }
+  }
+ ]
+}

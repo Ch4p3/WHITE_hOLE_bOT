@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-04 13:45 UTC",
+ "generado": "2026-12-04 15:20 UTC",
  "facebook": [
+  {
+   "id": "1583288757167433",
+   "tipo": "video_reels",
+   "fecha": "2026-12-04T15:14:47+0000",
+   "duracion": 32.866,
+   "texto": "¿Cuántas veces por semana hay que entrenar cada músculo? 📅",
+   "link": "/reel/1583288757167433/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1723015222721937",
    "tipo": "video_reels",
@@ -9,11 +27,11 @@
    "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪",
    "link": "/reel/1723015222721937/",
    "metricas": {
-    "post_video_avg_time_watched": 1094,
-    "post_video_view_time": 1094,
-    "blue_reels_play_count": 59,
-    "fb_reels_total_plays": 60,
-    "fb_reels_replay_count": 1,
+    "post_video_avg_time_watched": 4863,
+    "post_video_view_time": 919273,
+    "blue_reels_play_count": 193,
+    "fb_reels_total_plays": 207,
+    "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -27,10 +45,10 @@
    "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉",
    "link": "/reel/2089750408392857/",
    "metricas": {
-    "post_video_avg_time_watched": 7547,
-    "post_video_view_time": 1562249,
-    "blue_reels_play_count": 208,
-    "fb_reels_total_plays": 231,
+    "post_video_avg_time_watched": 7438,
+    "post_video_view_time": 1576892,
+    "blue_reels_play_count": 214,
+    "fb_reels_total_plays": 237,
     "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
@@ -1004,27 +1022,46 @@
  ],
  "instagram": [
   {
+   "id": "18128971214475807",
+   "fecha": "2026-12-04T15:15:59+0000",
+   "tipo": "REELS",
+   "texto": "¿Cuántas veces por semana hay que entrenar cada músculo? 📅\n\nUna revisión de estudios encontró más crecimiento entrenando cada músculo al men",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgiAPC-qeWx/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
    "id": "17949187626368079",
    "fecha": "2026-12-04T12:30:14+0000",
    "tipo": "REELS",
    "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪\n\nLa escalera para llegar a tu primera flexión: pared, manos en una mesa, rodillas y norm",
    "likes": 4,
-   "comentarios": 1,
+   "comentarios": 2,
    "link": "https://www.instagram.com/reel/DghtRSLoB8S/",
    "metricas": {
-    "views": 130,
-    "reach": 91,
+    "views": 160,
+    "reach": 136,
     "saved": 1,
     "shares": 1,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 10507
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 9658
    },
    "lista_comentarios": [
     {
      "id": "18357429349249274",
      "usuario": "francisco_rivera8242",
      "texto": "Quien hace push ups con los codos doblados haci al frente?????",
-     "respuestas": []
+     "respuestas": [
+      "whi.tehole1: ¡Muy buen ojo! 👀 Tienes toda la razón: en la flexión los codos van hacia atrás, en un ángulo de unos 45° con el cuerpo, no hacia el frente. Fue un error de la animación y ya lo corregimos para los próximos videos. ¡Gracias por avisar! 💪"
+     ]
     }
    ]
   },
@@ -1037,12 +1074,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dghs4UzBCHa/",
    "metricas": {
-    "views": 37,
-    "reach": 31,
-    "saved": 0,
+    "views": 45,
+    "reach": 38,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7476
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7916
    }
   },
   {
@@ -1051,14 +1088,14 @@
    "tipo": "REELS",
    "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉\n\nBTC vs ETH vs SOL en la caída. Idea de @zonlab_478 🙌 Hoy 3 dic 2026 (datos a las 13:15 Bogo",
    "likes": 3,
-   "comentarios": 1,
+   "comentarios": 2,
    "link": "https://www.instagram.com/reel/DggYysFAh4h/",
    "metricas": {
     "views": 160,
     "reach": 141,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 4,
+    "total_interactions": 5,
     "ig_reels_avg_watch_time": 14936
    },
    "lista_comentarios": [
@@ -1066,7 +1103,9 @@
      "id": "18135426103758489",
      "usuario": "zonlab_478",
      "texto": "Tengo Sol y ETH, será posible que el mundo cripto se está desangrando? Lo que fue un proyecto de descentralización  con futuro se convertirá en la mayor laguna de sangre. Me parece poco probable pero esto está raro.",
-     "respuestas": []
+     "respuestas": [
+      "whi.tehole1: @zonlab_478 Te entiendo, se siente raro 😅 Pero así suelen sentirse los mercados bajistas: es cuando más gente pierde la esperanza. Para darte contexto, no es recomendación: en el bajista de 2022 ETH llegó a caer 79 % y SOL 96 % desde su máximo; hoy van −67 % y −75 %. Y el RSI diario de ETH y SOL está en sobreventa. Eso no marca el piso, pero sí dice que la caída está muy estirada. Aquí toca paciencia y mirar los indicadores con calma 📊 ¿Las tienes para largo plazo o para trading?"
+     ]
     }
    ]
   },
@@ -1079,12 +1118,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgfbXnHtCWu/",
    "metricas": {
-    "views": 514,
-    "reach": 456,
+    "views": 532,
+    "reach": 466,
     "saved": 1,
     "shares": 0,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 10311
+    "ig_reels_avg_watch_time": 12757
    }
   },
   {
@@ -2031,7 +2070,7 @@
    "duracion": "PT41S",
    "estado": "public",
    "programado": null,
-   "vistas": 4,
+   "vistas": 12,
    "likes": 0,
    "comentarios": 0
   },
@@ -2042,7 +2081,7 @@
    "duracion": "PT36S",
    "estado": "public",
    "programado": null,
-   "vistas": 19,
+   "vistas": 20,
    "likes": 0,
    "comentarios": 0
   },
@@ -2361,7 +2400,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 966,
+   "vistas": 967,
    "likes": 17,
    "comentarios": 0
   },
@@ -2594,7 +2633,7 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 47,
-  "media_count": 62
+  "media_count": 63
  },
  "youtube_canal": {
   "viewCount": "13226",

@@ -8,10 +8,10 @@
  },
  "serie": "El mercado hoy",
  "pilar": "dinero",
- "fecha": "2026-12-03",
+ "fecha": "2026-12-04",
  "turno": "16:15",
- "titulo": "Bitcoin se desploma: tocó US$50.900, lo más bajo desde 2024 📉",
- "descripcion": "3 de diciembre de 2026: Bitcoin abrió en ~US$58.868 y llegó a un mínimo de US$50.903 en el día (−13,5 %), su nivel más bajo desde el 5 de agosto de 2024. Rompió el mínimo de noviembre (US$55.150). Volumen del día ≈ 3 veces el promedio de 30 días. En su mínimo quedó −59 % desde el máximo histórico de cierre (US$124.752, 6 oct 2025). Datos: Yahoo Finance (BTC-USD, día en curso al momento de hacer el video). Próxima cita: decisión de la Fed el 9 de diciembre. Educativo, no es recomendación.",
+ "titulo": "Bitcoin no para: tocó US$50.100, lo más bajo desde 2024 📉",
+ "descripcion": "Bitcoin llegó a US$50.785 el 3 de diciembre de 2026 (−13,7 % desde la apertura, con un volumen ≈3 veces el promedio de 30 días) y a US$50.094 el 4 de diciembre: su nivel más bajo desde el 5 de agosto de 2024. Rompió el mínimo de noviembre (US$55.150). En el mínimo del 4 de dic. quedó −60 % desde el máximo histórico de cierre (US$124.752, 6 oct 2025). Datos: Yahoo Finance (BTC-USD; 4 dic, precio de la mañana). Próxima cita: decisión de la Fed el 9 de diciembre. Educativo, no es recomendación.",
  "hashtags": "#bitcoin #btc #criptomonedas #ultimahora #WhiteHole #reels",
  "fuentes": [
   "https://finance.yahoo.com/quote/BTC-USD/history/",
@@ -19,7 +19,7 @@
  ],
  "escenas": [
   {
-   "texto": "Bitcoin se desplomó hoy: llegó a tocar cincuenta mil novecientos dólares. Su precio más bajo desde agosto de dos mil veinticuatro.",
+   "texto": "Bitcoin no para de caer: ayer tocó cincuenta mil ochocientos dólares, y hoy, cincuenta mil cien. Lo más bajo desde agosto de dos mil veinticuatro.",
    "visual": {
     "tipo": "mercado",
     "serie": [
@@ -889,41 +889,45 @@
      ],
      [
       "3 dic 26",
-      54192.0
+      52761.0
+     ],
+     [
+      "4 dic 26",
+      52347.0
      ]
     ],
-    "fuente": "Cierres diarios BTC-USD · Yahoo Finance (3 dic: precio a mediodía)",
+    "fuente": "Cierres diarios BTC-USD · Yahoo Finance (4 dic: precio de la mañana)",
     "ymin": 40000,
     "ymax": 92000,
     "fechas": [
      0,
      92,
-     216
+     217
     ],
     "pre": "BITCOIN · ÚLTIMA HORA",
-    "titulo": "−13 % EN EL DÍA",
+    "titulo": "MÍNIMO: 50.094",
     "vel": 0.8,
     "marcas": [
      {
-      "i": 216,
+      "i": 217,
       "texto": "▼",
       "pos": "abajo",
       "color": "warm",
-      "nota": "mín. hoy 50.903",
-      "sync": "tocar"
+      "nota": "mín. hoy 50.094",
+      "sync": "hoy"
      }
     ],
     "precio_cabeza": false
    }
   },
   {
-   "texto": "En el peor momento caía trece por ciento en el día. Y el volumen ya triplica el de un día normal.",
+   "texto": "Ayer, en el peor momento, llegó a caer casi catorce por ciento en un solo día, con el triple del volumen normal.",
    "visual": {
     "tipo": "bigword",
-    "pre": "volumen de hoy vs. promedio de 30 días",
+    "pre": "volumen del 3 de dic. vs. promedio de 30 días",
     "word": "× 3",
     "sub": "Fuente: Yahoo Finance",
-    "sync": "triplica",
+    "sync": "triple",
     "sub_sync": "normal",
     "color": "warm",
     "size": 260
@@ -1800,16 +1804,20 @@
      ],
      [
       "3 dic 26",
-      54192.0
+      52761.0
+     ],
+     [
+      "4 dic 26",
+      52347.0
      ]
     ],
-    "fuente": "Cierres diarios BTC-USD · Yahoo Finance (3 dic: precio a mediodía)",
+    "fuente": "Cierres diarios BTC-USD · Yahoo Finance (4 dic: precio de la mañana)",
     "ymin": 40000,
     "ymax": 92000,
     "fechas": [
      0,
      92,
-     216
+     217
     ],
     "pre": "el piso de noviembre",
     "titulo": "PISO ROTO: 55.150",
@@ -1826,11 +1834,11 @@
     ],
     "marcas": [
      {
-      "i": 216,
+      "i": 217,
       "texto": "▼",
       "pos": "abajo",
       "color": "warm",
-      "nota": "mín. hoy 50.903",
+      "nota": "mín. hoy 50.094",
       "sync": "piso"
      }
     ]
@@ -1850,11 +1858,11 @@
    }
   },
   {
-   "texto": "Y en su punto más bajo de hoy ya iba casi sesenta por ciento abajo de su máximo histórico.",
+   "texto": "Y en su punto más bajo de hoy, ya está sesenta por ciento abajo de su máximo histórico.",
    "visual": {
     "tipo": "bigword",
     "pre": "desde el máximo histórico (US$124.752)",
-    "word": "−59 %",
+    "word": "−60 %",
     "sub": "en el mínimo de hoy",
     "sync": "sesenta",
     "sub_sync": "máximo",

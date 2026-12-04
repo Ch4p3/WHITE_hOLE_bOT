@@ -166,7 +166,7 @@ def pose(kind, t, p):
         d = _norm(_v(toes, S))
         up = (d[1], -d[0])                                # perpendicular hacia arriba
         P.update(S=S, hand=hand, toes=toes, hip=_lerp(toes, S, 0.50), thigh=_lerp(toes, S, 0.40),
-                 knee=_lerp(toes, S, 0.22), E=_ik(S, hand, 122, 122, bend=-1),
+                 knee=_lerp(toes, S, 0.22), E=_ik(S, hand, 122, 122, bend=1),   # codos hacia atrás (~45°), no hacia la cabeza
                  head=_add(_add(S, d, 78), up, 46), cara_dx=(30, 14), baja=k,
                  reps=t / per)
     elif kind == "abdominal":

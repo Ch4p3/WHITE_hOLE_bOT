@@ -1,0 +1,102 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "serie": "What if",
+ "titulo": "How much strength training do you need to live longer? 💪 #shorts",
+ "hashtags": "#strengthtraining #health #longevity #fitness #whatif #shorts",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/35228201/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9209691/"
+ ],
+ "descripcion": "Momma et al., British Journal of Sports Medicine 2022 (meta-analysis of cohort studies): muscle-strengthening activities were associated with a 10–17% lower risk of all-cause, cardiovascular and cancer mortality. The biggest benefit (≈10–20%) came at 30–60 min per week, with no conclusive extra benefit above one hour. Combined with aerobic activity: 40% lower all-cause mortality. Observational studies.",
+ "escenas": [
+  {
+   "texto": "How much strength training do you need to live longer? Less than you think.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "HOW MUCH?"
+   }
+  },
+  {
+   "texto": "Researchers in Japan pooled the studies on strength training and health.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "META-ANALYSIS",
+    "sub": "BJSM 2022",
+    "sub_sync": "japan"
+   }
+  },
+  {
+   "texto": "People who did strength training had a ten to seventeen percent lower risk of dying from any cause, heart disease or cancer.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "titulo": "−10 TO 17% RISK",
+    "sub": "death · heart · cancer",
+    "sub_sync": "ten",
+    "colchoneta": true,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "The sweet spot: thirty to sixty minutes a week. More than an hour showed no clear extra benefit.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "puente",
+    "titulo": "30–60 MIN / WEEK",
+    "sub": "more wasn't clearly better",
+    "sub_sync": "thirty",
+    "colchoneta": true,
+    "titulo_color": "blue",
+    "cronometro": {
+     "hasta": 60,
+     "dur": 2.5,
+     "x": 540,
+     "y": 800,
+     "sync": "sixty"
+    }
+   }
+  },
+  {
+   "texto": "Add cardio, and the risk of death was forty percent lower. These are observational studies.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "+ CARDIO: −40%",
+    "sub": "observational studies",
+    "sub_sync": "observational",
+    "ritmo": 1.2
+   }
+  },
+  {
+   "texto": "Thirty minutes is two fifteen minute sessions: push-ups, squats and bridges at home.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "2 × 15 MINUTES",
+    "sub": "push-ups · squats · bridges",
+    "sub_sync": "push",
+    "ritmo": 1.0
+   }
+  },
+  {
+   "texto": "How many strength minutes do you do a week? Comment your number.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "HOW MANY MINUTES?",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ }
+}

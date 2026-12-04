@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-04 04:47 UTC",
+ "generado": "2026-12-04 13:45 UTC",
  "facebook": [
+  {
+   "id": "1723015222721937",
+   "tipo": "video_reels",
+   "fecha": "2026-12-04T12:29:06+0000",
+   "duracion": 33.766,
+   "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪",
+   "link": "/reel/1723015222721937/",
+   "metricas": {
+    "post_video_avg_time_watched": 1094,
+    "post_video_view_time": 1094,
+    "blue_reels_play_count": 59,
+    "fb_reels_total_plays": 60,
+    "fb_reels_replay_count": 1,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "2089750408392857",
    "tipo": "video_reels",
@@ -9,11 +27,11 @@
    "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉",
    "link": "/reel/2089750408392857/",
    "metricas": {
-    "post_video_avg_time_watched": 7153,
-    "post_video_view_time": 1309004,
-    "blue_reels_play_count": 186,
-    "fb_reels_total_plays": 208,
-    "fb_reels_replay_count": 22,
+    "post_video_avg_time_watched": 7547,
+    "post_video_view_time": 1562249,
+    "blue_reels_play_count": 208,
+    "fb_reels_total_plays": 231,
+    "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
    "likes": 1,
@@ -27,10 +45,10 @@
    "texto": "¿Cuántas flexiones puedes hacer? Un estudio de Harvard se fijó en el 40 💪",
    "link": "/reel/1698150721654387/",
    "metricas": {
-    "post_video_avg_time_watched": 6702,
-    "post_video_view_time": 1407629,
-    "blue_reels_play_count": 210,
-    "fb_reels_total_plays": 233,
+    "post_video_avg_time_watched": 6681,
+    "post_video_view_time": 1409784,
+    "blue_reels_play_count": 211,
+    "fb_reels_total_plays": 234,
     "fb_reels_replay_count": 23,
     "post_video_followers": 0
    },
@@ -649,8 +667,8 @@
    "texto": "Nvidia PARTE 2: ¿hasta dónde subiría si se cumple Elliott? 🎯",
    "link": "/reel/1131734616524404/",
    "metricas": {
-    "post_video_avg_time_watched": 11102,
-    "post_video_view_time": 144334,
+    "post_video_avg_time_watched": 10484,
+    "post_video_view_time": 146779,
     "blue_reels_play_count": 14,
     "fb_reels_total_plays": 14,
     "fb_reels_replay_count": 0,
@@ -883,10 +901,10 @@
    "texto": "Números primos: el misterio de 2.300 años que ahora persigue la IA",
    "link": "/reel/1689056032605401/",
    "metricas": {
-    "post_video_avg_time_watched": 19004,
-    "post_video_view_time": 4884084,
-    "blue_reels_play_count": 257,
-    "fb_reels_total_plays": 273,
+    "post_video_avg_time_watched": 18932,
+    "post_video_view_time": 4884493,
+    "blue_reels_play_count": 258,
+    "fb_reels_total_plays": 274,
     "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
@@ -919,10 +937,10 @@
    "texto": "Escobar trajo 4 hipopótamos a Colombia… hoy son casi 200 🦛",
    "link": "/reel/1808912547824311/",
    "metricas": {
-    "post_video_avg_time_watched": 16146,
-    "post_video_view_time": 113027,
-    "blue_reels_play_count": 7,
-    "fb_reels_total_plays": 10,
+    "post_video_avg_time_watched": 20874,
+    "post_video_view_time": 166992,
+    "blue_reels_play_count": 8,
+    "fb_reels_total_plays": 11,
     "fb_reels_replay_count": 3,
     "post_video_followers": 0
    },
@@ -986,37 +1004,87 @@
  ],
  "instagram": [
   {
+   "id": "17949187626368079",
+   "fecha": "2026-12-04T12:30:14+0000",
+   "tipo": "REELS",
+   "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪\n\nLa escalera para llegar a tu primera flexión: pared, manos en una mesa, rodillas y norm",
+   "likes": 4,
+   "comentarios": 1,
+   "link": "https://www.instagram.com/reel/DghtRSLoB8S/",
+   "metricas": {
+    "views": 130,
+    "reach": 91,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 10507
+   },
+   "lista_comentarios": [
+    {
+     "id": "18357429349249274",
+     "usuario": "francisco_rivera8242",
+     "texto": "Quien hace push ups con los codos doblados haci al frente?????",
+     "respuestas": []
+    }
+   ]
+  },
+  {
+   "id": "18132873079895192",
+   "fecha": "2026-12-04T12:26:56+0000",
+   "tipo": "REELS",
+   "texto": "¿Se cumplió el plan? Bitcoin y Nvidia, resultado de la semana 🎯\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dghs4UzBCHa/",
+   "metricas": {
+    "views": 37,
+    "reach": 31,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7476
+   }
+  },
+  {
    "id": "18224842093357667",
    "fecha": "2026-12-04T00:12:03+0000",
    "tipo": "REELS",
    "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉\n\nBTC vs ETH vs SOL en la caída. Idea de @zonlab_478 🙌 Hoy 3 dic 2026 (datos a las 13:15 Bogo",
-   "likes": 2,
-   "comentarios": 0,
+   "likes": 3,
+   "comentarios": 1,
    "link": "https://www.instagram.com/reel/DggYysFAh4h/",
    "metricas": {
-    "views": 153,
-    "reach": 138,
+    "views": 160,
+    "reach": 141,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 13792
-   }
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 14936
+   },
+   "lista_comentarios": [
+    {
+     "id": "18135426103758489",
+     "usuario": "zonlab_478",
+     "texto": "Tengo Sol y ETH, será posible que el mundo cripto se está desangrando? Lo que fue un proyecto de descentralización  con futuro se convertirá en la mayor laguna de sangre. Me parece poco probable pero esto está raro.",
+     "respuestas": []
+    }
+   ]
   },
   {
    "id": "18038524901670489",
    "fecha": "2026-12-03T15:15:17+0000",
    "tipo": "REELS",
    "texto": "¿Cuántas flexiones puedes hacer? Un estudio de Harvard se fijó en el 40 💪\n\nEn más de 1.100 bomberos, los que hacían más de 40 flexiones tuvi",
-   "likes": 9,
+   "likes": 13,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgfbXnHtCWu/",
    "metricas": {
-    "views": 406,
-    "reach": 352,
+    "views": 514,
+    "reach": 456,
     "saved": 1,
     "shares": 0,
-    "total_interactions": 10,
-    "ig_reels_avg_watch_time": 10663
+    "total_interactions": 14,
+    "ig_reels_avg_watch_time": 10311
    }
   },
   {
@@ -1045,12 +1113,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgfIJbPzSni/",
    "metricas": {
-    "views": 188,
-    "reach": 163,
-    "saved": 0,
+    "views": 238,
+    "reach": 211,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 17012
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 15677
    }
   },
   {
@@ -1957,13 +2025,24 @@
  ],
  "youtube": [
   {
+   "id": "Frt2ksqjANU",
+   "titulo": "How much strength training do you need to live longer? 💪 #shorts",
+   "fecha": "2026-12-04T12:25:31Z",
+   "duracion": "PT41S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 4,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "YjzckBFddzU",
    "titulo": "Bitcoin in December: the Fed and 2 scenarios 📊 (part 3) #shorts",
    "fecha": "2026-12-04T00:10:47Z",
    "duracion": "PT36S",
    "estado": "public",
    "programado": null,
-   "vistas": 9,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0
   },
@@ -1985,7 +2064,7 @@
    "duracion": "PT31S",
    "estado": "public",
    "programado": null,
-   "vistas": 11,
+   "vistas": 13,
    "likes": 0,
    "comentarios": 0
   },
@@ -1996,7 +2075,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 46,
+   "vistas": 58,
    "likes": 0,
    "comentarios": 0
   },
@@ -2029,7 +2108,7 @@
    "duracion": "PT52S",
    "estado": "public",
    "programado": null,
-   "vistas": 42,
+   "vistas": 43,
    "likes": 3,
    "comentarios": 0
   },
@@ -2051,7 +2130,7 @@
    "duracion": "PT37S",
    "estado": "public",
    "programado": null,
-   "vistas": 380,
+   "vistas": 383,
    "likes": 9,
    "comentarios": 0
   },
@@ -2282,7 +2361,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 964,
+   "vistas": 966,
    "likes": 17,
    "comentarios": 0
   },
@@ -2293,7 +2372,7 @@
    "duracion": "PT26S",
    "estado": "public",
    "programado": null,
-   "vistas": 1065,
+   "vistas": 1066,
    "likes": 14,
    "comentarios": 0
   },
@@ -2348,7 +2427,7 @@
    "duracion": "PT38S",
    "estado": "public",
    "programado": null,
-   "vistas": 1130,
+   "vistas": 1131,
    "likes": 14,
    "comentarios": 3
   },
@@ -2515,12 +2594,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 47,
-  "media_count": 60
+  "media_count": 62
  },
  "youtube_canal": {
-  "viewCount": "13158",
+  "viewCount": "13226",
   "subscriberCount": "26",
   "hiddenSubscriberCount": false,
-  "videoCount": "50"
+  "videoCount": "51"
  }
 }

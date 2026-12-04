@@ -1,0 +1,606 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "El mercado hoy",
+ "titulo": "¿Se cumplió el plan? Bitcoin y Nvidia, resultado de la semana 🎯",
+ "descripcion": "Serie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no es recomendación de inversión.\n\nNiveles de la semana (pivotes clásicos de la semana anterior):\n• Bitcoin: resistencia $63.900 · soporte $56.600 · siguientes $67.800 / $53.300\n• Nvidia: resistencia $167,60 · soporte $137,27 · siguientes $184,72 / $124,06",
+ "hashtags": "#bitcoin #nvidia #trading #bolsa #analisistecnico #criptomonedas #WhiteHole #reels",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/BTC-USD/",
+  "https://finance.yahoo.com/quote/NVDA/"
+ ],
+ "escenas": [
+  {
+   "texto": "Viernes de resultados: ¿se cumplió el plan de la semana en Bitcoin y Nvidia? Vamos a ver qué acertó y qué no.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "26 oct",
+      80006.66
+     ],
+     [
+      "27 oct",
+      80805.08
+     ],
+     [
+      "28 oct",
+      81267.59
+     ],
+     [
+      "29 oct",
+      77775.11
+     ],
+     [
+      "30 oct",
+      77198.21
+     ],
+     [
+      "31 oct",
+      77434.75
+     ],
+     [
+      "1 nov",
+      78248.45
+     ],
+     [
+      "2 nov",
+      76677.3
+     ],
+     [
+      "3 nov",
+      77345.05
+     ],
+     [
+      "4 nov",
+      80405.29
+     ],
+     [
+      "5 nov",
+      75942.12
+     ],
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59535.66
+     ],
+     [
+      "1 dic",
+      59621.58
+     ],
+     [
+      "2 dic",
+      58867.99
+     ],
+     [
+      "3 dic",
+      52760.89
+     ],
+     [
+      "4 dic",
+      52006.44
+     ]
+    ],
+    "ymin": 49665.548,
+    "ymax": 84193.705,
+    "estatico": false,
+    "fuente": "Cierres diarios BITCOIN · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "EL MERCADO HOY · VIERNES 4 DIC",
+    "titulo": "¿SE CUMPLIÓ EL PLAN?",
+    "vel": 0.9,
+    "precio_cabeza": false
+   }
+  },
+  {
+   "texto": "Bitcoin: en la semana va bajando un trece coma tres por ciento. El plan decía resistencia en sesenta y tres mil novecientos dólares y soporte en cincuenta y seis mil seiscientos dólares. Resultado: perdió el soporte: bajó hasta cincuenta mil cien dólares. Se cumplió el escenario de bajada.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "26 oct",
+      80006.66
+     ],
+     [
+      "27 oct",
+      80805.08
+     ],
+     [
+      "28 oct",
+      81267.59
+     ],
+     [
+      "29 oct",
+      77775.11
+     ],
+     [
+      "30 oct",
+      77198.21
+     ],
+     [
+      "31 oct",
+      77434.75
+     ],
+     [
+      "1 nov",
+      78248.45
+     ],
+     [
+      "2 nov",
+      76677.3
+     ],
+     [
+      "3 nov",
+      77345.05
+     ],
+     [
+      "4 nov",
+      80405.29
+     ],
+     [
+      "5 nov",
+      75942.12
+     ],
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59535.66
+     ],
+     [
+      "1 dic",
+      59621.58
+     ],
+     [
+      "2 dic",
+      58867.99
+     ],
+     [
+      "3 dic",
+      52760.89
+     ],
+     [
+      "4 dic",
+      52006.44
+     ]
+    ],
+    "ymin": 49665.548,
+    "ymax": 84193.705,
+    "estatico": true,
+    "fuente": "Cierres diarios BITCOIN · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "BITCOIN · resultado de la semana",
+    "titulo": "ESCENARIO BAJISTA ✓ · -13,3%",
+    "precio_cabeza": true,
+    "niveles": [
+     {
+      "precio": 63877.95,
+      "texto": "resistencia $63.900",
+      "color": "green",
+      "sync": "resistencia"
+     },
+     {
+      "precio": 56641.43,
+      "texto": "soporte $56.600",
+      "color": "warm",
+      "sync": "soporte"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Nvidia: en la semana va subiendo un cero coma uno por ciento. El plan decía resistencia en ciento sesenta y ocho dólares y soporte en ciento treinta y siete dólares. Resultado: no tocó ninguno de los dos niveles. Fue una semana de rango, sin romper ni para arriba ni para abajo.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "8 oct",
+      230.48
+     ],
+     [
+      "9 oct",
+      229.28
+     ],
+     [
+      "12 oct",
+      226.32
+     ],
+     [
+      "13 oct",
+      228.52
+     ],
+     [
+      "14 oct",
+      221.3
+     ],
+     [
+      "15 oct",
+      217.23
+     ],
+     [
+      "16 oct",
+      214.13
+     ],
+     [
+      "19 oct",
+      217.09
+     ],
+     [
+      "20 oct",
+      216.47
+     ],
+     [
+      "21 oct",
+      221.97
+     ],
+     [
+      "22 oct",
+      212.21
+     ],
+     [
+      "23 oct",
+      210.96
+     ],
+     [
+      "26 oct",
+      216.0
+     ],
+     [
+      "27 oct",
+      217.94
+     ],
+     [
+      "28 oct",
+      215.38
+     ],
+     [
+      "29 oct",
+      213.66
+     ],
+     [
+      "30 oct",
+      204.64
+     ],
+     [
+      "2 nov",
+      202.06
+     ],
+     [
+      "3 nov",
+      206.69
+     ],
+     [
+      "4 nov",
+      200.13
+     ],
+     [
+      "5 nov",
+      181.6
+     ],
+     [
+      "6 nov",
+      186.64
+     ],
+     [
+      "9 nov",
+      178.67
+     ],
+     [
+      "10 nov",
+      168.89
+     ],
+     [
+      "11 nov",
+      173.73
+     ],
+     [
+      "12 nov",
+      166.19
+     ],
+     [
+      "13 nov",
+      162.85
+     ],
+     [
+      "16 nov",
+      156.14
+     ],
+     [
+      "17 nov",
+      155.46
+     ],
+     [
+      "18 nov",
+      150.96
+     ],
+     [
+      "19 nov",
+      145.98
+     ],
+     [
+      "20 nov",
+      125.53
+     ],
+     [
+      "23 nov",
+      165.05
+     ],
+     [
+      "24 nov",
+      155.38
+     ],
+     [
+      "25 nov",
+      149.3
+     ],
+     [
+      "27 nov",
+      150.49
+     ],
+     [
+      "30 nov",
+      152.55
+     ],
+     [
+      "1 dic",
+      156.67
+     ],
+     [
+      "2 dic",
+      151.72
+     ],
+     [
+      "3 dic",
+      150.57
+     ]
+    ],
+    "ymin": 117.134,
+    "ymax": 240.975,
+    "estatico": true,
+    "fuente": "Cierres diarios NVIDIA · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "NVIDIA · resultado de la semana",
+    "titulo": "SEMANA DE RANGO · +0,1%",
+    "precio_cabeza": true,
+    "niveles": [
+     {
+      "precio": 167.6,
+      "texto": "resistencia $167,60",
+      "color": "green",
+      "sync": "resistencia"
+     },
+     {
+      "precio": 137.27,
+      "texto": "soporte $137,27",
+      "color": "warm",
+      "sync": "soporte"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "El lunes, plan nuevo. Recuerda: esto es educativo, no es recomendación de inversión. ¿Qué otra acción quieres que analice? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "EDUCATIVO,",
+     "NO ES",
+     "RECOMENDACIÓN"
+    ],
+    "syncs": [
+     null,
+     null,
+     null
+    ],
+    "button": "¿QUÉ ANALIZO?",
+    "button_sync": "comenta"
+   }
+  }
+ ],
+ "redes": [
+  "instagram"
+ ]
+}

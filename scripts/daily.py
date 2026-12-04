@@ -309,7 +309,16 @@ def reel_es(_otra=True):
         texto = (cfg.get("titulo", "") + "\n\n" + cfg.get("descripcion", "") + "\n\n" +
                  cfg.get("hashtags", "") + "\n\nFuentes:\n" + "\n".join(cfg.get("fuentes", [])))
         if "facebook" in redes:
-            fid, est = facebook.publicar(video, texto, cfg.get("titulo"))
+            import requests as _rq, time as _t
+            for _i in range(3):      # la subida a veces se corta por timeout (pasó el 3 dic): reintentar
+                try:
+                    fid, est = facebook.publicar(video, texto, cfg.get("titulo"))
+                    break
+                except (_rq.exceptions.ConnectionError, _rq.exceptions.Timeout) as _e:
+                    if _i == 2:
+                        raise
+                    print(f"⚠️ Facebook: falló la subida ({_e.__class__.__name__}), reintento {_i + 2}/3 en 30 s")
+                    _t.sleep(30)
             print("✅ Reel en Facebook:", fid, est)
         else:
             print("Facebook: este guion va solo a", redes)

@@ -1,0 +1,121 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How Rome Fell",
+ "pilar": "historia",
+ "fecha": "2026-12-03",
+ "turno": "13:15",
+ "titulo": "Death penalty for high prices 🏛️ (How Rome Fell 3/6) #shorts",
+ "descripcion": "How Rome Fell, episode 3 of 6: The fix that failed. A new episode every day. Images: Wikimedia Commons (coins: MANTIS / American Numismatic Society and other collections, CC0 or public domain; photos and paintings with their license shown on screen).",
+ "hashtags": "#rome #history #romanempire #economics #money #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Tetrarchy",
+  "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices",
+  "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
+ ],
+ "escenas": [
+  {
+   "texto": "In two eighty four, Diocletian took power. His idea: the empire was too big for one man.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Istanbul - Museo archeol. - Diocleziano (284-305 d.C.) - Foto G. Dall'Orto 28-5-2006.jpg",
+    "titulo": "DIOCLETIAN",
+    "titulo_sync": "diocletian",
+    "chip": "how Rome fell · episode 3",
+    "chip_sync": "big",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "So he split power among four emperors: the Tetrarchy. A statue of them still stands in Venice.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:0 Venise, les Tétrarques de la basilique San Marco (2).JPG",
+    "titulo": "FOUR EMPERORS",
+    "titulo_sync": "four",
+    "chip": "the Tetrarchs · St Mark's Basilica, Venice",
+    "chip_sync": "venice",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "He also built a giant state. A writer of the time puts his army near three hundred ninety thousand.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "Diocletian's army",
+    "to": 389704,
+    "label": "soldiers",
+    "sync": "ninety",
+    "suffix": "",
+    "note": "per John the Lydian · plus 45,562 in the fleet",
+    "note_sync": "writer"
+   }
+  },
+  {
+   "texto": "All that cost money, and prices kept rising. In three oh one: the Edict on Maximum Prices, caps on over a thousand goods.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "AD 301: Edict on Maximum Prices",
+    "to": 1000,
+    "label": "goods and services with a price cap",
+    "sync": "thousand",
+    "suffix": "+",
+    "note": "beef · wine · shoes · wages",
+    "note_sync": "caps"
+   }
+  },
+  {
+   "texto": "The priciest item: purple silk, a hundred fifty thousand denarii a pound. Overcharging could cost your life.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "breaking the edict",
+    "word": "DEATH PENALTY",
+    "sub": "1 lb of purple silk: 150,000 denarii",
+    "sync": "overcharging",
+    "color": "warm",
+    "size": 170,
+    "sub_sync": "silk"
+   }
+  },
+  {
+   "texto": "Did it work? No. Nobody respected the limits, and by three oh five it was mostly ignored.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "did it work?",
+    "word": "NO",
+    "sub": "mostly ignored by AD 305",
+    "sync": "no",
+    "color": "warm",
+    "size": 380,
+    "sub_sync": "ignored"
+   }
+  },
+  {
+   "texto": "The problem wasn't the merchants. It was the money. Tomorrow: the coin that lasted seven hundred years.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "THE COIN THAT",
+     "LASTED 700 YEARS"
+    ],
+    "syncs": [
+     null,
+     "coin",
+     "seven"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "tomorrow"
+   }
+  }
+ ]
+}

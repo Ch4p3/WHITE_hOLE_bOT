@@ -1,0 +1,119 @@
+{
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ },
+ "velocidad": 0.95,
+ "pilar": "dinero",
+ "fecha": "2026-12-05",
+ "turno": "07:15",
+ "titulo": "Bitcoin just broke an indicator last seen in 2022 📉 #shorts",
+ "descripcion": "After dropping below $50,000 on December 4, 2026, Bitcoin fell below its network realized price (~$52k–$53k), pushing the MVRV ratio below 1.0 for the first time since early 2023. In 2022, MVRV also crossed below 1 and kept falling toward 0.82 before bottoming. Educational content, not financial advice.",
+ "hashtags": "#bitcoin #btc #mvrv #crypto #finance #markets #shorts",
+ "fuentes": [
+  "https://academy.glassnode.com/market/mvrv/mvrv-ratio",
+  "https://finance.yahoo.com/quote/BTC-USD/history/",
+  "https://bitcoinmagazine.com/"
+ ],
+ "escenas": [
+  {
+   "texto": "Bitcoin just broke an on-chain indicator that hasn't flashed red since twenty twenty two.",
+   "visual": {
+    "tipo": "title",
+    "pre": "on-chain alert",
+    "lines": [
+     "MVRV IN RED",
+     "LIKE 2022"
+    ],
+    "colors": [
+     "warm",
+     "white"
+    ],
+    "size": 150,
+    "sync": "red"
+   }
+  },
+  {
+   "texto": "By dropping below fifty thousand dollars, Bitcoin fell under its realized price: the average cost basis of all coins on the network, near fifty two thousand.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "SPOT PRICE",
+     "value": "< $50K",
+     "sub": "lowest since 2024",
+     "color": "warm",
+     "sync": "fifty"
+    },
+    "right": {
+     "label": "REALIZED PRICE",
+     "value": "~$52K",
+     "sub": "network cost basis",
+     "color": "blue",
+     "sync": "realized"
+    },
+    "badge": {
+     "top": "MVRV",
+     "bottom": "< 1",
+     "sync": "average"
+    }
+   }
+  },
+  {
+   "texto": "When price drops below that average cost, the MVRV ratio falls under one. The average holder just flipped from profit to loss.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "market value / realized value",
+    "word": "MVRV < 1",
+    "size": 210,
+    "color": "warm",
+    "sync": "MVRV",
+    "sub": "average holder is underwater",
+    "sub_sync": "loss"
+   }
+  },
+  {
+   "texto": "Does that mean the bottom is in? Not so fast: in twenty twenty two, MVRV broke one and kept dropping for months down to zero point eighty two.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Break-even line",
+      "value": 100,
+      "value_text": "1.00",
+      "color": "blue",
+      "sync": "broke"
+     },
+     {
+      "label": "2022 bear market low",
+      "value": 82,
+      "value_text": "0.82",
+      "color": "warm",
+      "sync": "eighty"
+     }
+    ],
+    "note": "below 1 shows pain, not the exact bottom",
+    "note_sync": "fast",
+    "note_color": "warm"
+   }
+  },
+  {
+   "texto": "Educational content, not financial advice. Do you think this is the bottom or lower? Comment BOTTOM or LOWER.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MVRV < 1:",
+     "BOTTOM OR",
+     "LOWER?"
+    ],
+    "syncs": [
+     "Educational",
+     "bottom",
+     "lower"
+    ],
+    "button": "COMMENT",
+    "button_sync": "Comment"
+   }
+  }
+ ]
+}

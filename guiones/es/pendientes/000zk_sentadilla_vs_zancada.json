@@ -1,0 +1,119 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Comparativas",
+ "pilar": "cuerpo",
+ "titulo": "¿Sentadilla o zancada: cuál trabaja más piernas y glúteos? 🦵",
+ "descripcion": "Según estudios de electromiografía (Sports Medicine 2020 y PLoS One 2020), tanto la sentadilla como la zancada activan fuerte los cuádriceps y el glúteo mayor, pero cada una tiene su ventaja: la sentadilla permite cargar más estable y profundo; la zancada exige más estabilidad a una pierna y activa fuerte el glúteo medio. ¿Cuál prefieres? 👇",
+ "hashtags": "#sentadillas #zancadas #piernas #gluteos #ejercicioencasa #WhiteHole #reels",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/32132843/",
+  "https://pubmed.ncbi.nlm.nih.gov/32236133/"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Sentadilla o zancada: cuál trabaja mejor tus piernas y glúteos si entrenas en casa?",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "OPCIÓN 1",
+     "value": "SENTADILLA",
+     "sub": "dos piernas",
+     "color": "blue",
+     "sync": "Sentadilla"
+    },
+    "right": {
+     "label": "OPCIÓN 2",
+     "value": "ZANCADA",
+     "sub": "una pierna",
+     "color": "warm",
+     "sync": "zancada"
+    },
+    "badge": {
+     "top": "PIERNAS",
+     "bottom": "VS",
+     "sync": "piernas"
+    }
+   }
+  },
+  {
+   "texto": "Los estudios de electromiografía muestran que ambas son brutales para cuádriceps, pero cambian en cómo exigen a la cadera.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "sentadilla",
+    "ritmo": 1.3,
+    "pastilla": "SENTADILLA",
+    "titulo": "BAJA PROFUNDO",
+    "titulo_sync": "ambas",
+    "sub": "más estable y fácil de cargar",
+    "sub_sync": "cuádriceps",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "cuádriceps"
+   }
+  },
+  {
+   "texto": "La sentadilla profunda te da estabilidad para hacer más volumen. La zancada trabaja una pierna a la vez y obliga al glúteo medio a estabilizar tu pelvis.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "zancada",
+    "ritmo": 1.35,
+    "pastilla": "ZANCADA",
+    "titulo": "ESTABILIDAD",
+    "titulo_sync": "zancada",
+    "sub": "activa glúteo medio y corrige desbalances",
+    "sub_sync": "estabilizar",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "glúteo"
+   }
+  },
+  {
+   "texto": "Si solo haces una, la zancada sin peso te exige más por pierna. Si combinas las dos: tres series de doce sentadillas y tres de diez zancadas por lado.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "COMBO EN CASA",
+    "titulo": "PIERNAS COMPLETAS",
+    "items": [
+     {
+      "texto": "Sentadillas profundas: 3 × 12",
+      "color": "blue",
+      "sync": "sentadillas"
+     },
+     {
+      "texto": "Zancadas por pierna: 3 × 10",
+      "color": "warm",
+      "sync": "zancadas"
+     },
+     {
+      "texto": "Descansa 60 s entre series",
+      "color": "blue",
+      "sync": "diez"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "¿Cuál te quema más las piernas? Escribe uno para sentadilla o dos para zancada, y guarda la rutina.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿CUÁL TE QUEMA MÁS?",
+    "titulo_size": 96,
+    "boton": "COMENTA 1 O 2",
+    "boton_sync": "Escribe"
+   }
+  }
+ ]
+}

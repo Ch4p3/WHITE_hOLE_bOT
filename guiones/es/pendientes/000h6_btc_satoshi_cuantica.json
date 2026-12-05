@@ -1,0 +1,132 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Tecnología y Cripto",
+ "pilar": "tech",
+ "fecha": "2026-12-05",
+ "turno": "19:15",
+ "titulo": "¿Congelar los Bitcoin de Satoshi? El plan contra la computación cuántica 🔐",
+ "descripcion": "Cerca de un tercio de todos los Bitcoin —incluidos ~1,1 millones atribuidos a Satoshi Nakamoto— tienen su clave pública expuesta en la blockchain. En 2026 nació el borrador BIP-361 (Jameson Lopp y coautores), que propone migrar a direcciones poscuánticas y desactivar firmas viejas tras unos 5 años. ¿Proteger la red o respetar la inmutabilidad? 👇",
+ "hashtags": "#bitcoin #satoshi #computacioncuantica #bip361 #tecnologia #WhiteHole #reels",
+ "fuentes": [
+  "https://bips.dev/361/"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Debería Bitcoin congelar las monedas de Satoshi para que no se las robe una computadora cuántica?",
+   "visual": {
+    "tipo": "title",
+    "pre": "el dilema de bitcoin",
+    "lines": [
+     "¿CONGELAR A",
+     "SATOSHI?"
+    ],
+    "colors": [
+     "warm",
+     "blue"
+    ],
+    "size": 150,
+    "sync": "congelar"
+   }
+  },
+  {
+   "texto": "Cerca del treinta y cuatro por ciento de todos los bitcoin, incluido el millón cien mil atribuidos a Satoshi, tienen su clave pública expuesta en la red.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "claves públicas expuestas",
+    "from": 0,
+    "to": 34,
+    "suffix": "%",
+    "color": "warm",
+    "sync": "treinta",
+    "label": "incluidos ~1.1M BTC de Satoshi",
+    "note": "direcciones antiguas en riesgo cuántico",
+    "note_sync": "expuesta"
+   }
+  },
+  {
+   "texto": "Una computadora cuántica futura podría usar el algoritmo de Shor para calcular la clave privada desde esa clave pública.",
+   "visual": {
+    "tipo": "card",
+    "title": "SHOR",
+    "tag": "algoritmo cuántico",
+    "panel": {
+     "label": "clave pública expuesta → riesgo de robo",
+     "progress": 0.85,
+     "color": "warm",
+     "value": "ECDSA EN RIESGO",
+     "sync": "Shor",
+     "value_sync": "privada"
+    }
+   }
+  },
+  {
+   "texto": "Por eso en dos mil veintiséis nació el borrador BIP tres seis uno: migrar a direcciones poscuánticas y, en unos cinco años, congelar las monedas que no se muevan.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "BORRADOR BIP-361",
+    "titulo": "EL PLAN EN 3 FASES",
+    "items": [
+     {
+      "texto": "Bloquear envíos a direcciones viejas",
+      "color": "blue",
+      "sync": "migrar"
+     },
+     {
+      "texto": "Congelar monedas sin migrar (~5 años)",
+      "color": "warm",
+      "sync": "cinco"
+     },
+     {
+      "texto": "Investigar rescate para dueños reales",
+      "color": "blue",
+      "sync": "monedas"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Esto partió a la comunidad en dos: congelarlas antes de un ataque, o respetar la regla sagrada de que nadie puede tocar tus bitcoin.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "SEGURIDAD",
+     "value": "CONGELAR",
+     "sub": "evitar robo cuántico",
+     "color": "warm",
+     "sync": "congelarlas"
+    },
+    "right": {
+     "label": "INMUTABILIDAD",
+     "value": "NO TOCAR",
+     "sub": "propiedad absoluta",
+     "color": "blue",
+     "sync": "regla"
+    }
+   }
+  },
+  {
+   "texto": "Es solo un borrador, pero define el futuro de la red. ¿Tú congelarías las monedas de Satoshi? Escribe SÍ o NO.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿CONGELARÍAS",
+     "LAS MONEDAS",
+     "DE SATOSHI?"
+    ],
+    "syncs": [
+     "congelarías",
+     "monedas",
+     "Satoshi"
+    ],
+    "button": "SÍ O NO",
+    "button_sync": "Escribe"
+   }
+  }
+ ]
+}

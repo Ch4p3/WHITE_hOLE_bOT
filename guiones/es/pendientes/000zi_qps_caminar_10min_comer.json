@@ -1,0 +1,107 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "¿Qué pasa si...?",
+ "pilar": "cuerpo",
+ "titulo": "¿Qué pasa si caminas 10 minutos después de comer? 🚶",
+ "descripcion": "Un metaanálisis en Sports Medicine (Buffey et al., 2022) encontró que caminar suave apenas 2 a 5 minutos después de comer ya reduce el pico de glucosa en sangre frente a quedarse sentado o solo de pie. Con 10 minutos suaves basta para activar los músculos de las piernas. ¿Lo haces después de almorzar? 👇",
+ "hashtags": "#caminar #salud #glucosa #habitos #ejercicio #WhiteHole #reels",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/35150499/",
+  "https://www.who.int/initiatives/behealthy/physical-activity"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasa en tu cuerpo si caminas solo diez minutos después de comer?",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monito",
+    "pose": "caminar",
+    "ritmo": 1.1,
+    "titulo": "10 MIN DESPUÉS",
+    "sub": "de cada comida",
+    "sub_sync": "comer"
+   }
+  },
+  {
+   "texto": "Un metaanálisis en Sports Medicine demostró que incluso dos a cinco minutos de caminata suave ya bajan el pico de azúcar en sangre.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monito",
+    "pose": "caminar",
+    "ritmo": 1.0,
+    "pastilla": "SPORTS MEDICINE",
+    "titulo": "BAJA EL PICO",
+    "titulo_sync": "bajan",
+    "sub": "desde 2 a 5 minutos",
+    "sub_sync": "cinco",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "caminata"
+   }
+  },
+  {
+   "texto": "No necesitas correr ni sudar: al mover las piernas, los músculos absorben glucosa de la sangre casi de inmediato.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "SENTADO",
+     "value": "PICO ALTO",
+     "sub": "más sueño después",
+     "color": "warm",
+     "sync": "correr"
+    },
+    "right": {
+     "label": "CAMINANDO",
+     "value": "PICO SUAVE",
+     "sub": "músculos activos",
+     "color": "blue",
+     "sync": "músculos"
+    }
+   }
+  },
+  {
+   "texto": "Y funcionó mucho mejor caminar suave que simplemente quedarse de pie sin moverse.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Quedarte de pie",
+      "value": 45,
+      "value_text": "ayuda poco",
+      "color": "blue",
+      "sync": "pie"
+     },
+     {
+      "label": "Caminar suave 10 min",
+      "value": 95,
+      "value_text": "mucho mejor",
+      "color": "warm",
+      "sync": "caminar"
+     }
+    ],
+    "note": "hábito simple después del almuerzo",
+    "note_sync": "mejor",
+    "note_color": "grey"
+   }
+  },
+  {
+   "texto": "Empieza hoy con diez minutos después del almuerzo. Si lo vas a probar, escribe HECHO y guárdalo.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "PRUÉBALO HOY",
+    "boton": "ESCRIBE HECHO",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

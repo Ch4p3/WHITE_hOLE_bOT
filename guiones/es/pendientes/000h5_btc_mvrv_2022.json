@@ -1,0 +1,121 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "El mercado hoy",
+ "pilar": "dinero",
+ "fecha": "2026-12-05",
+ "turno": "07:15",
+ "titulo": "Bitcoin rompió un indicador que no se ponía en rojo desde 2022 📉",
+ "descripcion": "Al caer por debajo de US$50.000 el 4 de diciembre de 2026, Bitcoin cruzó debajo de su precio realizado (~US$52.000–53.000) y el ratio MVRV bajó de 1 por primera vez desde inicios de 2023. En 2022 también bajó de 1 y siguió cayendo hasta ~0,82 antes de formar piso. Contenido educativo, no es recomendación financiera. ¿Piso o baja más? 👇",
+ "hashtags": "#bitcoin #btc #mvrv #criptomonedas #mercados #WhiteHole #reels",
+ "fuentes": [
+  "https://academy.glassnode.com/market/mvrv/mvrv-ratio",
+  "https://finance.yahoo.com/quote/BTC-USD/history/",
+  "https://bitcoinmagazine.com/"
+ ],
+ "escenas": [
+  {
+   "texto": "Bitcoin rompió un indicador que no se ponía en rojo desde dos mil veintidós.",
+   "visual": {
+    "tipo": "title",
+    "pre": "alerta on-chain",
+    "lines": [
+     "MVRV EN ROJO",
+     "COMO EN 2022"
+    ],
+    "colors": [
+     "warm",
+     "white"
+    ],
+    "size": 140,
+    "sync": "rojo"
+   }
+  },
+  {
+   "texto": "Al caer debajo de cincuenta mil dólares, bajó del precio realizado: el costo promedio de todos los bitcoin en la red, cerca de cincuenta y dos mil.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "PRECIO HOY",
+     "value": "< $50K",
+     "sub": "mínimo desde 2024",
+     "color": "warm",
+     "sync": "cincuenta"
+    },
+    "right": {
+     "label": "PRECIO REALIZADO",
+     "value": "~$52K",
+     "sub": "costo promedio red",
+     "color": "blue",
+     "sync": "realizado"
+    },
+    "badge": {
+     "top": "MVRV",
+     "bottom": "< 1",
+     "sync": "promedio"
+    }
+   }
+  },
+  {
+   "texto": "Cuando el precio cae debajo de ese costo, el indicador MVRV baja de uno. En promedio, el mercado pasó de ganancias a pérdidas.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "valor de mercado / valor realizado",
+    "word": "MVRV < 1",
+    "size": 210,
+    "color": "warm",
+    "sync": "MVRV",
+    "sub": "el promedio está en pérdidas",
+    "sub_sync": "pérdidas"
+   }
+  },
+  {
+   "texto": "¿Significa que ya tocó piso? Cuidado: en dos mil veintidós cruzó uno y siguió cayendo meses hasta cero coma ochenta y dos.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Cruce en rojo (punto de equilibrio)",
+      "value": 100,
+      "value_text": "1.00",
+      "color": "blue",
+      "sync": "cruzó"
+     },
+     {
+      "label": "Mínimo del bajista de 2022",
+      "value": 82,
+      "value_text": "0.82",
+      "color": "warm",
+      "sync": "ochenta"
+     }
+    ],
+    "note": "cruzar 1 no garantiza el piso exacto",
+    "note_sync": "Cuidado",
+    "note_color": "warm"
+   }
+  },
+  {
+   "texto": "Sirve para medir cuánto duele el mercado, no para adivinar el día exacto. Educativo, no es recomendación. ¿Piso o baja más? Escribe PISO o BAJA.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MVRV < 1:",
+     "¿PISO O",
+     "BAJA MÁS?"
+    ],
+    "syncs": [
+     "medir",
+     "PISO",
+     "BAJA"
+    ],
+    "button": "PISO O BAJA",
+    "button_sync": "Escribe"
+   }
+  }
+ ]
+}

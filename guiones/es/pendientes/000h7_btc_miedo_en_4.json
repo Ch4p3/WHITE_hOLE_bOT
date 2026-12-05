@@ -1,0 +1,114 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "El mercado hoy",
+ "pilar": "dinero",
+ "fecha": "2026-12-06",
+ "turno": "19:15",
+ "titulo": "Miedo en 4 de 100: por qué cayó Bitcoin esta semana 📉",
+ "descripcion": "Bitcoin rompió los US$50.000 y el índice Fear & Greed de CoinMarketCap tocó 4/100 (mínimo histórico), mientras Alternative.me marcó 6. Tres presiones se juntaron: salidas de ETFs spot, tensión ante la reunión de la Fed (9 dic) y liquidaciones + ruido por seguridad cuántica. Contenido educativo, no es asesoría financiera. 👇",
+ "hashtags": "#bitcoin #btc #miedoextremo #criptomonedas #economia #WhiteHole #reels",
+ "fuentes": [
+  "https://coinmarketcap.com/charts/fear-and-greed-index/",
+  "https://alternative.me/crypto/fear-and-greed-index/",
+  "https://www.federalreserve.gov/newsevents/2026-december.htm"
+ ],
+ "escenas": [
+  {
+   "texto": "El miedo en cripto tocó cuatro sobre cien, el nivel más bajo de su historia. ¿Por qué cayó tanto Bitcoin esta semana?",
+   "visual": {
+    "tipo": "counter",
+    "pre": "Fear & Greed · CoinMarketCap",
+    "from": 50,
+    "to": 4,
+    "suffix": "/100",
+    "color": "warm",
+    "sync": "cuatro",
+    "label": "MIEDO EXTREMO",
+    "note": "mínimo histórico del índice",
+    "note_sync": "historia"
+   }
+  },
+  {
+   "texto": "No fue una sola causa, fueron tres golpes juntos: salidas fuertes de fondos ETF, nervios por la decisión de la Reserva Federal y liquidaciones en cadena.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "3 GOLPES JUNTOS",
+    "titulo": "¿POR QUÉ CAYÓ BTC?",
+    "items": [
+     {
+      "texto": "Salidas fuertes en ETFs spot",
+      "color": "warm",
+      "sync": "ETF"
+     },
+     {
+      "texto": "Tensión antes de la Fed (9 dic)",
+      "color": "warm",
+      "sync": "Federal"
+     },
+     {
+      "texto": "Liquidaciones + miedo cuántico",
+      "color": "blue",
+      "sync": "liquidaciones"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Cuando todos entran en pánico a la vez, el precio ya cayó más de sesenta por ciento desde su máximo histórico.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "caída desde máximos",
+    "word": "−60 %",
+    "size": 240,
+    "color": "warm",
+    "sync": "sesenta",
+    "sub": "y el índice Alternative.me bajó a 6",
+    "sub_sync": "máximo"
+   }
+  },
+  {
+   "texto": "Ojo con la trampa: el miedo extremo suele aparecer en grandes descuentos, pero en dos mil veintidós duró semanas mientras el precio seguía bajando.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "LO QUE PARECE",
+     "value": "PISO YA",
+     "sub": "rebote inmediato",
+     "color": "blue",
+     "sync": "descuentos"
+    },
+    "right": {
+     "label": "LO QUE PASÓ EN 2022",
+     "value": "SEMANAS",
+     "sub": "de miedo extremo",
+     "color": "warm",
+     "sync": "semanas"
+    }
+   }
+  },
+  {
+   "texto": "Contenido educativo, no es asesoría financiera. Con el miedo en cuatro, ¿compras o esperas? Escribe COMPRO o ESPERO.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MIEDO EN 4/100",
+     "¿COMPRAS O",
+     "ESPERAS?"
+    ],
+    "syncs": [
+     "cuatro",
+     "compras",
+     "esperas"
+    ],
+    "button": "¿COMPRAS?",
+    "button_sync": "Escribe"
+   }
+  }
+ ]
+}

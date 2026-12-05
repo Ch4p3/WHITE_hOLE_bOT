@@ -1,0 +1,104 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Rutinas",
+ "pilar": "cuerpo",
+ "titulo": "El error que te frena los glúteos en el puente 🍑",
+ "descripcion": "¿Sientes más atrás del muslo que los glúteos al hacer puente? Un estudio de electromiografía (Lehecka et al., 2017) mostró que con la rodilla a 90° (pies lejos) los isquiotibiales se disparan, mientras que acercando los pies (~135° de flexión) baja mucho la carga del isquio y se mantiene alta la activación del glúteo. Prueba 3 × 15 con pausa de 2 s arriba. 👇",
+ "hashtags": "#gluteos #puentedegluteo #rutinaencasa #fitness #WhiteHole #reels",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/28900560/"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Haces puentes de glúteo y sientes más atrás del muslo que la cola? Estás cometiendo este error.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "puente",
+    "ritmo": 1.4,
+    "titulo": "¿SIENTES EL MUSLO?",
+    "sub": "corrige tus pies",
+    "sub_sync": "error"
+   }
+  },
+  {
+   "texto": "Un estudio de electromiografía mostró que con los pies lejos, a noventa grados, los isquiotibiales hacen casi todo el esfuerzo y hasta acalambran.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "PIES LEJOS (90°)",
+     "value": "ISQUIOS",
+     "sub": "se carga el muslo",
+     "color": "warm",
+     "sync": "noventa"
+    },
+    "right": {
+     "label": "PIES CERCA (135°)",
+     "value": "GLÚTEOS",
+     "sub": "mejor enfoque",
+     "color": "blue",
+     "sync": "esfuerzo"
+    }
+   }
+  },
+  {
+   "texto": "Al acercar un poco los talones hacia la cadera, la activación del isquio cae fuerte y el glúteo se lleva el trabajo principal.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "puente",
+    "ritmo": 1.5,
+    "pastilla": "AJUSTE CLAVE",
+    "titulo": "ACERCA TALONES",
+    "titulo_sync": "talones",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "glúteo"
+   }
+  },
+  {
+   "texto": "Hazlo así: talones cerca, puntas ligeramente hacia afuera, sube apretando y sostén dos segundos arriba. Tres series de quince con cuarenta segundos de descanso.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "RUTINA EN CASA",
+    "titulo": "PUENTE PERFECTO",
+    "items": [
+     {
+      "texto": "Talones cerca y puntas algo afuera",
+      "color": "blue",
+      "sync": "talones"
+     },
+     {
+      "texto": "Pausa de 2 segundos arriba",
+      "color": "warm",
+      "sync": "segundos"
+     },
+     {
+      "texto": "3 series × 15 · 40 s de descanso",
+      "color": "blue",
+      "sync": "quince"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Guárdalo para tu próxima rutina y comenta GLÚTEOS si quieres el nivel dos a una pierna.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "¿QUIERES NIVEL 2?",
+    "boton": "COMENTA GLÚTEOS",
+    "boton_sync": "comenta"
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Rutinas",
+ "pilar": "cuerpo",
+ "titulo": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
+ "descripcion": "Pasar horas sentado apaga glúteos y sobrecarga la zona lumbar. Revisiones clínicas (Smrcina et al., 2022) y guías de la OMS coinciden: combinar activación de glúteos, estabilidad del core y movimiento suave ayuda a aliviar el dolor lumbar inespecífico. Si tienes dolor agudo o que baja a la pierna, consulta a un médico. 👇",
+ "hashtags": "#dolordeespalda #postura #rutinaencasa #salud #oficina #WhiteHole #reels",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/35949382/",
+  "https://www.who.int/initiatives/behealthy/physical-activity"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Te duele la espalda baja por pasar horas sentado? Haz esta rutina de cinco minutos sin pesas.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "cansado",
+    "titulo": "¿DOLOR LUMBAR?",
+    "sub": "5 minutos en casa",
+    "sub_sync": "minutos"
+   }
+  },
+  {
+   "texto": "Uno: puente de glúteo. Doce repeticiones lentas para despertar los glúteos y quitarle carga a tu zona lumbar.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "puente",
+    "ritmo": 1.5,
+    "pastilla": "EJERCICIO 1",
+    "titulo": "PUENTE DE GLÚTEO",
+    "titulo_sync": "puente",
+    "sub": "12 repeticiones lentas",
+    "sub_sync": "Doce",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "glúteos"
+   }
+  },
+  {
+   "texto": "Dos: plancha corta de veinte a treinta segundos. Activa el abdomen profundo para darle soporte a tu columna.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "plancha",
+    "pastilla": "EJERCICIO 2",
+    "titulo": "PLANCHA CORTA",
+    "titulo_sync": "plancha",
+    "sub": "20 a 30 segundos",
+    "sub_sync": "treinta",
+    "brillo": [
+     "abdomen"
+    ],
+    "brillo_sync": "abdomen"
+   }
+  },
+  {
+   "texto": "Tres: camina tres minutos por tu casa. Las guías médicas muestran que moverte seguido vence al reposo en cama.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "caminar",
+    "ritmo": 1.1,
+    "pastilla": "EJERCICIO 3",
+    "titulo": "CAMINA 3 MIN",
+    "titulo_sync": "camina",
+    "sub": "moverse > quedarse quieto",
+    "sub_sync": "moverte"
+   }
+  },
+  {
+   "texto": "Si el dolor es agudo o baja a la pierna, ve al médico. Guárdalo y escribe ESPALDA si trabajas sentado.",
+   "visual": {
+    "tipo": "monito",
+    "personaje": "monita",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "GUÁRDALO PARA HOY",
+    "boton": "ESCRIBE ESPALDA",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

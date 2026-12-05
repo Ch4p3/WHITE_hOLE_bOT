@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-04 22:43 UTC",
+ "generado": "2026-12-05 08:24 UTC",
  "facebook": [
+  {
+   "id": "2268474467420381",
+   "tipo": "video_reels",
+   "fecha": "2026-12-05T06:18:10+0000",
+   "duracion": 80.5,
+   "texto": "Bitcoin cayó a US$44.500: qué rompió, por qué cayó y los 3 niveles clave 📉",
+   "link": "/reel/2268474467420381/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1832090964568903",
+   "tipo": "video_reels",
+   "fecha": "2026-12-05T00:12:00+0000",
+   "duracion": 69.9,
+   "texto": "Google por dentro (3/3): ¿va ganando la IA? ¿Está cara su acción? 🏆",
+   "link": "/reel/1832090964568903/",
+   "metricas": {
+    "post_video_avg_time_watched": 5690,
+    "post_video_view_time": 1200720,
+    "blue_reels_play_count": 211,
+    "fb_reels_total_plays": 223,
+    "fb_reels_replay_count": 12,
+    "post_video_followers": 1
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1003838626132114",
    "tipo": "video_reels",
@@ -9,11 +45,11 @@
    "texto": "Bitcoin no para: tocó US$50.100, lo más bajo desde 2024 📉",
    "link": "/reel/1003838626132114/",
    "metricas": {
-    "post_video_avg_time_watched": 32156,
-    "post_video_view_time": 64313,
-    "blue_reels_play_count": 2,
-    "fb_reels_total_plays": 4,
-    "fb_reels_replay_count": 2,
+    "post_video_avg_time_watched": 28241,
+    "post_video_view_time": 197690,
+    "blue_reels_play_count": 7,
+    "fb_reels_total_plays": 11,
+    "fb_reels_replay_count": 4,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -27,10 +63,10 @@
    "texto": "Pena de muerte por cobrar caro 🏛️ (Cómo cayó Roma 3/6)",
    "link": "/reel/1710685763924851/",
    "metricas": {
-    "post_video_avg_time_watched": 6707,
-    "post_video_view_time": 1489055,
-    "blue_reels_play_count": 222,
-    "fb_reels_total_plays": 242,
+    "post_video_avg_time_watched": 6678,
+    "post_video_view_time": 1489326,
+    "blue_reels_play_count": 223,
+    "fb_reels_total_plays": 243,
     "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
@@ -81,10 +117,10 @@
    "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉",
    "link": "/reel/2089750408392857/",
    "metricas": {
-    "post_video_avg_time_watched": 7352,
-    "post_video_view_time": 1654295,
-    "blue_reels_play_count": 226,
-    "fb_reels_total_plays": 250,
+    "post_video_avg_time_watched": 7302,
+    "post_video_view_time": 1657619,
+    "blue_reels_play_count": 227,
+    "fb_reels_total_plays": 251,
     "fb_reels_replay_count": 24,
     "post_video_followers": 1
    },
@@ -135,10 +171,10 @@
    "texto": "Bitcoin en diciembre: los niveles que importan 📊 (parte 2)",
    "link": "/reel/2334204197425837/",
    "metricas": {
-    "post_video_avg_time_watched": 6198,
-    "post_video_view_time": 1270730,
-    "blue_reels_play_count": 205,
-    "fb_reels_total_plays": 211,
+    "post_video_avg_time_watched": 6195,
+    "post_video_view_time": 1276278,
+    "blue_reels_play_count": 206,
+    "fb_reels_total_plays": 212,
     "fb_reels_replay_count": 6,
     "post_video_followers": 0
    },
@@ -513,10 +549,10 @@
    "texto": "¿Qué le pasa a tu cuerpo si haces 20 flexiones al día? (según la ciencia)",
    "link": "/reel/1842749973679550/",
    "metricas": {
-    "post_video_avg_time_watched": 15371,
-    "post_video_view_time": 3120494,
-    "blue_reels_play_count": 203,
-    "fb_reels_total_plays": 205,
+    "post_video_avg_time_watched": 15297,
+    "post_video_view_time": 3120687,
+    "blue_reels_play_count": 204,
+    "fb_reels_total_plays": 206,
     "fb_reels_replay_count": 2,
     "post_video_followers": 0
    },
@@ -568,9 +604,9 @@
    "link": "/reel/1507517358237141/",
    "metricas": {
     "post_video_avg_time_watched": 7321,
-    "post_video_view_time": 36682659,
-    "blue_reels_play_count": 5010,
-    "fb_reels_total_plays": 5587,
+    "post_video_view_time": 36692868,
+    "blue_reels_play_count": 5012,
+    "fb_reels_total_plays": 5589,
     "fb_reels_replay_count": 577,
     "post_video_followers": 7
    },
@@ -585,10 +621,10 @@
    "texto": "¿Qué pasa si caminas 30 minutos al día? 🚶",
    "link": "/reel/1751141113387691/",
    "metricas": {
-    "post_video_avg_time_watched": 7439,
-    "post_video_view_time": 37584241,
-    "blue_reels_play_count": 5052,
-    "fb_reels_total_plays": 5577,
+    "post_video_avg_time_watched": 7446,
+    "post_video_view_time": 37633136,
+    "blue_reels_play_count": 5054,
+    "fb_reels_total_plays": 5579,
     "fb_reels_replay_count": 525,
     "post_video_followers": 11
    },
@@ -739,10 +775,10 @@
    "texto": "Nvidia onda por onda, PARTE 1: ¿la caída respetó a Elliott? 📉",
    "link": "/reel/1329851475933666/",
    "metricas": {
-    "post_video_avg_time_watched": 11104,
-    "post_video_view_time": 14880165,
-    "blue_reels_play_count": 1340,
-    "fb_reels_total_plays": 1455,
+    "post_video_avg_time_watched": 11088,
+    "post_video_view_time": 14880802,
+    "blue_reels_play_count": 1342,
+    "fb_reels_total_plays": 1457,
     "fb_reels_replay_count": 115,
     "post_video_followers": 1
    },
@@ -757,10 +793,10 @@
    "texto": "Ondas de Elliott explicadas en 60 segundos 📈 (5 + 3)",
    "link": "/reel/1016616884179032/",
    "metricas": {
-    "post_video_avg_time_watched": 29227,
-    "post_video_view_time": 175367,
-    "blue_reels_play_count": 6,
-    "fb_reels_total_plays": 9,
+    "post_video_avg_time_watched": 25353,
+    "post_video_view_time": 177473,
+    "blue_reels_play_count": 7,
+    "fb_reels_total_plays": 10,
     "fb_reels_replay_count": 3,
     "post_video_followers": 0
    },
@@ -1058,6 +1094,40 @@
  ],
  "instagram": [
   {
+   "id": "18124033481079980",
+   "fecha": "2026-12-05T06:20:09+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin cayó a US$44.500: qué rompió, por qué cayó y los 3 niveles clave 📉\n\nAnálisis completo de la caída de Bitcoin a US$44.541 (mínimo del",
+   "likes": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgjnrbBMWfa/",
+   "metricas": {
+    "views": 150,
+    "reach": 126,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 19457
+   }
+  },
+  {
+   "id": "18145044094615641",
+   "fecha": "2026-12-05T00:14:01+0000",
+   "tipo": "REELS",
+   "texto": "Google por dentro (3/3): ¿va ganando la IA? ¿Está cara su acción? 🏆\n\nLas 7 magníficas por dentro · Google, parte 3 de 3: ¿va ganando la carr",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dgi9yGfIM5r/",
+   "metricas": {
+    "views": 24,
+    "reach": 17,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 129991
+   }
+  },
+  {
    "id": "17915311674665858",
    "fecha": "2026-12-04T21:16:10+0000",
    "tipo": "REELS",
@@ -1066,12 +1136,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgipdnssWVZ/",
    "metricas": {
-    "views": 138,
-    "reach": 111,
+    "views": 146,
+    "reach": 114,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 12766
+    "ig_reels_avg_watch_time": 12865
    }
   },
   {
@@ -1079,16 +1149,16 @@
    "fecha": "2026-12-04T18:21:59+0000",
    "tipo": "REELS",
    "texto": "Pena de muerte por cobrar caro 🏛️ (Cómo cayó Roma 3/6)\n\nCómo cayó Roma, capítulo 3 de 6: El remedio que salió mal. Serie corta: un capítulo ",
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgiVgqdMYgE/",
    "metricas": {
-    "views": 4,
-    "reach": 3,
+    "views": 21,
+    "reach": 21,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 14542
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7710
    }
   },
   {
@@ -1100,12 +1170,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgiAPC-qeWx/",
    "metricas": {
-    "views": 116,
-    "reach": 110,
+    "views": 122,
+    "reach": 116,
     "saved": 1,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 7768
+    "ig_reels_avg_watch_time": 7628
    }
   },
   {
@@ -1113,23 +1183,25 @@
    "fecha": "2026-12-04T12:30:14+0000",
    "tipo": "REELS",
    "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪\n\nLa escalera para llegar a tu primera flexión: pared, manos en una mesa, rodillas y norm",
-   "likes": 10,
-   "comentarios": 3,
+   "likes": 36,
+   "comentarios": 4,
    "link": "https://www.instagram.com/reel/DghtRSLoB8S/",
    "metricas": {
-    "views": 340,
-    "reach": 289,
-    "saved": 3,
-    "shares": 1,
-    "total_interactions": 18,
-    "ig_reels_avg_watch_time": 9537
+    "views": 1149,
+    "reach": 1027,
+    "saved": 8,
+    "shares": 3,
+    "total_interactions": 52,
+    "ig_reels_avg_watch_time": 7338
    },
    "lista_comentarios": [
     {
      "id": "18136060222667327",
      "usuario": "algis_072010",
      "texto": "Aja pero la técnica tiene q ser la del vídeo 🤔",
-     "respuestas": []
+     "respuestas": [
+      "whi.tehole1: ¡Buen punto! 👀 No, en la flexión real los codos van hacia atrás (unos 45° respecto al cuerpo), nunca hacia adelante. Fue un error de la animación en este video que ya corregimos para los próximos. La progresión (pared → mesa → rodillas → piso) sí es tal cual 💪"
+     ]
     },
     {
      "id": "18357429349249274",
@@ -1150,12 +1222,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dghs4UzBCHa/",
    "metricas": {
-    "views": 119,
-    "reach": 85,
-    "saved": 1,
+    "views": 169,
+    "reach": 150,
+    "saved": 2,
     "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 11466
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 12082
    }
   },
   {
@@ -1172,7 +1244,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 16222
+    "ig_reels_avg_watch_time": 16144
    },
    "lista_comentarios": [
     {
@@ -1195,12 +1267,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgfbXnHtCWu/",
    "metricas": {
-    "views": 535,
-    "reach": 475,
+    "views": 536,
+    "reach": 476,
     "saved": 1,
     "shares": 0,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 12776
+    "ig_reels_avg_watch_time": 12750
    }
   },
   {
@@ -1229,12 +1301,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgfIJbPzSni/",
    "metricas": {
-    "views": 239,
+    "views": 240,
     "reach": 212,
     "saved": 1,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 15609
+    "ig_reels_avg_watch_time": 15557
    }
   },
   {
@@ -2141,14 +2213,14 @@
  ],
  "youtube": [
   {
-   "id": "u4NEKs-_rM0",
-   "titulo": "Death penalty for high prices 🏛️ (How Rome Fell 3/6) #shorts",
-   "fecha": "2026-12-04T18:19:50Z",
-   "duracion": "PT52S",
+   "id": "BOjF8PQYYjo",
+   "titulo": "BTC vs ETH vs SOL: which one held up best in the crash? 📉 #shorts",
+   "fecha": "2026-12-05T00:11:15Z",
+   "duracion": "PT47S",
    "estado": "public",
    "programado": null,
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 50,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -2158,7 +2230,7 @@
    "duracion": "PT41S",
    "estado": "public",
    "programado": null,
-   "vistas": 31,
+   "vistas": 55,
    "likes": 1,
    "comentarios": 0
   },
@@ -2169,7 +2241,7 @@
    "duracion": "PT36S",
    "estado": "public",
    "programado": null,
-   "vistas": 27,
+   "vistas": 30,
    "likes": 0,
    "comentarios": 0
   },
@@ -2180,7 +2252,7 @@
    "duracion": "PT52S",
    "estado": "public",
    "programado": null,
-   "vistas": 5,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0
   },
@@ -2191,7 +2263,7 @@
    "duracion": "PT31S",
    "estado": "public",
    "programado": null,
-   "vistas": 16,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0
   },
@@ -2257,7 +2329,7 @@
    "duracion": "PT37S",
    "estado": "public",
    "programado": null,
-   "vistas": 383,
+   "vistas": 384,
    "likes": 9,
    "comentarios": 0
   },
@@ -2488,7 +2560,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 969,
+   "vistas": 974,
    "likes": 17,
    "comentarios": 0
   },
@@ -2576,7 +2648,7 @@
    "duracion": "PT43S",
    "estado": "public",
    "programado": null,
-   "vistas": 1265,
+   "vistas": 1266,
    "likes": 19,
    "comentarios": 0
   },
@@ -2715,16 +2787,16 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 34,
-  "fan_count": 34
+  "followers_count": 35,
+  "fan_count": 35
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
-  "followers_count": 48,
-  "media_count": 65
+  "followers_count": 49,
+  "media_count": 67
  },
  "youtube_canal": {
-  "viewCount": "13282",
+  "viewCount": "13358",
   "subscriberCount": "26",
   "hiddenSubscriberCount": false,
   "videoCount": "52"

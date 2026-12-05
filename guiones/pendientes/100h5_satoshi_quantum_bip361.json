@@ -1,0 +1,132 @@
+{
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ },
+ "velocidad": 0.95,
+ "pilar": "tech",
+ "fecha": "2026-12-05",
+ "turno": "19:15",
+ "titulo": "Should Bitcoin freeze Satoshi's coins before quantum computers? 🔐 #shorts",
+ "descripcion": "Roughly 34% of Bitcoin's supply—including ~1.1 million BTC linked to Satoshi Nakamoto—has exposed public keys on-chain. In 2026, Jameson Lopp and co-authors drafted BIP-361, proposing a post-quantum migration and a 5-year sunset that would freeze unmigrated coins. Security vs. immutability: where do you stand?",
+ "hashtags": "#bitcoin #satoshi #quantumcomputing #bip361 #crypto #tech #shorts",
+ "fuentes": [
+  "https://bips.dev/361/"
+ ],
+ "escenas": [
+  {
+   "texto": "Should Bitcoin freeze Satoshi Nakamoto's coins before a quantum computer steals them?",
+   "visual": {
+    "tipo": "title",
+    "pre": "bitcoin's biggest dilemma",
+    "lines": [
+     "FREEZE",
+     "SATOSHI'S",
+     "BITCOIN?"
+    ],
+    "colors": [
+     "warm",
+     "white",
+     "blue"
+    ],
+    "size": 145,
+    "sync": "freeze"
+   }
+  },
+  {
+   "texto": "About thirty four percent of all Bitcoin, including Satoshi's one point one million coins, have exposed public keys on the blockchain.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "exposed public keys on-chain",
+    "from": 0,
+    "to": 34,
+    "suffix": "%",
+    "color": "warm",
+    "sync": "thirty",
+    "label": "including ~1.1M Satoshi BTC",
+    "note": "vulnerable to future quantum attacks",
+    "note_sync": "exposed"
+   }
+  },
+  {
+   "texto": "A powerful enough quantum computer could run Shor's algorithm to derive the private key from that public key.",
+   "visual": {
+    "tipo": "card",
+    "title": "SHOR",
+    "tag": "quantum algorithm",
+    "panel": {
+     "label": "exposed public key → private key risk",
+     "progress": 0.85,
+     "color": "warm",
+     "value": "ECDSA AT RISK",
+     "sync": "Shor",
+     "value_sync": "private"
+    }
+   }
+  },
+  {
+   "texto": "So in twenty twenty six, developers drafted BIP three sixty one: move to quantum-safe addresses, and freeze unmigrated coins after five years.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "DRAFT BIP-361",
+    "titulo": "THE 5-YEAR SUNSET",
+    "items": [
+     {
+      "texto": "Block sends to legacy addresses",
+      "color": "blue",
+      "sync": "addresses"
+     },
+     {
+      "texto": "Freeze unmigrated coins (~5 yrs)",
+      "color": "warm",
+      "sync": "five"
+     },
+     {
+      "texto": "Explore recovery for real owners",
+      "color": "blue",
+      "sync": "freeze"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The community is split in two: freeze them before a heist, or never break Bitcoin's rule that nobody can touch your coins.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "SECURITY",
+     "value": "FREEZE",
+     "sub": "stop a quantum heist",
+     "color": "warm",
+     "sync": "freeze"
+    },
+    "right": {
+     "label": "IMMUTABILITY",
+     "value": "NO TOUCH",
+     "sub": "absolute ownership",
+     "color": "blue",
+     "sync": "rule"
+    }
+   }
+  },
+  {
+   "texto": "It's still just a draft, but it could decide Bitcoin's future. Would you freeze Satoshi's coins? Comment YES or NO.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "WOULD YOU",
+     "FREEZE",
+     "SATOSHI'S BTC?"
+    ],
+    "syncs": [
+     "freeze",
+     "Satoshi",
+     "coins"
+    ],
+    "button": "YES OR NO",
+    "button_sync": "Comment"
+   }
+  }
+ ]
+}

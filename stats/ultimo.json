@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-05 18:23 UTC",
+ "generado": "2026-12-06 00:33 UTC",
  "facebook": [
+  {
+   "id": "963867433324312",
+   "tipo": "video_reels",
+   "fecha": "2026-12-06T00:11:16+0000",
+   "duracion": 46.2,
+   "texto": "¿Congelar los Bitcoin de Satoshi? El plan contra la computación cuántica 🔐",
+   "link": "/reel/963867433324312/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 114,
+    "fb_reels_total_plays": 122,
+    "fb_reels_replay_count": 8,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "2026355364707217",
+   "tipo": "video_reels",
+   "fecha": "2026-12-05T21:15:46+0000",
+   "duracion": 34.133,
+   "texto": "A los 90 años ganaron 174 % de fuerza en 8 semanas 💪",
+   "link": "/reel/2026355364707217/",
+   "metricas": {
+    "post_video_avg_time_watched": 6151,
+    "post_video_view_time": 1494837,
+    "blue_reels_play_count": 249,
+    "fb_reels_total_plays": 273,
+    "fb_reels_replay_count": 24,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "1181293337885747",
    "tipo": "video_reels",
@@ -9,14 +45,14 @@
    "texto": "La moneda que duró 700 años 🪙 (Cómo cayó Roma 4/6)",
    "link": "/reel/1181293337885747/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 1,
-    "fb_reels_total_plays": 1,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
+    "post_video_avg_time_watched": 9068,
+    "post_video_view_time": 1804630,
+    "blue_reels_play_count": 199,
+    "fb_reels_total_plays": 228,
+    "fb_reels_replay_count": 29,
+    "post_video_followers": 1
    },
-   "likes": 0,
+   "likes": 2,
    "comentarios": 0
   },
   {
@@ -27,11 +63,11 @@
    "texto": "¿Cuántas series por semana para que crezca el músculo? 📊",
    "link": "/reel/2628869200927531/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
+    "post_video_avg_time_watched": 8686,
+    "post_video_view_time": 312719,
+    "blue_reels_play_count": 36,
+    "fb_reels_total_plays": 41,
+    "fb_reels_replay_count": 5,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -45,10 +81,10 @@
    "texto": "Rutina de cuerpo completo en casa: 4 ejercicios, unos 15 minutos 🏠",
    "link": "/reel/1911969723550270/",
    "metricas": {
-    "post_video_avg_time_watched": 4341,
-    "post_video_view_time": 1002974,
-    "blue_reels_play_count": 232,
-    "fb_reels_total_plays": 252,
+    "post_video_avg_time_watched": 4349,
+    "post_video_view_time": 1017696,
+    "blue_reels_play_count": 234,
+    "fb_reels_total_plays": 254,
     "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
@@ -63,10 +99,10 @@
    "texto": "Bitcoin cayó a US$44.500: qué rompió, por qué cayó y los 3 niveles clave 📉",
    "link": "/reel/2268474467420381/",
    "metricas": {
-    "post_video_avg_time_watched": 484,
-    "post_video_view_time": 484,
-    "blue_reels_play_count": 1,
-    "fb_reels_total_plays": 1,
+    "post_video_avg_time_watched": 3407,
+    "post_video_view_time": 6814,
+    "blue_reels_play_count": 2,
+    "fb_reels_total_plays": 2,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -99,10 +135,10 @@
    "texto": "Bitcoin no para: tocó US$50.100, lo más bajo desde 2024 📉",
    "link": "/reel/1003838626132114/",
    "metricas": {
-    "post_video_avg_time_watched": 32489,
-    "post_video_view_time": 259916,
-    "blue_reels_play_count": 8,
-    "fb_reels_total_plays": 13,
+    "post_video_avg_time_watched": 29178,
+    "post_video_view_time": 262608,
+    "blue_reels_play_count": 9,
+    "fb_reels_total_plays": 14,
     "fb_reels_replay_count": 5,
     "post_video_followers": 0
    },
@@ -675,10 +711,10 @@
    "texto": "¿Qué pasa si caminas 30 minutos al día? 🚶",
    "link": "/reel/1751141113387691/",
    "metricas": {
-    "post_video_avg_time_watched": 7441,
-    "post_video_view_time": 37636980,
-    "blue_reels_play_count": 5058,
-    "fb_reels_total_plays": 5583,
+    "post_video_avg_time_watched": 7445,
+    "post_video_view_time": 37674143,
+    "blue_reels_play_count": 5060,
+    "fb_reels_total_plays": 5585,
     "fb_reels_replay_count": 525,
     "post_video_followers": 11
    },
@@ -847,10 +883,10 @@
    "texto": "Ondas de Elliott explicadas en 60 segundos 📈 (5 + 3)",
    "link": "/reel/1016616884179032/",
    "metricas": {
-    "post_video_avg_time_watched": 25353,
-    "post_video_view_time": 177473,
-    "blue_reels_play_count": 7,
-    "fb_reels_total_plays": 10,
+    "post_video_avg_time_watched": 22248,
+    "post_video_view_time": 177991,
+    "blue_reels_play_count": 8,
+    "fb_reels_total_plays": 11,
     "fb_reels_replay_count": 3,
     "post_video_followers": 0
    },
@@ -1148,20 +1184,54 @@
  ],
  "instagram": [
   {
+   "id": "18119522210332436",
+   "fecha": "2026-12-06T00:13:43+0000",
+   "tipo": "REELS",
+   "texto": "¿Congelar los Bitcoin de Satoshi? El plan contra la computación cuántica 🔐\n\nCerca de un tercio de todos los Bitcoin —incluidos ~1,1 millones",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DglijrWKcQr/",
+   "metricas": {
+    "views": 1,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 41789
+   }
+  },
+  {
+   "id": "17960643870294174",
+   "fecha": "2026-12-05T21:16:54+0000",
+   "tipo": "REELS",
+   "texto": "A los 90 años ganaron 174 % de fuerza en 8 semanas 💪\n\nEn 1990, diez residentes de un hogar de cuidado en Boston, de unos 90 años, entrenaron",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DglOT4tBMQt/",
+   "metricas": {
+    "views": 10,
+    "reach": 8,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6577
+   }
+  },
+  {
    "id": "18103052519653812",
    "fecha": "2026-12-05T18:20:22+0000",
    "tipo": "REELS",
    "texto": "La moneda que duró 700 años 🪙 (Cómo cayó Roma 4/6)\n\nCómo cayó Roma, capítulo 4 de 6: La moneda que duró 700 años. Serie corta: un capítulo c",
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgk6I0HxMsP/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 31,
+    "reach": 30,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4474
    }
   },
   {
@@ -1169,16 +1239,16 @@
    "fecha": "2026-12-05T15:16:07+0000",
    "tipo": "REELS",
    "texto": "¿Cuántas series por semana para que crezca el músculo? 📊\n\nUna revisión de estudios: cada serie semanal extra sumó un poco de crecimiento (≈0",
-   "likes": 1,
+   "likes": 2,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgklARECyiX/",
    "metricas": {
-    "views": 127,
-    "reach": 108,
+    "views": 129,
+    "reach": 111,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 10271
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 10439
    }
   },
   {
@@ -1190,12 +1260,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgkRrBgN43X/",
    "metricas": {
-    "views": 110,
-    "reach": 107,
+    "views": 112,
+    "reach": 109,
     "saved": 2,
     "shares": 1,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 5357
+    "ig_reels_avg_watch_time": 5262
    }
   },
   {
@@ -1224,12 +1294,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgi9yGfIM5r/",
    "metricas": {
-    "views": 38,
-    "reach": 29,
+    "views": 44,
+    "reach": 35,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 80116
+    "ig_reels_avg_watch_time": 68008
    }
   },
   {
@@ -1258,12 +1328,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgiVgqdMYgE/",
    "metricas": {
-    "views": 41,
-    "reach": 38,
+    "views": 42,
+    "reach": 40,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6034
+    "ig_reels_avg_watch_time": 5792
    }
   },
   {
@@ -1801,12 +1871,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgVIQMRhO5U/",
    "metricas": {
-    "views": 1165,
+    "views": 1166,
     "reach": 1058,
-    "saved": 21,
+    "saved": 20,
     "shares": 3,
-    "total_interactions": 52,
-    "ig_reels_avg_watch_time": 11292
+    "total_interactions": 51,
+    "ig_reels_avg_watch_time": 11282
    }
   },
   {
@@ -2318,13 +2388,24 @@
  ],
  "youtube": [
   {
+   "id": "sNNi-S9FDzY",
+   "titulo": "Should Bitcoin freeze Satoshi's coins before quantum computers? 🔐 #shorts",
+   "fecha": "2026-12-06T00:10:57Z",
+   "duracion": "PT50S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "5FJjbSIRtT4",
    "titulo": "The coin that lasted 700 years 🪙 (How Rome Fell 4/6) #shorts",
    "fecha": "2026-12-05T18:19:06Z",
    "duracion": "PT43S",
    "estado": "public",
    "programado": null,
-   "vistas": 0,
+   "vistas": 15,
    "likes": 0,
    "comentarios": 0
   },
@@ -2335,8 +2416,8 @@
    "duracion": "PT55S",
    "estado": "public",
    "programado": null,
-   "vistas": 15,
-   "likes": 0,
+   "vistas": 37,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -2346,7 +2427,7 @@
    "duracion": "PT47S",
    "estado": "public",
    "programado": null,
-   "vistas": 104,
+   "vistas": 158,
    "likes": 2,
    "comentarios": 0
   },
@@ -2357,7 +2438,7 @@
    "duracion": "PT41S",
    "estado": "public",
    "programado": null,
-   "vistas": 62,
+   "vistas": 77,
    "likes": 1,
    "comentarios": 0
   },
@@ -2445,9 +2526,9 @@
    "duracion": "PT47S",
    "estado": "public",
    "programado": null,
-   "vistas": 9,
+   "vistas": 11,
    "likes": 0,
-   "comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "mBWTuPKUnSE",
@@ -2456,7 +2537,7 @@
    "duracion": "PT37S",
    "estado": "public",
    "programado": null,
-   "vistas": 384,
+   "vistas": 385,
    "likes": 9,
    "comentarios": 0
   },
@@ -2522,7 +2603,7 @@
    "duracion": "PT1M35S",
    "estado": "public",
    "programado": null,
-   "vistas": 49,
+   "vistas": 50,
    "likes": 1,
    "comentarios": 0
   },
@@ -2687,7 +2768,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 974,
+   "vistas": 975,
    "likes": 17,
    "comentarios": 0
   },
@@ -2914,18 +2995,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 35,
-  "fan_count": 35
+  "followers_count": 37,
+  "fan_count": 37
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 49,
-  "media_count": 70
+  "media_count": 72
  },
  "youtube_canal": {
   "viewCount": "13480",
   "subscriberCount": "26",
   "hiddenSubscriberCount": false,
-  "videoCount": "54"
+  "videoCount": "55"
  }
 }

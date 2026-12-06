@@ -1,0 +1,116 @@
+{
+ "titulo": "The first satellite was the size of a beach ball 🛰️",
+ "descripcion": "Sputnik 1, launched on October 4, 1957, was 58 cm (22.8 in) in diameter, weighed 83.6 kg (183.9 lb) and took about 98 minutes to orbit Earth. That's almost 15 orbits a day. (NASA History)",
+ "hashtags": "#sputnik #space #satellite #spacehistory #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.nasa.gov/history/sputnik/index.html"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first satellite in history was about the size of a beach ball.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "BEACH BALL",
+    "size": 200,
+    "sub": "the first satellite",
+    "sync": "beach"
+   }
+  },
+  {
+   "texto": "It was called Sputnik one, launched on October fourth, nineteen fifty seven.",
+   "visual": {
+    "tipo": "card",
+    "title": "SPUTNIK 1",
+    "tag": "Oct 4, 1957",
+    "panel": {
+     "label": "First artificial satellite",
+     "value": "LAUNCHED",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "called",
+     "value_sync": "launched"
+    }
+   }
+  },
+  {
+   "texto": "It measured just fifty eight centimeters across.",
+   "visual": {
+    "tipo": "counter",
+    "to": 58,
+    "suffix": " cm",
+    "label": "diameter",
+    "note": "22.8 inches",
+    "note_sync": "centimeters",
+    "sync": "fifty"
+   }
+  },
+  {
+   "texto": "And it weighed eighty three point six kilograms. About one hundred eighty four pounds.",
+   "visual": {
+    "tipo": "counter",
+    "to": 83.6,
+    "decimals": 1,
+    "suffix": " kg",
+    "label": "weight",
+    "note": "≈ 184 lb",
+    "note_sync": "pounds",
+    "color": "warm",
+    "sync": "eighty"
+   }
+  },
+  {
+   "texto": "Yet it circled the whole Earth in about ninety eight minutes.",
+   "visual": {
+    "tipo": "counter",
+    "to": 98,
+    "suffix": " min",
+    "label": "one orbit around Earth",
+    "color": "ice",
+    "sync": "ninety"
+   }
+  },
+  {
+   "texto": "That's almost fifteen trips around the planet every day.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "24 h ÷ 98 min",
+      "sync": "almost"
+     }
+    ],
+    "result": {
+     "value": 14.7,
+     "decimals": 1,
+     "label": "orbits per day",
+     "sync": "trips"
+    }
+   }
+  },
+  {
+   "texto": "A beach ball that started the space age. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "A BEACH BALL",
+     "STARTED",
+     "THE SPACE AGE."
+    ],
+    "syncs": [
+     null,
+     "started",
+     "space"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

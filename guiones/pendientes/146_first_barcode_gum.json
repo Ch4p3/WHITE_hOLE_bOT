@@ -1,0 +1,93 @@
+{
+ "titulo": "The first barcode ever scanned was on a pack of gum 🛒",
+ "descripcion": "On June 26, 1974, just after 8 a.m., cashier Sharon Buchanan scanned the first barcode at a Marsh Supermarket in Troy, Ohio: a 10-pack of chewing gum that cost 67 cents.",
+ "hashtags": "#barcode #techhistory #retail #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.gs1.org/articles/marsh-holds-place-honor-history-gs1-barcode",
+  "https://www.smithsonianmag.com/innovation/history-bar-code-180956704/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first barcode ever scanned in a store was on a pack of chewing gum.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "GUM",
+    "size": 320,
+    "sub": "first barcode ever scanned",
+    "sync": "gum"
+   }
+  },
+  {
+   "texto": "It happened on June twenty sixth, nineteen seventy four, at a supermarket in Troy, Ohio.",
+   "visual": {
+    "tipo": "card",
+    "title": "BARCODE",
+    "tag": "June 26, 1974",
+    "panel": {
+     "label": "Marsh Supermarket · Troy, Ohio",
+     "value": "FIRST SCAN",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "supermarket",
+     "value_sync": "Ohio"
+    }
+   }
+  },
+  {
+   "texto": "It was a ten pack of gum, and it cost sixty seven cents.",
+   "visual": {
+    "tipo": "counter",
+    "to": 0.67,
+    "decimals": 2,
+    "prefix": "$",
+    "label": "10-pack of chewing gum",
+    "sync": "sixty"
+   }
+  },
+  {
+   "texto": "Just after eight in the morning, cashier Sharon Buchanan passed it over the scanner.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "8 A.M.",
+    "size": 260,
+    "sub": "cashier: Sharon Buchanan",
+    "sync": "eight"
+   }
+  },
+  {
+   "texto": "Today's standard U P C barcode holds just twelve digits.",
+   "visual": {
+    "tipo": "counter",
+    "to": 12,
+    "label": "digits in a UPC-A barcode",
+    "color": "ice",
+    "sync": "twelve"
+   }
+  },
+  {
+   "texto": "Every beep at checkout started with sixty seven cents of gum. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "EVERY BEEP",
+     "STARTED",
+     "WITH GUM."
+    ],
+    "syncs": [
+     null,
+     "started",
+     "gum"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

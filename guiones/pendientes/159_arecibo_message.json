@@ -1,0 +1,118 @@
+{
+ "titulo": "In 1974, we sent aliens a message made of 1,679 bits 📡",
+ "descripcion": "On November 16, 1974, the Arecibo radio telescope beamed a 1,679-bit message toward the globular cluster M13, about 25,000 light-years away. 1,679 = 23 × 73, both prime numbers, so the bits fit one rectangular grid: 23 wide by 73 long. Any reply would take at least 50,000 years. (Cornell)",
+ "hashtags": "#arecibo #space #aliens #seti #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://news.cornell.edu/index.php/node/282623"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Humans once sent a message to the stars made of just one thousand six hundred seventy nine bits.",
+   "visual": {
+    "tipo": "counter",
+    "to": 1679,
+    "label": "bits sent to the stars",
+    "sync": "thousand"
+   }
+  },
+  {
+   "texto": "It was beamed from the Arecibo radio telescope on November sixteenth, nineteen seventy four.",
+   "visual": {
+    "tipo": "card",
+    "title": "ARECIBO",
+    "tag": "Nov 16, 1974",
+    "panel": {
+     "label": "Radio telescope · about 3 minutes of signal",
+     "value": "SENT",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "beamed",
+     "value_sync": "november"
+    }
+   }
+  },
+  {
+   "texto": "Why that number? Twenty three times seventy three equals one thousand six hundred seventy nine.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "23 × 73",
+      "size": 130,
+      "sync": "twenty"
+     }
+    ],
+    "result": {
+     "value": 1679,
+     "label": "bits",
+     "sync": "equals"
+    }
+   }
+  },
+  {
+   "texto": "Both are prime, so there's only one way to draw it as a rectangle: twenty three by seventy three.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "WIDE",
+     "value": "23",
+     "sub": "prime",
+     "color": "blue",
+     "sync": "prime"
+    },
+    "right": {
+     "label": "LONG",
+     "value": "73",
+     "sub": "prime",
+     "color": "warm",
+     "sync": "rectangle"
+    }
+   }
+  },
+  {
+   "texto": "Its target, a star cluster called M thirteen, is twenty five thousand light years away.",
+   "visual": {
+    "tipo": "counter",
+    "to": 25000,
+    "label": "light-years to M13",
+    "color": "ice",
+    "sync": "twenty"
+   }
+  },
+  {
+   "texto": "So any reply would take at least fifty thousand years.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "50,000 YEARS",
+    "size": 170,
+    "sub": "minimum wait for a reply",
+    "sync": "fifty"
+   }
+  },
+  {
+   "texto": "Message sent. Reply expected in fifty thousand years. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MESSAGE SENT.",
+     "REPLY IN",
+     "50,000 YEARS."
+    ],
+    "syncs": [
+     null,
+     "reply",
+     "years"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

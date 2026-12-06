@@ -1,0 +1,117 @@
+{
+ "titulo": "The first email traveled to a computer right next to it 📧",
+ "descripcion": "In 1971, Ray Tomlinson at BBN sent the first networked email as a test between two computers placed side by side, and chose the @ symbol to separate the user's name from the machine's. He later said the test messages were 'entirely forgettable'.",
+ "hashtags": "#email #internethistory #techhistory #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+  "https://www.internethalloffame.org/2012/07/30/meet-man-who-put-your-e-mail/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first email ever was sent to a computer sitting right next to it.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "SIDE BY SIDE",
+    "size": 170,
+    "sub": "the first email's journey",
+    "sync": "next"
+   }
+  },
+  {
+   "texto": "In nineteen seventy one, engineer Ray Tomlinson sent it as a test, between two machines on ARPANET.",
+   "visual": {
+    "tipo": "card",
+    "title": "EMAIL",
+    "tag": "1971",
+    "panel": {
+     "label": "Ray Tomlinson · BBN",
+     "value": "ARPANET",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "engineer",
+     "value_sync": "arpanet"
+    }
+   }
+  },
+  {
+   "texto": "He needed a symbol to separate the person's name from the computer's name.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "person",
+      "sync": "person"
+     },
+     {
+      "text": "?",
+      "color": "warm",
+      "size": 140,
+      "sync": "separate"
+     },
+     {
+      "text": "computer",
+      "sync": "computer"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He picked the at sign. Today it's in every email address on Earth.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "@",
+    "size": 300,
+    "sub": "his choice in 1971",
+    "sync": "at"
+   }
+  },
+  {
+   "texto": "What did that first email say? He said the test messages were entirely forgettable.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "ENTIRELY",
+     "FORGETTABLE"
+    ],
+    "size": 150,
+    "sync": "entirely"
+   }
+  },
+  {
+   "texto": "It was probably something like Q W E R T Y U I O P.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "QWERTYUIOP",
+    "size": 150,
+    "sub": "probably just random keys",
+    "color": "ice",
+    "sync": "something"
+   }
+  },
+  {
+   "texto": "The most important symbol online, chosen for a test. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "ONE TEST,",
+     "ONE",
+     "@."
+    ],
+    "syncs": [
+     null,
+     "symbol",
+     "chosen"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

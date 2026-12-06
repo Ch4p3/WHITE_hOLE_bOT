@@ -1,0 +1,112 @@
+{
+ "titulo": "Bluetooth is named after a Viking king 👑",
+ "descripcion": "In 1996, Intel, Ericsson and Nokia met to plan a short-range wireless standard. Jim Kardach from Intel suggested 'Bluetooth' as a temporary code name, after King Harald 'Bluetooth', who united Denmark and Norway in 958. The logo is a bind rune of his initials, H and B.",
+ "hashtags": "#bluetooth #vikings #techhistory #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.bluetooth.com/about-us/bluetooth-origin/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Bluetooth is named after a real Viking king.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "NAMED AFTER",
+     "A VIKING",
+     "KING"
+    ],
+    "size": 150,
+    "sync": "named"
+   }
+  },
+  {
+   "texto": "His name was Harald Bluetooth, and he united Denmark and Norway in the year nine fifty eight.",
+   "visual": {
+    "tipo": "card",
+    "title": "HARALD",
+    "tag": "958",
+    "panel": {
+     "label": "King who united Denmark and Norway",
+     "value": "BLUETOOTH",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "united",
+     "value_sync": "Norway"
+    }
+   }
+  },
+  {
+   "texto": "In nineteen ninety six, Intel, Ericsson and Nokia met to plan one wireless standard.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1996",
+    "size": 280,
+    "sub": "3 companies, 1 standard",
+    "sync": "nineteen"
+   }
+  },
+  {
+   "texto": "Jim Kardach from Intel suggested Bluetooth as a temporary code name.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "Bluetooth",
+      "size": 120,
+      "color": "blue",
+      "sync": "suggested"
+     },
+     {
+      "text": "= temporary code name",
+      "sync": "temporary"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "It stuck. And the logo is two ancient runes, his initials, merged into one.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "RUNE",
+     "value": "H",
+     "sub": "Hagall",
+     "color": "blue",
+     "sync": "runes"
+    },
+    "right": {
+     "label": "RUNE",
+     "value": "B",
+     "sub": "Bjarkan",
+     "color": "ice",
+     "sync": "initials"
+    }
+   }
+  },
+  {
+   "texto": "A Viking king, in every pair of earbuds. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "A VIKING KING",
+     "IN YOUR",
+     "EARBUDS."
+    ],
+    "syncs": [
+     null,
+     "every",
+     "earbuds"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

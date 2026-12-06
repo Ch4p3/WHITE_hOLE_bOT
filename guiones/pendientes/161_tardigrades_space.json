@@ -1,0 +1,102 @@
+{
+ "titulo": "This tiny animal survived 10 days in open space 🔬",
+ "descripcion": "In September 2007, tardigrades ('water bears') flew on the FOTON-M3 mission and spent ten days in low Earth orbit, exposed to the vacuum of space. Most survived the vacuum; with unshielded solar UV most died, but a few survived. National Geographic reported them as the only animals known to have survived the raw vacuum of space.",
+ "hashtags": "#tardigrade #waterbear #space #science #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.nationalgeographic.com/science/article/tardigrades-become-first-animals-to-survive-vacuum-of-space"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "There's an animal that survived ten days exposed to open space.",
+   "visual": {
+    "tipo": "counter",
+    "to": 10,
+    "suffix": " days",
+    "label": "exposed to open space",
+    "sync": "ten"
+   }
+  },
+  {
+   "texto": "It's the tardigrade, also called a water bear.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "WATER BEAR",
+    "size": 190,
+    "sub": "the tardigrade",
+    "sync": "water"
+   }
+  },
+  {
+   "texto": "In two thousand seven, scientists sent them into orbit on a mission called FOTON M three.",
+   "visual": {
+    "tipo": "card",
+    "title": "FOTON-M3",
+    "tag": "2007",
+    "panel": {
+     "label": "Tardigrades exposed to space in orbit",
+     "value": "10 DAYS",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "scientists",
+     "value_sync": "mission"
+    }
+   }
+  },
+  {
+   "texto": "Most of them survived the vacuum. Add the Sun's raw ultraviolet light, and most died, but a few still made it.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "VACUUM",
+     "value": "MOST LIVED",
+     "color": "blue",
+     "sync": "vacuum"
+    },
+    "right": {
+     "label": "+ SUN'S UV",
+     "value": "A FEW LIVED",
+     "color": "warm",
+     "sync": "ultraviolet"
+    }
+   }
+  },
+  {
+   "texto": "At the time, that made them the only animals known to survive the raw vacuum of space.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "THE ONLY",
+     "ANIMAL",
+     "TO DO IT"
+    ],
+    "size": 160,
+    "sync": "only"
+   }
+  },
+  {
+   "texto": "A tiny animal that laughed at space. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TINY,",
+     "BUT",
+     "SPACE-PROOF."
+    ],
+    "syncs": [
+     null,
+     "laughed",
+     "space"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

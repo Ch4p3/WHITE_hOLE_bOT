@@ -1,0 +1,112 @@
+{
+ "titulo": "Ctrl+Alt+Delete was made hard to press on purpose ⌨️",
+ "descripcion": "In 1981, IBM engineer David Bradley, one of the 'Original 12' engineers who built the IBM Personal Computer, created Ctrl+Alt+Delete as a way to restart the computer without shutting it off. With Delete at the other end of the keyboard, it was very hard to hit by accident. (Lemelson-MIT)",
+ "hashtags": "#ctrlaltdelete #computers #techhistory #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://lemelson.mit.edu/resources/david-bradley"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Control Alt Delete was designed to be hard to press. On purpose.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "CTRL",
+     "+ ALT",
+     "+ DEL"
+    ],
+    "size": 170,
+    "sync": "control"
+   }
+  },
+  {
+   "texto": "In nineteen eighty one, IBM engineer David Bradley was on the team building the IBM personal computer.",
+   "visual": {
+    "tipo": "card",
+    "title": "IBM PC",
+    "tag": "1981",
+    "panel": {
+     "label": "One of the 'Original 12' engineers",
+     "value": "D. BRADLEY",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "engineer",
+     "value_sync": "bradley"
+    }
+   }
+  },
+  {
+   "texto": "They needed a quick way to restart the computer without switching it off.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "RESTART",
+    "size": 250,
+    "sub": "without turning it off",
+    "sync": "restart"
+   }
+  },
+  {
+   "texto": "So he picked three keys, with Delete at the other end of the keyboard.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ONE SIDE",
+     "value": "Ctrl + Alt",
+     "color": "blue",
+     "sync": "keys"
+    },
+    "right": {
+     "label": "OTHER END",
+     "value": "Delete",
+     "color": "warm",
+     "sync": "delete"
+    }
+   }
+  },
+  {
+   "texto": "That way, it was very hard to hit them all together by accident.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "NO ACCIDENTS",
+    "size": 170,
+    "sub": "that was the whole point",
+    "color": "ice",
+    "sync": "accident"
+   }
+  },
+  {
+   "texto": "It was meant only for programmers. Now almost everyone knows it.",
+   "visual": {
+    "tipo": "counter",
+    "to": 3,
+    "label": "keys everyone learned",
+    "sync": "programmers"
+   }
+  },
+  {
+   "texto": "A secret shortcut that everyone learned. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "A SECRET",
+     "EVERYONE",
+     "KNOWS."
+    ],
+    "syncs": [
+     null,
+     "everyone",
+     "learned"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

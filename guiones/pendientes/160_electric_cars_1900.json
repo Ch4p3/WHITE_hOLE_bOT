@@ -1,0 +1,109 @@
+{
+ "titulo": "In 1900, about a third of cars were electric 🚗",
+ "descripcion": "According to the U.S. Department of Energy, by 1900 electric cars accounted for around a third of all vehicles on the road, and New York City had a fleet of more than 60 electric taxis. By 1912, a gasoline car cost $650 while an electric roadster sold for $1,750.",
+ "hashtags": "#electriccars #ev #techhistory #cars #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.energy.gov/articles/history-electric-car"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "In nineteen hundred, about one in three cars on the road was electric.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1 IN 3",
+    "size": 280,
+    "sub": "cars were electric (1900)",
+    "sync": "one"
+   }
+  },
+  {
+   "texto": "New York City even had a fleet of more than sixty electric taxis.",
+   "visual": {
+    "tipo": "counter",
+    "to": 60,
+    "suffix": "+",
+    "label": "electric taxis in New York",
+    "sync": "sixty"
+   }
+  },
+  {
+   "texto": "So what happened? Gas cars got much cheaper.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "GAS CARS",
+     "GOT",
+     "CHEAPER"
+    ],
+    "size": 160,
+    "sync": "gas"
+   }
+  },
+  {
+   "texto": "By nineteen twelve, a gasoline car cost six hundred fifty dollars. An electric roadster? One thousand seven hundred fifty.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Gasoline car (1912)",
+      "value": 650,
+      "value_text": "$650",
+      "color": "ice",
+      "sync": "gasoline"
+     },
+     {
+      "label": "Electric roadster (1912)",
+      "value": 1750,
+      "value_text": "$1,750",
+      "color": "warm",
+      "sync": "electric"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "That's almost three times the price.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "$1,750 ÷ $650",
+      "sync": "almost"
+     }
+    ],
+    "result": {
+     "value": 2.7,
+     "decimals": 1,
+     "suffix": "×",
+     "label": "the price",
+     "sync": "times"
+    }
+   }
+  },
+  {
+   "texto": "Electric cars aren't new. They're a comeback. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "NOT NEW.",
+     "A",
+     "COMEBACK."
+    ],
+    "syncs": [
+     null,
+     "comeback",
+     "comeback"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

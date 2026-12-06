@@ -1,0 +1,106 @@
+{
+ "titulo": "The kilogram used to be a metal cylinder in a vault ⚖️",
+ "descripcion": "Until May 20, 2019, the kilogram was defined by a platinum-iridium cylinder about the size of a votive candle, kept in a vault at the BIPM in Sèvres, near Paris. Its official copies drifted by around 50 micrograms over 100 years, so scientists redefined the kilogram using the Planck constant. (NIST)",
+ "hashtags": "#kilogram #physics #science #measurement #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.nist.gov/si-redefinition/kilogram/kilogram-present",
+  "https://www.nist.gov/si-redefinition/introduction-redefining-worlds-measurement-system"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Until twenty nineteen, the kilogram was one metal cylinder locked in a vault near Paris.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1 kg",
+    "size": 320,
+    "sub": "one cylinder in a vault",
+    "sync": "kilogram"
+   }
+  },
+  {
+   "texto": "It was made of platinum and iridium, about the size of a candle.",
+   "visual": {
+    "tipo": "card",
+    "title": "LE GRAND K",
+    "tag": "Sèvres, France",
+    "panel": {
+     "label": "Platinum-iridium · kept at the BIPM",
+     "value": "1 kg",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "platinum",
+     "value_sync": "candle"
+    }
+   }
+  },
+  {
+   "texto": "By definition, it was exactly one kilogram. Official copies around the world were compared to it.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "EXACTLY",
+     "1 KILOGRAM"
+    ],
+    "size": 150,
+    "sync": "exactly"
+   }
+  },
+  {
+   "texto": "But over a hundred years, the copies drifted by about fifty micrograms.",
+   "visual": {
+    "tipo": "counter",
+    "to": 50,
+    "suffix": " µg",
+    "label": "average drift of the copies",
+    "note": "over ~100 years",
+    "note_sync": "micrograms",
+    "sync": "fifty"
+   }
+  },
+  {
+   "texto": "So on May twentieth, twenty nineteen, scientists redefined the kilogram using a constant of nature.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "BEFORE",
+     "value": "a cylinder",
+     "sub": "Le Grand K",
+     "color": "grey",
+     "sync": "scientists"
+    },
+    "right": {
+     "label": "SINCE 2019",
+     "value": "Planck",
+     "sub": "a constant of nature",
+     "color": "blue",
+     "sync": "constant"
+    }
+   }
+  },
+  {
+   "texto": "The kilogram is no longer a thing. It's a number. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "NOT A THING.",
+     "A",
+     "NUMBER."
+    ],
+    "syncs": [
+     null,
+     "number",
+     "number"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

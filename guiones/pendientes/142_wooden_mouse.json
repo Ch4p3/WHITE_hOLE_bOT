@@ -1,0 +1,106 @@
+{
+ "titulo": "The first computer mouse was made of wood 🖱️",
+ "descripcion": "In 1964, Bill English built the first computer mouse prototype at SRI from Douglas Engelbart's design: a wooden block housing two perpendicular metal wheels. Engelbart showed it to the world in a 90-minute live demonstration on December 9, 1968, later nicknamed the 'Mother of All Demos'. Did you know it was wooden? Comment YES or NO.",
+ "hashtags": "#computermouse #techhistory #computers #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.computerhistory.org/revolution/input-output/14/350",
+  "https://sri.com/hoi/computer-mouse-and-interactive-computing/",
+  "https://ethw.org/Milestones:Invention_of_SRI%27s_Computer_Mouse,_1961-1968"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first computer mouse was a block of wood.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "WOOD",
+    "size": 300,
+    "sub": "the first computer mouse",
+    "sync": "wood"
+   }
+  },
+  {
+   "texto": "Douglas Engelbart designed it, and Bill English built it in nineteen sixty four, at the Stanford Research Institute.",
+   "visual": {
+    "tipo": "card",
+    "title": "MOUSE",
+    "tag": "1964",
+    "panel": {
+     "label": "Designed by Engelbart · built by Bill English",
+     "value": "SRI",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "built",
+     "value_sync": "Stanford"
+    }
+   }
+  },
+  {
+   "texto": "Inside, there was no ball and no laser. Just two metal wheels at right angles.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "WHEEL 1",
+     "value": "X",
+     "sub": "left · right",
+     "color": "blue",
+     "sync": "metal"
+    },
+    "right": {
+     "label": "WHEEL 2",
+     "value": "Y",
+     "sub": "up · down",
+     "color": "warm",
+     "sync": "angles"
+    }
+   }
+  },
+  {
+   "texto": "In nineteen sixty eight, Engelbart showed it to the world in a ninety minute live demo.",
+   "visual": {
+    "tipo": "counter",
+    "to": 90,
+    "suffix": " min",
+    "label": "live demo (Dec 9, 1968)",
+    "sync": "ninety"
+   }
+  },
+  {
+   "texto": "People later nicknamed it the Mother of All Demos.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "MOTHER",
+     "OF ALL",
+     "DEMOS"
+    ],
+    "size": 150,
+    "sync": "mother"
+   }
+  },
+  {
+   "texto": "From a block of wood to the device in your hand. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "FROM WOOD",
+     "TO YOUR",
+     "HAND."
+    ],
+    "syncs": [
+     null,
+     "device",
+     "hand"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

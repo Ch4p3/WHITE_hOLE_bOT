@@ -1,0 +1,104 @@
+{
+ "titulo": "The Moon moves 3.8 cm farther away every year 🌙",
+ "descripcion": "Laser pulses bounced off reflectors that Apollo 11 astronauts left on the Moon in 1969 show the distance between Earth and the Moon grows by about 3.8 centimeters (1.5 inches) a year. Over a century, that's about 3.8 meters. (NASA)",
+ "hashtags": "#moon #space #nasa #apollo11 #science #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.nasa.gov/solar-system/the-apollo-experiment-that-keeps-on-giving/",
+  "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The Moon is drifting away from us. Right now.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "AWAY",
+    "size": 300,
+    "sub": "the Moon is leaving",
+    "sync": "drifting"
+   }
+  },
+  {
+   "texto": "Every year, it moves about three point eight centimeters farther from Earth.",
+   "visual": {
+    "tipo": "counter",
+    "to": 3.8,
+    "decimals": 1,
+    "suffix": " cm",
+    "label": "farther every year",
+    "note": "≈ 1.5 inches",
+    "note_sync": "centimeters",
+    "sync": "three"
+   }
+  },
+  {
+   "texto": "How do we know? In nineteen sixty nine, Apollo eleven astronauts left a laser reflector on the Moon.",
+   "visual": {
+    "tipo": "card",
+    "title": "APOLLO 11",
+    "tag": "1969",
+    "panel": {
+     "label": "Laser reflector left on the Moon",
+     "value": "REFLECTOR",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "astronauts",
+     "value_sync": "reflector"
+    }
+   }
+  },
+  {
+   "texto": "Scientists fire lasers at it and time how long the light takes to come back.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "Earth → Moon → Earth",
+      "sync": "lasers"
+     },
+     {
+      "text": "time × speed of light",
+      "color": "blue",
+      "sync": "time"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Over a century, that adds up to about three point eight meters.",
+   "visual": {
+    "tipo": "counter",
+    "to": 3.8,
+    "decimals": 1,
+    "suffix": " m",
+    "label": "farther in 100 years",
+    "color": "warm",
+    "sync": "three"
+   }
+  },
+  {
+   "texto": "Slowly, the Moon is saying goodbye. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "SLOWLY,",
+     "IT'S SAYING",
+     "GOODBYE."
+    ],
+    "syncs": [
+     null,
+     "saying",
+     "goodbye"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

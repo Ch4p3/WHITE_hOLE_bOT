@@ -1,0 +1,105 @@
+{
+ "titulo": "This machine is colder than outer space 🥶",
+ "descripcion": "The main magnets of CERN's Large Hadron Collider operate at 1.9 K (−271.3 °C), colder than the 2.7 K of outer space. Keeping the 27-kilometer ring that cold takes 120 tonnes of helium. (CERN)",
+ "hashtags": "#cern #physics #lhc #science #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://home.cern/science/engineering/cryogenics-low-temperatures-high-performance/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "There's a machine on Earth that is colder than outer space.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "COLDER",
+    "size": 260,
+    "sub": "than outer space",
+    "color": "ice",
+    "sync": "colder"
+   }
+  },
+  {
+   "texto": "It's the Large Hadron Collider at CERN, a ring twenty seven kilometers around.",
+   "visual": {
+    "tipo": "counter",
+    "to": 27,
+    "suffix": " km",
+    "label": "Large Hadron Collider ring",
+    "sync": "twenty"
+   }
+  },
+  {
+   "texto": "Its main magnets run at one point nine kelvin. That's minus two hundred seventy one degrees Celsius.",
+   "visual": {
+    "tipo": "counter",
+    "to": 1.9,
+    "decimals": 1,
+    "suffix": " K",
+    "label": "LHC main magnets",
+    "note": "−271.3 °C",
+    "note_sync": "minus",
+    "color": "ice",
+    "sync": "one"
+   }
+  },
+  {
+   "texto": "Outer space sits at about two point seven kelvin. The magnets are even colder.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Outer space",
+      "value": 2.7,
+      "value_text": "2.7 K",
+      "color": "grey",
+      "sync": "outer"
+     },
+     {
+      "label": "LHC magnets",
+      "value": 1.9,
+      "value_text": "1.9 K",
+      "color": "ice",
+      "sync": "magnets"
+     }
+    ],
+    "note": "COLDER THAN SPACE",
+    "note_sync": "colder"
+   }
+  },
+  {
+   "texto": "Keeping it that cold takes one hundred twenty tonnes of helium.",
+   "visual": {
+    "tipo": "counter",
+    "to": 120,
+    "suffix": " t",
+    "label": "tonnes of helium",
+    "color": "blue",
+    "sync": "hundred"
+   }
+  },
+  {
+   "texto": "Colder than space, right here on Earth. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "COLDER",
+     "THAN SPACE,",
+     "ON EARTH."
+    ],
+    "syncs": [
+     null,
+     "space",
+     "earth"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

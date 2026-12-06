@@ -1,0 +1,94 @@
+{
+ "titulo": "The first YouTube video is only 19 seconds long 🐘",
+ "descripcion": "'Me at the zoo' was uploaded on April 23, 2005 by YouTube co-founder Jawed Karim. The 19-second clip shows him standing in front of the elephants at the San Diego Zoo. By 2014 it already had more than 14 million views. Have you seen it? Comment YES or NO.",
+ "hashtags": "#youtube #internethistory #techhistory #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://time.com/72892/the-first-youtube-video-was-uploaded-9-years-ago-today"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first video ever uploaded to YouTube is only nineteen seconds long.",
+   "visual": {
+    "tipo": "counter",
+    "to": 19,
+    "suffix": " s",
+    "label": "the first YouTube video",
+    "sync": "nineteen"
+   }
+  },
+  {
+   "texto": "It's called Me at the zoo, and it was uploaded on April twenty third, two thousand five.",
+   "visual": {
+    "tipo": "card",
+    "title": "ME AT THE ZOO",
+    "tag": "Apr 23, 2005",
+    "panel": {
+     "label": "Uploaded by co-founder Jawed Karim",
+     "value": "VIDEO #1",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "uploaded",
+     "value_sync": "april"
+    }
+   }
+  },
+  {
+   "texto": "It shows co-founder Jawed Karim standing in front of the elephants at the San Diego Zoo.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "ELEPHANTS",
+    "size": 200,
+    "sub": "San Diego Zoo",
+    "sync": "elephants"
+   }
+  },
+  {
+   "texto": "According to its description, it went up at eight twenty seven in the evening.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "8:27 PM",
+    "size": 240,
+    "sub": "upload time",
+    "sub2": "April 23, 2005",
+    "color": "ice",
+    "sync": "eight"
+   }
+  },
+  {
+   "texto": "Nine years later, it already had more than fourteen million views.",
+   "visual": {
+    "tipo": "counter",
+    "to": 14,
+    "suffix": "M+",
+    "label": "views by 2014",
+    "color": "warm",
+    "sync": "fourteen"
+   }
+  },
+  {
+   "texto": "Nineteen seconds that started it all. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "19 SECONDS",
+     "STARTED",
+     "IT ALL."
+    ],
+    "syncs": [
+     null,
+     "started",
+     "all"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

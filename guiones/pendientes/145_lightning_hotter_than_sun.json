@@ -1,0 +1,106 @@
+{
+ "titulo": "Lightning is 5 times hotter than the Sun's surface ⚡",
+ "descripcion": "According to the U.S. National Weather Service, lightning can heat the air it passes through to 50,000 °F, about five times hotter than the surface of the Sun. Lightning itself has no temperature: the heat comes from the air's resistance to the electric current.",
+ "hashtags": "#lightning #weather #science #sun #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.weather.gov/safety/lightning-temperature"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "A lightning bolt can be five times hotter than the surface of the Sun.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "5×",
+    "size": 320,
+    "sub": "hotter than the Sun's surface",
+    "sync": "five"
+   }
+  },
+  {
+   "texto": "It can heat the air around it to fifty thousand degrees Fahrenheit.",
+   "visual": {
+    "tipo": "counter",
+    "to": 50000,
+    "suffix": "°F",
+    "label": "air heated by lightning",
+    "sync": "fifty"
+   }
+  },
+  {
+   "texto": "Side by side, the surface of the Sun is only about a fifth as hot.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Lightning (air)",
+      "value": 50000,
+      "value_text": "50,000°F",
+      "color": "blue",
+      "sync": "side"
+     },
+     {
+      "label": "Sun's surface: ≈10,000°F (1/5)",
+      "value": 10000,
+      "show_value": false,
+      "color": "warm",
+      "sync": "sun"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But here's the twist. Lightning itself doesn't have a temperature.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "LIGHTNING",
+     "HAS NO",
+     "TEMPERATURE"
+    ],
+    "size": 130,
+    "sync": "lightning"
+   }
+  },
+  {
+   "texto": "The heat comes from the air resisting the huge electric current passing through it.",
+   "visual": {
+    "tipo": "card",
+    "title": "AIR",
+    "tag": "resistance",
+    "panel": {
+     "label": "Current forced through the air",
+     "value": "HEAT",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "resisting",
+     "value_sync": "current"
+    }
+   }
+  },
+  {
+   "texto": "Hotter than the Sun, right above your head. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "HOTTER",
+     "THAN",
+     "THE SUN."
+    ],
+    "syncs": [
+     null,
+     "than",
+     "sun"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

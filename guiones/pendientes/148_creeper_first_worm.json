@@ -1,0 +1,123 @@
+{
+ "titulo": "The first computer worm just said 'catch me if you can' 🐛",
+ "descripcion": "In 1971, Bob Thomas at BBN wrote Creeper, an experimental program that moved between DEC PDP-10 computers on the ARPANET and printed 'I'M THE CREEPER: CATCH ME IF YOU CAN'. In 1972, Ray Tomlinson created Reaper to delete it, often described as the first anti-virus software.",
+ "hashtags": "#cybersecurity #computervirus #techhistory #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Creeper_and_Reaper",
+  "https://www.guinnessworldrecords.com/world-records/106836-first-computer-worm"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first computer worm didn't steal anything. It just left a message.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "HARMLESS",
+    "size": 220,
+    "sub": "the first computer worm",
+    "sync": "worm"
+   }
+  },
+  {
+   "texto": "In nineteen seventy one, an engineer named Bob Thomas wrote a program called Creeper.",
+   "visual": {
+    "tipo": "card",
+    "title": "CREEPER",
+    "tag": "1971",
+    "panel": {
+     "label": "Written by Bob Thomas at BBN",
+     "value": "WORM #1",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "engineer",
+     "value_sync": "creeper"
+    }
+   }
+  },
+  {
+   "texto": "It hopped between computers on ARPANET, the network that came before the internet.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "computer → computer",
+      "sync": "hopped"
+     },
+     {
+      "text": "ARPANET",
+      "size": 130,
+      "color": "blue",
+      "sync": "arpanet"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "On each screen, it printed: I'm the creeper, catch me if you can.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "I'M THE CREEPER:",
+     "CATCH ME",
+     "IF YOU CAN"
+    ],
+    "size": 110,
+    "sync": "printed"
+   }
+  },
+  {
+   "texto": "So in nineteen seventy two, Ray Tomlinson wrote Reaper, a program to hunt it down and delete it.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1971",
+     "value": "CREEPER",
+     "sub": "the worm",
+     "color": "warm",
+     "sync": "nineteen"
+    },
+    "right": {
+     "label": "1972",
+     "value": "REAPER",
+     "sub": "deleted it",
+     "color": "blue",
+     "sync": "reaper"
+    }
+   }
+  },
+  {
+   "texto": "Many call Reaper the first antivirus ever.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1st ANTIVIRUS",
+    "size": 160,
+    "sub": "Reaper, 1972",
+    "sync": "antivirus"
+   }
+  },
+  {
+   "texto": "The worm, then the cure, just a year apart. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "THE WORM,",
+     "THEN",
+     "THE CURE."
+    ],
+    "syncs": [
+     null,
+     "cure",
+     "cure"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

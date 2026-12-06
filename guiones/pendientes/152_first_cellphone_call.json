@@ -1,0 +1,105 @@
+{
+ "titulo": "The first cellphone call was made on a New York sidewalk 📞",
+ "descripcion": "On April 3, 1973, Martin Cooper of Motorola made the first handheld cellphone call on a New York sidewalk, calling Joel Engel, then head of Bell Labs. The phone weighed about 2.5 pounds, and Cooper said the battery lasted only 20 minutes.",
+ "hashtags": "#cellphone #techhistory #mobile #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.npr.org/sections/alltechconsidered/2012/07/09/156481784/father-of-the-cellphone-unleashed-worlds-callers-from-copper-wires",
+  "https://www.guinnessworldrecords.com/news/2015/8/60/1973-first-mobile-phone-call-392969"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first cellphone call in history was made on a sidewalk in New York.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1973",
+    "size": 300,
+    "sub": "the first cellphone call",
+    "sync": "first"
+   }
+  },
+  {
+   "texto": "On April third, nineteen seventy three, Martin Cooper of Motorola called Joel Engel, the head of Bell Labs.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "CALLER",
+     "value": "COOPER",
+     "sub": "Motorola",
+     "color": "blue",
+     "sync": "martin"
+    },
+    "right": {
+     "label": "ANSWERED",
+     "value": "ENGEL",
+     "sub": "Bell Labs",
+     "color": "warm",
+     "sync": "joel"
+    }
+   }
+  },
+  {
+   "texto": "The phone weighed about two and a half pounds.",
+   "visual": {
+    "tipo": "counter",
+    "to": 2.5,
+    "decimals": 1,
+    "suffix": " lb",
+    "label": "the first handheld phone",
+    "sync": "two"
+   }
+  },
+  {
+   "texto": "And the battery? Cooper said it lasted only twenty minutes.",
+   "visual": {
+    "tipo": "counter",
+    "to": 20,
+    "suffix": " min",
+    "label": "battery life",
+    "color": "warm",
+    "sync": "twenty"
+   }
+  },
+  {
+   "texto": "That call was made fifty three years ago.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "2026 − 1973",
+      "sync": "call"
+     }
+    ],
+    "result": {
+     "value": 53,
+     "label": "years ago",
+     "sync": "fifty"
+    }
+   }
+  },
+  {
+   "texto": "Two and a half pounds, twenty minutes, and it changed everything. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "2.5 POUNDS,",
+     "20 MINUTES,",
+     "HISTORY."
+    ],
+    "syncs": [
+     null,
+     "twenty",
+     "changed"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

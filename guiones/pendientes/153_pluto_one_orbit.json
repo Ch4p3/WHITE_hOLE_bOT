@@ -1,0 +1,99 @@
+{
+ "titulo": "Pluto hasn't finished one orbit since we found it 🪐",
+ "descripcion": "Pluto was discovered on February 18, 1930. One trip around the Sun takes it 248.09 Earth years, so it will complete its first full orbit since discovery on March 23, 2178. Would you wait? Comment your age in 2178 😅",
+ "hashtags": "#pluto #space #astronomy #science #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.livescience.com/33390-pluto-first-complete-orbit.html"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Since we discovered Pluto, it hasn't finished a single lap around the Sun.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "0 LAPS",
+    "size": 280,
+    "sub": "since we found Pluto",
+    "sync": "single"
+   }
+  },
+  {
+   "texto": "Astronomer Clyde Tombaugh found it on February eighteenth, nineteen thirty.",
+   "visual": {
+    "tipo": "card",
+    "title": "PLUTO",
+    "tag": "Feb 18, 1930",
+    "panel": {
+     "label": "Found by Clyde Tombaugh · Lowell Observatory",
+     "value": "DISCOVERED",
+     "progress": 1.0,
+     "color": "ice",
+     "sync": "tombaugh",
+     "value_sync": "february"
+    }
+   }
+  },
+  {
+   "texto": "But one orbit takes it two hundred forty eight Earth years.",
+   "visual": {
+    "tipo": "counter",
+    "to": 248,
+    "label": "Earth years per orbit",
+    "sync": "two"
+   }
+  },
+  {
+   "texto": "So far, it has done only about thirty nine percent of one lap.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "96 years ÷ 248 years",
+      "sync": "far"
+     }
+    ],
+    "result": {
+     "value": 39,
+     "suffix": "%",
+     "label": "of one orbit done",
+     "sync": "thirty"
+    }
+   }
+  },
+  {
+   "texto": "Its first full orbit since discovery ends on March twenty third, twenty one seventy eight.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "2178",
+    "size": 300,
+    "sub": "March 23",
+    "color": "warm",
+    "sync": "march"
+   }
+  },
+  {
+   "texto": "None of us will see Pluto finish that lap. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "SEE YOU",
+     "IN",
+     "2178."
+    ],
+    "syncs": [
+     null,
+     "finish",
+     "lap"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

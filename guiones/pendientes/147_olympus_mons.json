@@ -1,0 +1,105 @@
+{
+ "titulo": "Mars has a volcano 3 times taller than Everest 🌋",
+ "descripcion": "Olympus Mons stands 26 km (16 miles) above the surrounding plains, three times taller than Mount Everest, and at 585 km (363 miles) across it is wider than the state of Arizona. (NASA/JPL) Which would you rather climb? Comment it.",
+ "hashtags": "#mars #olympusmons #space #nasa #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.jpl.nasa.gov/images/olympus-mons-lava-flows",
+  "https://science.nasa.gov/photojournal/pj-olympus-mons-lava-flows-2/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Mars has a volcano three times taller than Mount Everest.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "3× EVEREST",
+    "size": 200,
+    "sub": "one volcano on Mars",
+    "sync": "three"
+   }
+  },
+  {
+   "texto": "It's called Olympus Mons, and it rises twenty six kilometers above the plains around it.",
+   "visual": {
+    "tipo": "counter",
+    "to": 26,
+    "suffix": " km",
+    "label": "Olympus Mons height",
+    "note": "≈ 16 miles",
+    "note_sync": "kilometers",
+    "sync": "twenty"
+   }
+  },
+  {
+   "texto": "Next to Olympus Mons, Mount Everest, at less than nine kilometers, looks small.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Olympus Mons (Mars)",
+      "value": 26,
+      "value_text": "26 km",
+      "color": "warm",
+      "sync": "olympus"
+     },
+     {
+      "label": "Mount Everest (Earth)",
+      "value": 8.85,
+      "value_text": "8.8 km",
+      "color": "ice",
+      "sync": "everest"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And it's huge sideways too: five hundred eighty five kilometers across.",
+   "visual": {
+    "tipo": "counter",
+    "to": 585,
+    "suffix": " km",
+    "label": "wide",
+    "note": "≈ 363 miles",
+    "note_sync": "across",
+    "sync": "five"
+   }
+  },
+  {
+   "texto": "That's wider than the entire state of Arizona.",
+   "visual": {
+    "tipo": "title",
+    "pre": "Olympus Mons is",
+    "lines": [
+     "WIDER THAN",
+     "ARIZONA"
+    ],
+    "size": 150,
+    "sync": "wider"
+   }
+  },
+  {
+   "texto": "Earth's tallest mountain, beaten by a volcano on Mars. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "EVEREST,",
+     "BEATEN BY",
+     "MARS."
+    ],
+    "syncs": [
+     null,
+     "beaten",
+     "mars"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "titulo": "The first airplane flight lasted just 12 seconds ✈️",
+ "descripcion": "On December 17, 1903, at Kill Devil Hills near Kitty Hawk, North Carolina, Orville Wright made the first powered flight: 12 seconds and 120 feet. On the fourth and last flight of the day, Wilbur flew 852 feet in 59 seconds.",
+ "hashtags": "#wrightbrothers #aviation #history #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/",
+  "https://www.nps.gov/articles/firstflight.htm"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first airplane flight in history lasted just twelve seconds.",
+   "visual": {
+    "tipo": "counter",
+    "to": 12,
+    "suffix": " s",
+    "label": "the first powered flight",
+    "sync": "twelve"
+   }
+  },
+  {
+   "texto": "It happened on December seventeenth, nineteen oh three, near Kitty Hawk, North Carolina, with Orville Wright at the controls.",
+   "visual": {
+    "tipo": "card",
+    "title": "WRIGHT FLYER",
+    "tag": "Dec 17, 1903",
+    "panel": {
+     "label": "Kill Devil Hills, near Kitty Hawk, NC",
+     "value": "ORVILLE",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "december",
+     "value_sync": "orville"
+    }
+   }
+  },
+  {
+   "texto": "It covered about one hundred twenty feet.",
+   "visual": {
+    "tipo": "counter",
+    "to": 120,
+    "suffix": " ft",
+    "label": "distance flown",
+    "color": "warm",
+    "sync": "hundred"
+   }
+  },
+  {
+   "texto": "That's less than half the length of a football field.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "First flight",
+      "value": 120,
+      "value_text": "120 ft",
+      "color": "warm",
+      "sync": "less"
+     },
+     {
+      "label": "Football field",
+      "value": 300,
+      "value_text": "300 ft",
+      "color": "ice",
+      "sync": "football"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "On the fourth flight that day, Wilbur flew eight hundred fifty two feet in fifty nine seconds.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "FLIGHT 1",
+     "value": "12 s",
+     "sub": "120 ft · Orville",
+     "color": "grey",
+     "sync": "fourth"
+    },
+    "right": {
+     "label": "FLIGHT 4",
+     "value": "59 s",
+     "sub": "852 ft · Wilbur",
+     "color": "blue",
+     "sync": "wilbur"
+    }
+   }
+  },
+  {
+   "texto": "Twelve seconds that changed how the world travels. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "12 SECONDS",
+     "CHANGED",
+     "EVERYTHING."
+    ],
+    "syncs": [
+     null,
+     "changed",
+     "travels"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "titulo": "Hubble's mirror was off by 1/50 of a human hair 🔭",
+ "descripcion": "The outer edge of Hubble's 2.4-meter primary mirror was ground too flat by 2.2 microns, roughly one-fiftieth the thickness of a human hair, which blurred its first images. In December 1993, astronauts on Servicing Mission 1 installed corrective optics. (NASA)",
+ "hashtags": "#hubble #nasa #space #telescope #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1",
+  "https://science.nasa.gov/mission/hubble/observatory/design/optics/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The Hubble telescope went to space with a mistake thinner than a human hair.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1/50",
+    "size": 300,
+    "sub": "of a human hair",
+    "sync": "thinner"
+   }
+  },
+  {
+   "texto": "Its main mirror is two point four meters wide.",
+   "visual": {
+    "tipo": "counter",
+    "to": 2.4,
+    "decimals": 1,
+    "suffix": " m",
+    "label": "Hubble's primary mirror",
+    "note": "7.9 feet",
+    "note_sync": "meters",
+    "sync": "two"
+   }
+  },
+  {
+   "texto": "But its outer edge was ground too flat by just two point two microns.",
+   "visual": {
+    "tipo": "counter",
+    "to": 2.2,
+    "decimals": 1,
+    "suffix": " µm",
+    "label": "error at the mirror's edge",
+    "color": "warm",
+    "sync": "two"
+   }
+  },
+  {
+   "texto": "That's about one fiftieth the thickness of a human hair.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "1/50",
+      "size": 140,
+      "color": "blue",
+      "sync": "fiftieth"
+     },
+     {
+      "text": "of a human hair",
+      "sync": "hair"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And that tiny error was enough to blur its first pictures.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "BLURRY",
+     "FIRST",
+     "PICTURES"
+    ],
+    "size": 150,
+    "sync": "blur"
+   }
+  },
+  {
+   "texto": "In December nineteen ninety three, astronauts installed corrective optics. Glasses, for a telescope.",
+   "visual": {
+    "tipo": "card",
+    "title": "THE FIX",
+    "tag": "Dec 1993",
+    "panel": {
+     "label": "Astronauts installed corrective optics",
+     "value": "GLASSES",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "astronauts",
+     "value_sync": "glasses"
+    }
+   }
+  },
+  {
+   "texto": "A tiny error, a giant fix. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TINY ERROR,",
+     "GIANT",
+     "FIX."
+    ],
+    "syncs": [
+     null,
+     "giant",
+     "fix"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

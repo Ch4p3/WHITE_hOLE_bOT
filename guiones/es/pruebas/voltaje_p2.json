@@ -1,0 +1,150 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "El porqué",
+ "pilar": "tech",
+ "titulo": "¿Bajar el voltaje sí ahorra energía? La respuesta con números ⚡ (parte 2)",
+ "descripcion": "Parte 2. Sensibilidad de la demanda al voltaje (modelo ZIP): por cada 1 % menos de tensión, una carga de impedancia constante baja ≈2 % su potencia, una de corriente constante ≈1 % y una de potencia constante ≈0 %. Las pérdidas en la red son proporcionales a la corriente al cuadrado (R·I²): si las cargas no bajan lo suficiente, las pérdidas suben y se come el ahorro. Y menos potencia no siempre es menos energía si el equipo funciona más tiempo. Explicación basada en el análisis público del ingeniero David Galeano, PhD («¿Reducir el voltaje realmente permite ahorrar energía?»).",
+ "fecha": "2026-12-07",
+ "turno": "19:15",
+ "fuentes": [
+  "https://www.infobae.com/colombia/2026/12/03/colombia-tendra-racionamiento-de-energia-por-fenomeno-de-el-nino-asi-afectaria-a-los-hogares-del-pais-segun-el-centro-nacional-de-operaciones-del-sector-energetico/",
+  "https://www.reporterosasociados.com.co/2026/12/para-evitar-racionamiento-colombia-bajara-el-voltaje-de-redes-electricas",
+  "https://lnkd.in/p/epXp_4Dc"
+ ],
+ "hashtags": "#energia #voltaje #colombia #ahorro #ElNiño #WhiteHole #reels",
+ "escenas": [
+  {
+   "texto": "Parte dos: ¿bajar el voltaje sí ahorra energía? Los ingenieros usan una medida: cuánto baja la demanda cuando baja el voltaje.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "📉",
+    "texto": "¿SÍ AHORRA?",
+    "tsize": 120,
+    "texto_sync": "ahorra",
+    "sub": "parte 2",
+    "sub_sync": "parte"
+   }
+  },
+  {
+   "texto": "Por cada uno por ciento menos de voltaje, una resistencia baja su potencia dos por ciento. Una carga de corriente fija, uno por ciento. Y lo electrónico, cero.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "resistencia",
+      "value": 2,
+      "value_text": "−2 %",
+      "color": "green",
+      "sync": "resistencia"
+     },
+     {
+      "label": "corriente fija",
+      "value": 1,
+      "value_text": "−1 %",
+      "color": "blue",
+      "sync": "corriente"
+     },
+     {
+      "label": "electrónica",
+      "value": 0.05,
+      "value_text": "0 %",
+      "color": "grey",
+      "sync": "electrónico"
+     }
+    ],
+    "note": "baja de potencia por cada 1 % menos de voltaje",
+    "note_sync": "cada"
+   }
+  },
+  {
+   "texto": "Pero hay una trampa: si un aparato quiere la misma potencia con menos voltaje, pide más corriente. Y en los cables, el doble de corriente significa cuatro veces más pérdidas.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "menos voltaje → más corriente",
+      "sync": "corriente"
+     },
+     {
+      "text": "pérdidas = R × I²",
+      "sync": "cables"
+     }
+    ],
+    "result": {
+     "value": 4,
+     "label": "×2 de corriente = ×4 de pérdidas",
+     "sync": "cuatro",
+     "color": "warm"
+    }
+   }
+  },
+  {
+   "texto": "Por eso solo hay ahorro neto si la mezcla de cargas de la red baja lo suficiente su consumo como para compensar esas pérdidas.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "la condición",
+    "word": "CARGAS > PÉRDIDAS",
+    "sub": "si no, el ahorro se borra",
+    "sub_sync": "compensar",
+    "sync": "mezcla",
+    "color": "blue",
+    "size": 110
+   }
+  },
+  {
+   "texto": "Y otra cosa: bajar la potencia no siempre es ahorrar energía. Si el aparato se queda prendido más tiempo, el ahorro desaparece.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "POTENCIA",
+     "value": "BAJA",
+     "sub": "en cada instante",
+     "color": "green",
+     "sync": "potencia"
+    },
+    "right": {
+     "label": "ENERGÍA",
+     "value": "¿?",
+     "sub": "si dura más prendido",
+     "color": "warm",
+     "sync": "energía"
+    }
+   }
+  },
+  {
+   "texto": "Conclusión: la medida tiene base física, pero el ahorro no está garantizado. Ayuda en la emergencia, pero no reemplaza tener más generación.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "conclusión",
+    "word": "AYUDA, PERO…",
+    "sub": "no reemplaza más generación",
+    "sync": "conclusión",
+    "sub_sync": "reemplaza",
+    "color": "warm",
+    "size": 150
+   }
+  },
+  {
+   "texto": "¿Crees que vamos a llegar al uno coma cinco por ciento? Escribe SÍ o NO.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿LLEGAREMOS",
+     "AL 1,5 %?"
+    ],
+    "syncs": [
+     "crees",
+     "uno"
+    ],
+    "button": "SÍ O NO",
+    "button_sync": "escribe"
+   }
+  }
+ ]
+}

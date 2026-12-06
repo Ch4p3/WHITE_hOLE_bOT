@@ -1,0 +1,136 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "El porqué",
+ "pilar": "tech",
+ "titulo": "¿Te bajaron el voltaje? Esto pasa con tu factura ⚡ (parte 1)",
+ "descripcion": "Desde el 3 de diciembre de 2026, los operadores de red bajan la tensión hacia la parte baja del rango permitido (Resolución CREG 119 de 1998) para reducir 1,5 % la demanda nacional sin cortes; tienen plazo hasta el 22 de diciembre (CND/XM, CNO, CACSSE). Embalses al cierre de noviembre: 74,7 % (meta 80 %), con los aportes más bajos para un noviembre desde 1982 (XM, vía Infobae). Qué pasa con cada aparato: las resistencias sin control bajan su potencia; con termostato, el ahorro de energía se compensa con más tiempo encendido; la electrónica regulada casi no cambia. Explicación basada en el análisis público del ingeniero David Galeano, PhD («¿Reducir el voltaje realmente permite ahorrar energía?»).",
+ "fecha": "2026-12-06",
+ "turno": "19:15",
+ "fuentes": [
+  "https://www.infobae.com/colombia/2026/12/03/colombia-tendra-racionamiento-de-energia-por-fenomeno-de-el-nino-asi-afectaria-a-los-hogares-del-pais-segun-el-centro-nacional-de-operaciones-del-sector-energetico/",
+  "https://www.reporterosasociados.com.co/2026/12/para-evitar-racionamiento-colombia-bajara-el-voltaje-de-redes-electricas",
+  "https://lnkd.in/p/epXp_4Dc"
+ ],
+ "hashtags": "#energia #voltaje #colombia #ahorro #ElNiño #WhiteHole #reels",
+ "escenas": [
+  {
+   "texto": "Desde el tres de diciembre, Colombia le está bajando el voltaje a la luz que llega a tu casa.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "⚡",
+    "texto": "MENOS VOLTAJE",
+    "tsize": 130,
+    "texto_sync": "voltaje",
+    "sub": "desde el 3 de diciembre",
+    "sub_sync": "tres"
+   }
+  },
+  {
+   "texto": "¿Por qué? Los embalses cerraron noviembre en setenta y cuatro coma siete por ciento, por debajo de la meta de ochenta. Y llovió como en ningún noviembre desde mil novecientos ochenta y dos.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "embalses, fin de nov.",
+      "value": 74.7,
+      "value_text": "74,7 %",
+      "color": "warm",
+      "sync": "setenta"
+     },
+     {
+      "label": "meta",
+      "value": 80,
+      "value_text": "80 %",
+      "color": "blue",
+      "sync": "ochenta"
+     }
+    ],
+    "note": "aportes de agua: los más bajos para un noviembre desde 1982 · XM",
+    "note_sync": "llovió"
+   }
+  },
+  {
+   "texto": "La meta: bajar uno coma cinco por ciento la demanda del país, sin cortes. Los operadores tienen hasta el veintidós de diciembre.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "la meta del Gobierno",
+    "word": "−1,5 %",
+    "sub": "de la demanda, sin cortes · hasta el 22 de dic.",
+    "sync": "uno",
+    "sub_sync": "cortes",
+    "color": "blue",
+    "size": 240
+   }
+  },
+  {
+   "texto": "Pero bajar el voltaje no ahorra igual en todos los aparatos. Un bombillo viejo, de los de filamento, sí gasta menos.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "💡",
+    "texto": "SÍ AHORRA",
+    "tsize": 120,
+    "texto_sync": "filamento",
+    "sub": "bombillo de filamento",
+    "sub_sync": "viejo"
+   }
+  },
+  {
+   "texto": "La ducha eléctrica también gasta menos. Pero el agua sale un poco menos caliente.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "🚿",
+    "texto": "AHORRA… CON TRUCO",
+    "tsize": 110,
+    "texto_sync": "ducha",
+    "sub": "el agua sale menos caliente",
+    "sub_sync": "agua"
+   }
+  },
+  {
+   "texto": "Un calentador con termostato gasta menos por minuto, pero se queda prendido más tiempo. Al final, casi lo mismo.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "♨️",
+    "texto": "CASI LO MISMO",
+    "tsize": 120,
+    "texto_sync": "final",
+    "sub": "dura más prendido",
+    "sub_sync": "tiempo"
+   }
+  },
+  {
+   "texto": "Y el cargador, el televisor o el computador ajustan su corriente: gastan igual.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "🔌",
+    "texto": "NO AHORRA",
+    "tsize": 120,
+    "texto_sync": "igual",
+    "sub": "cargador · TV · computador",
+    "sub_sync": "cargador"
+   }
+  },
+  {
+   "texto": "Entonces, ¿sirve o no? En la parte dos, la respuesta con números. ¿Tú qué notas en tu casa? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PARTE 2:",
+     "¿SIRVE O NO?"
+    ],
+    "syncs": [
+     null,
+     "sirve"
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ]
+}

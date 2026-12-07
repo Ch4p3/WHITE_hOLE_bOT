@@ -1,0 +1,150 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How Rome Fell",
+ "pilar": "historia",
+ "fecha": "2026-12-06",
+ "turno": "13:15",
+ "titulo": "Rome lived 1,000 more years… and the lesson 🏛️ (How Rome Fell 6/6) #shorts",
+ "descripcion": "How Rome Fell, episode 6 of 6: A thousand more years, and the lesson. A new episode every day. Images: Wikimedia Commons (coins: MANTIS / American Numismatic Society and other collections, CC0 or public domain; photos and paintings with their license shown on screen).",
+ "hashtags": "#rome #history #romanempire #economics #money #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+  "https://en.wikipedia.org/wiki/Solidus_(coin)",
+  "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
+ ],
+ "escenas": [
+  {
+   "texto": "When the West fell, the Eastern Roman Empire lasted almost a thousand more years, with its capital in Constantinople.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Walls of Constantinople 1.jpg",
+    "titulo": "ROME LIVED ON",
+    "titulo_sync": "eastern",
+    "chip": "walls of Constantinople · episode 6",
+    "chip_sync": "constantinople",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  },
+  {
+   "texto": "And it kept the gold solidus, the stable coin. Until fourteen fifty three, when the Ottomans took the city.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Conquest of Constantinople, Zonaro.jpg",
+    "titulo": "1453",
+    "titulo_sync": "ottomans",
+    "chip": "the fall of Constantinople · Zonaro",
+    "chip_sync": "solidus",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 200
+   }
+  },
+  {
+   "texto": "Historians still debate why Rome fell: the army, epidemics, the economy, civil wars, invasions, even the climate.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "THE DEBATED CAUSES",
+    "items": [
+     {
+      "texto": "Army and invasions",
+      "sync": "army",
+      "emoji": "⚔️"
+     },
+     {
+      "texto": "Epidemics",
+      "sync": "epidemics",
+      "emoji": "🦠"
+     },
+     {
+      "texto": "Economy and money",
+      "sync": "economy",
+      "emoji": "🪙"
+     },
+     {
+      "texto": "Civil wars",
+      "sync": "civil",
+      "emoji": "👑"
+     },
+     {
+      "texto": "Climate",
+      "sync": "climate",
+      "emoji": "🌡️"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But see how they connect: wars cost money, money gets weaker, prices rise, the army goes unpaid, and the cycle starts again.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "THE CYCLE",
+    "items": [
+     {
+      "texto": "Expensive wars",
+      "sync": "wars",
+      "emoji": "1"
+     },
+     {
+      "texto": "Weaker money",
+      "sync": "weaker",
+      "emoji": "2"
+     },
+     {
+      "texto": "Rising prices",
+      "sync": "prices",
+      "emoji": "3"
+     },
+     {
+      "texto": "Unpaid soldiers",
+      "sync": "unpaid",
+      "emoji": "4"
+     },
+     {
+      "texto": "New emperor",
+      "sync": "cycle",
+      "emoji": "5"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Empires rarely fall in a day. They spend more than they have, weaken their money to hide it, and run out of time.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "the lesson",
+    "word": "THEY RUN OUT OF MONEY",
+    "sub": "long before they run out of soldiers",
+    "sync": "rarely",
+    "color": "warm",
+    "size": 140,
+    "sub_sync": "weaken"
+   }
+  },
+  {
+   "texto": "Next series: the empire that had the silver of an entire continent, and still went broke. Spain.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "NEXT SERIES:",
+     "HOW SPAIN",
+     "WENT BROKE"
+    ],
+    "syncs": [
+     "next",
+     "broke",
+     "spain"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "series"
+   }
+  }
+ ]
+}

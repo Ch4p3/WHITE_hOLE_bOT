@@ -1,6 +1,60 @@
 {
- "generado": "2026-12-06 18:13 UTC",
+ "generado": "2026-12-07 00:37 UTC",
  "facebook": [
+  {
+   "id": "3300403277015921",
+   "tipo": "video_reels",
+   "fecha": "2026-12-07T00:11:36+0000",
+   "duracion": 51.7,
+   "texto": "¿Te bajaron el voltaje? Esto pasa con tu factura ⚡ (parte 1)",
+   "link": "/reel/3300403277015921/",
+   "metricas": {
+    "post_video_avg_time_watched": 6614,
+    "post_video_view_time": 19842,
+    "blue_reels_play_count": 18,
+    "fb_reels_total_plays": 22,
+    "fb_reels_replay_count": 4,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1883446596167963",
+   "tipo": "video_reels",
+   "fecha": "2026-12-06T21:15:40+0000",
+   "duracion": 29.566,
+   "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
+   "link": "/reel/1883446596167963/",
+   "metricas": {
+    "post_video_avg_time_watched": 3652,
+    "post_video_view_time": 796143,
+    "blue_reels_play_count": 220,
+    "fb_reels_total_plays": 237,
+    "fb_reels_replay_count": 17,
+    "post_video_followers": 1
+   },
+   "likes": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "30033701652985441",
+   "tipo": "video_reels",
+   "fecha": "2026-12-06T18:20:31+0000",
+   "duracion": 54.166,
+   "texto": "El final de Occidente: del 378 al 476 ⚔️ (Cómo cayó Roma 5/6)",
+   "link": "/reel/30033701652985441/",
+   "metricas": {
+    "post_video_avg_time_watched": 5361,
+    "post_video_view_time": 1136628,
+    "blue_reels_play_count": 212,
+    "fb_reels_total_plays": 229,
+    "fb_reels_replay_count": 17,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1045405681926358",
    "tipo": "video_reels",
@@ -45,10 +99,10 @@
    "texto": "¿Congelar los Bitcoin de Satoshi? El plan contra la computación cuántica 🔐",
    "link": "/reel/963867433324312/",
    "metricas": {
-    "post_video_avg_time_watched": 4347,
-    "post_video_view_time": 1008533,
-    "blue_reels_play_count": 232,
-    "fb_reels_total_plays": 244,
+    "post_video_avg_time_watched": 4293,
+    "post_video_view_time": 1013341,
+    "blue_reels_play_count": 236,
+    "fb_reels_total_plays": 248,
     "fb_reels_replay_count": 12,
     "post_video_followers": 1
    },
@@ -135,11 +189,11 @@
    "texto": "Bitcoin cayó a US$44.500: qué rompió, por qué cayó y los 3 niveles clave 📉",
    "link": "/reel/2268474467420381/",
    "metricas": {
-    "post_video_avg_time_watched": 1671,
-    "post_video_view_time": 10029,
-    "blue_reels_play_count": 6,
-    "fb_reels_total_plays": 6,
-    "fb_reels_replay_count": 0,
+    "post_video_avg_time_watched": 1486,
+    "post_video_view_time": 10403,
+    "blue_reels_play_count": 7,
+    "fb_reels_total_plays": 8,
+    "fb_reels_replay_count": 1,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -847,10 +901,10 @@
    "texto": "¿Quieres pararte de manos? Empieza con esta flexión 🤸 (parte 1)",
    "link": "/reel/1662371042032903/",
    "metricas": {
-    "post_video_avg_time_watched": 8938,
-    "post_video_view_time": 15768030,
-    "blue_reels_play_count": 1764,
-    "fb_reels_total_plays": 1933,
+    "post_video_avg_time_watched": 8934,
+    "post_video_view_time": 15768881,
+    "blue_reels_play_count": 1765,
+    "fb_reels_total_plays": 1934,
     "fb_reels_replay_count": 169,
     "post_video_followers": 3
    },
@@ -1220,6 +1274,57 @@
  ],
  "instagram": [
   {
+   "id": "17929534440446820",
+   "fecha": "2026-12-07T00:13:28+0000",
+   "tipo": "REELS",
+   "texto": "¿Te bajaron el voltaje? Esto pasa con tu factura ⚡ (parte 1)\n\nDesde el 3 de diciembre de 2026, los operadores de red bajan la tensión hacia ",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgoHTdENQjw/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "17887610223526339",
+   "fecha": "2026-12-06T21:16:35+0000",
+   "tipo": "REELS",
+   "texto": "Rutina de brazos y pecho en casa, sin pesas 💪\n\nFlexión inclinada, flexión de rodillas, flexión normal y plancha alta. 3 series, 1 minuto de ",
+   "likes": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgnzGOjPNlO/",
+   "metricas": {
+    "views": 114,
+    "reach": 105,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5915
+   }
+  },
+  {
+   "id": "18104222939436951",
+   "fecha": "2026-12-06T18:22:39+0000",
+   "tipo": "REELS",
+   "texto": "El final de Occidente: del 378 al 476 ⚔️ (Cómo cayó Roma 5/6)\n\nCómo cayó Roma, capítulo 5 de 6: El final de Occidente. Serie corta: un capít",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgnfJ7mhYZ-/",
+   "metricas": {
+    "views": 14,
+    "reach": 13,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5700
+   }
+  },
+  {
    "id": "18182588959436468",
    "fecha": "2026-12-06T15:15:05+0000",
    "tipo": "REELS",
@@ -1241,16 +1346,16 @@
    "fecha": "2026-12-06T12:28:00+0000",
    "tipo": "REELS",
    "texto": "¿En cuánto tiempo empieza a crecer el músculo? ⏳\n\nLas primeras semanas la fuerza sube sobre todo porque tu sistema nervioso aprende. En un e",
-   "likes": 1,
+   "likes": 2,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgm2nN0SGEs/",
    "metricas": {
-    "views": 123,
-    "reach": 109,
+    "views": 128,
+    "reach": 112,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 9540
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 9609
    }
   },
   {
@@ -1275,16 +1380,16 @@
    "fecha": "2026-12-05T21:16:54+0000",
    "tipo": "REELS",
    "texto": "A los 90 años ganaron 174 % de fuerza en 8 semanas 💪\n\nEn 1990, diez residentes de un hogar de cuidado en Boston, de unos 90 años, entrenaron",
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DglOT4tBMQt/",
    "metricas": {
-    "views": 31,
-    "reach": 28,
+    "views": 47,
+    "reach": 41,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6485
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 8220
    }
   },
   {
@@ -1313,12 +1418,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgklARECyiX/",
    "metricas": {
-    "views": 156,
-    "reach": 133,
+    "views": 157,
+    "reach": 134,
     "saved": 0,
     "shares": 1,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 10715
+    "ig_reels_avg_watch_time": 10643
    }
   },
   {
@@ -2211,8 +2316,8 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/p/DgN9tp6jqw2/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -2458,13 +2563,35 @@
  ],
  "youtube": [
   {
+   "id": "VpOziMZDdZE",
+   "titulo": "The tax nobody voted for 💸",
+   "fecha": "2026-12-07T00:11:19Z",
+   "duracion": "PT47S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "bGU8adHw_lQ",
+   "titulo": "The end of the West: 378 to 476 ⚔️ (How Rome Fell 5/6) #shorts",
+   "fecha": "2026-12-06T18:19:28Z",
+   "duracion": "PT52S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 12,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "kLF2iIhyVOg",
    "titulo": "Squats or glute bridges: which one grows your glutes more? 🍑",
    "fecha": "2026-12-06T12:25:24Z",
    "duracion": "PT30S",
    "estado": "public",
    "programado": null,
-   "vistas": 125,
+   "vistas": 254,
    "likes": 2,
    "comentarios": 0
   },
@@ -2475,7 +2602,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 11,
+   "vistas": 14,
    "likes": 0,
    "comentarios": 0
   },
@@ -2486,7 +2613,7 @@
    "duracion": "PT43S",
    "estado": "public",
    "programado": null,
-   "vistas": 19,
+   "vistas": 23,
    "likes": 0,
    "comentarios": 0
   },
@@ -2497,7 +2624,7 @@
    "duracion": "PT55S",
    "estado": "public",
    "programado": null,
-   "vistas": 64,
+   "vistas": 63,
    "likes": 1,
    "comentarios": 0
   },
@@ -2508,7 +2635,7 @@
    "duracion": "PT47S",
    "estado": "public",
    "programado": null,
-   "vistas": 222,
+   "vistas": 230,
    "likes": 2,
    "comentarios": 0
   },
@@ -2563,7 +2690,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 66,
+   "vistas": 67,
    "likes": 0,
    "comentarios": 0
   },
@@ -2772,7 +2899,7 @@
    "duracion": "PT59S",
    "estado": "public",
    "programado": null,
-   "vistas": 21,
+   "vistas": 22,
    "likes": 2,
    "comentarios": 0
   },
@@ -2849,7 +2976,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 981,
+   "vistas": 983,
    "likes": 17,
    "comentarios": 0
   },
@@ -3076,18 +3203,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 37,
-  "fan_count": 37
+  "followers_count": 38,
+  "fan_count": 38
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 51,
-  "media_count": 74
+  "media_count": 77
  },
  "youtube_canal": {
-  "viewCount": "13631",
-  "subscriberCount": "26",
+  "viewCount": "13733",
+  "subscriberCount": "27",
   "hiddenSubscriberCount": false,
-  "videoCount": "56"
+  "videoCount": "58"
  }
 }

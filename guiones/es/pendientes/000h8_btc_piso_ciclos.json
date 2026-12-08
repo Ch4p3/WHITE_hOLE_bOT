@@ -1,0 +1,1864 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "El mercado hoy",
+ "pilar": "dinero",
+ "fecha": "2026-12-08",
+ "turno": "19:15",
+ "titulo": "¿Ya tocó piso Bitcoin en US$40.800? Por qué NO rebota en V 📉",
+ "descripcion": "Tras 9 semanas rojas seguidas desde US$86.480 hasta un mínimo de US$40.864 el 5 de diciembre (−67,6 % desde el ATH de oct 2025), Bitcoin rebotó +16 % hacia US$47.400 antes de la decisión de la Fed mañana 9 de diciembre. Datos históricos: 1) Duración del bajista: 425 días del pico al mínimo (vs 364 en 2015, 365 en 2018 y 413 en 2022). 2) Oferta en pérdida (CryptoQuant): 61,2 %, máximo desde agosto de 2015. 3) Por qué no suele rebotar en V: tras cada piso lateralizó ~230 días (2015), ~115 días (2018) y ~57 días (2022). Niveles clave: US$40.864 (soporte del ciclo), rango US$41K–49K y recuperación en US$52K–55.150. Datos: Yahoo Finance (8 dic 2026), CryptoQuant y Fed. Contenido educativo, no es recomendación.",
+ "hashtags": "#bitcoin #btc #ciclos #criptomonedas #analisistecnico #mercados #WhiteHole #reels",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/BTC-USD/history/",
+  "https://cryptoquant.com/",
+  "https://www.federalreserve.gov/newsevents/2026-december.htm"
+ ],
+ "escenas": [
+  {
+   "texto": "Nueve semanas rojas seguidas llevaron a Bitcoin a cuarenta mil ochocientos dólares, y en tres días rebotó dieciséis por ciento hasta cuarenta y siete mil cuatrocientos. ¿Ya tocó piso?",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "11 ago",
+      63551.88
+     ],
+     [
+      "12 ago",
+      63402.43
+     ],
+     [
+      "13 ago",
+      63402.17
+     ],
+     [
+      "14 ago",
+      62975.59
+     ],
+     [
+      "15 ago",
+      63024.32
+     ],
+     [
+      "16 ago",
+      62818.65
+     ],
+     [
+      "17 ago",
+      64506.25
+     ],
+     [
+      "18 ago",
+      64680.71
+     ],
+     [
+      "19 ago",
+      69266.19
+     ],
+     [
+      "20 ago",
+      73032.76
+     ],
+     [
+      "21 ago",
+      78335.19
+     ],
+     [
+      "22 ago",
+      77083.41
+     ],
+     [
+      "23 ago",
+      77755.27
+     ],
+     [
+      "24 ago",
+      78964.48
+     ],
+     [
+      "25 ago",
+      78564.98
+     ],
+     [
+      "26 ago",
+      79027.42
+     ],
+     [
+      "27 ago",
+      80257.54
+     ],
+     [
+      "28 ago",
+      77830.29
+     ],
+     [
+      "29 ago",
+      78245.81
+     ],
+     [
+      "30 ago",
+      77667.57
+     ],
+     [
+      "31 ago",
+      78548.63
+     ],
+     [
+      "1 sep",
+      77403.62
+     ],
+     [
+      "2 sep",
+      77300.48
+     ],
+     [
+      "3 sep",
+      81271.74
+     ],
+     [
+      "4 sep",
+      79671.97
+     ],
+     [
+      "5 sep",
+      79823.87
+     ],
+     [
+      "6 sep",
+      80350.05
+     ],
+     [
+      "7 sep",
+      79115.85
+     ],
+     [
+      "8 sep",
+      78438.58
+     ],
+     [
+      "9 sep",
+      78259.52
+     ],
+     [
+      "10 sep",
+      76568.12
+     ],
+     [
+      "11 sep",
+      77173.8
+     ],
+     [
+      "12 sep",
+      77270.47
+     ],
+     [
+      "13 sep",
+      76838.16
+     ],
+     [
+      "14 sep",
+      78163.38
+     ],
+     [
+      "15 sep",
+      75612.51
+     ],
+     [
+      "16 sep",
+      76150.32
+     ],
+     [
+      "17 sep",
+      76403.77
+     ],
+     [
+      "18 sep",
+      80901.46
+     ],
+     [
+      "19 sep",
+      81233.68
+     ],
+     [
+      "20 sep",
+      81142.61
+     ],
+     [
+      "21 sep",
+      86602.91
+     ],
+     [
+      "22 sep",
+      86172.28
+     ],
+     [
+      "23 sep",
+      84383.01
+     ],
+     [
+      "24 sep",
+      84379.06
+     ],
+     [
+      "25 sep",
+      84034.92
+     ],
+     [
+      "26 sep",
+      84406.45
+     ],
+     [
+      "27 sep",
+      84458.09
+     ],
+     [
+      "28 sep",
+      83502.61
+     ],
+     [
+      "29 sep",
+      83622.43
+     ],
+     [
+      "30 sep",
+      83553.85
+     ],
+     [
+      "1 oct",
+      84853.1
+     ],
+     [
+      "2 oct",
+      84497.21
+     ],
+     [
+      "3 oct",
+      84763.58
+     ],
+     [
+      "4 oct",
+      86480.3
+     ],
+     [
+      "5 oct",
+      85786.59
+     ],
+     [
+      "6 oct",
+      85557.56
+     ],
+     [
+      "7 oct",
+      83275.93
+     ],
+     [
+      "8 oct",
+      81676.34
+     ],
+     [
+      "9 oct",
+      82546.32
+     ],
+     [
+      "10 oct",
+      82912.23
+     ],
+     [
+      "11 oct",
+      83679.47
+     ],
+     [
+      "12 oct",
+      81762.56
+     ],
+     [
+      "13 oct",
+      83095.12
+     ],
+     [
+      "14 oct",
+      81562.49
+     ],
+     [
+      "15 oct",
+      82141.46
+     ],
+     [
+      "16 oct",
+      81500.8
+     ],
+     [
+      "17 oct",
+      81382.15
+     ],
+     [
+      "18 oct",
+      82017.6
+     ],
+     [
+      "19 oct",
+      81853.54
+     ],
+     [
+      "20 oct",
+      82941.0
+     ],
+     [
+      "21 oct",
+      84011.97
+     ],
+     [
+      "22 oct",
+      81311.89
+     ],
+     [
+      "23 oct",
+      81074.19
+     ],
+     [
+      "24 oct",
+      80790.84
+     ],
+     [
+      "25 oct",
+      80024.01
+     ],
+     [
+      "26 oct",
+      80006.66
+     ],
+     [
+      "27 oct",
+      80805.08
+     ],
+     [
+      "28 oct",
+      81267.59
+     ],
+     [
+      "29 oct",
+      77775.11
+     ],
+     [
+      "30 oct",
+      77198.21
+     ],
+     [
+      "31 oct",
+      77434.75
+     ],
+     [
+      "1 nov",
+      78248.45
+     ],
+     [
+      "2 nov",
+      76677.3
+     ],
+     [
+      "3 nov",
+      77345.05
+     ],
+     [
+      "4 nov",
+      80405.29
+     ],
+     [
+      "5 nov",
+      75942.12
+     ],
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59535.66
+     ],
+     [
+      "1 dic",
+      59621.58
+     ],
+     [
+      "2 dic",
+      58867.99
+     ],
+     [
+      "3 dic",
+      52760.89
+     ],
+     [
+      "4 dic",
+      45358.29
+     ],
+     [
+      "5 dic",
+      43018.34
+     ],
+     [
+      "6 dic",
+      46408.95
+     ],
+     [
+      "7 dic",
+      47403.43
+     ],
+     [
+      "8 dic",
+      47388.74
+     ]
+    ],
+    "fuente": "BTC-USD diario · Yahoo Finance (8 dic 2026)",
+    "ymin": 25000,
+    "ymax": 92000,
+    "fechas": [
+     0,
+     60,
+     119
+    ],
+    "pre": "9 SEMANAS ROJAS → REBOTE +16 %",
+    "titulo": "¿PISO EN US$40.864?",
+    "color": "blue",
+    "vel": 0.72,
+    "precio_cabeza": true,
+    "marcas": [
+     {
+      "i": 55,
+      "texto": "9",
+      "pos": "arriba",
+      "color": "warm",
+      "nota": "9 sem. rojas",
+      "sync": "Nueve"
+     },
+     {
+      "i": 116,
+      "texto": "▼",
+      "pos": "abajo",
+      "color": "warm",
+      "nota": "$40.864",
+      "sync": "cuarenta"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Mira el reloj histórico. Del pico al piso pasaron trescientos sesenta y cuatro días en dos mil quince, trescientos sesenta y cinco en dos mil dieciocho y cuatrocientos trece en dos mil veintidós. Hoy ya vamos en cuatrocientos veinticinco días.",
+   "visual": {
+    "tipo": "bars",
+    "y": 400,
+    "items": [
+     {
+      "label": "Bajista 2015 (pico a piso)",
+      "value": 364,
+      "value_text": "364 días",
+      "color": "blue",
+      "sync": "quince"
+     },
+     {
+      "label": "Bajista 2018",
+      "value": 365,
+      "value_text": "365 días",
+      "color": "blue",
+      "sync": "dieciocho"
+     },
+     {
+      "label": "Bajista 2022 (FTX)",
+      "value": 413,
+      "value_text": "413 días",
+      "color": "blue",
+      "sync": "veintidós"
+     },
+     {
+      "label": "Caída actual (oct 25 → dic 26)",
+      "value": 425,
+      "value_text": "425 días",
+      "color": "warm",
+      "sync": "cuatrocientos"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Y el dolor en la red rompió récords: según CryptoQuant, el sesenta y uno coma dos por ciento de todos los bitcoin quedó en pérdida, lo más alto desde dos mil quince.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "CryptoQuant · oferta total en pérdida",
+    "from": 0,
+    "to": 61.2,
+    "decimals": 1,
+    "suffix": "%",
+    "color": "warm",
+    "sync": "sesenta",
+    "label": "MÁXIMO DESDE 2015",
+    "note": "superó los pisos de 2018, 2020 y 2022",
+    "note_sync": "quince"
+   }
+  },
+  {
+   "texto": "En el gráfico, el RSI diario cayó hasta once coma cinco el cinco de diciembre y hoy rebotó a veinticinco, todavía en zona de sobreventa.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "11 ago",
+      63551.88
+     ],
+     [
+      "12 ago",
+      63402.43
+     ],
+     [
+      "13 ago",
+      63402.17
+     ],
+     [
+      "14 ago",
+      62975.59
+     ],
+     [
+      "15 ago",
+      63024.32
+     ],
+     [
+      "16 ago",
+      62818.65
+     ],
+     [
+      "17 ago",
+      64506.25
+     ],
+     [
+      "18 ago",
+      64680.71
+     ],
+     [
+      "19 ago",
+      69266.19
+     ],
+     [
+      "20 ago",
+      73032.76
+     ],
+     [
+      "21 ago",
+      78335.19
+     ],
+     [
+      "22 ago",
+      77083.41
+     ],
+     [
+      "23 ago",
+      77755.27
+     ],
+     [
+      "24 ago",
+      78964.48
+     ],
+     [
+      "25 ago",
+      78564.98
+     ],
+     [
+      "26 ago",
+      79027.42
+     ],
+     [
+      "27 ago",
+      80257.54
+     ],
+     [
+      "28 ago",
+      77830.29
+     ],
+     [
+      "29 ago",
+      78245.81
+     ],
+     [
+      "30 ago",
+      77667.57
+     ],
+     [
+      "31 ago",
+      78548.63
+     ],
+     [
+      "1 sep",
+      77403.62
+     ],
+     [
+      "2 sep",
+      77300.48
+     ],
+     [
+      "3 sep",
+      81271.74
+     ],
+     [
+      "4 sep",
+      79671.97
+     ],
+     [
+      "5 sep",
+      79823.87
+     ],
+     [
+      "6 sep",
+      80350.05
+     ],
+     [
+      "7 sep",
+      79115.85
+     ],
+     [
+      "8 sep",
+      78438.58
+     ],
+     [
+      "9 sep",
+      78259.52
+     ],
+     [
+      "10 sep",
+      76568.12
+     ],
+     [
+      "11 sep",
+      77173.8
+     ],
+     [
+      "12 sep",
+      77270.47
+     ],
+     [
+      "13 sep",
+      76838.16
+     ],
+     [
+      "14 sep",
+      78163.38
+     ],
+     [
+      "15 sep",
+      75612.51
+     ],
+     [
+      "16 sep",
+      76150.32
+     ],
+     [
+      "17 sep",
+      76403.77
+     ],
+     [
+      "18 sep",
+      80901.46
+     ],
+     [
+      "19 sep",
+      81233.68
+     ],
+     [
+      "20 sep",
+      81142.61
+     ],
+     [
+      "21 sep",
+      86602.91
+     ],
+     [
+      "22 sep",
+      86172.28
+     ],
+     [
+      "23 sep",
+      84383.01
+     ],
+     [
+      "24 sep",
+      84379.06
+     ],
+     [
+      "25 sep",
+      84034.92
+     ],
+     [
+      "26 sep",
+      84406.45
+     ],
+     [
+      "27 sep",
+      84458.09
+     ],
+     [
+      "28 sep",
+      83502.61
+     ],
+     [
+      "29 sep",
+      83622.43
+     ],
+     [
+      "30 sep",
+      83553.85
+     ],
+     [
+      "1 oct",
+      84853.1
+     ],
+     [
+      "2 oct",
+      84497.21
+     ],
+     [
+      "3 oct",
+      84763.58
+     ],
+     [
+      "4 oct",
+      86480.3
+     ],
+     [
+      "5 oct",
+      85786.59
+     ],
+     [
+      "6 oct",
+      85557.56
+     ],
+     [
+      "7 oct",
+      83275.93
+     ],
+     [
+      "8 oct",
+      81676.34
+     ],
+     [
+      "9 oct",
+      82546.32
+     ],
+     [
+      "10 oct",
+      82912.23
+     ],
+     [
+      "11 oct",
+      83679.47
+     ],
+     [
+      "12 oct",
+      81762.56
+     ],
+     [
+      "13 oct",
+      83095.12
+     ],
+     [
+      "14 oct",
+      81562.49
+     ],
+     [
+      "15 oct",
+      82141.46
+     ],
+     [
+      "16 oct",
+      81500.8
+     ],
+     [
+      "17 oct",
+      81382.15
+     ],
+     [
+      "18 oct",
+      82017.6
+     ],
+     [
+      "19 oct",
+      81853.54
+     ],
+     [
+      "20 oct",
+      82941.0
+     ],
+     [
+      "21 oct",
+      84011.97
+     ],
+     [
+      "22 oct",
+      81311.89
+     ],
+     [
+      "23 oct",
+      81074.19
+     ],
+     [
+      "24 oct",
+      80790.84
+     ],
+     [
+      "25 oct",
+      80024.01
+     ],
+     [
+      "26 oct",
+      80006.66
+     ],
+     [
+      "27 oct",
+      80805.08
+     ],
+     [
+      "28 oct",
+      81267.59
+     ],
+     [
+      "29 oct",
+      77775.11
+     ],
+     [
+      "30 oct",
+      77198.21
+     ],
+     [
+      "31 oct",
+      77434.75
+     ],
+     [
+      "1 nov",
+      78248.45
+     ],
+     [
+      "2 nov",
+      76677.3
+     ],
+     [
+      "3 nov",
+      77345.05
+     ],
+     [
+      "4 nov",
+      80405.29
+     ],
+     [
+      "5 nov",
+      75942.12
+     ],
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59535.66
+     ],
+     [
+      "1 dic",
+      59621.58
+     ],
+     [
+      "2 dic",
+      58867.99
+     ],
+     [
+      "3 dic",
+      52760.89
+     ],
+     [
+      "4 dic",
+      45358.29
+     ],
+     [
+      "5 dic",
+      43018.34
+     ],
+     [
+      "6 dic",
+      46408.95
+     ],
+     [
+      "7 dic",
+      47403.43
+     ],
+     [
+      "8 dic",
+      47388.74
+     ]
+    ],
+    "fuente": "BTC-USD y RSI(14) diario · Yahoo Finance",
+    "ymin": 36000,
+    "ymax": 92000,
+    "fechas": [
+     0,
+     60,
+     119
+    ],
+    "pre": "SOBREVENTA HISTÓRICA",
+    "titulo": "RSI REBOTA DE 11,5 A 26",
+    "estatico": true,
+    "precio_cabeza": true,
+    "color": "blue",
+    "indicador": {
+     "tipo": "rsi",
+     "texto": "RSI (14) · SIGUE BAJO 30",
+     "valores": [
+      46.27,
+      45.39,
+      45.39,
+      42.71,
+      43.12,
+      41.76,
+      54.51,
+      55.59,
+      73.47,
+      80.43,
+      86.0,
+      80.2,
+      80.94,
+      82.24,
+      80.3,
+      80.86,
+      82.31,
+      70.92,
+      71.64,
+      69.06,
+      70.79,
+      65.67,
+      65.21,
+      73.01,
+      66.54,
+      66.84,
+      67.91,
+      62.77,
+      60.09,
+      59.36,
+      52.89,
+      54.79,
+      55.1,
+      53.33,
+      57.81,
+      48.22,
+      50.1,
+      51.0,
+      63.58,
+      64.31,
+      63.94,
+      73.85,
+      72.17,
+      65.48,
+      65.47,
+      64.14,
+      64.97,
+      65.09,
+      60.92,
+      61.26,
+      60.93,
+      64.72,
+      62.92,
+      63.73,
+      68.51,
+      64.8,
+      63.57,
+      52.84,
+      46.86,
+      50.16,
+      51.53,
+      54.35,
+      46.99,
+      51.87,
+      46.56,
+      48.7,
+      46.48,
+      46.07,
+      48.72,
+      48.06,
+      52.63,
+      56.68,
+      46.01,
+      45.21,
+      44.21,
+      41.55,
+      41.49,
+      45.45,
+      47.66,
+      35.85,
+      34.33,
+      35.53,
+      39.63,
+      35.0,
+      38.3,
+      50.65,
+      38.54,
+      38.11,
+      38.11,
+      35.39,
+      38.0,
+      34.46,
+      35.51,
+      29.96,
+      24.99,
+      20.19,
+      24.64,
+      24.09,
+      24.24,
+      21.84,
+      20.58,
+      17.5,
+      22.71,
+      26.82,
+      27.01,
+      24.91,
+      27.52,
+      28.02,
+      26.94,
+      26.01,
+      29.11,
+      28.26,
+      28.71,
+      27.1,
+      18.18,
+      12.72,
+      11.54,
+      22.73,
+      25.7,
+      25.68
+     ],
+     "sync": "once"
+    }
+   }
+  },
+  {
+   "texto": "Pero ojo: aunque sea piso, Bitcoin casi nunca rebota en V hacia máximos. Tras cada suelo lateralizó meses: doscientos treinta días en dos mil quince, ciento quince en dos mil dieciocho y cincuenta y siete en dos mil veintidós.",
+   "visual": {
+    "tipo": "bars",
+    "y": 460,
+    "items": [
+     {
+      "label": "Lateral tras piso 2015",
+      "value": 230,
+      "value_text": "~230 días",
+      "color": "blue",
+      "sync": "quince"
+     },
+     {
+      "label": "Lateral tras piso 2018",
+      "value": 115,
+      "value_text": "~115 días",
+      "color": "blue",
+      "sync": "dieciocho"
+     },
+     {
+      "label": "Lateral tras piso 2022",
+      "value": 57,
+      "value_text": "~57 d",
+      "color": "warm",
+      "sync": "cincuenta"
+     }
+    ],
+    "note": "se acorta cada ciclo, pero rara vez rebota en V",
+    "note_sync": "nunca",
+    "note_color": "warm"
+   }
+  },
+  {
+   "texto": "Eso deja dos escenarios claros antes de la Fed mañana: si aguanta los cuarenta mil ochocientos, puede lateralizar uno o dos meses entre cuarenta y uno y cuarenta y nueve mil. Si lo rompe, el ciclo se invalida.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "11 ago",
+      63551.88
+     ],
+     [
+      "12 ago",
+      63402.43
+     ],
+     [
+      "13 ago",
+      63402.17
+     ],
+     [
+      "14 ago",
+      62975.59
+     ],
+     [
+      "15 ago",
+      63024.32
+     ],
+     [
+      "16 ago",
+      62818.65
+     ],
+     [
+      "17 ago",
+      64506.25
+     ],
+     [
+      "18 ago",
+      64680.71
+     ],
+     [
+      "19 ago",
+      69266.19
+     ],
+     [
+      "20 ago",
+      73032.76
+     ],
+     [
+      "21 ago",
+      78335.19
+     ],
+     [
+      "22 ago",
+      77083.41
+     ],
+     [
+      "23 ago",
+      77755.27
+     ],
+     [
+      "24 ago",
+      78964.48
+     ],
+     [
+      "25 ago",
+      78564.98
+     ],
+     [
+      "26 ago",
+      79027.42
+     ],
+     [
+      "27 ago",
+      80257.54
+     ],
+     [
+      "28 ago",
+      77830.29
+     ],
+     [
+      "29 ago",
+      78245.81
+     ],
+     [
+      "30 ago",
+      77667.57
+     ],
+     [
+      "31 ago",
+      78548.63
+     ],
+     [
+      "1 sep",
+      77403.62
+     ],
+     [
+      "2 sep",
+      77300.48
+     ],
+     [
+      "3 sep",
+      81271.74
+     ],
+     [
+      "4 sep",
+      79671.97
+     ],
+     [
+      "5 sep",
+      79823.87
+     ],
+     [
+      "6 sep",
+      80350.05
+     ],
+     [
+      "7 sep",
+      79115.85
+     ],
+     [
+      "8 sep",
+      78438.58
+     ],
+     [
+      "9 sep",
+      78259.52
+     ],
+     [
+      "10 sep",
+      76568.12
+     ],
+     [
+      "11 sep",
+      77173.8
+     ],
+     [
+      "12 sep",
+      77270.47
+     ],
+     [
+      "13 sep",
+      76838.16
+     ],
+     [
+      "14 sep",
+      78163.38
+     ],
+     [
+      "15 sep",
+      75612.51
+     ],
+     [
+      "16 sep",
+      76150.32
+     ],
+     [
+      "17 sep",
+      76403.77
+     ],
+     [
+      "18 sep",
+      80901.46
+     ],
+     [
+      "19 sep",
+      81233.68
+     ],
+     [
+      "20 sep",
+      81142.61
+     ],
+     [
+      "21 sep",
+      86602.91
+     ],
+     [
+      "22 sep",
+      86172.28
+     ],
+     [
+      "23 sep",
+      84383.01
+     ],
+     [
+      "24 sep",
+      84379.06
+     ],
+     [
+      "25 sep",
+      84034.92
+     ],
+     [
+      "26 sep",
+      84406.45
+     ],
+     [
+      "27 sep",
+      84458.09
+     ],
+     [
+      "28 sep",
+      83502.61
+     ],
+     [
+      "29 sep",
+      83622.43
+     ],
+     [
+      "30 sep",
+      83553.85
+     ],
+     [
+      "1 oct",
+      84853.1
+     ],
+     [
+      "2 oct",
+      84497.21
+     ],
+     [
+      "3 oct",
+      84763.58
+     ],
+     [
+      "4 oct",
+      86480.3
+     ],
+     [
+      "5 oct",
+      85786.59
+     ],
+     [
+      "6 oct",
+      85557.56
+     ],
+     [
+      "7 oct",
+      83275.93
+     ],
+     [
+      "8 oct",
+      81676.34
+     ],
+     [
+      "9 oct",
+      82546.32
+     ],
+     [
+      "10 oct",
+      82912.23
+     ],
+     [
+      "11 oct",
+      83679.47
+     ],
+     [
+      "12 oct",
+      81762.56
+     ],
+     [
+      "13 oct",
+      83095.12
+     ],
+     [
+      "14 oct",
+      81562.49
+     ],
+     [
+      "15 oct",
+      82141.46
+     ],
+     [
+      "16 oct",
+      81500.8
+     ],
+     [
+      "17 oct",
+      81382.15
+     ],
+     [
+      "18 oct",
+      82017.6
+     ],
+     [
+      "19 oct",
+      81853.54
+     ],
+     [
+      "20 oct",
+      82941.0
+     ],
+     [
+      "21 oct",
+      84011.97
+     ],
+     [
+      "22 oct",
+      81311.89
+     ],
+     [
+      "23 oct",
+      81074.19
+     ],
+     [
+      "24 oct",
+      80790.84
+     ],
+     [
+      "25 oct",
+      80024.01
+     ],
+     [
+      "26 oct",
+      80006.66
+     ],
+     [
+      "27 oct",
+      80805.08
+     ],
+     [
+      "28 oct",
+      81267.59
+     ],
+     [
+      "29 oct",
+      77775.11
+     ],
+     [
+      "30 oct",
+      77198.21
+     ],
+     [
+      "31 oct",
+      77434.75
+     ],
+     [
+      "1 nov",
+      78248.45
+     ],
+     [
+      "2 nov",
+      76677.3
+     ],
+     [
+      "3 nov",
+      77345.05
+     ],
+     [
+      "4 nov",
+      80405.29
+     ],
+     [
+      "5 nov",
+      75942.12
+     ],
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59535.66
+     ],
+     [
+      "1 dic",
+      59621.58
+     ],
+     [
+      "2 dic",
+      58867.99
+     ],
+     [
+      "3 dic",
+      52760.89
+     ],
+     [
+      "4 dic",
+      45358.29
+     ],
+     [
+      "5 dic",
+      43018.34
+     ],
+     [
+      "6 dic",
+      46408.95
+     ],
+     [
+      "7 dic",
+      47403.43
+     ],
+     [
+      "8 dic",
+      47388.74
+     ]
+    ],
+    "fuente": "Escenarios BTC-USD · Fed decide mañana 9 dic",
+    "ymin": 30000,
+    "ymax": 92000,
+    "fechas": [
+     0,
+     60,
+     119
+    ],
+    "estatico": true,
+    "precio_cabeza": false,
+    "futuro": 34,
+    "futuro_txt": "próximas semanas",
+    "pre": "FED MAÑANA 9 DE DICIEMBRE",
+    "titulo": "RANGO $41K–$49K VS RUPTURA",
+    "color": "blue",
+    "niveles": [
+     {
+      "precio": 49000,
+      "texto": "techo rango · $49.000",
+      "color": "green",
+      "sync": "cuarenta",
+      "abajo": false
+     },
+     {
+      "precio": 40864,
+      "texto": "piso clave · $40.864",
+      "color": "warm",
+      "sync": "aguanta",
+      "abajo": true
+     }
+    ],
+    "proyecciones": [
+     {
+      "puntos": [
+       [
+        8,
+        44500
+       ],
+       [
+        16,
+        48800
+       ],
+       [
+        24,
+        43500
+       ],
+       [
+        32,
+        48500
+       ]
+      ],
+      "color": "green",
+      "sync": "lateralizar",
+      "dur": 2.0,
+      "etiquetas": [
+       {
+        "p": 3,
+        "texto": "rango $41K–$49K",
+        "pos": "arriba",
+        "k": 0.9,
+        "size": 30
+       }
+      ]
+     },
+     {
+      "puntos": [
+       [
+        10,
+        41000
+       ],
+       [
+        22,
+        37000
+       ],
+       [
+        32,
+        34500
+       ]
+      ],
+      "color": "warm",
+      "sync": "rompe",
+      "dur": 1.8,
+      "etiquetas": [
+       {
+        "p": 2,
+        "texto": "< $40.8K",
+        "pos": "abajo",
+        "k": 0.9,
+        "size": 32
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Guarda estos tres niveles antes de la Fed mañana. Educativo, no es recomendación. ¿Ya tocó piso en cuarenta mil ochocientos o cae más? Comenta PISO o BAJA.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "GUÁRDALO · FED 9 DIC",
+    "titulo": "3 NIVELES CLAVE",
+    "items": [
+     {
+      "texto": "$40.864: soporte crítico del ciclo",
+      "color": "warm",
+      "sync": "tres"
+     },
+     {
+      "texto": "$41K–$49K: posible rango 1–2 meses",
+      "color": "blue",
+      "sync": "Fed"
+     },
+     {
+      "texto": "$52K–$55.1K: zona de recuperación",
+      "color": "green",
+      "sync": "mañana"
+     }
+    ],
+    "boton": "PISO O BAJA",
+    "boton_sync": "Comenta"
+   }
+  }
+ ]
+}

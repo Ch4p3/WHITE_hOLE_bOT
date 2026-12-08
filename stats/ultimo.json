@@ -1,6 +1,78 @@
 {
- "generado": "2026-12-08 11:15 UTC",
+ "generado": "2026-12-08 23:46 UTC",
  "facebook": [
+  {
+   "id": "1641922894080807",
+   "tipo": "video_reels",
+   "fecha": "2026-12-08T21:16:06+0000",
+   "duracion": 36.233,
+   "texto": "¿Sentadilla o zancada: cuál trabaja más piernas y glúteos? 🦵",
+   "link": "/reel/1641922894080807/",
+   "metricas": {
+    "post_video_avg_time_watched": 2475,
+    "post_video_view_time": 517392,
+    "blue_reels_play_count": 210,
+    "fb_reels_total_plays": 221,
+    "fb_reels_replay_count": 11,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "2297981207413320",
+   "tipo": "video_reels",
+   "fecha": "2026-12-08T18:20:23+0000",
+   "duracion": 42.433,
+   "texto": "La montaña de plata que hizo rica a España ⛰️ (Cómo quebró España 1/6)",
+   "link": "/reel/2297981207413320/",
+   "metricas": {
+    "post_video_avg_time_watched": 9677,
+    "post_video_view_time": 2061334,
+    "blue_reels_play_count": 213,
+    "fb_reels_total_plays": 241,
+    "fb_reels_replay_count": 28,
+    "post_video_followers": 1
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "1632865048871854",
+   "tipo": "video_reels",
+   "fecha": "2026-12-08T15:14:10+0000",
+   "duracion": 35.566,
+   "texto": "El error que te frena los glúteos en el puente 🍑",
+   "link": "/reel/1632865048871854/",
+   "metricas": {
+    "post_video_avg_time_watched": 4339,
+    "post_video_view_time": 950374,
+    "blue_reels_play_count": 219,
+    "fb_reels_total_plays": 238,
+    "fb_reels_replay_count": 19,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "1122547257446089",
+   "tipo": "video_reels",
+   "fecha": "2026-12-08T12:29:36+0000",
+   "duracion": 30.033,
+   "texto": "¿Qué pasa si caminas 10 minutos después de comer? 🚶",
+   "link": "/reel/1122547257446089/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1042895831420842",
    "tipo": "video_reels",
@@ -9,10 +81,10 @@
    "texto": "¿Bajar el voltaje sí ahorra energía? La respuesta con números ⚡ (parte 2)",
    "link": "/reel/1042895831420842/",
    "metricas": {
-    "post_video_avg_time_watched": 4734,
-    "post_video_view_time": 909109,
-    "blue_reels_play_count": 192,
-    "fb_reels_total_plays": 199,
+    "post_video_avg_time_watched": 4665,
+    "post_video_view_time": 909721,
+    "blue_reels_play_count": 195,
+    "fb_reels_total_plays": 202,
     "fb_reels_replay_count": 7,
     "post_video_followers": 0
    },
@@ -27,10 +99,10 @@
    "texto": "Roma vivió mil años más… y la lección 🏛️ (Cómo cayó Roma 6/6)",
    "link": "/reel/2424643308399053/",
    "metricas": {
-    "post_video_avg_time_watched": 5946,
-    "post_video_view_time": 1224901,
-    "blue_reels_play_count": 207,
-    "fb_reels_total_plays": 227,
+    "post_video_avg_time_watched": 5904,
+    "post_video_view_time": 1228101,
+    "blue_reels_play_count": 209,
+    "fb_reels_total_plays": 229,
     "fb_reels_replay_count": 20,
     "post_video_followers": 1
    },
@@ -45,10 +117,10 @@
    "texto": "5 minutos antes de salir: rutina express sin sudar mucho ⏰",
    "link": "/reel/2410718219737591/",
    "metricas": {
-    "post_video_avg_time_watched": 3963,
-    "post_video_view_time": 951141,
-    "blue_reels_play_count": 240,
-    "fb_reels_total_plays": 258,
+    "post_video_avg_time_watched": 3947,
+    "post_video_view_time": 951275,
+    "blue_reels_play_count": 241,
+    "fb_reels_total_plays": 259,
     "fb_reels_replay_count": 18,
     "post_video_followers": 1
    },
@@ -63,11 +135,11 @@
    "texto": "Rutina de glúteos PARTE 3: a una pierna 🍑🔥",
    "link": "/reel/1570900054846317/",
    "metricas": {
-    "post_video_avg_time_watched": 4947,
-    "post_video_view_time": 1128109,
-    "blue_reels_play_count": 228,
-    "fb_reels_total_plays": 257,
-    "fb_reels_replay_count": 29,
+    "post_video_avg_time_watched": 4951,
+    "post_video_view_time": 1163526,
+    "blue_reels_play_count": 235,
+    "fb_reels_total_plays": 265,
+    "fb_reels_replay_count": 30,
     "post_video_followers": 0
    },
    "likes": 1,
@@ -81,11 +153,11 @@
    "texto": "¿Te bajaron el voltaje? Esto pasa con tu factura ⚡ (parte 1)",
    "link": "/reel/3300403277015921/",
    "metricas": {
-    "post_video_avg_time_watched": 4725,
-    "post_video_view_time": 1011273,
-    "blue_reels_play_count": 214,
-    "fb_reels_total_plays": 242,
-    "fb_reels_replay_count": 28,
+    "post_video_avg_time_watched": 5221,
+    "post_video_view_time": 1122648,
+    "blue_reels_play_count": 215,
+    "fb_reels_total_plays": 244,
+    "fb_reels_replay_count": 29,
     "post_video_followers": 0
    },
    "likes": 1,
@@ -225,11 +297,11 @@
    "texto": "¿Cuántas series por semana para que crezca el músculo? 📊",
    "link": "/reel/2628869200927531/",
    "metricas": {
-    "post_video_avg_time_watched": 8595,
-    "post_video_view_time": 326613,
-    "blue_reels_play_count": 38,
-    "fb_reels_total_plays": 43,
-    "fb_reels_replay_count": 5,
+    "post_video_avg_time_watched": 8433,
+    "post_video_view_time": 328910,
+    "blue_reels_play_count": 39,
+    "fb_reels_total_plays": 46,
+    "fb_reels_replay_count": 7,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -261,10 +333,10 @@
    "texto": "Bitcoin cayó a US$44.500: qué rompió, por qué cayó y los 3 niveles clave 📉",
    "link": "/reel/2268474467420381/",
    "metricas": {
-    "post_video_avg_time_watched": 1486,
-    "post_video_view_time": 10403,
-    "blue_reels_play_count": 7,
-    "fb_reels_total_plays": 8,
+    "post_video_avg_time_watched": 1541,
+    "post_video_view_time": 12334,
+    "blue_reels_play_count": 8,
+    "fb_reels_total_plays": 9,
     "fb_reels_replay_count": 1,
     "post_video_followers": 0
    },
@@ -351,10 +423,10 @@
    "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪",
    "link": "/reel/1723015222721937/",
    "metricas": {
-    "post_video_avg_time_watched": 5015,
-    "post_video_view_time": 968005,
-    "blue_reels_play_count": 193,
-    "fb_reels_total_plays": 207,
+    "post_video_avg_time_watched": 5037,
+    "post_video_view_time": 977338,
+    "blue_reels_play_count": 194,
+    "fb_reels_total_plays": 208,
     "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
@@ -405,10 +477,10 @@
    "texto": "¿Qué pasa si subes escaleras todos los días? 🪜",
    "link": "/reel/2348445445992977/",
    "metricas": {
-    "post_video_avg_time_watched": 7419,
-    "post_video_view_time": 1743645,
-    "blue_reels_play_count": 235,
-    "fb_reels_total_plays": 255,
+    "post_video_avg_time_watched": 7395,
+    "post_video_view_time": 1745351,
+    "blue_reels_play_count": 236,
+    "fb_reels_total_plays": 256,
     "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
@@ -549,10 +621,10 @@
    "texto": "La moneda de Roma pasó de 98 % de plata a 2 % 🏛️ (Cómo cayó Roma 1/6)",
    "link": "/reel/1146674244952907/",
    "metricas": {
-    "post_video_avg_time_watched": 7062,
-    "post_video_view_time": 1560813,
-    "blue_reels_play_count": 221,
-    "fb_reels_total_plays": 240,
+    "post_video_avg_time_watched": 7035,
+    "post_video_view_time": 1561928,
+    "blue_reels_play_count": 222,
+    "fb_reels_total_plays": 241,
     "fb_reels_replay_count": 19,
     "post_video_followers": 0
    },
@@ -873,10 +945,10 @@
    "texto": "¿Qué pasa si caminas 30 minutos al día? 🚶",
    "link": "/reel/1751141113387691/",
    "metricas": {
-    "post_video_avg_time_watched": 7442,
-    "post_video_view_time": 37674304,
-    "blue_reels_play_count": 5062,
-    "fb_reels_total_plays": 5587,
+    "post_video_avg_time_watched": 7441,
+    "post_video_view_time": 37674362,
+    "blue_reels_play_count": 5063,
+    "fb_reels_total_plays": 5588,
     "fb_reels_replay_count": 525,
     "post_video_followers": 11
    },
@@ -1009,10 +1081,10 @@
    "texto": "Nvidia PARTE 2: ¿hasta dónde subiría si se cumple Elliott? 🎯",
    "link": "/reel/1131734616524404/",
    "metricas": {
-    "post_video_avg_time_watched": 10484,
-    "post_video_view_time": 146779,
-    "blue_reels_play_count": 14,
-    "fb_reels_total_plays": 14,
+    "post_video_avg_time_watched": 10058,
+    "post_video_view_time": 150876,
+    "blue_reels_play_count": 15,
+    "fb_reels_total_plays": 15,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -1173,8 +1245,8 @@
    "metricas": {
     "post_video_avg_time_watched": 11355,
     "post_video_view_time": 5961712,
-    "blue_reels_play_count": 525,
-    "fb_reels_total_plays": 640,
+    "blue_reels_play_count": 526,
+    "fb_reels_total_plays": 641,
     "fb_reels_replay_count": 115,
     "post_video_followers": 1
    },
@@ -1346,6 +1418,91 @@
  ],
  "instagram": [
   {
+   "id": "18148782736517592",
+   "fecha": "2026-12-08T21:18:04+0000",
+   "tipo": "REELS",
+   "texto": "¿Sentadilla o zancada: cuál trabaja más piernas y glúteos? 🦵\n\nSegún estudios de electromiografía (Sports Medicine 2020 y PLoS One 2020), tan",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dgs804fBz89/",
+   "metricas": {
+    "views": 3,
+    "reach": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 633
+   }
+  },
+  {
+   "id": "18138880927590946",
+   "fecha": "2026-12-08T18:22:24+0000",
+   "tipo": "REELS",
+   "texto": "La montaña de plata que hizo rica a España ⛰️ (Cómo quebró España 1/6)\n\nCómo quebró España, capítulo 1 de 6: La montaña de plata. Un capítul",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dgsot3OTco_/",
+   "metricas": {
+    "views": 104,
+    "reach": 76,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 11483
+   }
+  },
+  {
+   "id": "17914931817580678",
+   "fecha": "2026-12-08T15:16:02+0000",
+   "tipo": "REELS",
+   "texto": "El error que te frena los glúteos en el puente 🍑\n\n¿Sientes más atrás del muslo que los glúteos al hacer puente? Un estudio de electromiograf",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgsTaTWv03W/",
+   "metricas": {
+    "views": 171,
+    "reach": 152,
+    "saved": 4,
+    "shares": 1,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 8129
+   }
+  },
+  {
+   "id": "18135940198691857",
+   "fecha": "2026-12-08T12:30:29+0000",
+   "tipo": "REELS",
+   "texto": "¿Qué pasa si caminas 10 minutos después de comer? 🚶\n\nUn metaanálisis en Sports Medicine (Buffey et al., 2022) encontró que caminar suave ape",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgsAe7ShpoB/",
+   "metricas": {
+    "views": 154,
+    "reach": 127,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7509
+   }
+  },
+  {
+   "id": "18107348789048161",
+   "fecha": "2026-12-08T12:28:14+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + RSI 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no",
+   "likes": 2,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgsALRUgMr5/",
+   "metricas": {
+    "views": 129,
+    "reach": 110,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 16208
+   }
+  },
+  {
    "id": "18080866511758832",
    "fecha": "2026-12-08T00:13:37+0000",
    "tipo": "REELS",
@@ -1371,12 +1528,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgqDw4Ypy_Y/",
    "metricas": {
-    "views": 56,
-    "reach": 55,
+    "views": 62,
+    "reach": 61,
     "saved": 0,
     "shares": 1,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7562
+    "ig_reels_avg_watch_time": 7128
    }
   },
   {
@@ -2720,13 +2877,35 @@
  ],
  "youtube": [
   {
+   "id": "KVvg98Ks20M",
+   "titulo": "The silver mountain that made Spain rich ⛰️ (How Spain Went Broke 1/6) #shorts",
+   "fecha": "2026-12-08T18:19:37Z",
+   "duracion": "PT48S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 5,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "n-Qi0Pn2BfY",
+   "titulo": "What happens if you do 50 glute bridges a day for a month? 🍑",
+   "fecha": "2026-12-08T12:26:00Z",
+   "duracion": "PT38S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 988,
+   "likes": 32,
+   "comentarios": 2
+  },
+  {
    "id": "bAgBP2PE5PA",
    "titulo": "What really happens if you don't use airplane mode ✈️",
    "fecha": "2026-12-08T00:11:09Z",
    "duracion": "PT41S",
    "estado": "public",
    "programado": null,
-   "vistas": 57,
+   "vistas": 84,
    "likes": 1,
    "comentarios": 0
   },
@@ -2748,7 +2927,7 @@
    "duracion": "PT43S",
    "estado": "public",
    "programado": null,
-   "vistas": 975,
+   "vistas": 984,
    "likes": 17,
    "comentarios": 2
   },
@@ -2759,7 +2938,7 @@
    "duracion": "PT47S",
    "estado": "public",
    "programado": null,
-   "vistas": 12,
+   "vistas": 15,
    "likes": 1,
    "comentarios": 1
   },
@@ -2770,7 +2949,7 @@
    "duracion": "PT52S",
    "estado": "public",
    "programado": null,
-   "vistas": 29,
+   "vistas": 32,
    "likes": 0,
    "comentarios": 0
   },
@@ -2781,7 +2960,7 @@
    "duracion": "PT30S",
    "estado": "public",
    "programado": null,
-   "vistas": 410,
+   "vistas": 418,
    "likes": 2,
    "comentarios": 0
   },
@@ -3001,7 +3180,7 @@
    "duracion": "PT1M35S",
    "estado": "public",
    "programado": null,
-   "vistas": 53,
+   "vistas": 52,
    "likes": 1,
    "comentarios": 0
   },
@@ -3100,7 +3279,7 @@
    "duracion": "PT1M14S",
    "estado": "public",
    "programado": null,
-   "vistas": 69,
+   "vistas": 71,
    "likes": 1,
    "comentarios": 0
   },
@@ -3133,7 +3312,7 @@
    "duracion": "PT1M32S",
    "estado": "public",
    "programado": null,
-   "vistas": 271,
+   "vistas": 272,
    "likes": 6,
    "comentarios": 4
   },
@@ -3232,7 +3411,7 @@
    "duracion": "PT38S",
    "estado": "public",
    "programado": null,
-   "vistas": 1133,
+   "vistas": 1135,
    "likes": 14,
    "comentarios": 3
   },
@@ -3248,14 +3427,14 @@
    "comentarios": 0
   },
   {
-   "id": "yY1icgmNHXs",
-   "titulo": "Do 100 crunches a day burn belly fat? 🤔 #shorts",
-   "fecha": "2026-11-25T13:45:35Z",
-   "duracion": "PT43S",
+   "id": "hnCaJFf-qdc",
+   "titulo": "What Really Happens When You Tap Your Credit Card",
+   "fecha": "2026-11-27T17:00:07Z",
+   "duracion": "PT7M28S",
    "estado": "public",
    "programado": null,
-   "vistas": 1266,
-   "likes": 19,
+   "vistas": 2,
+   "likes": 0,
    "comentarios": 0
   },
   {
@@ -3276,7 +3455,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 1325,
+   "vistas": 1324,
    "likes": 18,
    "comentarios": 2
   },
@@ -3393,18 +3572,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 40,
-  "fan_count": 40
+  "followers_count": 41,
+  "fan_count": 41
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
-  "followers_count": 52,
-  "media_count": 82
+  "followers_count": 53,
+  "media_count": 87
  },
  "youtube_canal": {
-  "viewCount": "14801",
-  "subscriberCount": "28",
+  "viewCount": "15302",
+  "subscriberCount": "29",
   "hiddenSubscriberCount": false,
-  "videoCount": "61"
+  "videoCount": "63"
  }
 }

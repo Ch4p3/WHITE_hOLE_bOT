@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-09 19:28 UTC",
+ "generado": "2026-12-10 03:37 UTC",
  "facebook": [
+  {
+   "id": "1892673352050527",
+   "tipo": "video_reels",
+   "fecha": "2026-12-10T00:11:57+0000",
+   "duracion": 77.2,
+   "texto": "¿Ya tocó piso Bitcoin en US$40.800? Por qué NO rebota en V 📉",
+   "link": "/reel/1892673352050527/",
+   "metricas": {
+    "post_video_avg_time_watched": 3861,
+    "post_video_view_time": 660375,
+    "blue_reels_play_count": 171,
+    "fb_reels_total_plays": 181,
+    "fb_reels_replay_count": 10,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "2974747736239814",
+   "tipo": "video_reels",
+   "fecha": "2026-12-09T21:15:31+0000",
+   "duracion": 48.966,
+   "texto": "El país donde los precios se duplicaban cada 15 horas 💸",
+   "link": "/reel/2974747736239814/",
+   "metricas": {
+    "post_video_avg_time_watched": 5695,
+    "post_video_view_time": 1156187,
+    "blue_reels_play_count": 203,
+    "fb_reels_total_plays": 220,
+    "fb_reels_replay_count": 17,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "2675477586232864",
    "tipo": "video_reels",
@@ -9,14 +45,14 @@
    "texto": "Más plata, más precios 💸 (Cómo quebró España 2/6)",
    "link": "/reel/2675477586232864/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 28,
-    "fb_reels_total_plays": 29,
-    "fb_reels_replay_count": 1,
+    "post_video_avg_time_watched": 2784,
+    "post_video_view_time": 710014,
+    "blue_reels_play_count": 255,
+    "fb_reels_total_plays": 272,
+    "fb_reels_replay_count": 17,
     "post_video_followers": 0
    },
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -27,11 +63,11 @@
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
    "metricas": {
-    "post_video_avg_time_watched": 3415,
-    "post_video_view_time": 703544,
-    "blue_reels_play_count": 208,
-    "fb_reels_total_plays": 234,
-    "fb_reels_replay_count": 26,
+    "post_video_avg_time_watched": 3631,
+    "post_video_view_time": 842498,
+    "blue_reels_play_count": 233,
+    "fb_reels_total_plays": 262,
+    "fb_reels_replay_count": 29,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -45,14 +81,14 @@
    "texto": "¿Qué pasa si haces 1 minuto de plancha al día? ⏱️",
    "link": "/reel/1820393779243865/",
    "metricas": {
-    "post_video_avg_time_watched": 7392,
-    "post_video_view_time": 1729785,
-    "blue_reels_play_count": 235,
-    "fb_reels_total_plays": 258,
-    "fb_reels_replay_count": 23,
+    "post_video_avg_time_watched": 7483,
+    "post_video_view_time": 1841053,
+    "blue_reels_play_count": 247,
+    "fb_reels_total_plays": 273,
+    "fb_reels_replay_count": 26,
     "post_video_followers": 0
    },
-   "likes": 3,
+   "likes": 4,
    "comentarios": 0
   },
   {
@@ -81,10 +117,10 @@
    "texto": "¿Sentadilla o zancada: cuál trabaja más piernas y glúteos? 🦵",
    "link": "/reel/1641922894080807/",
    "metricas": {
-    "post_video_avg_time_watched": 2451,
-    "post_video_view_time": 519729,
-    "blue_reels_play_count": 213,
-    "fb_reels_total_plays": 224,
+    "post_video_avg_time_watched": 2489,
+    "post_video_view_time": 532693,
+    "blue_reels_play_count": 214,
+    "fb_reels_total_plays": 225,
     "fb_reels_replay_count": 11,
     "post_video_followers": 0
    },
@@ -153,10 +189,10 @@
    "texto": "¿Bajar el voltaje sí ahorra energía? La respuesta con números ⚡ (parte 2)",
    "link": "/reel/1042895831420842/",
    "metricas": {
-    "post_video_avg_time_watched": 4665,
-    "post_video_view_time": 909721,
-    "blue_reels_play_count": 195,
-    "fb_reels_total_plays": 202,
+    "post_video_avg_time_watched": 4625,
+    "post_video_view_time": 911159,
+    "blue_reels_play_count": 197,
+    "fb_reels_total_plays": 204,
     "fb_reels_replay_count": 7,
     "post_video_followers": 0
    },
@@ -261,10 +297,10 @@
    "texto": "El final de Occidente: del 378 al 476 ⚔️ (Cómo cayó Roma 5/6)",
    "link": "/reel/30033701652985441/",
    "metricas": {
-    "post_video_avg_time_watched": 5350,
-    "post_video_view_time": 1139573,
-    "blue_reels_play_count": 213,
-    "fb_reels_total_plays": 230,
+    "post_video_avg_time_watched": 5325,
+    "post_video_view_time": 1139652,
+    "blue_reels_play_count": 214,
+    "fb_reels_total_plays": 231,
     "fb_reels_replay_count": 17,
     "post_video_followers": 0
    },
@@ -279,10 +315,10 @@
    "texto": "Rutina para principiantes: 10 minutos, sin pesas 🟢",
    "link": "/reel/1045405681926358/",
    "metricas": {
-    "post_video_avg_time_watched": 3176,
-    "post_video_view_time": 740140,
-    "blue_reels_play_count": 233,
-    "fb_reels_total_plays": 251,
+    "post_video_avg_time_watched": 3168,
+    "post_video_view_time": 741394,
+    "blue_reels_play_count": 234,
+    "fb_reels_total_plays": 252,
     "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
@@ -801,10 +837,10 @@
    "texto": "¿Qué pasa si caminas 2 minutos después de comer? 🚶‍♀️",
    "link": "/reel/1159118523536016/",
    "metricas": {
-    "post_video_avg_time_watched": 7586,
-    "post_video_view_time": 2200123,
-    "blue_reels_play_count": 290,
-    "fb_reels_total_plays": 320,
+    "post_video_avg_time_watched": 7564,
+    "post_video_view_time": 2201175,
+    "blue_reels_play_count": 291,
+    "fb_reels_total_plays": 321,
     "fb_reels_replay_count": 30,
     "post_video_followers": 0
    },
@@ -1017,10 +1053,10 @@
    "texto": "¿Qué pasa si caminas 30 minutos al día? 🚶",
    "link": "/reel/1751141113387691/",
    "metricas": {
-    "post_video_avg_time_watched": 7439,
-    "post_video_view_time": 37674650,
-    "blue_reels_play_count": 5064,
-    "fb_reels_total_plays": 5589,
+    "post_video_avg_time_watched": 7438,
+    "post_video_view_time": 37675043,
+    "blue_reels_play_count": 5065,
+    "fb_reels_total_plays": 5590,
     "fb_reels_replay_count": 525,
     "post_video_followers": 11
    },
@@ -1117,10 +1153,10 @@
    "texto": "¿Quieres pararte de manos? Empieza con esta flexión 🤸 (parte 1)",
    "link": "/reel/1662371042032903/",
    "metricas": {
-    "post_video_avg_time_watched": 8905,
-    "post_video_view_time": 15815853,
-    "blue_reels_play_count": 1776,
-    "fb_reels_total_plays": 1945,
+    "post_video_avg_time_watched": 8900,
+    "post_video_view_time": 15816712,
+    "blue_reels_play_count": 1777,
+    "fb_reels_total_plays": 1946,
     "fb_reels_replay_count": 169,
     "post_video_followers": 3
    },
@@ -1243,10 +1279,10 @@
    "texto": "Rutina de glúteos en casa, sin pesas 🍑 (guárdala)",
    "link": "/reel/1545576090727892/",
    "metricas": {
-    "post_video_avg_time_watched": 3698,
-    "post_video_view_time": 784014,
-    "blue_reels_play_count": 212,
-    "fb_reels_total_plays": 229,
+    "post_video_avg_time_watched": 3696,
+    "post_video_view_time": 787444,
+    "blue_reels_play_count": 213,
+    "fb_reels_total_plays": 230,
     "fb_reels_replay_count": 17,
     "post_video_followers": 0
    },
@@ -1490,6 +1526,40 @@
  ],
  "instagram": [
   {
+   "id": "18103518875389136",
+   "fecha": "2026-12-10T00:14:17+0000",
+   "tipo": "REELS",
+   "texto": "¿Ya tocó piso Bitcoin en US$40.800? Por qué NO rebota en V 📉\n\nTras 9 semanas rojas seguidas desde US$86.480 hasta un mínimo de US$40.864 el ",
+   "likes": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dgv1xHQBHo1/",
+   "metricas": {
+    "views": 125,
+    "reach": 109,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 17531
+   }
+  },
+  {
+   "id": "17970823815240074",
+   "fecha": "2026-12-09T21:17:10+0000",
+   "tipo": "REELS",
+   "texto": "El país donde los precios se duplicaban cada 15 horas 💸\n\nHungría, julio de 1946: la inflación mensual llegó a 41.900.000.000.000.000% (récor",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgvhiUcBy_9/",
+   "metricas": {
+    "views": 7,
+    "reach": 7,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4142
+   }
+  },
+  {
    "id": "18101622392408239",
    "fecha": "2026-12-09T18:21:30+0000",
    "tipo": "REELS",
@@ -1498,12 +1568,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgvNcZ3O4e1/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 7,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 12274
    }
   },
   {
@@ -1511,16 +1581,16 @@
    "fecha": "2026-12-09T15:14:48+0000",
    "tipo": "REELS",
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪\n\nPasar horas sentado apaga glúteos y sobrecarga la zona lumbar. Revisiones clíni",
-   "likes": 10,
+   "likes": 38,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgu4FIzOl-g/",
    "metricas": {
-    "views": 386,
-    "reach": 321,
-    "saved": 7,
-    "shares": 3,
-    "total_interactions": 20,
-    "ig_reels_avg_watch_time": 6206
+    "views": 1166,
+    "reach": 1072,
+    "saved": 20,
+    "shares": 17,
+    "total_interactions": 75,
+    "ig_reels_avg_watch_time": 5393
    }
   },
   {
@@ -1528,16 +1598,16 @@
    "fecha": "2026-12-09T12:30:30+0000",
    "tipo": "REELS",
    "texto": "¿Qué pasa si haces 1 minuto de plancha al día? ⏱️\n\nRevisiones sistemáticas (Smrcina et al., 2022) muestran que los ejercicios de estabilidad",
-   "likes": 2,
+   "likes": 3,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgulR06S4su/",
    "metricas": {
-    "views": 47,
-    "reach": 37,
-    "saved": 0,
+    "views": 100,
+    "reach": 86,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 7568
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 6378
    }
   },
   {
@@ -1545,23 +1615,25 @@
    "fecha": "2026-12-09T12:28:10+0000",
    "tipo": "REELS",
    "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + MACD 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, n",
-   "likes": 3,
-   "comentarios": 1,
+   "likes": 6,
+   "comentarios": 2,
    "link": "https://www.instagram.com/reel/Dguk-chPxu2/",
    "metricas": {
-    "views": 208,
-    "reach": 177,
+    "views": 280,
+    "reach": 240,
     "saved": 1,
     "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 18394
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 17298
    },
    "lista_comentarios": [
     {
      "id": "17891311692492329",
      "usuario": "zonlab_478",
      "texto": "Es increíble que siga cayendo, si cae aún más definitivamente morira",
-     "respuestas": []
+     "respuestas": [
+      "whi.tehole1: @zonlab_478 ¡Ha sido una semana brutal! 😮 El 5 de diciembre tocó 40.864, lo más bajo desde enero de 2024, y el RSI diario bajó a 11,5, una sobreventa rarísima. Desde ahí rebotó cerca de 20 % y hoy anda por los 49.500. Nadie sabe si ya tocó fondo (no es recomendación), pero no es la primera vez que cae así: en 2022 llegó a −77 % y en 2018 a más de −80 % 📊 ¿Tú crees que este rebote aguanta?"
+     ]
     }
    ]
   },
@@ -1574,12 +1646,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgtQzHRpQ_e/",
    "metricas": {
-    "views": 42,
-    "reach": 33,
+    "views": 54,
+    "reach": 46,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9219
+    "ig_reels_avg_watch_time": 7024
    }
   },
   {
@@ -1587,16 +1659,16 @@
    "fecha": "2026-12-08T21:18:04+0000",
    "tipo": "REELS",
    "texto": "¿Sentadilla o zancada: cuál trabaja más piernas y glúteos? 🦵\n\nSegún estudios de electromiografía (Sports Medicine 2020 y PLoS One 2020), tan",
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgs804fBz89/",
    "metricas": {
-    "views": 62,
-    "reach": 56,
+    "views": 82,
+    "reach": 75,
     "saved": 0,
     "shares": 1,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5582
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6108
    }
   },
   {
@@ -1609,7 +1681,7 @@
    "link": "https://www.instagram.com/reel/Dgsot3OTco_/",
    "metricas": {
     "views": 149,
-    "reach": 126,
+    "reach": 127,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -2152,7 +2224,7 @@
     "saved": 2,
     "shares": 0,
     "total_interactions": 13,
-    "ig_reels_avg_watch_time": 26949
+    "ig_reels_avg_watch_time": 26893
    },
    "lista_comentarios": [
     {
@@ -2778,12 +2850,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgODC9qBnKo/",
    "metricas": {
-    "views": 130,
+    "views": 132,
     "reach": 105,
     "saved": 2,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 10932
+    "ig_reels_avg_watch_time": 11291
    }
   },
   {
@@ -2795,7 +2867,7 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/p/DgN9tp6jqw2/",
    "metricas": {
-    "views": 3,
+    "views": 6,
     "reach": 1,
     "saved": 0,
     "shares": 0,
@@ -3042,13 +3114,24 @@
  ],
  "youtube": [
   {
+   "id": "ZSLE-8nDGtA",
+   "titulo": "Your battery percentage is lying to you 🔋",
+   "fecha": "2026-12-10T00:11:05Z",
+   "duracion": "PT44S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 10,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "TDCXE469SlE",
    "titulo": "More silver, higher prices 💸 (How Spain Went Broke 2/6) #shorts",
    "fecha": "2026-12-09T18:18:52Z",
    "duracion": "PT41S",
    "estado": "public",
    "programado": null,
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0
   },
@@ -3059,8 +3142,8 @@
    "duracion": "PT40S",
    "estado": "public",
    "programado": null,
-   "vistas": 841,
-   "likes": 17,
+   "vistas": 985,
+   "likes": 18,
    "comentarios": 1
   },
   {
@@ -3070,7 +3153,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 55,
+   "vistas": 57,
    "likes": 0,
    "comentarios": 0
   },
@@ -3081,7 +3164,7 @@
    "duracion": "PT48S",
    "estado": "public",
    "programado": null,
-   "vistas": 15,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0
   },
@@ -3092,7 +3175,7 @@
    "duracion": "PT38S",
    "estado": "public",
    "programado": null,
-   "vistas": 1029,
+   "vistas": 1035,
    "likes": 32,
    "comentarios": 2
   },
@@ -3103,7 +3186,7 @@
    "duracion": "PT41S",
    "estado": "public",
    "programado": null,
-   "vistas": 105,
+   "vistas": 106,
    "likes": 2,
    "comentarios": 0
   },
@@ -3114,7 +3197,7 @@
    "duracion": "PT48S",
    "estado": "public",
    "programado": null,
-   "vistas": 9,
+   "vistas": 10,
    "likes": 0,
    "comentarios": 0
   },
@@ -3125,7 +3208,7 @@
    "duracion": "PT43S",
    "estado": "public",
    "programado": null,
-   "vistas": 1018,
+   "vistas": 1025,
    "likes": 19,
    "comentarios": 2
   },
@@ -3257,7 +3340,7 @@
    "duracion": "PT50S",
    "estado": "public",
    "programado": null,
-   "vistas": 67,
+   "vistas": 68,
    "likes": 0,
    "comentarios": 0
   },
@@ -3554,7 +3637,7 @@
    "duracion": "PT26S",
    "estado": "public",
    "programado": null,
-   "vistas": 1068,
+   "vistas": 1069,
    "likes": 14,
    "comentarios": 0
   },
@@ -3581,14 +3664,14 @@
    "comentarios": 0
   },
   {
-   "id": "bL83sBcxJ54",
-   "titulo": "At-home glute workout, no weights 🍑 (save it)",
-   "fecha": "2026-11-26T14:50:21Z",
-   "duracion": "PT47S",
+   "id": "Q4RPVJsxMDA",
+   "titulo": "Training this AI on one chip would take 3,500 years ⏳ #shorts",
+   "fecha": "2026-11-27T23:00:23Z",
+   "duracion": "PT32S",
    "estado": "public",
    "programado": null,
-   "vistas": 1063,
-   "likes": 18,
+   "vistas": 134,
+   "likes": 2,
    "comentarios": 0
   },
   {
@@ -3775,12 +3858,12 @@
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
-  "followers_count": 55,
-  "media_count": 92
+  "followers_count": 58,
+  "media_count": 94
  },
  "youtube_canal": {
   "viewCount": "16488",
-  "subscriberCount": "30",
+  "subscriberCount": "29",
   "hiddenSubscriberCount": false,
   "videoCount": "66"
  }

@@ -1,0 +1,106 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "The exercise you can do sitting down that lowers blood sugar 🦵 #shorts",
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9404652/",
+  "https://stories.uh.edu/2022-soleus-pushup/"
+ ],
+ "hashtags": "#health #bloodsugar #office #fitness #whatif #shorts",
+ "descripcion": "Hamilton et al., iScience 2022 (University of Houston): the 'soleus pushup' (seated heel raises, toes on the floor). In the lab it cut the blood-glucose rise by 52% and insulin by 60% over 3 hours after a sugary drink. Small study (25 volunteers) with long practice time: promising, not a cure.",
+ "escenas": [
+  {
+   "texto": "There's a leg muscle you can train sitting down, and it helps control blood sugar.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "SITTING… REALLY?",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "It's the soleus, under your calf, about one percent of your body weight.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "🦵",
+    "texto": "THE SOLEUS",
+    "tsize": 120,
+    "texto_sync": "soleus",
+    "sub": "≈ 1% of body weight",
+    "sub_sync": "one"
+   }
+  },
+  {
+   "texto": "Sit, feet flat, lift your heels, keep your toes down. Lower. Repeat.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "HOW TO",
+    "titulo": "SOLEUS PUSHUP",
+    "items": [
+     {
+      "texto": "Sit, feet flat",
+      "emoji": "🪑",
+      "sync": "sit"
+     },
+     {
+      "texto": "Lift your heels",
+      "emoji": "⬆️",
+      "sync": "heels"
+     },
+     {
+      "texto": "Toes stay down",
+      "emoji": "👣",
+      "sync": "toes"
+     },
+     {
+      "texto": "Lower and repeat",
+      "emoji": "🔁",
+      "sync": "lower"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "At the University of Houston, the blood sugar rise after a sweet drink was fifty two percent lower. Insulin, sixty percent lower.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "−52% BLOOD SUGAR",
+    "sub": "−60% insulin · iScience 2022",
+    "sub_sync": "fifty",
+    "personaje": "monita",
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "Heads up: twenty five volunteers, in a lab, for hours. Promising, not a cure.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "HEADS UP",
+    "sub": "25 volunteers · lab study",
+    "sub_sync": "twenty",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "How many hours do you sit a day? Comment, and follow for more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "HOW MANY HOURS?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

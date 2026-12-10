@@ -1,0 +1,45 @@
+name: YouTube - permisos, países y comentarios
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python - <<'PY'
+          import sys, requests, datetime, json
+          sys.path.insert(0, "scripts"); import youtube
+          tok = youtube.access_token(); H = {"Authorization": f"Bearer {tok}"}
+          ti = requests.get("https://oauth2.googleapis.com/tokeninfo", params={"access_token": tok}, timeout=30).json()
+          print("SCOPES:", ti.get("scope"))
+          hoy = datetime.date.today().isoformat()
+          r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", timeout=60, headers=H,
+              params={"ids": "channel==MINE", "startDate": "2026-11-01", "endDate": hoy,
+                      "metrics": "views,estimatedMinutesWatched", "dimensions": "country", "sort": "-views", "maxResults": 15})
+          print("PAISES", r.status_code, r.text[:1500])
+          ch = youtube.canal(tok)["id"]
+          r = requests.get(f"{youtube.API}/commentThreads", headers=H, timeout=60,
+              params={"part": "snippet,replies", "allThreadsRelatedToChannelId": ch, "maxResults": 50, "order": "time"})
+          print("COMENTARIOS", r.status_code)
+          if r.ok:
+              for it in r.json().get("items", []):
+                  s = it["snippet"]["topLevelComment"]["snippet"]
+                  print(json.dumps({"id": it["id"], "video": it["snippet"].get("videoId"), "autor": s.get("authorDisplayName"),
+                                    "texto": s.get("textOriginal"), "fecha": s.get("publishedAt"),
+                                    "respuestas": it["snippet"].get("totalReplyCount")}, ensure_ascii=False))
+          else:
+              print(r.text[:500])
+          r = requests.get(f"{youtube.API}/playlists", headers=H, timeout=60, params={"part": "snippet", "mine": "true", "maxResults": 50})
+          print("PLAYLISTS", r.status_code, r.text[:600])
+          PY

@@ -1,0 +1,100 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "Challenges",
+ "titulo": "How many push-ups can you do? A Harvard study looked at 40 💪",
+ "descripcion": "In over 1,100 male firefighters followed for 10 years, those who could do more than 40 push-ups had 96% fewer cardiovascular events than those who did fewer than 10. It's an association, not a guarantee. How many can you do? 👇",
+ "hashtags": "#pushups #fitness #challenge #heart #workout #shorts",
+ "pilar": "cuerpo",
+ "fuentes": [
+  "https://hsph.harvard.edu/news/push-up-capacity-cardiovascular-disease-events-men/",
+  "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2724778"
+ ],
+ "escenas": [
+  {
+   "texto": "How many push-ups can you do in a row? A Harvard study paid close attention to that number.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.0,
+    "titulo": "HOW MANY CAN YOU DO?",
+    "titulo_size": 100,
+    "contador": {
+     "hasta": 40,
+     "x": 540,
+     "y": 800
+    }
+   }
+  },
+  {
+   "texto": "Researchers followed more than one thousand firefighters, all men, for ten years.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "pastilla": "STUDY",
+    "titulo": "1,104 FIREFIGHTERS",
+    "titulo_size": 100,
+    "sub": "followed for 10 years",
+    "sub_sync": "ten"
+   }
+  },
+  {
+   "texto": "Those who could do more than forty push-ups had ninety six percent fewer heart problems than those who did fewer than ten.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.2,
+    "titulo": "40+ PUSH-UPS",
+    "sub": "−96% heart problems",
+    "sub_sync": "ninety",
+    "brillo": [
+     "pecho"
+    ],
+    "brillo_sync": "heart"
+   }
+  },
+  {
+   "texto": "The honest part: they were firefighters, only men, and it's an association. Push-ups don't guarantee anything, but they're a simple fitness test.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "THE HONEST PART",
+    "sub": "association, not a guarantee",
+    "sub_sync": "association",
+    "sello": {
+     "texto": "NOTE",
+     "sync": "guarantee",
+     "x": 820,
+     "y": 800
+    }
+   }
+  },
+  {
+   "texto": "Can't reach ten? Start against a wall, or on your knees, and add one more every week.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.6,
+    "titulo": "CAN'T DO 10?",
+    "sub": "wall · knees · +1 per week",
+    "sub_sync": "wall"
+   }
+  },
+  {
+   "texto": "Try it today, comment your number, and save this video.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "escala": 0.9,
+    "titulo": "TRY IT TODAY",
+    "boton": "YOUR NUMBER",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

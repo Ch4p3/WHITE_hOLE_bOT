@@ -1,0 +1,85 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "El ejercicio que más bajó la depresión no fue correr 💃",
+ "fuentes": [
+  "https://www.bmj.com/content/384/bmj-2023-075847",
+  "https://www.eurekalert.org/news-releases/1034295"
+ ],
+ "hashtags": "#baile #salud #saludmental #ejercicio #quepasasi #WhiteHole #reels",
+ "descripcion": "Noetel et al., BMJ 2024: revisión de 218 ensayos con 14.170 personas con depresión. Frente a controles activos, el baile mostró reducciones grandes; caminar o trotar, yoga y fuerza, moderadas. La fuerza funcionó mejor en mujeres. La certeza de la evidencia es baja (pocos estudios con bajo riesgo de sesgo). No reemplaza la atención profesional: si tienes depresión, busca ayuda.",
+ "escenas": [
+  {
+   "texto": "¿Cuál ejercicio ayuda más con la depresión? La respuesta te va a sorprender.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "¿CUÁL AYUDA MÁS?",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Una revisión juntó doscientos dieciocho ensayos, con más de catorce mil personas con depresión.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "218 ENSAYOS",
+    "sub": "14.170 personas · BMJ 2024",
+    "sub_sync": "catorce",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Caminar, trotar, yoga y fuerza tuvieron efectos moderados. Pero el mejor resultado fue... bailar.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "💃",
+    "texto": "¡BAILAR!",
+    "tsize": 120,
+    "texto_sync": "bailar",
+    "sub": "efecto grande",
+    "sub_sync": "bailar",
+    "pre": "el que más bajó la depresión"
+   }
+  },
+  {
+   "texto": "Y la fuerza funcionó mejor en las mujeres.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "FUERZA: MEJOR EN ELLAS",
+    "personaje": "monita",
+    "titulo_color": "blue"
+   }
+  },
+  {
+   "texto": "Ojo: la evidencia todavía es de baja certeza. Y no reemplaza la ayuda profesional: si la necesitas, búscala.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "OJO",
+    "sub": "busca ayuda profesional",
+    "sub_sync": "ayuda",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "¿Qué bailas tú: salsa, champeta o reguetón? Comenta, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿QUÉ BAILAS?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "comenta"
+   }
+  }
+ ]
+}

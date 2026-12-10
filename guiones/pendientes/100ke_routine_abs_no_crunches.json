@@ -1,0 +1,120 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "Abs without a single crunch: 6-minute routine 🔥 #shorts",
+ "fuentes": [
+  "https://www.who.int/publications/i/item/9789240015128"
+ ],
+ "hashtags": "#abs #workout #plank #homeworkout #shorts",
+ "descripcion": "Core routine without classic crunches: plank, glute bridge and slow short crunch, 3 rounds. The WHO recommends muscle-strengthening activities at least 2 days a week. If you have back pain or an injury, check with a professional first.",
+ "escenas": [
+  {
+   "texto": "Strong abs without a single crunch? Save this six minute routine.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "titulo": "NO CRUNCHES",
+    "sub": "6 minutes",
+    "sub_sync": "six",
+    "personaje": "monita",
+    "colchoneta": true
+   }
+  },
+  {
+   "texto": "One: plank, thirty seconds. Elbows under shoulders, hips level.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "titulo": "1 · PLANK",
+    "sub": "30 s · straight line",
+    "sub_sync": "elbows",
+    "personaje": "monita",
+    "colchoneta": true,
+    "cronometro": {
+     "hasta": 30,
+     "dur": 3,
+     "x": 820,
+     "y": 760
+    }
+   }
+  },
+  {
+   "texto": "Two: glute bridge, fifteen reps. Squeeze at the top.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "puente",
+    "titulo": "2 · BRIDGE",
+    "sub": "15 reps",
+    "sub_sync": "fifteen",
+    "personaje": "monita",
+    "colchoneta": true,
+    "brillo": [
+     "gluteos",
+     "abdomen"
+    ],
+    "brillo_sync": "squeeze"
+   }
+  },
+  {
+   "texto": "Three: short, slow crunch, ten reps, don't pull your neck.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "abdominal",
+    "titulo": "3 · SHORT & SLOW",
+    "sub": "10 reps · don't pull your neck",
+    "sub_sync": "ten",
+    "personaje": "monita",
+    "colchoneta": true
+   }
+  },
+  {
+   "texto": "Three rounds, thirty seconds rest. Two or three times a week.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "YOUR ROUTINE",
+    "titulo": "3 ROUNDS",
+    "items": [
+     {
+      "texto": "Plank 30 s",
+      "emoji": "🧱",
+      "sync": "rounds"
+     },
+     {
+      "texto": "Bridge × 15",
+      "emoji": "🍑",
+      "sync": "thirty"
+     },
+     {
+      "texto": "Slow crunch × 10",
+      "emoji": "🔥",
+      "sync": "rest"
+     },
+     {
+      "texto": "2–3 times a week",
+      "emoji": "📅",
+      "sync": "week"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "How long can you plank? Comment your seconds, and follow for more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "HOW LONG?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

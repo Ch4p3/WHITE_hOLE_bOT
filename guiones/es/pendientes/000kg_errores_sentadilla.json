@@ -1,0 +1,95 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "3 errores que arruinan tu sentadilla (y cómo corregirlos) 🦵",
+ "fuentes": [
+  "https://www.who.int/publications/i/item/9789240015128"
+ ],
+ "hashtags": "#sentadilla #tecnica #gluteos #piernas #WhiteHole #reels",
+ "descripcion": "Tres errores comunes en la sentadilla: rodillas que se van hacia adentro, talones que se levantan y espalda que se encorva. Si tienes dolor o una lesión, consulta con un profesional antes de entrenar.",
+ "escenas": [
+  {
+   "texto": "¿Haces sentadillas y no sientes la cola? Revisa estos tres errores.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "3 ERRORES",
+    "personaje": "monita",
+    "ritmo": 1.3
+   }
+  },
+  {
+   "texto": "Uno: las rodillas se van hacia adentro. Empújalas hacia afuera, en la línea de los pies.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "1 · RODILLAS AFUERA",
+    "sub": "en línea con los pies",
+    "sub_sync": "afuera",
+    "personaje": "monita",
+    "ritmo": 1.3,
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "rodillas"
+   }
+  },
+  {
+   "texto": "Dos: se levantan los talones. El peso va en todo el pie, sobre todo atrás.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "2 · TALONES ABAJO",
+    "sub": "peso en todo el pie",
+    "sub_sync": "talones",
+    "personaje": "monita",
+    "ritmo": 1.3
+   }
+  },
+  {
+   "texto": "Tres: se encorva la espalda. Pecho arriba y mirada al frente.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "3 · PECHO ARRIBA",
+    "sub": "mirada al frente",
+    "sub_sync": "pecho",
+    "personaje": "monita",
+    "ritmo": 1.3
+   }
+  },
+  {
+   "texto": "Corrige esto y vas a sentir el trabajo en glúteos y piernas, no en las rodillas.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "AHORA SÍ: GLÚTEOS",
+    "personaje": "monita",
+    "ritmo": 1.3,
+    "brillo": [
+     "gluteos",
+     "piernas"
+    ],
+    "brillo_sync": "glúteos"
+   }
+  },
+  {
+   "texto": "¿Cuál de los tres te pasa a ti? Escribe 1, 2 o 3, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿1, 2 O 3?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

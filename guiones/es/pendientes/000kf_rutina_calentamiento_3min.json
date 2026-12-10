@@ -1,0 +1,85 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "El calentamiento de 3 minutos que deberías hacer antes de entrenar ⏱️",
+ "fuentes": [
+  "https://www.who.int/publications/i/item/9789240015128"
+ ],
+ "hashtags": "#calentamiento #rutina #ejercicio #encasa #WhiteHole #reels",
+ "descripcion": "Calentamiento general de 3 minutos: caminar en el sitio, sentadillas suaves y zancadas alternas. Sube la temperatura y prepara las articulaciones antes de entrenar. La OMS recomienda 150–300 min de actividad moderada a la semana más fuerza 2 días.",
+ "escenas": [
+  {
+   "texto": "¿Entrenas en frío? Haz este calentamiento de tres minutos antes.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "titulo": "¿ENTRENAS EN FRÍO?"
+   }
+  },
+  {
+   "texto": "Minuto uno: camina en el sitio, subiendo las rodillas poco a poco.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "MIN 1 · CAMINA",
+    "sub": "sube las rodillas poco a poco",
+    "sub_sync": "rodillas",
+    "ritmo": 1.2,
+    "cronometro": {
+     "hasta": 60,
+     "dur": 3,
+     "x": 820,
+     "y": 760
+    }
+   }
+  },
+  {
+   "texto": "Minuto dos: sentadillas suaves, sin bajar del todo, a tu ritmo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "MIN 2 · SENTADILLA SUAVE",
+    "sub": "a tu ritmo",
+    "sub_sync": "suaves",
+    "ritmo": 1.3
+   }
+  },
+  {
+   "texto": "Minuto tres: zancadas alternas, cortas, con el tronco recto.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "zancada",
+    "titulo": "MIN 3 · ZANCADAS",
+    "sub": "cortas · tronco recto",
+    "sub_sync": "zancadas",
+    "ritmo": 1.2
+   }
+  },
+  {
+   "texto": "Así suben la temperatura y el pulso, y las articulaciones llegan listas al entrenamiento.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "LISTO PARA ENTRENAR",
+    "sudor": true
+   }
+  },
+  {
+   "texto": "¿Tú calientas o vas directo? Escribe SÍ o NO, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CALIENTAS?",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

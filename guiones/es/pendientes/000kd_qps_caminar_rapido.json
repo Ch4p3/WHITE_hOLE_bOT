@@ -1,0 +1,87 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "¿Caminas lento o rápido? Puede cambiar tu riesgo de morir 🚶",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/29858463/",
+  "https://sydney.edu.au/news-opinion/news/2018/06/01/walking-faster-could-make-you-live-longer--research.html"
+ ],
+ "hashtags": "#caminar #salud #corazon #ejercicio #quepasasi #WhiteHole #reels",
+ "descripcion": "Stamatakis et al., British Journal of Sports Medicine 2018: 50.225 caminantes de 11 estudios británicos. Frente a caminar lento, el paso promedio se asoció con 20 % menos riesgo de muerte por cualquier causa y el paso rápido con 24 % menos. En mayores de 60 años, la muerte cardiovascular bajó 46 % (paso promedio) y 53 % (rápido). Paso rápido ≈ 5–7 km/h. Estudio de observación.",
+ "escenas": [
+  {
+   "texto": "No solo importa cuánto caminas. También qué tan rápido.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "¿LENTO O RÁPIDO?",
+    "ritmo": 1.0
+   }
+  },
+  {
+   "texto": "Un análisis siguió a más de cincuenta mil personas que caminaban.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "50.225 CAMINANTES",
+    "sub": "BJSM 2018",
+    "sub_sync": "cincuenta"
+   }
+  },
+  {
+   "texto": "Frente a caminar lento, el paso normal se asoció con veinte por ciento menos riesgo de morir. Y el paso rápido, con veinticuatro.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "−20 % · −24 %",
+    "sub": "normal · rápido vs. lento",
+    "sub_sync": "veinticuatro",
+    "ritmo": 1.6,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "En mayores de sesenta años, la muerte por el corazón bajó cincuenta y tres por ciento con el paso rápido.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "+60 AÑOS: −53 %",
+    "sub": "muerte cardiovascular",
+    "sub_sync": "cincuenta",
+    "brillo": [
+     "pecho"
+    ],
+    "brillo_sync": "corazón"
+   }
+  },
+  {
+   "texto": "¿Cómo saber si vas rápido? Te cuesta un poco hablar, pero puedes. Ojo: es un estudio de observación.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "LA PRUEBA DE HABLAR",
+    "sub": "te cuesta un poco, pero puedes",
+    "sub_sync": "hablar",
+    "ritmo": 1.6,
+    "sudor": true
+   }
+  },
+  {
+   "texto": "¿Tú caminas lento o rápido? Escribe LENTO o RÁPIDO, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿LENTO O RÁPIDO?",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "Abdomen sin un solo crunch: rutina de 6 minutos 🔥",
+ "fuentes": [
+  "https://www.who.int/publications/i/item/9789240015128"
+ ],
+ "hashtags": "#abdomen #rutina #plancha #encasa #WhiteHole #reels",
+ "descripcion": "Rutina de core sin abdominales tradicionales: plancha, plancha con toque de hombro y puente de glúteos, 3 rondas. La OMS recomienda ejercicios de fortalecimiento muscular al menos 2 días por semana. Si tienes dolor de espalda o una lesión, consulta antes con un profesional.",
+ "escenas": [
+  {
+   "texto": "¿Abdomen fuerte sin hacer un solo crunch? Guarda esta rutina de seis minutos.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "titulo": "SIN CRUNCHES",
+    "sub": "6 minutos",
+    "sub_sync": "seis",
+    "personaje": "monita",
+    "colchoneta": true
+   }
+  },
+  {
+   "texto": "Uno: plancha, treinta segundos. Codos bajo los hombros y la cola alineada, ni arriba ni abajo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "titulo": "1 · PLANCHA",
+    "sub": "30 s · cuerpo en línea",
+    "sub_sync": "codos",
+    "personaje": "monita",
+    "colchoneta": true,
+    "cronometro": {
+     "hasta": 30,
+     "dur": 3,
+     "x": 820,
+     "y": 760
+    }
+   }
+  },
+  {
+   "texto": "Dos: puente de glúteos, quince repeticiones. Aprieta la cola arriba un segundo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "puente",
+    "titulo": "2 · PUENTE",
+    "sub": "15 repeticiones",
+    "sub_sync": "quince",
+    "personaje": "monita",
+    "colchoneta": true,
+    "brillo": [
+     "gluteos",
+     "abdomen"
+    ],
+    "brillo_sync": "aprieta"
+   }
+  },
+  {
+   "texto": "Tres: abdominal corto y lento, diez repeticiones, sin jalar el cuello.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "abdominal",
+    "titulo": "3 · CORTO Y LENTO",
+    "sub": "10 repeticiones · sin jalar el cuello",
+    "sub_sync": "diez",
+    "personaje": "monita",
+    "colchoneta": true
+   }
+  },
+  {
+   "texto": "Tres rondas, con treinta segundos de descanso. Dos o tres veces por semana.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "TU RUTINA",
+    "titulo": "3 RONDAS",
+    "items": [
+     {
+      "texto": "Plancha 30 s",
+      "emoji": "🧱",
+      "sync": "rondas"
+     },
+     {
+      "texto": "Puente × 15",
+      "emoji": "🍑",
+      "sync": "treinta"
+     },
+     {
+      "texto": "Abdominal lento × 10",
+      "emoji": "🔥",
+      "sync": "descanso"
+     },
+     {
+      "texto": "2–3 veces por semana",
+      "emoji": "📅",
+      "sync": "semana"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "¿Cuánto aguantas en plancha? Escribe tus segundos y sígueme para más rutinas.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTO AGUANTAS?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

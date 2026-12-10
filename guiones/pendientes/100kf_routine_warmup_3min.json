@@ -1,0 +1,86 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "The 3-minute warm-up to do before every workout ⏱️ #shorts",
+ "fuentes": [
+  "https://www.who.int/publications/i/item/9789240015128"
+ ],
+ "hashtags": "#warmup #workout #fitness #homeworkout #shorts",
+ "descripcion": "A general 3-minute warm-up: march in place, easy squats and alternating lunges. It raises body temperature and prepares your joints. The WHO recommends 150–300 min of moderate activity a week plus strength training 2 days.",
+ "escenas": [
+  {
+   "texto": "Training cold? Do this three minute warm-up first.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "titulo": "TRAINING COLD?"
+   }
+  },
+  {
+   "texto": "Minute one: march in place, raising your knees little by little.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "MIN 1 · MARCH",
+    "sub": "knees up, little by little",
+    "sub_sync": "knees",
+    "ritmo": 1.2,
+    "cronometro": {
+     "hasta": 60,
+     "dur": 3,
+     "x": 820,
+     "y": 760
+    }
+   }
+  },
+  {
+   "texto": "Minute two: easy squats, not too deep, at your own pace.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "MIN 2 · EASY SQUATS",
+    "sub": "your own pace",
+    "sub_sync": "easy",
+    "ritmo": 1.3
+   }
+  },
+  {
+   "texto": "Minute three: short alternating lunges, chest up.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "zancada",
+    "titulo": "MIN 3 · LUNGES",
+    "sub": "short · chest up",
+    "sub_sync": "lunges",
+    "ritmo": 1.2
+   }
+  },
+  {
+   "texto": "Your temperature and pulse go up, and your joints are ready.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "READY TO TRAIN",
+    "sudor": true
+   }
+  },
+  {
+   "texto": "Do you warm up or skip it? Comment, and follow for more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "WARM UP?",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

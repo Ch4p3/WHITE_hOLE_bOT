@@ -1,0 +1,105 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "El ejercicio que puedes hacer sentado y baja tu azúcar 🦵",
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9404652/",
+  "https://stories.uh.edu/2022-soleus-pushup/"
+ ],
+ "hashtags": "#salud #glucosa #oficina #ejercicio #quepasasi #WhiteHole #reels",
+ "descripcion": "Hamilton et al., iScience 2022 (Universidad de Houston): la 'flexión del sóleo' (levantar los talones sentado, con las puntas en el piso). En el laboratorio redujo 52 % la subida de glucosa y 60 % la insulina en las 3 horas tras una bebida azucarada. Estudio pequeño (25 voluntarios) y con mucho tiempo de práctica: es prometedor, no una cura.",
+ "escenas": [
+  {
+   "texto": "Hay un músculo de la pierna que puedes entrenar sentado, y ayuda a controlar el azúcar en la sangre.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "SENTADO… ¿Y SIRVE?",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Se llama sóleo, está debajo de la pantorrilla, y es apenas el uno por ciento de tu peso.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "🦵",
+    "texto": "EL SÓLEO",
+    "tsize": 120,
+    "texto_sync": "sóleo",
+    "sub": "≈ 1 % de tu peso",
+    "sub_sync": "uno"
+   }
+  },
+  {
+   "texto": "El ejercicio: sentado, con los pies planos, subes los talones y dejas las puntas en el piso. Y bajas. Una y otra vez.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "CÓMO SE HACE",
+    "titulo": "FLEXIÓN DEL SÓLEO",
+    "items": [
+     {
+      "texto": "Sentado, pies planos",
+      "emoji": "🪑",
+      "sync": "sentado"
+     },
+     {
+      "texto": "Sube los talones",
+      "emoji": "⬆️",
+      "sync": "talones"
+     },
+     {
+      "texto": "Puntas en el piso",
+      "emoji": "👣",
+      "sync": "puntas"
+     },
+     {
+      "texto": "Baja y repite",
+      "emoji": "🔁",
+      "sync": "bajas"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "En la Universidad de Houston, la subida de azúcar después de una bebida dulce fue cincuenta y dos por ciento menor. Y la insulina, sesenta por ciento menos.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "−52 % AZÚCAR",
+    "sub": "−60 % insulina · iScience 2022",
+    "sub_sync": "cincuenta",
+    "personaje": "monita",
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "Ojo: fueron veinticinco voluntarios, en laboratorio y por horas. Es prometedor, no una cura.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "OJO",
+    "sub": "25 voluntarios · laboratorio",
+    "sub_sync": "veinticinco",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "¿Pasas mucho tiempo sentado? Escribe cuántas horas al día. Y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTAS HORAS?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

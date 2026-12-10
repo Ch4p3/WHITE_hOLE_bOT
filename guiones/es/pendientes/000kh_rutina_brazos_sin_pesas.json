@@ -1,0 +1,116 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "Brazos fuertes sin pesas: rutina de 5 minutos en casa 💪",
+ "fuentes": [
+  "https://www.who.int/publications/i/item/9789240015128"
+ ],
+ "hashtags": "#brazos #rutina #flexiones #encasa #WhiteHole #reels",
+ "descripcion": "Rutina de brazos sin pesas: flexiones (o en la pared si estás empezando), flexiones cerradas y plancha alta. 3 rondas. La OMS recomienda fortalecimiento muscular al menos 2 días por semana.",
+ "escenas": [
+  {
+   "texto": "¿Brazos más fuertes sin pesas? Solo necesitas el piso y cinco minutos.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "SIN PESAS",
+    "sub": "5 minutos",
+    "sub_sync": "cinco",
+    "brillo": [
+     "brazos"
+    ],
+    "brillo_sync": "brazos"
+   }
+  },
+  {
+   "texto": "Uno: flexiones, diez. Si no puedes, hazlas apoyado en la pared o en una mesa.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "titulo": "1 · FLEXIONES × 10",
+    "sub": "o en la pared",
+    "sub_sync": "diez",
+    "colchoneta": true
+   }
+  },
+  {
+   "texto": "Dos: flexiones con las manos cerradas, ocho. Codos pegados al cuerpo: trabajan los tríceps.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "titulo": "2 · CERRADAS × 8",
+    "sub": "codos pegados · tríceps",
+    "sub_sync": "ocho",
+    "colchoneta": true,
+    "brillo": [
+     "brazos"
+    ],
+    "brillo_sync": "tríceps"
+   }
+  },
+  {
+   "texto": "Tres: plancha alta, treinta segundos, con los brazos estirados.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "titulo": "3 · PLANCHA ALTA",
+    "sub": "30 segundos",
+    "sub_sync": "treinta",
+    "colchoneta": true,
+    "cronometro": {
+     "hasta": 30,
+     "dur": 3,
+     "x": 820,
+     "y": 760
+    }
+   }
+  },
+  {
+   "texto": "Tres rondas, un minuto de descanso. Dos o tres veces por semana.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "TU RUTINA",
+    "titulo": "3 RONDAS",
+    "items": [
+     {
+      "texto": "Flexiones × 10",
+      "emoji": "💪",
+      "sync": "rondas"
+     },
+     {
+      "texto": "Cerradas × 8",
+      "emoji": "🔺",
+      "sync": "minuto"
+     },
+     {
+      "texto": "Plancha alta 30 s",
+      "emoji": "🧱",
+      "sync": "descanso"
+     },
+     {
+      "texto": "2–3 veces por semana",
+      "emoji": "📅",
+      "sync": "semana"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "¿Cuántas flexiones haces seguidas? Escribe tu número, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTAS HACES?",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

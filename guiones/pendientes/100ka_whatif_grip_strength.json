@@ -1,0 +1,86 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "Your grip strength may predict how long you live ✊ #shorts",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/25982160/",
+  "https://www.eurekalert.org/news-releases/491049"
+ ],
+ "hashtags": "#strength #health #longevity #fitness #whatif #shorts",
+ "descripcion": "PURE study (Leong et al., The Lancet, 2015): 139,691 adults aged 35–70 in 17 countries, followed ~4 years. Every 5 kg lower grip strength was linked to 16% higher all-cause mortality; it predicted death better than systolic blood pressure. Observational: association, not cause.",
+ "escenas": [
+  {
+   "texto": "How hard can you squeeze? It might say more about your health than your blood pressure.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "YOUR GRIP",
+    "sub": "how strong is it?",
+    "sub_sync": "pressure",
+    "accesorio": {
+     "emoji": "✊"
+    }
+   }
+  },
+  {
+   "texto": "A study measured the grip of almost one hundred forty thousand adults in seventeen countries.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "139,691 ADULTS",
+    "sub": "17 countries · The Lancet 2015",
+    "sub_sync": "seventeen"
+   }
+  },
+  {
+   "texto": "Every five kilos of lost grip strength meant a sixteen percent higher risk of death.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "titulo": "−5 kg = +16% RISK",
+    "sub": "of death from any cause",
+    "sub_sync": "sixteen",
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "It beat blood pressure at predicting death. It's a link, not proof of cause.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "BEAT BLOOD PRESSURE",
+    "sub": "a link, not a cause",
+    "sub_sync": "link"
+   }
+  },
+  {
+   "texto": "Good news: strength is trainable. Push-ups, squats, carrying groceries. Two days a week counts.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "titulo": "IT'S TRAINABLE",
+    "sub": "2 days a week",
+    "sub_sync": "two",
+    "colchoneta": true
+   }
+  },
+  {
+   "texto": "Do you open the jars at home? Comment, and follow for more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "YOU OPEN THE JARS?",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

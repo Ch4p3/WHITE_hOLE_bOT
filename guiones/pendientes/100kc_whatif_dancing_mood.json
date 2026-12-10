@@ -1,0 +1,86 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "The exercise that eased depression the most wasn't running 💃 #shorts",
+ "fuentes": [
+  "https://www.bmj.com/content/384/bmj-2023-075847",
+  "https://www.eurekalert.org/news-releases/1034295"
+ ],
+ "hashtags": "#dance #mentalhealth #health #fitness #whatif #shorts",
+ "descripcion": "Noetel et al., BMJ 2024: review of 218 trials with 14,170 people with depression. Compared with active controls, dance showed large reductions; walking or jogging, yoga and strength training moderate ones. Strength training worked better for women. Certainty of evidence is low. Not a substitute for professional care: if you're struggling, reach out for help.",
+ "escenas": [
+  {
+   "texto": "Which exercise helps most with depression? The answer might surprise you.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "WHICH HELPS MOST?",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "A review pooled two hundred eighteen trials, more than fourteen thousand people with depression.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "218 TRIALS",
+    "sub": "14,170 people · BMJ 2024",
+    "sub_sync": "fourteen",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Walking, jogging, yoga and strength had moderate effects. The biggest one: dancing.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "💃",
+    "texto": "DANCING!",
+    "tsize": 120,
+    "texto_sync": "dancing",
+    "sub": "large effect",
+    "sub_sync": "dancing",
+    "pre": "eased depression the most"
+   }
+  },
+  {
+   "texto": "And strength training worked better for women.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "STRENGTH: BETTER FOR WOMEN",
+    "personaje": "monita",
+    "titulo_color": "blue"
+   }
+  },
+  {
+   "texto": "The evidence is still low certainty, and it doesn't replace professional help. If you need it, reach out.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "HEADS UP",
+    "sub": "reach out for help",
+    "sub_sync": "help",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "What do you dance to? Comment, and follow for more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "WHAT DO YOU DANCE?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

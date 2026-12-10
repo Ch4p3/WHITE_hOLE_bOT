@@ -1,0 +1,88 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "Do you walk slow or fast? It may change your risk of death 🚶 #shorts",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/29858463/",
+  "https://sydney.edu.au/news-opinion/news/2018/06/01/walking-faster-could-make-you-live-longer--research.html"
+ ],
+ "hashtags": "#walking #health #heart #fitness #whatif #shorts",
+ "descripcion": "Stamatakis et al., British Journal of Sports Medicine 2018: 50,225 walkers from 11 British cohorts. Versus a slow pace, an average pace was linked to 20% lower all-cause mortality and a brisk pace to 24% lower. In people over 60, cardiovascular death was 46% (average) and 53% (brisk) lower. Brisk ≈ 5–7 km/h. Observational study.",
+ "escenas": [
+  {
+   "texto": "It's not just how much you walk. It's how fast.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "SLOW OR FAST?",
+    "ritmo": 1.0
+   }
+  },
+  {
+   "texto": "An analysis followed more than fifty thousand walkers.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "50,225 WALKERS",
+    "sub": "BJSM 2018",
+    "sub_sync": "fifty"
+   }
+  },
+  {
+   "texto": "Versus walking slowly, an average pace was linked to twenty percent lower risk of death. A brisk pace, twenty four.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "−20% · −24%",
+    "sub": "average · brisk vs. slow",
+    "sub_sync": "four",
+    "ritmo": 1.6,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "Over sixty, heart deaths were fifty three percent lower with a brisk pace.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "OVER 60: −53%",
+    "sub": "cardiovascular death",
+    "sub_sync": "fifty",
+    "brillo": [
+     "pecho"
+    ],
+    "brillo_sync": "heart"
+   }
+  },
+  {
+   "texto": "Brisk means talking is a bit hard, but you can. It's an observational study.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "THE TALK TEST",
+    "sub": "a bit hard to talk",
+    "sub_sync": "talking",
+    "ritmo": 1.6,
+    "sudor": true
+   }
+  },
+  {
+   "texto": "Slow or fast walker? Comment, and follow for more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "SLOW OR FAST?",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

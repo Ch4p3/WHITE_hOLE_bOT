@@ -1,0 +1,85 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "Tu apretón de mano dice cuánto podrías vivir ✊",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/25982160/",
+  "https://www.eurekalert.org/news-releases/491049"
+ ],
+ "hashtags": "#fuerza #salud #longevidad #ejercicio #quepasasi #WhiteHole #reels",
+ "descripcion": "Estudio PURE (Leong et al., The Lancet, 2015): 139.691 adultos de 35 a 70 años en 17 países, seguidos ~4 años. Por cada 5 kg menos de fuerza de agarre, 16 % más riesgo de muerte por cualquier causa; fue mejor predictor de muerte que la presión arterial sistólica. Es un estudio de observación: muestra asociación, no causa.",
+ "escenas": [
+  {
+   "texto": "¿Qué tan fuerte aprietas la mano? Eso podría decir más de tu salud que tu presión arterial.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "TU APRETÓN",
+    "sub": "¿cuánta fuerza tienes?",
+    "sub_sync": "presión",
+    "accesorio": {
+     "emoji": "✊"
+    }
+   }
+  },
+  {
+   "texto": "Un estudio midió la fuerza de agarre de casi ciento cuarenta mil adultos en diecisiete países, y los siguió cuatro años.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "139.691 ADULTOS",
+    "sub": "17 países · The Lancet 2015",
+    "sub_sync": "diecisiete"
+   }
+  },
+  {
+   "texto": "Por cada cinco kilos menos de fuerza, el riesgo de morir por cualquier causa subía dieciséis por ciento.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "titulo": "−5 kg = +16 % RIESGO",
+    "sub": "de muerte por cualquier causa",
+    "sub_sync": "dieciséis",
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "Y fue mejor para predecir la muerte que la presión arterial. Ojo: muestra una relación, no prueba la causa.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "MEJOR QUE LA PRESIÓN",
+    "sub": "relación, no causa",
+    "sub_sync": "relación"
+   }
+  },
+  {
+   "texto": "La buena noticia: la fuerza se entrena. Flexiones, sentadillas, cargar las bolsas del mercado. Dos días por semana ya cuentan.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "titulo": "SE ENTRENA",
+    "sub": "2 días por semana",
+    "sub_sync": "dos",
+    "colchoneta": true
+   }
+  },
+  {
+   "texto": "¿Abres los frascos tú o se los pasas a alguien? Comenta, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿TÚ LOS ABRES?",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "comenta"
+   }
+  }
+ ]
+}

@@ -1,6 +1,60 @@
 {
- "generado": "2026-12-10 03:37 UTC",
+ "generado": "2026-12-10 18:53 UTC",
  "facebook": [
+  {
+   "id": "1833029621241773",
+   "tipo": "video_reels",
+   "fecha": "2026-12-10T18:19:54+0000",
+   "duracion": 49.6,
+   "texto": "El rey más poderoso del mundo no pagaba sus deudas 👑 (Cómo quebró España 3/6)",
+   "link": "/reel/1833029621241773/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "2223050745089008",
+   "tipo": "video_reels",
+   "fecha": "2026-12-10T15:14:05+0000",
+   "duracion": 36.833,
+   "texto": "El ejercicio que puedes hacer sentado y baja tu azúcar 🦵",
+   "link": "/reel/2223050745089008/",
+   "metricas": {
+    "post_video_avg_time_watched": 3300,
+    "post_video_view_time": 742581,
+    "blue_reels_play_count": 225,
+    "fb_reels_total_plays": 239,
+    "fb_reels_replay_count": 14,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1919791989011539",
+   "tipo": "video_reels",
+   "fecha": "2026-12-10T12:29:09+0000",
+   "duracion": 37.333,
+   "texto": "Tu apretón de mano dice cuánto podrías vivir ✊",
+   "link": "/reel/1919791989011539/",
+   "metricas": {
+    "post_video_avg_time_watched": 5548,
+    "post_video_view_time": 1370431,
+    "blue_reels_play_count": 248,
+    "fb_reels_total_plays": 268,
+    "fb_reels_replay_count": 20,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "1892673352050527",
    "tipo": "video_reels",
@@ -9,11 +63,11 @@
    "texto": "¿Ya tocó piso Bitcoin en US$40.800? Por qué NO rebota en V 📉",
    "link": "/reel/1892673352050527/",
    "metricas": {
-    "post_video_avg_time_watched": 3861,
-    "post_video_view_time": 660375,
-    "blue_reels_play_count": 171,
-    "fb_reels_total_plays": 181,
-    "fb_reels_replay_count": 10,
+    "post_video_avg_time_watched": 5579,
+    "post_video_view_time": 1076917,
+    "blue_reels_play_count": 193,
+    "fb_reels_total_plays": 207,
+    "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -45,10 +99,10 @@
    "texto": "Más plata, más precios 💸 (Cómo quebró España 2/6)",
    "link": "/reel/2675477586232864/",
    "metricas": {
-    "post_video_avg_time_watched": 2784,
-    "post_video_view_time": 710014,
-    "blue_reels_play_count": 255,
-    "fb_reels_total_plays": 272,
+    "post_video_avg_time_watched": 2769,
+    "post_video_view_time": 714616,
+    "blue_reels_play_count": 258,
+    "fb_reels_total_plays": 275,
     "fb_reels_replay_count": 17,
     "post_video_followers": 0
    },
@@ -63,11 +117,11 @@
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
    "metricas": {
-    "post_video_avg_time_watched": 3631,
-    "post_video_view_time": 842498,
-    "blue_reels_play_count": 233,
-    "fb_reels_total_plays": 262,
-    "fb_reels_replay_count": 29,
+    "post_video_avg_time_watched": 3533,
+    "post_video_view_time": 890317,
+    "blue_reels_play_count": 252,
+    "fb_reels_total_plays": 284,
+    "fb_reels_replay_count": 32,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -81,11 +135,11 @@
    "texto": "¿Qué pasa si haces 1 minuto de plancha al día? ⏱️",
    "link": "/reel/1820393779243865/",
    "metricas": {
-    "post_video_avg_time_watched": 7483,
-    "post_video_view_time": 1841053,
-    "blue_reels_play_count": 247,
-    "fb_reels_total_plays": 273,
-    "fb_reels_replay_count": 26,
+    "post_video_avg_time_watched": 7168,
+    "post_video_view_time": 1863704,
+    "blue_reels_play_count": 260,
+    "fb_reels_total_plays": 288,
+    "fb_reels_replay_count": 28,
     "post_video_followers": 0
    },
    "likes": 4,
@@ -153,10 +207,10 @@
    "texto": "El error que te frena los glúteos en el puente 🍑",
    "link": "/reel/1632865048871854/",
    "metricas": {
-    "post_video_avg_time_watched": 4375,
-    "post_video_view_time": 971339,
-    "blue_reels_play_count": 222,
-    "fb_reels_total_plays": 241,
+    "post_video_avg_time_watched": 4356,
+    "post_video_view_time": 971431,
+    "blue_reels_play_count": 223,
+    "fb_reels_total_plays": 242,
     "fb_reels_replay_count": 19,
     "post_video_followers": 0
    },
@@ -243,11 +297,11 @@
    "texto": "Rutina de glúteos PARTE 3: a una pierna 🍑🔥",
    "link": "/reel/1570900054846317/",
    "metricas": {
-    "post_video_avg_time_watched": 4974,
-    "post_video_view_time": 1174046,
-    "blue_reels_play_count": 236,
-    "fb_reels_total_plays": 266,
-    "fb_reels_replay_count": 30,
+    "post_video_avg_time_watched": 5040,
+    "post_video_view_time": 1194627,
+    "blue_reels_play_count": 237,
+    "fb_reels_total_plays": 269,
+    "fb_reels_replay_count": 32,
     "post_video_followers": 0
    },
    "likes": 1,
@@ -315,11 +369,11 @@
    "texto": "Rutina para principiantes: 10 minutos, sin pesas 🟢",
    "link": "/reel/1045405681926358/",
    "metricas": {
-    "post_video_avg_time_watched": 3168,
-    "post_video_view_time": 741394,
-    "blue_reels_play_count": 234,
-    "fb_reels_total_plays": 252,
-    "fb_reels_replay_count": 18,
+    "post_video_avg_time_watched": 3176,
+    "post_video_view_time": 746438,
+    "blue_reels_play_count": 235,
+    "fb_reels_total_plays": 255,
+    "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
    "likes": 1,
@@ -1153,10 +1207,10 @@
    "texto": "¿Quieres pararte de manos? Empieza con esta flexión 🤸 (parte 1)",
    "link": "/reel/1662371042032903/",
    "metricas": {
-    "post_video_avg_time_watched": 8900,
-    "post_video_view_time": 15816712,
-    "blue_reels_play_count": 1777,
-    "fb_reels_total_plays": 1946,
+    "post_video_avg_time_watched": 8897,
+    "post_video_view_time": 15819115,
+    "blue_reels_play_count": 1778,
+    "fb_reels_total_plays": 1947,
     "fb_reels_replay_count": 169,
     "post_video_followers": 3
    },
@@ -1225,10 +1279,10 @@
    "texto": "Ondas de Elliott explicadas en 60 segundos 📈 (5 + 3)",
    "link": "/reel/1016616884179032/",
    "metricas": {
-    "post_video_avg_time_watched": 22248,
-    "post_video_view_time": 177991,
-    "blue_reels_play_count": 8,
-    "fb_reels_total_plays": 11,
+    "post_video_avg_time_watched": 21017,
+    "post_video_view_time": 189161,
+    "blue_reels_play_count": 9,
+    "fb_reels_total_plays": 12,
     "fb_reels_replay_count": 3,
     "post_video_followers": 0
    },
@@ -1526,6 +1580,74 @@
  ],
  "instagram": [
   {
+   "id": "17895562680456713",
+   "fecha": "2026-12-10T18:21:44+0000",
+   "tipo": "REELS",
+   "texto": "El rey más poderoso del mundo no pagaba sus deudas 👑 (Cómo quebró España 3/6)\n\nCómo quebró España, capítulo 3 de 6: El rey que no pagaba. Un",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgxyPDQzAX-/",
+   "metricas": {
+    "views": 1,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "17974232064207112",
+   "fecha": "2026-12-10T15:15:08+0000",
+   "tipo": "REELS",
+   "texto": "El ejercicio que puedes hacer sentado y baja tu azúcar 🦵\n\nHamilton et al., iScience 2022 (Universidad de Houston): la 'flexión del sóleo' (l",
+   "likes": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dgxc6pOBR7D/",
+   "metricas": {
+    "views": 123,
+    "reach": 105,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6853
+   }
+  },
+  {
+   "id": "18106821386345901",
+   "fecha": "2026-12-10T12:30:11+0000",
+   "tipo": "REELS",
+   "texto": "Tu apretón de mano dice cuánto podrías vivir ✊\n\nEstudio PURE (Leong et al., The Lancet, 2015): 139.691 adultos de 35 a 70 años en 17 países,",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgxKCSqRolA/",
+   "metricas": {
+    "views": 32,
+    "reach": 27,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5765
+   }
+  },
+  {
+   "id": "18348493228257204",
+   "fecha": "2026-12-10T12:27:44+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + medias móviles 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido ed",
+   "likes": 2,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DgxJuJJvxGp/",
+   "metricas": {
+    "views": 124,
+    "reach": 110,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 16965
+   }
+  },
+  {
    "id": "18103518875389136",
    "fecha": "2026-12-10T00:14:17+0000",
    "tipo": "REELS",
@@ -1534,12 +1656,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgv1xHQBHo1/",
    "metricas": {
-    "views": 125,
-    "reach": 109,
+    "views": 126,
+    "reach": 111,
     "saved": 1,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 17531
+    "ig_reels_avg_watch_time": 17288
    }
   },
   {
@@ -1552,7 +1674,7 @@
    "link": "https://www.instagram.com/reel/DgvhiUcBy_9/",
    "metricas": {
     "views": 7,
-    "reach": 7,
+    "reach": 8,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -1568,12 +1690,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgvNcZ3O4e1/",
    "metricas": {
-    "views": 7,
-    "reach": 5,
+    "views": 10,
+    "reach": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 12274
+    "ig_reels_avg_watch_time": 8803
    }
   },
   {
@@ -1581,16 +1703,16 @@
    "fecha": "2026-12-09T15:14:48+0000",
    "tipo": "REELS",
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪\n\nPasar horas sentado apaga glúteos y sobrecarga la zona lumbar. Revisiones clíni",
-   "likes": 38,
+   "likes": 39,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgu4FIzOl-g/",
    "metricas": {
-    "views": 1166,
-    "reach": 1072,
+    "views": 1226,
+    "reach": 1117,
     "saved": 20,
     "shares": 17,
-    "total_interactions": 75,
-    "ig_reels_avg_watch_time": 5393
+    "total_interactions": 76,
+    "ig_reels_avg_watch_time": 5279
    }
   },
   {
@@ -1602,12 +1724,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgulR06S4su/",
    "metricas": {
-    "views": 100,
-    "reach": 86,
+    "views": 114,
+    "reach": 99,
     "saved": 1,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6378
+    "ig_reels_avg_watch_time": 6336
    }
   },
   {
@@ -1619,12 +1741,12 @@
    "comentarios": 2,
    "link": "https://www.instagram.com/reel/Dguk-chPxu2/",
    "metricas": {
-    "views": 280,
-    "reach": 240,
+    "views": 340,
+    "reach": 300,
     "saved": 1,
     "shares": 0,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 17298
+    "ig_reels_avg_watch_time": 17218
    },
    "lista_comentarios": [
     {
@@ -1651,7 +1773,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7024
+    "ig_reels_avg_watch_time": 6992
    }
   },
   {
@@ -1697,12 +1819,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgsTaTWv03W/",
    "metricas": {
-    "views": 231,
+    "views": 232,
     "reach": 210,
     "saved": 4,
     "shares": 1,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 7549
+    "ig_reels_avg_watch_time": 7518
    }
   },
   {
@@ -3114,13 +3236,35 @@
  ],
  "youtube": [
   {
+   "id": "MO132mPCeMI",
+   "titulo": "The world's most powerful king didn't pay his debts 👑 (How Spain Went Broke 3/6) #shorts",
+   "fecha": "2026-12-10T18:19:10Z",
+   "duracion": "PT55S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "qHYo_KkxuNI",
+   "titulo": "How many push-ups can you do? A Harvard study looked at 40 💪",
+   "fecha": "2026-12-10T12:25:41Z",
+   "duracion": "PT39S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 92,
+   "likes": 2,
+   "comentarios": 0
+  },
+  {
    "id": "ZSLE-8nDGtA",
    "titulo": "Your battery percentage is lying to you 🔋",
    "fecha": "2026-12-10T00:11:05Z",
    "duracion": "PT44S",
    "estado": "public",
    "programado": null,
-   "vistas": 10,
+   "vistas": 22,
    "likes": 0,
    "comentarios": 0
   },
@@ -3142,8 +3286,8 @@
    "duracion": "PT40S",
    "estado": "public",
    "programado": null,
-   "vistas": 985,
-   "likes": 18,
+   "vistas": 1007,
+   "likes": 19,
    "comentarios": 1
   },
   {
@@ -3164,7 +3308,7 @@
    "duracion": "PT48S",
    "estado": "public",
    "programado": null,
-   "vistas": 19,
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0
   },
@@ -3175,7 +3319,7 @@
    "duracion": "PT38S",
    "estado": "public",
    "programado": null,
-   "vistas": 1035,
+   "vistas": 1044,
    "likes": 32,
    "comentarios": 2
   },
@@ -3208,7 +3352,7 @@
    "duracion": "PT43S",
    "estado": "public",
    "programado": null,
-   "vistas": 1025,
+   "vistas": 1030,
    "likes": 19,
    "comentarios": 2
   },
@@ -3626,7 +3770,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 991,
+   "vistas": 994,
    "likes": 17,
    "comentarios": 0
   },
@@ -3639,28 +3783,6 @@
    "programado": null,
    "vistas": 1069,
    "likes": 14,
-   "comentarios": 0
-  },
-  {
-   "id": "wzNfBQaBEUo",
-   "titulo": "Glute workout PART 2: when part 1 gets easy 🍑🔥",
-   "fecha": "2026-11-26T18:19:23Z",
-   "duracion": "PT44S",
-   "estado": "public",
-   "programado": null,
-   "vistas": 268,
-   "likes": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "X8aLzdZkVfo",
-   "titulo": "Your AI chatbot isn't learning from you 🧊 #shorts",
-   "fecha": "2026-11-26T17:00:15Z",
-   "duracion": "PT38S",
-   "estado": "public",
-   "programado": null,
-   "vistas": 60,
-   "likes": 4,
    "comentarios": 0
   },
   {
@@ -3695,6 +3817,28 @@
    "vistas": 60,
    "likes": 4,
    "comentarios": 0
+  },
+  {
+   "id": "wsfUYT8hl7Q",
+   "titulo": "How Rome Really Fell: The Money Behind the Collapse",
+   "fecha": "2026-11-26T01:26:09Z",
+   "duracion": "PT6M48S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 1,
+   "likes": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "hvTf39F3MOs",
+   "titulo": "Born with a flat butt? Can you actually grow it? 🍑 #shorts",
+   "fecha": "2026-11-26T00:56:02Z",
+   "duracion": "PT38S",
+   "estado": "public",
+   "programado": null,
+   "vistas": 1136,
+   "likes": 13,
+   "comentarios": 3
   },
   {
    "id": "YAuvIdENL-k",
@@ -3736,7 +3880,7 @@
    "duracion": "PT58S",
    "estado": "public",
    "programado": null,
-   "vistas": 1325,
+   "vistas": 1326,
    "likes": 18,
    "comentarios": 2
   },
@@ -3853,18 +3997,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 41,
-  "fan_count": 41
+  "followers_count": 42,
+  "fan_count": 42
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
-  "followers_count": 58,
-  "media_count": 94
+  "followers_count": 59,
+  "media_count": 98
  },
  "youtube_canal": {
-  "viewCount": "16488",
+  "viewCount": "17577",
   "subscriberCount": "29",
   "hiddenSubscriberCount": false,
-  "videoCount": "66"
+  "videoCount": "69"
  }
 }

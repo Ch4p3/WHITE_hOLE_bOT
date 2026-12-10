@@ -1,0 +1,124 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How Spain Went Broke",
+ "titulo": "The world's most powerful king didn't pay his debts 👑 (How Spain Went Broke 3/6) #shorts",
+ "descripcion": "How Spain Went Broke, episode 3 of 6: The king who didn't pay. A new episode every day. Images: Wikimedia Commons (public-domain paintings and engravings; photos with their license shown on screen).",
+ "hashtags": "#spain #history #spanishempire #economics #money #shorts",
+ "escenas": [
+  {
+   "texto": "In fifteen fifty six, Charles the Fifth handed the throne to his son, Philip the Second. And with it, a mountain of debt.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Anthony van Dyck- Portrait of Charles V on Horseback.JPG",
+    "titulo": "THE INHERITANCE",
+    "titulo_sync": "debt",
+    "chip": "Charles V, by Van Dyck · episode 3",
+    "chip_sync": "charles",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "Philip the Second ruled the largest empire in the world, almost always at war: against France, the Turks, Flanders and England.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:King Philip II of Spain, by Sofonisba Anguissola (Museo del Prado, Madrid).jpg",
+    "titulo": "PHILIP II",
+    "titulo_sync": "philip",
+    "chip": "by Sofonisba Anguissola · Prado",
+    "chip_sync": "war",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "To pay, he borrowed from Genoese bankers, promising to repay them with silver still coming from America. His debt reached about sixty percent of Castile's yearly output.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Crown debt vs. Castile's economy",
+    "word": "≈ 60%",
+    "sub": "under Philip II",
+    "sync": "sixty",
+    "color": "warm",
+    "size": 230,
+    "sub_sync": "genoese"
+   }
+  },
+  {
+   "texto": "And four times he stopped paying them: in fifteen fifty seven, sixty, seventy five and ninety six.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "HE STOPPED PAYING",
+    "items": [
+     {
+      "texto": "1557",
+      "sync": "fifty",
+      "emoji": "1"
+     },
+     {
+      "texto": "1560",
+      "sync": "sixty",
+      "emoji": "2"
+     },
+     {
+      "texto": "1575",
+      "sync": "seventy",
+      "emoji": "3"
+     },
+     {
+      "texto": "1596",
+      "sync": "ninety",
+      "emoji": "4"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But careful: several economic historians think it wasn't ruin, but a cash crunch. The silver arrived, just late. And the bankers kept lending.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "NOT",
+     "value": "RUIN",
+     "color": "warm",
+     "sync": "ruin"
+    },
+    "right": {
+     "label": "BUT",
+     "value": "LIQUIDITY",
+     "color": "blue",
+     "sync": "cash"
+    }
+   }
+  },
+  {
+   "texto": "Meanwhile he built El Escorial. And prepared his biggest bet. Tomorrow: the Spanish Armada. Follow so you don't miss it.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Facade monastery San Lorenzo de El Escorial Spain.jpg",
+    "titulo": "TOMORROW: THE ARMADA",
+    "titulo_sync": "tomorrow",
+    "chip": "El Escorial, near Madrid",
+    "chip_sync": "escorial",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 120
+   }
+  }
+ ],
+ "pilar": "historia",
+ "fecha": "2026-12-09",
+ "turno": "13:15",
+ "fuentes": [
+  "https://econ-papers.upf.edu/papers/1284.pdf",
+  "https://en.wikipedia.org/wiki/Spanish_Empire"
+ ]
+}

@@ -79,6 +79,8 @@ def turno_bogota():
     return ahora.hour, ahora.weekday()
 
 def preferencias(es):
+    if not es and os.environ.get("EXTRA_EN") == "1":      # 4.º Short diario de YouTube: siempre cuerpo (lo que más rinde allá)
+        return ["cuerpo"]
     h, wd = turno_bogota()
     finde = wd >= 5
     dia = (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).timetuple().tm_yday
@@ -357,8 +359,14 @@ def reel_es(_otra=True):
         reel_es(_otra=False)
 
 if __name__ == "__main__":
-    if os.environ.get("SOLO_ES") == "1":      # turnos extra: solo el Reel en español (FB + IG)
+    if os.environ.get("SOLO_ES") == "1":      # turnos extra: el Reel en español (FB + IG)
         reel_es()
+        if 16 <= turno_bogota()[0] < 18:      # + a las 16:15, un Short extra de cuerpo para YouTube (canal verificado)
+            os.environ["EXTRA_EN"] = "1"
+            try:
+                main()
+            except SystemExit:
+                pass
     else:
         main()
         if "--prueba" not in sys.argv:

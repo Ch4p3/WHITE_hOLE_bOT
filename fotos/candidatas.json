@@ -1,324 +1,728 @@
 {
- "wp:Battle_in_the_Bay_of_Matanzas": [
+ "wp:Fall_of_Constantinople": [
   {
-   "titulo": "File:Griffis silver fleet.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Griffis_silver_fleet.jpg/960px-Griffis_silver_fleet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Griffis_silver_fleet.jpg",
-   "ancho": 1500,
-   "alto": 795,
+   "titulo": "File:Bellini, Gentile - Sultan Mehmet II.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg/960px-Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+   "ancho": 3132,
+   "alto": 4226,
    "mime": "image/jpeg",
    "licencia": "Public domain",
-   "autor": "William Elliot Griffis",
-   "descripcion": "Piet Hein capturing the Spanish silver fleet."
-  }
- ],
- "wp:Vellón": [],
- "wp:Battle_of_Rocroi": [
-  {
-   "titulo": "File:Battle rocroi.png",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Battle_rocroi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Battle_rocroi.png",
-   "ancho": 741,
-   "alto": 568,
-   "mime": "image/png",
-   "licencia": "Public domain",
-   "autor": "Department of History, United States Military Academy, West Point.",
-   "descripcion": "Map showing the Battle of Rocroi (May, 19th 1643)"
-  },
-  {
-   "titulo": "File:HeimBattleRocroy.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/HeimBattleRocroy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:HeimBattleRocroy.jpg",
-   "ancho": 708,
-   "alto": 598,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "François Joseph Heim",
+   "autor": "Gentile Bellini",
    "descripcion": ""
   },
   {
-   "titulo": "File:La Bataille de Rocroi.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/La_Bataille_de_Rocroi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:La_Bataille_de_Rocroi.jpg",
-   "ancho": 593,
-   "alto": 400,
+   "titulo": "File:Conquest of Constantinople, Zonaro.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Conquest_of_Constantinople%2C_Zonaro.jpg/960px-Conquest_of_Constantinople%2C_Zonaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Conquest_of_Constantinople,_Zonaro.jpg",
+   "ancho": 1600,
+   "alto": 1112,
    "mime": "image/jpeg",
    "licencia": "Public domain",
-   "autor": "Sauveur Lecomte",
-   "descripcion": "Peinture du peintre Sauveur Le Conte, représentant la victoire du Grand Condé lors de la bataille de Rocroi en 1643."
-  },
-  {
-   "titulo": "File:Rocroi.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Rocroi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Rocroi.jpg",
-   "ancho": 758,
-   "alto": 509,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Sauveur Lecomte",
+   "autor": "Fausto Zonaro",
    "descripcion": ""
-  }
- ],
- "wp:Treaty_of_the_Pyrenees": [
-  {
-   "titulo": "File:Primer mapa imprès de Catalunya com a estat, 1602-1605, Jan Baptist Vrients.png",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Primer_mapa_impr%C3%A8s_de_Catalunya_com_a_estat%2C_1602-1605%2C_Jan_Baptist_Vrients.png/960px-Primer_mapa_impr%C3%A8s_de_Catalunya_com_a_estat%2C_1602-1605%2C_Jan_Baptist_Vrients.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Primer_mapa_impr%C3%A8s_de_Catalunya_com_a_estat,_1602-1605,_Jan_Baptist_Vrients.png",
-   "ancho": 5793,
-   "alto": 4778,
-   "mime": "image/png",
-   "licencia": "CC0",
-   "autor": "Generalitat de Catalunya",
-   "descripcion": "Primer mapa imprès de Catalunya com a estat, 1602-1605, Jan Baptist Vrients"
   },
   {
-   "titulo": "File:Traite-Pyrenees.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Traite-Pyrenees.jpg/960px-Traite-Pyrenees.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Traite-Pyrenees.jpg",
-   "ancho": 1900,
-   "alto": 1293,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Jacques Laumosnier",
-   "descripcion": "Entrevue de Louis XIV de France et de Philippe IV d'Espagne dans l'Île des Faisans en 1659. On distingue la fille de Philippe IV, future reine de France, derrière lui"
-  }
- ],
- "wp:Price_revolution": [],
- "wp:Spanish_dollar": [
-  {
-   "titulo": "File:Arabia Saudí.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Arabia_Saud%C3%AD.jpg/960px-Arabia_Saud%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Arabia_Saud%C3%AD.jpg",
-   "ancho": 1839,
-   "alto": 1839,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.5 es",
-   "autor": "Alejo Maria",
-   "descripcion": "Moneda de 8 reales con resello de Arabia Saudí utilizado en 1875. La inscripción original era CAROLVS-IIII-DEI-GRATIA-1797."
-  },
-  {
-   "titulo": "File:Bahrein.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bahrein.jpg/960px-Bahrein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Bahrein.jpg",
-   "ancho": 1675,
-   "alto": 1673,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.5 es",
-   "autor": "Alejo Maria",
-   "descripcion": "Moneda de 8 reales de Fernando VII con contramarca de Bahrein"
-  },
-  {
-   "titulo": "File:Birmania.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Birmania.jpg/960px-Birmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Birmania.jpg",
-   "ancho": 1361,
-   "alto": 1321,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.5 es",
-   "autor": "Alejo Maria",
-   "descripcion": "Moneda de 8 reales de Carlos III con resello de Birmania."
-  },
-  {
-   "titulo": "File:Carlos IV Coin.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Carlos_IV_Coin.jpg/960px-Carlos_IV_Coin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Carlos_IV_Coin.jpg",
-   "ancho": 1022,
-   "alto": 535,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "9000\n9000\n\nCoinman62 (talk) (Uploads)",
-   "descripcion": "Silver eight real coin of Carlos IV, dated 1806."
-  },
-  {
-   "titulo": "File:CeilanI.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/CeilanI.jpg/960px-CeilanI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:CeilanI.jpg",
-   "ancho": 1495,
-   "alto": 1534,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.5 es",
-   "autor": "Alejo Maria",
-   "descripcion": "Moneda de 8 reales de Carlos III utilizada por la Compañía Holandesa en Ceilán."
-  },
-  {
-   "titulo": "File:Ferdinand VII Coin.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ferdinand_VII_Coin.jpg/960px-Ferdinand_VII_Coin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Ferdinand_VII_Coin.jpg",
-   "ancho": 1016,
-   "alto": 532,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Coinman62 at English Wikipedia",
-   "descripcion": "Silver Spanish Dollar of Ferdinand VII."
-  },
-  {
-   "titulo": "File:Ferdinand VI Coin.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ferdinand_VI_Coin.jpg/960px-Ferdinand_VI_Coin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Ferdinand_VI_Coin.jpg",
-   "ancho": 1016,
-   "alto": 522,
-   "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Coinman62 at English Wikipedia",
-   "descripcion": "Silver peso of Ferdinand VI."
-  },
-  {
-   "titulo": "File:India portuguesa.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/India_portuguesa.jpg/960px-India_portuguesa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:India_portuguesa.jpg",
-   "ancho": 1295,
-   "alto": 1321,
-   "mime": "image/jpeg",
-   "licencia": "CC BY 2.5 es",
-   "autor": "Alejo Maria",
-   "descripcion": "Moneda española contramarcada en las indias portuguesas"
-  }
- ],
- "wp:Philip_III_of_Spain": [
-  {
-   "titulo": "File:-The Armor of Philip III- MET DP138041.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/-The_Armor_of_Philip_III-_MET_DP138041.jpg/960px--The_Armor_of_Philip_III-_MET_DP138041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:-The_Armor_of_Philip_III-_MET_DP138041.jpg",
-   "ancho": 2749,
-   "alto": 3936,
-   "mime": "image/jpeg",
-   "licencia": "CC0",
-   "autor": "Charles Clifford",
-   "descripcion": "Photograph; Photographs"
-  },
-  {
-   "titulo": "File:16th century Portuguese Spanish trade routes.png",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/16th_century_Portuguese_Spanish_trade_routes.png/960px-16th_century_Portuguese_Spanish_trade_routes.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:16th_century_Portuguese_Spanish_trade_routes.png",
-   "ancho": 2835,
-   "alto": 1188,
+   "titulo": "File:Dardanelles Gun Turkish Bronze 15c.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Dardanelles_Gun_Turkish_Bronze_15c.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Dardanelles_Gun_Turkish_Bronze_15c.png",
+   "ancho": 800,
+   "alto": 442,
    "mime": "image/png",
    "licencia": "Public domain",
-   "autor": "World_Topography.jpg: NASA/JPL/NIMA\nderivative work: Uxbona (talk)",
-   "descripcion": "Map showing main Portuguese (blue) and Spanish (white) oceanic trade routes in the 16th century, as a result of the exploration during the Age of Discovery. \n\nShowing the Spanish colonial Manila-Acapu"
+   "autor": "en:User:The Land",
+   "descripcion": "Dardanelles Gun. Very heavy 15th-C bronze muzzle-loading cannon of type used by Turks in siege of Constantinople, 1453, showing ornate decoration. Taken by The Land  Feb 07 at Fort Nelson, Hampshire.\n"
   },
   {
-   "titulo": "File:Combate naval, por Juan de la Corte.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Combate_naval%2C_por_Juan_de_la_Corte.jpg/960px-Combate_naval%2C_por_Juan_de_la_Corte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Combate_naval,_por_Juan_de_la_Corte.jpg",
-   "ancho": 2953,
-   "alto": 1793,
+   "titulo": "File:Fall-of-constantinople-22.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fall-of-constantinople-22.jpg/960px-Fall-of-constantinople-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fall-of-constantinople-22.jpg",
+   "ancho": 1920,
+   "alto": 1595,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Theophilos Chatzimichael",
+   "descripcion": "Constantine the Emperor of the Greco-Romans exits fearless into the battle on 1453 May 29.  Mural recovered from the house-cafe of G. Antikas in Skopelos, Gera, Mytilene, 141 cm x 179 cm."
+  },
+  {
+   "titulo": "File:Hagia-Sophia-Laengsschnitt.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hagia-Sophia-Laengsschnitt.jpg/960px-Hagia-Sophia-Laengsschnitt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hagia-Sophia-Laengsschnitt.jpg",
+   "ancho": 3996,
+   "alto": 1912,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Cross-section of Hagia Sophia, reconstruction"
+  },
+  {
+   "titulo": "File:Kusatma Zonaro.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Kusatma_Zonaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kusatma_Zonaro.jpg",
+   "ancho": 700,
+   "alto": 506,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Fausto Zonaro",
+   "descripcion": "Ο σουλτάνος Μωάμεθ Β΄ επιβλέπει την υπερνεώλκηση του τουρκικού στόλου. Πίνακας του Φαούστο Τσονάρο, (1854-1929)"
+  },
+  {
+   "titulo": "File:Le siège de Constantinople (1453) by Jean Le Tavernier after 1455.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg/960px-Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Le_si%C3%A8ge_de_Constantinople_(1453)_by_Jean_Le_Tavernier_after_1455.jpg",
+   "ancho": 1210,
+   "alto": 1788,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Le siège de Constantinople (1453) by Jean Le Tavernier after 1455"
+  },
+  {
+   "titulo": "File:Siege constantinople bnf fr2691.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Siege_constantinople_bnf_fr2691.jpg/960px-Siege_constantinople_bnf_fr2691.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Siege_constantinople_bnf_fr2691.jpg",
+   "ancho": 2952,
+   "alto": 2342,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Attributed to Philippe de Mazerolles",
+   "descripcion": "Siege of Constantinople, Chronique de Charles VII by Jean Chartier."
+  }
+ ],
+ "wp:Suleiman_the_Magnificent": [
+  {
+   "titulo": "File:Battle of Mohacs 1526.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Battle_of_Mohacs_1526.png/960px-Battle_of_Mohacs_1526.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Battle_of_Mohacs_1526.png",
+   "ancho": 1200,
+   "alto": 723,
+   "mime": "image/png",
+   "licencia": "Public domain",
+   "autor": "Bertalan Székely",
+   "descripcion": ""
+  },
+  {
+   "titulo": "File:Battle of Preveza (1538).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Battle_of_Preveza_%281538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Battle_of_Preveza_(1538).jpg",
+   "ancho": 800,
+   "alto": 499,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Osman Nuri Pasha and Hovhannes Umed Behzad (1809–1874)",
+   "descripcion": "Barbarossa Hayreddin Pasha defeats the Holy League of Charles V under the command of Andrea Doria at the Battle of Preveza (1538)"
+  },
+  {
+   "titulo": "File:EmperorSuleiman.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/EmperorSuleiman.jpg/960px-EmperorSuleiman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:EmperorSuleiman.jpg",
+   "ancho": 1810,
+   "alto": 2117,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Circle of Titian",
+   "descripcion": "Delle tre versioni del ritratto di Solimano, ricordate dalle fonti come «di mano di Tiziano», ne sono giunte fino a noi solo due, iconograficamente diverse tra loro, ma entrambe riferibili alla botteg"
+  },
+  {
+   "titulo": "File:Execution of Prisonsers Belgrade-Suleymanname.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Execution_of_Prisonsers_Belgrade-Suleymanname.jpg/960px-Execution_of_Prisonsers_Belgrade-Suleymanname.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Execution_of_Prisonsers_Belgrade-Suleymanname.jpg",
+   "ancho": 1219,
+   "alto": 1600,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Matrakci Nasuh",
+   "descripcion": "Illustrations of Ottoman soldiers from the Süleymanname. This scene depicts the execution of prisoners possibly near Belgrade. Süleyman is pictured in his royal tent while a prisoner is trampled by a "
+  },
+  {
+   "titulo": "File:Flickr - USCapitol - Suleiman (1494-1566).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flickr_-_USCapitol_-_Suleiman_%281494-1566%29.jpg/960px-Flickr_-_USCapitol_-_Suleiman_%281494-1566%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Suleiman_(1494-1566).jpg",
+   "ancho": 3000,
+   "alto": 3587,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "USCapitol",
+   "descripcion": "Sultan of the Ottoman Empire; reformed and improved civil and military codes; united a group of unstable territories into an empire.\nJoseph Kiselewski\nMarble, 28\" dia.\n1950\nHouse of Representatives Ch"
+  },
+  {
+   "titulo": "File:Francois I Suleiman.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Francois_I_Suleiman.jpg/960px-Francois_I_Suleiman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Francois_I_Suleiman.jpg",
+   "ancho": 4086,
+   "alto": 2451,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Titian",
+   "descripcion": "Francois I and Suleiman the Magnificient"
+  },
+  {
+   "titulo": "File:Istanbul, Topkapi Palace Museum MS Hazine 1517 fol. 149r Suleiman Siege of Rhodes (1522) cropped.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Istanbul%2C_Topkapi_Palace_Museum_MS_Hazine_1517_fol._149r_Suleiman_Siege_of_Rhodes_%281522%29_cropped.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Istanbul,_Topkapi_Palace_Museum_MS_Hazine_1517_fol._149r_Suleiman_Siege_of_Rhodes_(1522)_cropped.png",
+   "ancho": 715,
+   "alto": 910,
+   "mime": "image/png",
+   "licencia": "Public domain",
+   "autor": "Nakkaş Osman",
+   "descripcion": "Suleiman I during the Siege of Rhodes (1522) from Hazine 1517 fol. 149r"
+  },
+  {
+   "titulo": "File:Istanbul, Topkapi Palace Museum MS Hazine 1517 fol. 592r Campaign on Nachivan in the South Caucasus.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Istanbul%2C_Topkapi_Palace_Museum_MS_Hazine_1517_fol._592r_Campaign_on_Nachivan_in_the_South_Caucasus.png/960px-Istanbul%2C_Topkapi_Palace_Museum_MS_Hazine_1517_fol._592r_Campaign_on_Nachivan_in_the_South_Caucasus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Istanbul,_Topkapi_Palace_Museum_MS_Hazine_1517_fol._592r_Campaign_on_Nachivan_in_the_South_Caucasus.png",
+   "ancho": 1583,
+   "alto": 2174,
+   "mime": "image/png",
+   "licencia": "Public domain",
+   "autor": "Nakkaş Osman",
+   "descripcion": "Illustration of Suleiman I's campaign on Nachivan in the South Caucasus from MS Hazine 1517 fol.  592r."
+  }
+ ],
+ "wp:Akçe": [
+  {
+   "titulo": "File:Orhan Gazi Akçe.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Orhan_Gazi_Ak%C3%A7e.jpg/960px-Orhan_Gazi_Ak%C3%A7e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Orhan_Gazi_Ak%C3%A7e.jpg",
+   "ancho": 2648,
+   "alto": 1156,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Wikimedia Commons",
+   "descripcion": "Akçe minted during the reign of Orhan Gazi. Weighs 1.15g of Silver."
+  }
+ ],
+ "wp:Vasco_da_Gama": [
+  {
+   "titulo": "File:A chegada de Vasco da Gama a Calicute em 1498.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/A_chegada_de_Vasco_da_Gama_a_Calicute_em_1498.jpg/960px-A_chegada_de_Vasco_da_Gama_a_Calicute_em_1498.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_chegada_de_Vasco_da_Gama_a_Calicute_em_1498.jpg",
+   "ancho": 1221,
+   "alto": 804,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Roque Gameiro",
+   "descripcion": "Portuguese:  A chegada de Vasco da Gama a Calicute em 1498.title QS:P1476,pt:\"A chegada de Vasco da Gama a Calicute em 1498.\"label QS:Lpt,\"A chegada de Vasco da Gama a Calicute em 1498.\""
+  },
+  {
+   "titulo": "File:A partida de Vasco da Gama para a Índia em 1497.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/A_partida_de_Vasco_da_Gama_para_a_%C3%8Dndia_em_1497.jpg/960px-A_partida_de_Vasco_da_Gama_para_a_%C3%8Dndia_em_1497.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_partida_de_Vasco_da_Gama_para_a_%C3%8Dndia_em_1497.jpg",
+   "ancho": 1224,
+   "alto": 808,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Roque Gameiro",
+   "descripcion": "فاسكو دا غاما يغادر إلى الهند في 1497"
+  },
+  {
+   "titulo": "File:Cross daGama2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Cross_daGama2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cross_daGama2.jpg",
+   "ancho": 760,
+   "alto": 1100,
+   "mime": "image/jpeg",
+   "licencia": "Attribution",
+   "autor": "JGHowes, photographer, using Canon AE-1 camera",
+   "descripcion": "Cross of Vasco da Gama at the Cape of Good Hope, South Africa"
+  },
+  {
+   "titulo": "File:D. Vasco da Gama (Livro de Lisuarte de Abreu).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/D._Vasco_da_Gama_%28Livro_de_Lisuarte_de_Abreu%29.jpg/960px-D._Vasco_da_Gama_%28Livro_de_Lisuarte_de_Abreu%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:D._Vasco_da_Gama_(Livro_de_Lisuarte_de_Abreu).jpg",
+   "ancho": 1512,
+   "alto": 2242,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Lisuarte de Abreu",
+   "descripcion": "Retrato de D. Vasco da Gama no Livro de Lisuarte de Abreu, circa  1560"
+  },
+  {
+   "titulo": "File:Ignoto portoghese, ritratto di un cavaliere dell'ordine di cristo, 1525-50 ca. 02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ignoto_portoghese%2C_ritratto_di_un_cavaliere_dell%27ordine_di_cristo%2C_1525-50_ca._02.jpg/960px-Ignoto_portoghese%2C_ritratto_di_un_cavaliere_dell%27ordine_di_cristo%2C_1525-50_ca._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ignoto_portoghese,_ritratto_di_un_cavaliere_dell%27ordine_di_cristo,_1525-50_ca._02.jpg",
+   "ancho": 1920,
+   "alto": 2609,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 3.0",
+   "autor": "Sailko",
+   "descripcion": "Vasco da Gama, anonymous portrait, c. 1525"
+  },
+  {
+   "titulo": "File:Lisbon (49219762623).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Lisbon_%2849219762623%29.jpg/960px-Lisbon_%2849219762623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lisbon_(49219762623).jpg",
+   "ancho": 4032,
+   "alto": 3024,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Jeremy Thompson from Los Angeles, California",
+   "descripcion": "Church of Santa Engrácia (National Pantheon)"
+  },
+  {
+   "titulo": "File:Partida de Vasco da Gama Para a Índia (Roque Gameiro, Quadros da História de Portugal, 1917).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Partida_de_Vasco_da_Gama_Para_a_%C3%8Dndia_%28Roque_Gameiro%2C_Quadros_da_Hist%C3%B3ria_de_Portugal%2C_1917%29.png/960px-Partida_de_Vasco_da_Gama_Para_a_%C3%8Dndia_%28Roque_Gameiro%2C_Quadros_da_Hist%C3%B3ria_de_Portugal%2C_1917%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Partida_de_Vasco_da_Gama_Para_a_%C3%8Dndia_(Roque_Gameiro,_Quadros_da_Hist%C3%B3ria_de_Portugal,_1917).png",
+   "ancho": 3960,
+   "alto": 2623,
+   "mime": "image/png",
+   "licencia": "Public domain",
+   "autor": "Roque Gameiro",
+   "descripcion": "\"Departure of Vasco da Gama to India\", by Roque Gameiro, in Quadros da História de Portugal (\"Pictures of the History of Portugal\", 1917)."
+  },
+  {
+   "titulo": "File:Sines06 edit1.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sines06_edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sines06_edit1.jpg",
+   "ancho": 960,
+   "alto": 1280,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.5",
+   "autor": "Georges Jansoone",
+   "descripcion": "Parish church of Sines, Portugal"
+  }
+ ],
+ "wp:Janissary": [
+  {
+   "titulo": "File:1526 - Battle of Mohács.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/1526_-_Battle_of_Moh%C3%A1cs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:1526_-_Battle_of_Moh%C3%A1cs.jpg",
+   "ancho": 581,
+   "alto": 803,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Hünernâme of 1588 by Lokman",
+   "descripcion": "1526 - Battle of Mohács"
+  },
+  {
+   "titulo": "File:Ataturk Janissary.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ataturk_Janissary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ataturk_Janissary.jpg",
+   "ancho": 800,
+   "alto": 1246,
    "mime": "image/jpeg",
    "licencia": "Public domain",
    "autor": "Wikimedia Commons",
    "descripcion": ""
   },
   {
-   "titulo": "File:Devastationsroyaldecree.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Devastationsroyaldecree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Devastationsroyaldecree.jpg",
-   "ancho": 435,
-   "alto": 614,
+   "titulo": "File:Boules Naousa 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Boules_Naousa_2.jpg/960px-Boules_Naousa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Boules_Naousa_2.jpg",
+   "ancho": 990,
+   "alto": 1661,
    "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Felipe III de España",
-   "descripcion": "first page of the royal decree ordering the devastations"
+   "licencia": "Attribution",
+   "autor": "Χρήστος Ζάλιος / Marigulu at Greek Wikipedia",
+   "descripcion": "Boules national traditional custom at Naousa, Greece"
   },
   {
-   "titulo": "File:Emanuel van Meteren Historie ppn 051504510 MG 8792 philippus de III.tif",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Emanuel_van_Meteren_Historie_ppn_051504510_MG_8792_philippus_de_III.tif/lossy-page1-960px-Emanuel_van_Meteren_Historie_ppn_051504510_MG_8792_philippus_de_III.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Emanuel_van_Meteren_Historie_ppn_051504510_MG_8792_philippus_de_III.tif",
-   "ancho": 3581,
-   "alto": 5144,
-   "mime": "image/tiff",
-   "licencia": "Public domain",
-   "autor": "Emanuel van Meteren (1535-1612), Simeon Ruytinck (-1621). Engraver: H. Iacopsen. Photography: D-vorm, Bert en Lilian Mellink",
-   "descripcion": "Philip III of Spain"
+   "titulo": "File:Boules Naousa 4.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Boules_Naousa_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Boules_Naousa_4.jpg",
+   "ancho": 881,
+   "alto": 582,
+   "mime": "image/jpeg",
+   "licencia": "Attribution",
+   "autor": "Χρήστος Ζάλιος / Marigulu at Greek Wikipedia",
+   "descripcion": "Boules national traditional custom at Naousa, Greece"
   },
   {
-   "titulo": "File:EscorialAustria.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/EscorialAustria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:EscorialAustria.jpg",
-   "ancho": 750,
-   "alto": 1123,
+   "titulo": "File:Bremen, Staats- und Universitätsbibliothek, ms. Or. 9, fol. 34r.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bremen%2C_Staats-_und_Universit%C3%A4tsbibliothek%2C_ms._Or._9%2C_fol._34r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bremen,_Staats-_und_Universit%C3%A4tsbibliothek,_ms._Or._9,_fol._34r.jpg",
+   "ancho": 683,
+   "alto": 984,
    "mime": "image/jpeg",
    "licencia": "Public domain",
-   "autor": "Bocachete",
-   "descripcion": "Sepulcros de varios reyes en el Panteón de Reyes del monasterio de San Lorenzo de El Escorial, (España). Comenzando por la parte superior, contienen los restos de los siguientes monarcas:\nCarlos I de "
+   "autor": "Lambert de Vos",
+   "descripcion": "Illustration from the Turkish Costume Book by Lambert de Vos (Bremen, Staats- und Universitätsbibliothek, ms. Or. 9)"
   },
   {
-   "titulo": "File:Felipe3-Spain.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Felipe3-Spain.jpg/960px-Felipe3-Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Felipe3-Spain.jpg",
-   "ancho": 1886,
-   "alto": 3189,
+   "titulo": "File:Expedition to Revan-Shahin-Shah-nama.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Expedition_to_Revan-Shahin-Shah-nama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Expedition_to_Revan-Shahin-Shah-nama.jpg",
+   "ancho": 765,
+   "alto": 1118,
    "mime": "image/jpeg",
    "licencia": "Public domain",
-   "autor": "Juan Pantoja de la Cruz",
-   "descripcion": ""
+   "autor": "Nakkas Osman",
+   "descripcion": "Illustrations of Ottoman soldiers from the Shahin-Shah-nama. Expedition to Yerevan"
   },
   {
-   "titulo": "File:Felipe III de España.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Felipe_III_de_Espa%C3%B1a.jpg/960px-Felipe_III_de_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Felipe_III_de_Espa%C3%B1a.jpg",
-   "ancho": 1080,
-   "alto": 1500,
+   "titulo": "File:Janissaries in 1558. Futūhāt-i jamīla of Arifi. Istanbul, Topkapi Palace Museum, H. 1592.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Janissaries_in_1558._Fut%C5%ABh%C4%81t-i_jam%C4%ABla_of_Arifi._Istanbul%2C_Topkapi_Palace_Museum%2C_H._1592.jpg/960px-Janissaries_in_1558._Fut%C5%ABh%C4%81t-i_jam%C4%ABla_of_Arifi._Istanbul%2C_Topkapi_Palace_Museum%2C_H._1592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Janissaries_in_1558._Fut%C5%ABh%C4%81t-i_jam%C4%ABla_of_Arifi._Istanbul,_Topkapi_Palace_Museum,_H._1592.jpg",
+   "ancho": 1474,
+   "alto": 1302,
    "mime": "image/jpeg",
    "licencia": "Public domain",
-   "autor": "Andrés López Polanco",
-   "descripcion": ""
+   "autor": "1558 artist",
+   "descripcion": "Janissaries in 1558. Futūhāt-i jamīla of Arifi. Istanbul, Topkapi Palace Museum, H. 1592"
+  },
+  {
+   "titulo": "File:Janissary Recruitment in the Balkans-Suleymanname.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Janissary_Recruitment_in_the_Balkans-Suleymanname.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Janissary_Recruitment_in_the_Balkans-Suleymanname.jpg",
+   "ancho": 683,
+   "alto": 800,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Ali Amir Beg (fl. 1558)",
+   "descripcion": "Illustration of the registration of Christian boys for the devşirme (\"tribute in blood\"). Ottoman miniature painting, 1558.[1]\n\n\n↑ Celebi, Arif (1588). Janissary Recruitment in the Balkans. Süleymanna"
   }
  ],
- "wp:Spanish_treasure_fleet": [
+ "wp:Ottoman_public_debt": [
   {
-   "titulo": "File:16th century Portuguese Spanish trade routes.png",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/16th_century_Portuguese_Spanish_trade_routes.png/960px-16th_century_Portuguese_Spanish_trade_routes.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:16th_century_Portuguese_Spanish_trade_routes.png",
-   "ancho": 2835,
-   "alto": 1188,
+   "titulo": "File:Vincent Henry Penalver Caillard Vanity Fair 1897-02-11.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vincent_Henry_Penalver_Caillard_Vanity_Fair_1897-02-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vincent_Henry_Penalver_Caillard_Vanity_Fair_1897-02-11.jpg",
+   "ancho": 508,
+   "alto": 800,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Leslie Ward",
+   "descripcion": "Caricature of Sir Vincent Henry Penalver Caillard (1856-1930). Caption read \"Ottoman Public Debt\"."
+  }
+ ],
+ "wp:Dissolution_of_the_Ottoman_Empire": [
+  {
+   "titulo": "File:Armen Garo fez.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Armen_Garo_fez.jpg/960px-Armen_Garo_fez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Armen_Garo_fez.jpg",
+   "ancho": 974,
+   "alto": 1204,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Boghos Tarkulian",
+   "descripcion": "Armen Garo"
+  },
+  {
+   "titulo": "File:Bellum1911.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bellum1911.png/960px-Bellum1911.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bellum1911.png",
+   "ancho": 2533,
+   "alto": 1549,
+   "mime": "image/png",
+   "licencia": "CC BY 3.0",
+   "autor": "Memnon335bc",
+   "descripcion": "Map showing the Italo-Turkish War 1911-1912"
+  },
+  {
+   "titulo": "File:Chernopeevs band.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Chernopeevs_band.jpg/960px-Chernopeevs_band.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Chernopeevs_band.jpg",
+   "ancho": 1258,
+   "alto": 961,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "en:User:Jackanapes",
+   "descripcion": "Strumica`s cheta of Hristo Chernopeev /in the middle/ and Ichko Bojchev /from the left of Chernopeev/ in 1903"
+  },
+  {
+   "titulo": "File:Group of Karapapakh Hamidiyeh Cavalry.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Group_of_Karapapakh_Hamidiyeh_Cavalry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Group_of_Karapapakh_Hamidiyeh_Cavalry.jpg",
+   "ancho": 713,
+   "alto": 1024,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "H. F. B. Lynch",
+   "descripcion": "Group of Karapapakh Hamidiyeh Cavalry"
+  },
+  {
+   "titulo": "File:Guerre balcaniche.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Guerre_balcaniche.png/960px-Guerre_balcaniche.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Guerre_balcaniche.png",
+   "ancho": 1044,
+   "alto": 1578,
    "mime": "image/png",
    "licencia": "Public domain",
-   "autor": "World_Topography.jpg: NASA/JPL/NIMA\nderivative work: Uxbona (talk)",
-   "descripcion": "Map showing main Portuguese (blue) and Spanish (white) oceanic trade routes in the 16th century, as a result of the exploration during the Age of Discovery. \n\nShowing the Spanish colonial Manila-Acapu"
+   "autor": "Bukkia",
+   "descripcion": "Assetto territoriale della penisola balcanica dopo le guerre balcaniche (in Italian)"
   },
   {
-   "titulo": "File:A hoard of Iron Age coins from Beverly.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/A_hoard_of_Iron_Age_coins_from_Beverly.jpg/960px-A_hoard_of_Iron_Age_coins_from_Beverly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:A_hoard_of_Iron_Age_coins_from_Beverly.jpg",
-   "ancho": 1600,
-   "alto": 1200,
+   "titulo": "File:Komisioni i Alfabetit Monastir 1908.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Komisioni_i_Alfabetit_Monastir_1908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Komisioni_i_Alfabetit_Monastir_1908.jpg",
+   "ancho": 821,
+   "alto": 624,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Kel Marubi",
+   "descripcion": "The Commission of the Congress of Manastir in 1908."
+  },
+  {
+   "titulo": "File:Mahmut Shevket Pasha.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Mahmut_Shevket_Pasha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mahmut_Shevket_Pasha.jpg",
+   "ancho": 750,
+   "alto": 1154,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Unknown authorUnknown author",
+   "descripcion": "Postcard: \"Mahmut Shevket Pasha Generalissimo of the Liberating Army.\""
+  },
+  {
+   "titulo": "File:Malachia Ormanian.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Malachia_Ormanian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Malachia_Ormanian.jpg",
+   "ancho": 500,
+   "alto": 650,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Osman Nuri",
+   "descripcion": "Malachia Ormanian (1841-1918) Armenian Patriarch of Constantinople"
+  }
+ ],
+ "wp:Debasement": [
+  {
+   "titulo": "File:Fineness of early Roman Imperial silver coins.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Fineness_of_early_Roman_Imperial_silver_coins.png/960px-Fineness_of_early_Roman_Imperial_silver_coins.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fineness_of_early_Roman_Imperial_silver_coins.png",
+   "ancho": 2520,
+   "alto": 1852,
+   "mime": "image/png",
+   "licencia": "CC0",
+   "autor": "Velatrix",
+   "descripcion": "Data from Walker, D.R. (1976-78), The Metrology of the Roman Silver Coinage. Parts I to III.\nBefore the civil war of 69, the exact time of a coin's manufacture within a reign is usually unknown. Durin"
+  },
+  {
+   "titulo": "File:Hoxne Hoard coins 6a.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Hoxne_Hoard_coins_6a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hoxne_Hoard_coins_6a.jpg",
+   "ancho": 879,
+   "alto": 891,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Hoxne_Hoard_coins_6.JPG: User:The Land with thanks to Fæ",
+   "descripcion": "One of three siliquae of Constantine II from the Hoxne Hoard, showing different degrees of clipping. Photographs taken during BM/Wikipedia workshop."
+  },
+  {
+   "titulo": "File:Hoxne Hoard coins 6b.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Hoxne_Hoard_coins_6b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hoxne_Hoard_coins_6b.jpg",
+   "ancho": 879,
+   "alto": 891,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Hoxne_Hoard_coins_6.JPG: User:The Land with thanks to Fæ for use of equipment",
+   "descripcion": "Number two of three siliquae of Constantine II from the Hoxne Hoard, showing different degrees of clipping. Photographs taken during BM/Wikipedia workshop."
+  },
+  {
+   "titulo": "File:Hoxne Hoard coins 6c.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Hoxne_Hoard_coins_6c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hoxne_Hoard_coins_6c.jpg",
+   "ancho": 879,
+   "alto": 891,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Hoxne_Hoard_coins_6.JPG: User:The Land with thanks to Fæ for use of equipment",
+   "descripcion": "Last of three siliquae of Constantine II from the Hoxne Hoard, showing different degrees of clipping. Photographs taken during BM/Wikipedia workshop."
+  }
+ ],
+ "Ottoman akçe coin": [
+  {
+   "titulo": "File:Medieval coin, silver akce (FindID 950004).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Medieval_coin%2C_silver_akce_%28FindID_950004%29.jpg/960px-Medieval_coin%2C_silver_akce_%28FindID_950004%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Medieval_coin,_silver_akce_(FindID_950004).jpg",
+   "ancho": 3150,
+   "alto": 2064,
    "mime": "image/jpeg",
    "licencia": "CC BY 2.0",
-   "autor": "Portable Antiquities Scheme from London, England",
-   "descripcion": "A hoard of Iron Age coins from Beverly, East Riding of Yorkshire, England.\nThis was added from the site called flickr.com under the name portableantiquities. See source for details."
+   "autor": "The Portable Antiquities Scheme, Lucy Shipley, 2019-05-15 14:39:58",
+   "descripcion": "A medieval silver akce of Fatih Sultan Mehmet II (1444-1481).\nDr Vesta Sarkhosh Curtis has commented that this example \"could...be overstruck but is certainly Ottoman Turkish.\"\nProbably minted at Nova"
   },
   {
-   "titulo": "File:Amaro Pargo.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Amaro_Pargo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Amaro_Pargo.jpg",
-   "ancho": 900,
-   "alto": 854,
+   "titulo": "File:Orhan Gazi Akçe.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Orhan_Gazi_Ak%C3%A7e.jpg/960px-Orhan_Gazi_Ak%C3%A7e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Orhan_Gazi_Ak%C3%A7e.jpg",
+   "ancho": 2648,
+   "alto": 1156,
    "mime": "image/jpeg",
    "licencia": "Public domain",
-   "autor": "AnonymousUnknown author",
-   "descripcion": "Detail of the canvas “Christ of Humility & Patience” from the Hermitage of Nuestra Señora del Rosario (\"Lady of the Rosary\"), in which Amaro Pargo appears"
+   "autor": "Wikimedia Commons",
+   "descripcion": "Akçe minted during the reign of Orhan Gazi. Weighs 1.15g of Silver."
+  }
+ ],
+ "Topkapi Palace": [
+  {
+   "titulo": "File:Doorway in Topkapi Palace in 2009.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Doorway_in_Topkapi_Palace_in_2009.jpg/960px-Doorway_in_Topkapi_Palace_in_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Doorway_in_Topkapi_Palace_in_2009.jpg",
+   "ancho": 3072,
+   "alto": 2304,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 2.5 au",
+   "autor": "JarrahTree",
+   "descripcion": "Doorway in Topkapi Palace in 2009"
   },
   {
-   "titulo": "File:La sevilla del sigloXVI.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/La_sevilla_del_sigloXVI.jpg/960px-La_sevilla_del_sigloXVI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "pagina": "https://commons.wikimedia.org/wiki/File:La_sevilla_del_sigloXVI.jpg",
-   "ancho": 2035,
-   "alto": 1012,
+   "titulo": "File:Exterior of the Audience Chamber-Topkapı Palace.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Exterior_of_the_Audience_Chamber-Topkap%C4%B1_Palace.jpg/960px-Exterior_of_the_Audience_Chamber-Topkap%C4%B1_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Audience_Chamber-Topkap%C4%B1_Palace.jpg",
+   "ancho": 5472,
+   "alto": 3648,
    "mime": "image/jpeg",
-   "licencia": "Public domain",
-   "autor": "Attributed to Alonso Sánchez Coello",
-   "descripcion": "Vista de la ciudad de Sevilla, (España), desde el barrio de Triana. A través del río Guadalquivir llegaba la Flota de Indias, la flota de galeones que conectaba a la ciudad con los virreinatos america"
+   "licencia": "CC BY 4.0",
+   "autor": "Joseolgon",
+   "descripcion": "Topkapı Palace Istanbul"
   },
   {
-   "titulo": "File:Pedro menendez de Aviles.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pedro_menendez_de_Aviles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Pedro_menendez_de_Aviles.jpg",
-   "ancho": 600,
-   "alto": 769,
+   "titulo": "File:Roof-Topkapi-Palace-Museum.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Roof-Topkapi-Palace-Museum.jpg/960px-Roof-Topkapi-Palace-Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Roof-Topkapi-Palace-Museum.jpg",
+   "ancho": 3400,
+   "alto": 2600,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Acediscovery",
+   "descripcion": "Dome roof in the Topkapı Palace in Istanbul"
+  },
+  {
+   "titulo": "File:Swords in Topkapı Palace.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Swords_in_Topkap%C4%B1_Palace.jpg/960px-Swords_in_Topkap%C4%B1_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Swords_in_Topkap%C4%B1_Palace.jpg",
+   "ancho": 5472,
+   "alto": 3648,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Joseolgon",
+   "descripcion": "swords in the Topkapı Palace Museum in Istanbul, Turkey"
+  },
+  {
+   "titulo": "File:Throne in the Fourth Courtyard of the Topkapı Palace.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Throne_in_the_Fourth_Courtyard_of_the_Topkap%C4%B1_Palace.jpg/960px-Throne_in_the_Fourth_Courtyard_of_the_Topkap%C4%B1_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Throne_in_the_Fourth_Courtyard_of_the_Topkap%C4%B1_Palace.jpg",
+   "ancho": 3648,
+   "alto": 5472,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Joseolgon",
+   "descripcion": "Topkapı Palace Istanbul"
+  },
+  {
+   "titulo": "File:Topkapi Palace Harem Hallway.jpg 03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Topkapi_Palace_Harem_Hallway.jpg_03.jpg/960px-Topkapi_Palace_Harem_Hallway.jpg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Topkapi_Palace_Harem_Hallway.jpg_03.jpg",
+   "ancho": 3000,
+   "alto": 4000,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Liminalartist",
+   "descripcion": "An example of Isnik tile covering the walls of the harem at Topkapi Palace"
+  },
+  {
+   "titulo": "File:Topkapi Palace harem fireplace.jpg 06.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Topkapi_Palace_harem_fireplace.jpg_06.jpg/960px-Topkapi_Palace_harem_fireplace.jpg_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Topkapi_Palace_harem_fireplace.jpg_06.jpg",
+   "ancho": 3000,
+   "alto": 4000,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Liminalartist",
+   "descripcion": "A fireplace within the Imperial Hall of Topkapi Palace"
+  },
+  {
+   "titulo": "File:Topkapı Dagger.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Topkap%C4%B1_Dagger.jpg/960px-Topkap%C4%B1_Dagger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_Dagger.jpg",
+   "ancho": 5472,
+   "alto": 3648,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Joseolgon",
+   "descripcion": "The Topkapı Dagger is an emerald-studded curved dagger, known as a jambiya, created in 1746 by Ottoman craftsmen to be given as a gift to the Shah of PersiaTopkapı Palace Istanbul"
+  }
+ ],
+ "Hagia Sophia Istanbul": [
+  {
+   "titulo": "File:2017-09-01 Turkey, Istanbul DSC 3529 DxO 1 AF.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2017-09-01_Turkey%2C_Istanbul_DSC_3529_DxO_1_AF.jpg/960px-2017-09-01_Turkey%2C_Istanbul_DSC_3529_DxO_1_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:2017-09-01_Turkey,_Istanbul_DSC_3529_DxO_1_AF.jpg",
+   "ancho": 2848,
+   "alto": 4459,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Laurens R. Krol",
+   "descripcion": "Minbar of the Hagia Sophia Grand Mosque, Istanbul, Turkey"
+  },
+  {
+   "titulo": "File:2017-09-01 Turkey, Istanbul DSC 3548 DxO.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2017-09-01_Turkey%2C_Istanbul_DSC_3548_DxO.jpg/960px-2017-09-01_Turkey%2C_Istanbul_DSC_3548_DxO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:2017-09-01_Turkey,_Istanbul_DSC_3548_DxO.jpg",
+   "ancho": 2765,
+   "alto": 4165,
+   "mime": "image/jpeg",
+   "licencia": "CC BY 4.0",
+   "autor": "Laurens R. Krol",
+   "descripcion": "Look from the esonarthex into the Hagia Sophia Grand Mosque, Istanbul, Turkey"
+  },
+  {
+   "titulo": "File:Apse mosaic Hagia Sophia Virgin and Child.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Apse_mosaic_Hagia_Sophia_Virgin_and_Child.jpg/960px-Apse_mosaic_Hagia_Sophia_Virgin_and_Child.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Apse_mosaic_Hagia_Sophia_Virgin_and_Child.jpg",
+   "ancho": 2078,
+   "alto": 2948,
    "mime": "image/jpeg",
    "licencia": "Public domain",
-   "autor": "José Camarón y Boronat (1730-1803), published by Fran(cis)co de Paula Marti in 1791",
-   "descripcion": "Woodcut carving of Pedro Menendez de Aviles"
+   "autor": "Photograph: Myrabella",
+   "descripcion": "The Virgin and Child (Theotokos) mosaic, in the apse of Hagia Sophia (Istanbul, Turkey)"
+  },
+  {
+   "titulo": "File:Christ Pantocrator Deesis mosaic Hagia Sophia.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Christ_Pantocrator_Deesis_mosaic_Hagia_Sophia.jpg/960px-Christ_Pantocrator_Deesis_mosaic_Hagia_Sophia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Christ_Pantocrator_Deesis_mosaic_Hagia_Sophia.jpg",
+   "ancho": 2430,
+   "alto": 3084,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Photograph: Myrabella",
+   "descripcion": "The Christ Pantocrator of the Deesis mosaic (13th-century) in Hagia Sophia (Istanbul, Turkey)"
+  },
+  {
+   "titulo": "File:Comnenus mosaics Hagia Sophia.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Comnenus_mosaics_Hagia_Sophia.jpg/960px-Comnenus_mosaics_Hagia_Sophia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Comnenus_mosaics_Hagia_Sophia.jpg",
+   "ancho": 3386,
+   "alto": 1783,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Unknown authorUnknown author",
+   "descripcion": "مريم العذراء محاطة بيوحنا الثاني كومنين وإيرين المجرية (آيا صوفيا، القرن الثاني عشر)."
+  },
+  {
+   "titulo": "File:Deesis mosaic Hagia Sophia.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Deesis_mosaic_Hagia_Sophia.jpg/960px-Deesis_mosaic_Hagia_Sophia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Deesis_mosaic_Hagia_Sophia.jpg",
+   "ancho": 4176,
+   "alto": 2429,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Photograph: Myrabella",
+   "descripcion": "Deesis mosaic (13th-century) in Hagia Sophia (Istanbul, Turkey)"
+  },
+  {
+   "titulo": "File:Empress Zoe mosaic Hagia Sophia.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Empress_Zoe_mosaic_Hagia_Sophia.jpg/960px-Empress_Zoe_mosaic_Hagia_Sophia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Empress_Zoe_mosaic_Hagia_Sophia.jpg",
+   "ancho": 2472,
+   "alto": 2060,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Photographer: Myrabella",
+   "descripcion": "The Empress Zoe mosaics (11th-century) in Hagia Sophia (Istanbul, Turkey)\nChrist Pantocrator  is seated in the middle. On his right side stands emperor Constantine IX Monomachos; on his left side, emp"
+  },
+  {
+   "titulo": "File:Gaspare Fossati - Louis Haghe - Vue générale de la grande nef, en regardant l'occident (Hagia Sophia - Ayasofya Mosque nave).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Gaspare_Fossati_-_Louis_Haghe_-_Vue_g%C3%A9n%C3%A9rale_de_la_grande_nef%2C_en_regardant_l%27occident_%28Hagia_Sophia_-_Ayasofya_Mosque_nave%29.jpg/960px-Gaspare_Fossati_-_Louis_Haghe_-_Vue_g%C3%A9n%C3%A9rale_de_la_grande_nef%2C_en_regardant_l%27occident_%28Hagia_Sophia_-_Ayasofya_Mosque_nave%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gaspare_Fossati_-_Louis_Haghe_-_Vue_g%C3%A9n%C3%A9rale_de_la_grande_nef,_en_regardant_l%27occident_(Hagia_Sophia_-_Ayasofya_Mosque_nave).jpg",
+   "ancho": 2106,
+   "alto": 2846,
+   "mime": "image/jpeg",
+   "licencia": "Public domain",
+   "autor": "Gaspare Fossati (artist, 1809-1883)\nLouis Haghe (lithographer, 1806-1885)\nAdam Cuerden (restoration)",
+   "descripcion": "\"Vue générale de la grande nef, en regardant l'occident\" - An illustration of the nave of the Ayasofya Mosque/Hagia Sophia from the period when it was in use as a mosque. This appears to be a very acc"
   }
  ]
 }

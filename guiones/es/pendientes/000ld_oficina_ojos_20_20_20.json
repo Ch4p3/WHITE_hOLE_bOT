@@ -1,0 +1,102 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "Frente a la pantalla parpadeas la mitad: la regla 20-20-20 👀",
+ "fuentes": [
+  "https://aao.org/newsroom/news-releases/detail/protect-your-eyes-from-too-much-screen-time",
+  "https://www.axios.com/2024/09/05/dry-eye-screens-20-20-20-rule"
+ ],
+ "hashtags": "#ojos #pantallas #oficina #salud #WhiteHole #reels",
+ "descripcion": "Academia Estadounidense de Oftalmología (AAO): normalmente parpadeamos unas 15 veces por minuto, y frente a las pantallas esa cifra puede bajar a la mitad, lo que reseca los ojos. Recomienda la regla 20-20-20: cada 20 minutos, mirar algo a unos 6 metros (20 pies) durante 20 segundos. Hay poca evidencia formal, pero los oftalmólogos la avalan. Los filtros de luz azul no mostraron más beneficio que un filtro neutro.",
+ "escenas": [
+  {
+   "texto": "¿Te arden los ojos al final del día? Mira esto.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "👀",
+    "texto": "¿OJOS CANSADOS?",
+    "tsize": 120,
+    "texto_sync": "ojos"
+   }
+  },
+  {
+   "texto": "Normalmente parpadeas unas quince veces por minuto. Frente a la pantalla, puede bajar a la mitad, y el ojo se reseca.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "15 → ~7 PARPADEOS",
+    "sub": "por minuto · AAO",
+    "sub_sync": "quince"
+   }
+  },
+  {
+   "texto": "Los oftalmólogos recomiendan la regla veinte, veinte, veinte: cada veinte minutos, mira algo a seis metros durante veinte segundos.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "REGLA 20-20-20",
+    "titulo": "AAO",
+    "items": [
+     {
+      "texto": "Cada 20 minutos",
+      "emoji": "⏱️",
+      "sync": "cada"
+     },
+     {
+      "texto": "Mira a 6 metros",
+      "emoji": "🔭",
+      "sync": "seis"
+     },
+     {
+      "texto": "Durante 20 segundos",
+      "emoji": "⌛",
+      "sync": "segundos"
+     },
+     {
+      "texto": "Y parpadea",
+      "emoji": "😌",
+      "sync": "segundos"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Ojo: hay poca evidencia formal, pero los oftalmólogos la avalan. Y los filtros de luz azul no ayudaron más que un filtro normal.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "LUZ AZUL: NO",
+    "sub": "la pausa sí",
+    "sub_sync": "azul"
+   }
+  },
+  {
+   "texto": "Haz la prueba ahora: mira por la ventana veinte segundos.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "🪟",
+    "texto": "AHORA MISMO",
+    "tsize": 120,
+    "texto_sync": "prueba",
+    "sub": "20 segundos",
+    "sub_sync": "veinte"
+   }
+  },
+  {
+   "texto": "¿Cuántas horas pasas frente a pantallas? Escribe tu número, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTAS HORAS?",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

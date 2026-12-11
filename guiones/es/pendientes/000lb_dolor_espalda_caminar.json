@@ -1,0 +1,103 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "El remedio más barato contra el dolor de espalda: caminar 🚶",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/38908392/",
+  "https://www.eurekalert.org/news-releases/1048574"
+ ],
+ "hashtags": "#dolordeespalda #caminar #lumbar #salud #WhiteHole #reels",
+ "descripcion": "Ensayo WalkBack (Pocovi et al., The Lancet, 2024): 701 adultos que se acababan de recuperar de un dolor lumbar. Con un programa de caminata progresivo más educación (6 sesiones con fisioterapeuta en 6 meses), pasaron una mediana de 208 días sin recaída, frente a 112 días del grupo control; 28 % menos riesgo de recaída. Si tienes dolor fuerte o síntomas raros, consulta con un profesional.",
+ "escenas": [
+  {
+   "texto": "Siete de cada diez personas que se recuperan de un dolor de espalda baja vuelven a tenerlo en menos de un año.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "titulo": "7 DE CADA 10",
+    "sub": "vuelven a tener dolor en un año",
+    "sub_sync": "siete"
+   }
+  },
+  {
+   "texto": "Un ensayo en Australia probó algo muy simple con setecientas personas: caminar.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "701 PERSONAS",
+    "sub": "The Lancet 2024",
+    "sub_sync": "setecientas",
+    "ritmo": 1.0
+   }
+  },
+  {
+   "texto": "Los que siguieron un plan de caminata pasaron una mediana de doscientos ocho días sin dolor. Los demás, ciento doce. Casi el doble.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "208 vs. 112 DÍAS",
+    "sub": "sin recaída",
+    "sub_sync": "doscientos",
+    "ritmo": 1.2,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "Empezaron suave, y fueron subiendo hasta caminar media hora casi todos los días.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "EL PLAN",
+    "titulo": "SUBE POCO A POCO",
+    "items": [
+     {
+      "texto": "Empieza con poco",
+      "emoji": "🐢",
+      "sync": "suave"
+     },
+     {
+      "texto": "Sube cada semana",
+      "emoji": "📈",
+      "sync": "subiendo"
+     },
+     {
+      "texto": "Meta: 30 min",
+      "emoji": "⏱️",
+      "sync": "media"
+     },
+     {
+      "texto": "Casi todos los días",
+      "emoji": "📅",
+      "sync": "días"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Ojo: además de caminar, tuvieron seis sesiones con un fisioterapeuta. Si tu dolor es fuerte, consulta.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "OJO",
+    "sub": "+ 6 sesiones con fisioterapeuta",
+    "sub_sync": "seis"
+   }
+  },
+  {
+   "texto": "¿Te ha dolido la espalda este año? Escribe SÍ o NO, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿TE HA DOLIDO?",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

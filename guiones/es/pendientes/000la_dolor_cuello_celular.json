@@ -1,0 +1,108 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "Tu cabeza pesa 5 kilos… hasta que miras el celular 📱",
+ "fuentes": [
+  "https://www.npr.org/sections/thetwo-way/2014/11/20/365473750/keep-your-head-up-text-neck-can-take-a-toll-on-the-spine",
+  "https://pubmed.ncbi.nlm.nih.gov/25393825/"
+ ],
+ "hashtags": "#cuello #postura #celular #dolor #salud #WhiteHole #reels",
+ "descripcion": "Hansraj (Surgical Technology International, 2014), con un modelo de computador de la columna cervical: la cabeza de un adulto pesa ~4,5–5,5 kg en posición neutra; inclinada 15° la carga sobre el cuello sube a ~12 kg, a 30° ~18 kg, a 45° ~22 kg y a 60° ~27 kg. Es una estimación de un modelo, no una medición en personas. Si tienes dolor persistente, consulta con un profesional.",
+ "escenas": [
+  {
+   "texto": "Tu cabeza pesa unos cinco kilos. Pero cuando miras el celular, tu cuello carga mucho más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "TU CABEZA: ~5 kg",
+    "personaje": "monita",
+    "accesorio": {
+     "emoji": "📱",
+     "dx": 30,
+     "dy": 70
+    }
+   }
+  },
+  {
+   "texto": "Un cirujano de columna lo calculó con un modelo: con la cabeza inclinada quince grados, el cuello carga unos doce kilos.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "15° ≈ 12 kg",
+    "sub": "modelo de la columna · 2014",
+    "sub_sync": "doce",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "A cuarenta y cinco grados, unos veintidós. Y a sesenta grados, como cuando chateas, unos veintisiete kilos.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "PESO SOBRE TU CUELLO",
+    "titulo": "SEGÚN LA INCLINACIÓN",
+    "items": [
+     {
+      "texto": "15° · ~12 kg",
+      "emoji": "📱",
+      "sync": "cuarenta"
+     },
+     {
+      "texto": "45° · ~22 kg",
+      "emoji": "😣",
+      "sync": "veintidós"
+     },
+     {
+      "texto": "60° · ~27 kg",
+      "emoji": "🥴",
+      "sync": "veintisiete"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Ojo: es una estimación de un modelo, no una medición en personas. Pero la idea es clara.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "OJO",
+    "sub": "es un modelo, no un experimento",
+    "sub_sync": "modelo",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Sube el celular a la altura de los ojos, y cada rato mete el mentón hacia atrás, como haciendo doble papada, cinco segundos.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "CELULAR A LOS OJOS",
+    "sub": "mentón atrás · 5 segundos",
+    "sub_sync": "mentón",
+    "personaje": "monita",
+    "accesorio": {
+     "emoji": "📱",
+     "dx": 30,
+     "dy": 70
+    }
+   }
+  },
+  {
+   "texto": "¿Cuántas horas al día miras el celular? Escribe tu número, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTAS HORAS?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMENTA",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

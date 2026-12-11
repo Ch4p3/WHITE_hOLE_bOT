@@ -1,0 +1,109 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "Your head weighs 11 pounds… until you look at your phone 📱 #shorts",
+ "fuentes": [
+  "https://www.npr.org/sections/thetwo-way/2014/11/20/365473750/keep-your-head-up-text-neck-can-take-a-toll-on-the-spine",
+  "https://pubmed.ncbi.nlm.nih.gov/25393825/"
+ ],
+ "hashtags": "#neck #posture #phone #pain #health #shorts",
+ "descripcion": "Hansraj (Surgical Technology International, 2014), using a computer model of the cervical spine: an adult head weighs ~10–12 lb in a neutral position; tilted 15° the load on the neck rises to ~27 lb, 30° ~40 lb, 45° ~49 lb and 60° ~60 lb. It's a model estimate, not a measurement in people. Persistent pain? See a professional.",
+ "escenas": [
+  {
+   "texto": "Your head weighs about eleven pounds. But when you look at your phone, your neck carries a lot more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "YOUR HEAD: ~11 lb",
+    "personaje": "monita",
+    "accesorio": {
+     "emoji": "📱",
+     "dx": 30,
+     "dy": 70
+    }
+   }
+  },
+  {
+   "texto": "A spine surgeon modeled it: tilt your head fifteen degrees and your neck carries about twenty seven pounds.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "15° ≈ 27 lb",
+    "sub": "spine model · 2014",
+    "sub_sync": "twenty",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "At forty five degrees, about forty nine. At sixty, like when you text, about sixty pounds.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "LOAD ON YOUR NECK",
+    "titulo": "BY HEAD TILT",
+    "items": [
+     {
+      "texto": "15° · ~27 lb",
+      "emoji": "📱",
+      "sync": "forty"
+     },
+     {
+      "texto": "45° · ~49 lb",
+      "emoji": "😣",
+      "sync": "nine"
+     },
+     {
+      "texto": "60° · ~60 lb",
+      "emoji": "🥴",
+      "sync": "sixty"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "It's a model estimate, not a measurement in people. But the idea is clear.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "HEADS UP",
+    "sub": "a model, not an experiment",
+    "sub_sync": "model",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Raise your phone to eye level, and every so often tuck your chin back for five seconds.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "PHONE AT EYE LEVEL",
+    "sub": "chin tuck · 5 seconds",
+    "sub_sync": "chin",
+    "personaje": "monita",
+    "accesorio": {
+     "emoji": "📱",
+     "dx": 30,
+     "dy": 70
+    }
+   }
+  },
+  {
+   "texto": "How many hours a day are you on your phone? Comment, and follow for more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "HOW MANY HOURS?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

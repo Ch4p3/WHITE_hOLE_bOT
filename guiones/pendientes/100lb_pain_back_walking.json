@@ -1,0 +1,104 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "The cheapest fix for back pain: walking 🚶 #shorts",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/38908392/",
+  "https://www.eurekalert.org/news-releases/1048574"
+ ],
+ "hashtags": "#backpain #walking #lowerback #health #shorts",
+ "descripcion": "WalkBack trial (Pocovi et al., The Lancet, 2024): 701 adults recently recovered from low back pain. A progressive walking program plus education (6 physio sessions over 6 months) gave a median of 208 days before a recurrence vs 112 days in controls; 28% lower risk of recurrence. Severe pain or unusual symptoms? See a professional.",
+ "escenas": [
+  {
+   "texto": "Seven in ten people who recover from low back pain get it again within a year.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "titulo": "7 IN 10",
+    "sub": "get it back within a year",
+    "sub_sync": "seven"
+   }
+  },
+  {
+   "texto": "A trial in Australia tested something simple with seven hundred people: walking.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "701 PEOPLE",
+    "sub": "The Lancet 2024",
+    "sub_sync": "seven",
+    "ritmo": 1.0
+   }
+  },
+  {
+   "texto": "The walking group went a median of two hundred eight days pain-free. The others, one hundred twelve. Almost double.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "208 vs. 112 DAYS",
+    "sub": "without a relapse",
+    "sub_sync": "eight",
+    "ritmo": 1.2,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "They started small and built up to about thirty minutes most days.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "THE PLAN",
+    "titulo": "BUILD UP SLOWLY",
+    "items": [
+     {
+      "texto": "Start small",
+      "emoji": "🐢",
+      "sync": "started"
+     },
+     {
+      "texto": "Add a bit each week",
+      "emoji": "📈",
+      "sync": "built"
+     },
+     {
+      "texto": "Goal: 30 min",
+      "emoji": "⏱️",
+      "sync": "thirty"
+     },
+     {
+      "texto": "Most days",
+      "emoji": "📅",
+      "sync": "days"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "They also had six physio sessions. If your pain is severe, see a professional.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "HEADS UP",
+    "sub": "+ 6 physio sessions",
+    "sub_sync": "six"
+   }
+  },
+  {
+   "texto": "Has your back hurt this year? Comment YES or NO, and follow for more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "BACK PAIN?",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

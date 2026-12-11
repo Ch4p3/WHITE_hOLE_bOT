@@ -1,0 +1,87 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "Sit all day? This break cut blood sugar spikes by ~60% 🪑 #shorts",
+ "fuentes": [
+  "https://www.cuimc.columbia.edu/news/rx-prolonged-sitting-five-minute-stroll-every-half-hour",
+  "https://cm.healio.com/news/primary-care/20230113/five-minutes-of-walking-every-half-hour-reduces-bp-glucose"
+ ],
+ "hashtags": "#office #deskjob #health #bloodsugar #shorts",
+ "descripcion": "Duran, Diaz et al., Medicine & Science in Sports & Exercise 2023 (Columbia University): 11 adults sat for 8 hours and tested 5 break schedules. Walking 5 minutes every 30 minutes was the only one that clearly lowered both blood sugar and blood pressure; post-meal sugar spikes dropped by about 60%. Walking every 60 minutes didn't help. Small study.",
+ "escenas": [
+  {
+   "texto": "If you sit all day at work, this break could change your afternoon.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "titulo": "SITTING ALL DAY?",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "At Columbia University, eleven people sat for eight hours and tested five kinds of breaks.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "8 HOURS SITTING",
+    "sub": "5 break types · Columbia 2023",
+    "sub_sync": "five",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "The winner: walking five minutes every half hour. After-meal sugar spikes dropped almost sixty percent.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "5 MIN EVERY 30",
+    "sub": "sugar spikes: −≈60%",
+    "sub_sync": "sixty",
+    "personaje": "monita",
+    "ritmo": 1.2,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "Blood pressure dropped too. Walking only once an hour didn't help.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "EVERY HOUR: NO",
+    "sub": "every half hour: yes",
+    "sub_sync": "hour",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Only eleven people. But getting up to walk costs nothing.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "HEADS UP",
+    "sub": "small study",
+    "sub_sync": "eleven",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Set a timer for every thirty minutes. You in? Comment IN, and follow for more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "YOU IN?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

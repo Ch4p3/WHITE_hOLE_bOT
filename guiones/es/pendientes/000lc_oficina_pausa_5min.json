@@ -1,0 +1,86 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "titulo": "¿Trabajas sentado? Esta pausa bajó el azúcar casi 60 % 🪑",
+ "fuentes": [
+  "https://www.cuimc.columbia.edu/news/rx-prolonged-sitting-five-minute-stroll-every-half-hour",
+  "https://cm.healio.com/news/primary-care/20230113/five-minutes-of-walking-every-half-hour-reduces-bp-glucose"
+ ],
+ "hashtags": "#oficina #pausasactivas #salud #azucar #WhiteHole #reels",
+ "descripcion": "Duran, Diaz et al., Medicine & Science in Sports & Exercise 2023 (Universidad de Columbia): 11 adultos sentados 8 horas probaron 5 tipos de pausa. Caminar 5 minutos cada 30 minutos fue la única que bajó de forma clara el azúcar y la presión arterial; el pico de azúcar después de comer bajó cerca de 60 %. Caminar cada 60 minutos no ayudó. Estudio pequeño.",
+ "escenas": [
+  {
+   "texto": "Si trabajas sentado todo el día, esta pausa puede cambiar tu tarde.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "titulo": "¿SENTADO TODO EL DÍA?",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "En la Universidad de Columbia, once personas pasaron ocho horas sentadas y probaron cinco tipos de pausa.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "8 HORAS SENTADOS",
+    "sub": "5 tipos de pausa · Columbia 2023",
+    "sub_sync": "cinco",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "La ganadora: caminar cinco minutos cada media hora. El pico de azúcar después de comer bajó casi sesenta por ciento.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "5 MIN CADA 30",
+    "sub": "pico de azúcar: −≈60 %",
+    "sub_sync": "sesenta",
+    "personaje": "monita",
+    "ritmo": 1.2,
+    "titulo_color": "warm"
+   }
+  },
+  {
+   "texto": "También bajó la presión arterial. En cambio, caminar solo cada hora no ayudó.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "CADA HORA: NO",
+    "sub": "cada media hora: sí",
+    "sub_sync": "hora",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Ojo: fueron solo once personas. Pero levantarte a caminar no cuesta nada.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "OJO",
+    "sub": "estudio pequeño",
+    "sub_sync": "once",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Pon una alarma cada treinta minutos. ¿Te apuntas? Escribe YO, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿TE APUNTAS?",
+    "personaje": "monita",
+    "escala": 0.9,
+    "boton": "ESCRIBE YO",
+    "boton_sync": "escribe"
+   }
+  }
+ ]
+}

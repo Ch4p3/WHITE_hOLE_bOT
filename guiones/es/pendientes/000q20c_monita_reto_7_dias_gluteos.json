@@ -1,0 +1,112 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Rutinas",
+ "pilar": "cuerpo",
+ "titulo": "Reto de 7 días para tus glúteos 🍑 (con descanso incluido)",
+ "descripcion": "Una semana con 3 días de fuerza y descanso entre ellos, como recomienda el Colegio Americano de Medicina del Deporte (2 o 3 series de 8 a 12). Ejercicios de Boren et al. 2011, de los que más activaron los glúteos: plancha con elevación de pierna (106 % del glúteo mayor), plancha lateral con la pierna arriba (103 % del glúteo medio), sentadilla a una pierna (71–82 %) y puente. Los demás días, camina. Guárdalo y escribe DÍA 1 cuando empieces 👇",
+ "hashtags": "#gluteos #reto #rutina #ejercicioencasa #fitness #WhiteHole #reels",
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3201064",
+  "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+ ],
+ "fecha": "2026-12-20",
+ "turno": "16:15",
+ "escenas": [
+  {
+   "texto": "Reto de siete días para tus glúteos. Con descanso incluido, porque el músculo crece cuando descansa. Guárdalo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "puente",
+    "colchoneta": true,
+    "ritmo": 1.3,
+    "pastilla": "RETO 7 DÍAS",
+    "titulo": "GLÚTEOS EN 7 DÍAS",
+    "sub": "con descanso incluido",
+    "sub_sync": "descanso",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "glúteos",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Días uno, tres y cinco: fuerza. Puente, tres series de doce. Y plancha subiendo una pierna, diez por lado.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "pastilla": "DÍAS 1 · 3 · 5",
+    "titulo": "FUERZA",
+    "sub": "puente + plancha con pierna",
+    "sub_sync": "plancha",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "puente",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Esos mismos días suma plancha de lado con la pierna arriba, y sentadilla a una pierna. Ocho por lado.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.3,
+    "pastilla": "DÍAS 1 · 3 · 5",
+    "titulo": "+ LATERAL Y A UNA PIERNA",
+    "titulo_size": 82,
+    "sub": "8 por lado",
+    "sub_sync": "ocho",
+    "brillo": [
+     "gluteos",
+     "piernas"
+    ],
+    "brillo_sync": "sentadilla",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Días dos, cuatro y seis: camina treinta minutos. Tus glúteos también trabajan al caminar.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "ritmo": 1.2,
+    "pastilla": "DÍAS 2 · 4 · 6",
+    "titulo": "CAMINA 30 MIN",
+    "sub": "descanso activo",
+    "sub_sync": "camina",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Día siete: descanso total. Y la semana que viene, repite con una serie más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "feliz",
+    "pastilla": "DÍA 7",
+    "titulo": "DESCANSO",
+    "sub": "luego, +1 serie",
+    "sub_sync": "serie",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "¿Te animas? Escribe DÍA UNO cuando empieces, y sígueme para ver la parte dos.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿TE ANIMAS?",
+    "boton": "ESCRIBE DÍA 1",
+    "boton_sync": "escribe",
+    "personaje": "monita"
+   }
+  }
+ ]
+}

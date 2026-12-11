@@ -1,0 +1,103 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Las 7 magníficas por dentro",
+ "pilar": "dinero",
+ "titulo": "Apple por dentro (3/3): $102.000 millones devueltos a sus dueños 🍎",
+ "descripcion": "Las 7 magníficas por dentro · Apple, parte 3 de 3: qué hace con la plata. Año fiscal 2026: recompró acciones por $86.390 M y pagó dividendos por $15.721 M, unos $102.000 M en total, cerca del 77 % de su ganancia neta ($132.175 M). En octubre de 2026 su valor en bolsa cerró por encima de los 5 billones de dólares (5 millones de millones); ese valor cambia todos los días. Contenido educativo, no es consejo financiero.",
+ "hashtags": "#apple #iphone #bolsa #empresas #economia #WhiteHole #reels",
+ "fuentes": [
+  "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf",
+  "https://macrumors.com/2026/10/14/apple-5-trillion-close"
+ ],
+ "fecha": "2026-12-18",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Apple ganó ciento treinta y dos mil millones en un año. ¿Qué hace con tanta plata? Parte tres de tres.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "APPLE POR DENTRO · PARTE 3 DE 3",
+    "word": "$132.175 M",
+    "sub": "de ganancia, ¿y ahora?",
+    "sync": "ganó",
+    "color": "green",
+    "size": 170
+   }
+  },
+  {
+   "texto": "Ochenta y seis mil millones los usó para recomprar sus propias acciones. Así quedan menos acciones, y cada una vale una parte mayor de la empresa.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "recompra de acciones",
+    "word": "$86.390 M",
+    "sub": "menos acciones en circulación",
+    "sub_sync": "acciones",
+    "sync": "ochenta",
+    "color": "blue",
+    "size": 170
+   }
+  },
+  {
+   "texto": "Y casi dieciséis mil millones más los repartió en dividendos: pagos directos a quienes tienen acciones.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "dividendos",
+    "word": "$15.721 M",
+    "sub": "pagos a los accionistas",
+    "sub_sync": "pagos",
+    "sync": "dieciséis",
+    "color": "blue",
+    "size": 170
+   }
+  },
+  {
+   "texto": "En total, unos ciento dos mil millones. Es decir, devolvió setenta y siete de cada cien dólares que ganó.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "devuelto a los dueños",
+    "from": 0,
+    "to": 77,
+    "suffix": " %",
+    "label": "de su ganancia del año",
+    "sync": "setenta"
+   }
+  },
+  {
+   "texto": "En octubre, Apple llegó a valer más de cinco billones de dólares en la bolsa. Ojo: ese número cambia todos los días. Esto es educativo, no un consejo.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "valor en bolsa (oct 2026)",
+    "word": "> $5 BILLONES",
+    "sub": "cambia todos los días",
+    "sub_sync": "días",
+    "sync": "cinco",
+    "color": "green",
+    "size": 150
+   }
+  },
+  {
+   "texto": "¿Qué empresa quieres ver por dentro ahora? Escríbela en los comentarios, y síguenos.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿QUÉ",
+     "EMPRESA",
+     "SIGUE?"
+    ],
+    "syncs": [
+     null,
+     "empresa",
+     "comentarios"
+    ],
+    "button": "SÍGUENOS",
+    "button_sync": "síguenos"
+   }
+  }
+ ]
+}

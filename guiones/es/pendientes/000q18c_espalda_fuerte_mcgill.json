@@ -1,0 +1,104 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "titulo": "3 ejercicios para una espalda fuerte (y lo que NO hacen) 🧍",
+ "descripcion": "Los tres ejercicios que propone el profesor Stuart McGill, recogidos por Harvard Health: curl-up modificado, plancha lateral y bird dog (perro-pájaro). Sirven para fortalecer el tronco; no hay pruebas de que corrijan la postura. Para el dolor de espalda baja crónico, la revisión Cochrane de 2021 encontró que el ejercicio bajó el dolor en promedio unos 15 puntos de 100. Si tienes dolor fuerte o que baja a la pierna, consulta a un profesional.",
+ "hashtags": "#espalda #dolordeespalda #core #ejercicioencasa #salud #WhiteHole #reels",
+ "fuentes": [
+  "https://www.health.harvard.edu/pain/three-moves-for-better-spine-health",
+  "https://cochrane.org/evidence/CD009790_exercise-treatment-chronic-low-back-pain"
+ ],
+ "fecha": "2026-12-18",
+ "turno": "16:15",
+ "escenas": [
+  {
+   "texto": "Tres ejercicios para una espalda fuerte, del profesor Stuart McGill. Y una aclaración honesta al final.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "titulo": "ESPALDA FUERTE",
+    "sub": "los 3 de McGill",
+    "sub_sync": "mcgill",
+    "brillo": [
+     "abdomen"
+    ],
+    "brillo_sync": "fuerte"
+   }
+  },
+  {
+   "texto": "Uno: el abdominal corto. Una rodilla doblada, manos bajo la espalda baja, y levanta apenas la cabeza y los hombros.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "abdominal",
+    "ritmo": 1.6,
+    "colchoneta": true,
+    "pastilla": "1",
+    "titulo": "ABDOMINAL CORTO",
+    "sub": "sube apenas",
+    "sub_sync": "apenas",
+    "brillo": [
+     "abdomen"
+    ],
+    "brillo_sync": "abdominal"
+   }
+  },
+  {
+   "texto": "Dos: plancha de lado, sobre el antebrazo. Empieza con diez segundos por lado.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "pastilla": "2",
+    "titulo": "PLANCHA LATERAL",
+    "sub": "10 s por lado",
+    "sub_sync": "segundos",
+    "brillo": [
+     "abdomen"
+    ],
+    "brillo_sync": "lado"
+   }
+  },
+  {
+   "texto": "Tres: el perro-pájaro. En cuatro apoyos, estira un brazo y la pierna contraria, y aguanta.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "pastilla": "3",
+    "titulo": "PERRO-PÁJARO",
+    "sub": "brazo y pierna contraria",
+    "sub_sync": "contraria",
+    "brillo": [
+     "abdomen",
+     "gluteos"
+    ],
+    "brillo_sync": "pierna"
+   }
+  },
+  {
+   "texto": "Ojo: no hay pruebas de que corrijan la postura. Pero el ejercicio sí ayuda al dolor de espalda baja: en una gran revisión, lo bajó unos quince puntos de cien.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "DOLOR: −15 DE 100",
+    "titulo_size": 96,
+    "sub": "la postura, no está probado",
+    "sub_sync": "postura"
+   }
+  },
+  {
+   "texto": "¿Te duele la espalda? Escribe SÍ o NO, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿TE DUELE?",
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme"
+   }
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Las 7 magníficas por dentro",
+ "pilar": "dinero",
+ "titulo": "Apple por dentro (1/3): ¿de dónde sale su plata? 🍎",
+ "descripcion": "Las 7 magníficas por dentro · Apple, parte 1 de 3: de dónde sale la plata. Datos del año fiscal 2026 de Apple (octubre 2025 a septiembre 2026), según sus estados financieros oficiales.\n\n💵 Ventas: $478.834 M · iPhone $254.098 M (53 %) · Servicios $123.301 M · Mac $37.929 M · Relojes, audífonos y accesorios $35.577 M · iPad $27.929 M\n📊 Ganancia neta: $132.175 M\nContenido educativo, no es consejo financiero.",
+ "hashtags": "#apple #iphone #bolsa #empresas #economia #WhiteHole #reels",
+ "fuentes": [
+  "https://apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results",
+  "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf"
+ ],
+ "fecha": "2026-12-14",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Apple vendió casi cuatrocientos setenta y nueve mil millones de dólares en un año. ¿De dónde sale tanta plata? Esta es la parte uno de tres.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "APPLE POR DENTRO · PARTE 1 DE 3",
+    "word": "$478.834 M",
+    "sub": "en un año (oct 2025–sep 2026)",
+    "sync": "vendió",
+    "color": "green",
+    "size": 170
+   }
+  },
+  {
+   "texto": "Doscientos cincuenta y cuatro mil millones salieron del iPhone. Ciento veintitrés mil, de servicios. Treinta y ocho mil, del Mac. Treinta y seis mil, de relojes y audífonos. Y veintiocho mil, del iPad.",
+   "visual": {
+    "tipo": "ranking",
+    "items": [
+     {
+      "label": "iPhone",
+      "value": 254.1,
+      "value_text": "$254.098 M",
+      "color": "blue",
+      "sync": "iphone"
+     },
+     {
+      "label": "Servicios",
+      "value": 123.3,
+      "value_text": "$123.301 M",
+      "color": "green",
+      "sync": "servicios"
+     },
+     {
+      "label": "Mac",
+      "value": 37.9,
+      "value_text": "$37.929 M",
+      "color": "blue",
+      "sync": "mac"
+     },
+     {
+      "label": "Relojes y más",
+      "value": 35.6,
+      "value_text": "$35.577 M",
+      "color": "blue",
+      "sync": "relojes"
+     },
+     {
+      "label": "iPad",
+      "value": 27.9,
+      "value_text": "$27.929 M",
+      "color": "blue",
+      "sync": "ipad"
+     }
+    ],
+    "pre": "¿de dónde sale la plata? (1 año)",
+    "titulo": "MÁS DE LA MITAD: EL IPHONE",
+    "nota": "Fuente: estados financieros de Apple, año fiscal 2026",
+    "nota_color": "grey",
+    "y": 600,
+    "alto_fila": 140,
+    "ancho_etiqueta": 380
+   }
+  },
+  {
+   "texto": "El iPhone solo es el cincuenta y tres por ciento de todo lo que vende. Apple depende muchísimo de un solo producto.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "parte de las ventas",
+    "word": "53 %",
+    "sub": "es iPhone",
+    "sync": "cincuenta",
+    "color": "warm",
+    "size": 240
+   }
+  },
+  {
+   "texto": "Pero lo que más crece en importancia son los servicios: la App Store, iCloud, Apple Music y la publicidad.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "la segunda pata",
+    "word": "SERVICIOS",
+    "sub": "App Store · iCloud · Music",
+    "sub_sync": "icloud",
+    "sync": "servicios",
+    "color": "green",
+    "size": 170
+   }
+  },
+  {
+   "texto": "Y de todo lo que vendió, le quedaron ciento treinta y dos mil millones de ganancia neta. Casi veintiocho de cada cien dólares.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "ganancia neta del año",
+    "word": "$132.175 M",
+    "sub": "≈ $28 de cada $100",
+    "sub_sync": "veintiocho",
+    "sync": "treinta",
+    "color": "green",
+    "size": 170
+   }
+  },
+  {
+   "texto": "En la parte dos: por qué los servicios valen oro, y cuánto le paga Google a Apple. ¿Tienes iPhone? Escribe SÍ o NO, y síguenos.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PARTE 2:",
+     "LOS SERVICIOS",
+     "VALEN ORO"
+    ],
+    "syncs": [
+     null,
+     "servicios",
+     "google"
+    ],
+    "button": "SÍGUENOS",
+    "button_sync": "síguenos"
+   }
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Mitos",
+ "pilar": "cuerpo",
+ "titulo": "¿10 minutos de cuerda = 30 de trotar? El mito, revisado 🪢",
+ "descripcion": "Según el Compendio de Actividades Físicas, saltar la cuerda gasta unos 11,8 a 12,3 METs (veces el gasto en reposo), contra unos 7,5 de trotar: es más intenso por minuto. Pero la idea de que 10 minutos de cuerda equivalen a 30 de trotar no se sostiene: un estudio de Buyze y colegas (1986) la puso a prueba y no la confirmó. Rutina para empezar: 30 segundos saltando y 30 descansando, 10 veces.",
+ "hashtags": "#saltarlacuerda #cardio #ejercicioencasa #mitos #fitness #WhiteHole #reels",
+ "fuentes": [
+  "https://pacompendium.com/sports/",
+  "https://pacompendium.com/running/",
+  "https://www.bisp-surf.de/Record/PU198704029083"
+ ],
+ "fecha": "2026-12-19",
+ "turno": "10:15",
+ "escenas": [
+  {
+   "texto": "Seguro lo has oído: diez minutos de cuerda equivalen a treinta de trotar. Vamos a revisarlo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "ritmo": 0.6,
+    "pastilla": "MITO",
+    "titulo": "¿10 MIN = 30 MIN?",
+    "sub": "cuerda vs. trotar",
+    "sub_sync": "trotar",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Lo cierto: saltar la cuerda es muy intenso. Gasta unas doce veces la energía de estar quieta. Trotar, unas siete y media.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "CUERDA",
+     "value": "≈ 12",
+     "sub": "veces el reposo",
+     "color": "warm",
+     "sync": "doce"
+    },
+    "right": {
+     "label": "TROTAR",
+     "value": "≈ 7,5",
+     "sub": "veces el reposo",
+     "color": "blue",
+     "sync": "siete"
+    }
+   }
+  },
+  {
+   "texto": "Pero en mil novecientos ochenta y seis un estudio probó justo esa idea, y no se confirmó. Diez minutos no reemplazan treinta.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "MITO: NO SE CONFIRMÓ",
+    "titulo_size": 90,
+    "sub": "estudio de 1986",
+    "sub_sync": "ochenta",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Lo bueno: es barata, cabe en tu casa y sube el pulso rápido. Úsala como parte de tu cardio, no como atajo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "ritmo": 0.7,
+    "sudor": true,
+    "titulo": "ÚSALA, PERO SIN ATAJOS",
+    "titulo_size": 86,
+    "sub": "barata y en casa",
+    "sub_sync": "barata",
+    "brillo": [
+     "piernas",
+     "pecho"
+    ],
+    "brillo_sync": "pulso",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Para empezar: treinta segundos saltando, treinta descansando, diez veces.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "ritmo": 0.6,
+    "pastilla": "RUTINA",
+    "titulo": "30 s + 30 s × 10",
+    "sub": "saltar · descansar",
+    "sub_sync": "descansando",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "¿Tienes cuerda en casa? Escribe SÍ o NO, y sígueme para más mitos.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿TIENES CUERDA?",
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme",
+    "personaje": "monita"
+   }
+  }
+ ]
+}

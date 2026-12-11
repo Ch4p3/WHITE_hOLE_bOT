@@ -1,0 +1,103 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "Magnificent 7, Inside",
+ "pilar": "dinero",
+ "titulo": "Inside Apple (2/3): the business with a 76.2% margin 🍎 #shorts",
+ "descripcion": "Magnificent 7, Inside · Apple, part 2 of 3: services. Fiscal 2026: services gross margin 76.2% vs 39.3% for products. Services are about 26% of sales but about 40% of gross profit. In the US government's case against Google, the Justice Department said Google paid Apple about $20 billion in 2022 to be Safari's default search engine. Educational content, not financial advice.",
+ "hashtags": "#apple #iphone #stocks #business #money #shorts",
+ "fuentes": [
+  "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf",
+  "https://www.justice.gov/atr/media/1384216/dl"
+ ],
+ "fecha": "2026-12-16",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Apple makes far more on services than on phones. Look at the gap. Part two of three.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "INSIDE APPLE · PART 2 OF 3",
+    "word": "SERVICES",
+    "sub": "the hidden business",
+    "sync": "services",
+    "color": "green",
+    "size": 190
+   }
+  },
+  {
+   "texto": "On products, Apple keeps thirty nine dollars of every hundred after making them. On services, seventy six.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "PRODUCTS",
+     "value": "39.3%",
+     "sub": "gross margin",
+     "color": "blue",
+     "sync": "thirty"
+    },
+    "right": {
+     "label": "SERVICES",
+     "value": "76.2%",
+     "sub": "gross margin",
+     "color": "green",
+     "sync": "seventy"
+    }
+   }
+  },
+  {
+   "texto": "So services are about a quarter of sales, but almost forty percent of gross profit.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "SALES",
+     "value": "≈ 26%",
+     "color": "grey",
+     "sync": "quarter"
+    },
+    "right": {
+     "label": "GROSS PROFIT",
+     "value": "≈ 40%",
+     "color": "green",
+     "sync": "forty"
+    }
+   }
+  },
+  {
+   "texto": "And inside services there's a huge check from Google. The US government said Google paid Apple about twenty billion dollars in twenty twenty two to be Safari's search engine.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Google → Apple (2022)",
+    "word": "≈ $20B",
+    "sub": "to be Safari's search engine",
+    "sub_sync": "safari",
+    "sync": "twenty",
+    "color": "warm",
+    "size": 220
+   }
+  },
+  {
+   "texto": "Part three: what Apple does with all that cash. How many Apple subscriptions do you pay for? Comment the number, and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PART 3:",
+     "WHERE THE",
+     "CASH GOES"
+    ],
+    "syncs": [
+     null,
+     "cash",
+     "subscriptions"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

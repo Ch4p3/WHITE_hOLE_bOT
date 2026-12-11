@@ -1,0 +1,114 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo cayó el Imperio otomano",
+ "pilar": "historia",
+ "titulo": "Roma, España y los otomanos cometieron el mismo error 🪙 (Cómo cayó el Imperio otomano 7/7)",
+ "descripcion": "Cómo cayó el Imperio otomano, capítulo 7 de 7: Roma, España y los otomanos. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y miniaturas de dominio público; fotos con su licencia indicada en pantalla). Contenido educativo, no es consejo financiero.",
+ "hashtags": "#imperiootomano #historia #otomanos #economia #dinero #WhiteHole #reels",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Debasement",
+  "https://en.wikipedia.org/wiki/Price_revolution"
+ ],
+ "fecha": "2026-12-20",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "Roma, España y el Imperio otomano. Tres gigantes, en tres épocas distintas. Y los tres cometieron el mismo error con su dinero.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "tres imperios",
+    "word": "EL MISMO ERROR",
+    "sub": "Roma · España · otomanos",
+    "sub_sync": "otomano",
+    "sync": "error",
+    "color": "warm",
+    "size": 150
+   }
+  },
+  {
+   "texto": "Roma: su denario empezó con unos cuatro gramos y medio de plata casi pura. Siglos después tenía apenas dos por ciento de plata.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Fineness of early Roman Imperial silver coins.png",
+    "titulo": "ROMA: 2 % DE PLATA",
+    "titulo_sync": "dos",
+    "chip": "plata en el denario romano",
+    "chip_sync": "denario",
+    "chip_color": "warm",
+    "modo": "marco",
+    "tsize": 110,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "España, como vimos en su serie, llenó de cobre su moneda y dejó de pagar sus deudas varias veces.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "España",
+    "word": "COBRE",
+    "sub": "y deudas sin pagar",
+    "sub_sync": "deudas",
+    "sync": "cobre",
+    "color": "warm",
+    "size": 220
+   }
+  },
+  {
+   "texto": "Y el akçe otomano pasó de cero coma ochenta y cinco gramos de plata a cero coma cero cuarenta y ocho. Perdió noventa y cuatro por ciento.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "AL INICIO",
+     "value": "0,85 g",
+     "color": "grey",
+     "sync": "ochenta"
+    },
+    "right": {
+     "label": "AL FINAL",
+     "value": "0,048 g",
+     "sub": "−94 % de plata",
+     "color": "warm",
+     "sync": "cuarenta"
+    }
+   }
+  },
+  {
+   "texto": "La lección: cuando un gobierno gasta más de lo que tiene, la tentación es hacer dinero de peor calidad. Y eso, tarde o temprano, lo pagan los de abajo.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Hoxne Hoard coins 6a.jpg",
+    "titulo": "LA LECCIÓN",
+    "titulo_sync": "lección",
+    "chip": "moneda romana tardía",
+    "chip_sync": "gobierno",
+    "chip_color": "blue",
+    "tsize": 150,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "¿Qué imperio quieres en la próxima serie? Escríbelo en los comentarios y sígueme.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿QUÉ",
+     "IMPERIO",
+     "SIGUE?"
+    ],
+    "syncs": [
+     null,
+     "imperio",
+     "próxima"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "titulo": "¿Descansar 1 o 3 minutos entre series? Ganó el más lento ⏱️",
+ "descripcion": "Schoenfeld et al., Journal of Strength and Conditioning Research 2016: 21 hombres jóvenes que ya entrenaban hicieron la misma rutina 8 semanas, unos descansando 1 minuto entre series y otros 3 minutos. El grupo de 3 minutos ganó más fuerza (sentadilla y press de banca) y más grosor en el muslo. Estudio pequeño, solo en hombres entrenados.",
+ "hashtags": "#gimnasio #pesas #fuerza #musculo #entrenamiento #WhiteHole #reels",
+ "fuentes": [
+  "https://www.pubmed.gov/26605807/"
+ ],
+ "fecha": "2026-12-18",
+ "turno": "10:15",
+ "escenas": [
+  {
+   "texto": "¿Cuánto descansas entre series? Muchos creen que menos descanso es mejor. Un estudio dijo lo contrario.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "titulo": "¿1 O 3 MINUTOS?",
+    "sub": "entre series",
+    "sub_sync": "series"
+   }
+  },
+  {
+   "texto": "Veintiún hombres que ya entrenaban hicieron la misma rutina durante ocho semanas.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "21 HOMBRES · 8 SEMANAS",
+    "titulo_size": 88,
+    "sub": "ya entrenaban",
+    "sub_sync": "entrenaban",
+    "brillo": [
+     "brazos"
+    ],
+    "brillo_sync": "rutina"
+   }
+  },
+  {
+   "texto": "Unos descansaban un minuto entre series. Otros, tres minutos.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "GRUPO A",
+     "value": "1 min",
+     "color": "grey",
+     "sync": "minuto"
+    },
+    "right": {
+     "label": "GRUPO B",
+     "value": "3 min",
+     "color": "blue",
+     "sync": "tres"
+    }
+   }
+  },
+  {
+   "texto": "Los de tres minutos ganaron más fuerza en sentadilla y en press de banca, y más músculo en el muslo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.2,
+    "cara": "feliz",
+    "titulo": "GANÓ EL DE 3 MIN",
+    "sub": "más fuerza y más músculo",
+    "sub_sync": "músculo",
+    "brillo": [
+     "piernas",
+     "pecho"
+    ],
+    "brillo_sync": "fuerza"
+   }
+  },
+  {
+   "texto": "¿Por qué? Descansando más, levantas más peso en cada serie. Ojo: fue un estudio pequeño.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "MÁS PESO POR SERIE",
+    "titulo_size": 96,
+    "sub": "estudio pequeño",
+    "sub_sync": "pequeño"
+   }
+  },
+  {
+   "texto": "¿Tú cuánto descansas? Escribe UNO o TRES, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTO DESCANSAS?",
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme"
+   }
+  }
+ ]
+}

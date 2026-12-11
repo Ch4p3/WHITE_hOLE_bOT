@@ -1,0 +1,92 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "titulo": "Una sola noche sin dormir y tu músculo construye 18 % menos 😴",
+ "descripcion": "Lamon et al., Physiological Reports 2021: 13 adultos jóvenes y sanos pasaron una noche completa sin dormir. Al día siguiente, la síntesis de proteína del músculo después de comer bajó 18 % y el cortisol (hormona del estrés) subió 21 %, comparado con una noche normal. Es un estudio pequeño y de una sola noche.",
+ "hashtags": "#sueño #dormir #musculo #gimnasio #salud #WhiteHole #reels",
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7785053"
+ ],
+ "fecha": "2026-12-16",
+ "turno": "10:15",
+ "escenas": [
+  {
+   "texto": "¿Entrenas pero duermes poco? Mira lo que pasa con una sola noche sin dormir.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "dolor",
+    "titulo": "UNA NOCHE SIN DORMIR",
+    "titulo_size": 90,
+    "sub": "¿y tu músculo?",
+    "sub_sync": "noche"
+   }
+  },
+  {
+   "texto": "Un estudio tuvo a trece adultos jóvenes despiertos toda la noche, y comparó con una noche normal.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "13 ADULTOS",
+    "sub": "toda la noche despiertos",
+    "sub_sync": "despiertos"
+   }
+  },
+  {
+   "texto": "Al día siguiente, su músculo fabricó dieciocho por ciento menos proteína después de comer.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "proteína nueva en el músculo",
+    "word": "−18 %",
+    "sub": "tras una noche sin dormir",
+    "sync": "dieciocho",
+    "color": "warm",
+    "size": 230
+   }
+  },
+  {
+   "texto": "Y el cortisol, la hormona del estrés, subió veintiuno por ciento.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "cortisol (estrés)",
+    "word": "+21 %",
+    "sub": "al día siguiente",
+    "sync": "veintiuno",
+    "color": "warm",
+    "size": 230
+   }
+  },
+  {
+   "texto": "Es un estudio pequeño y de una sola noche. Pero si quieres ganar músculo, dormir también es parte del entrenamiento.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "cara": "feliz",
+    "titulo": "DORMIR TAMBIÉN CUENTA",
+    "titulo_size": 88,
+    "sub": "es parte del entrenamiento",
+    "sub_sync": "entrenamiento",
+    "brillo": [
+     "brazos"
+    ],
+    "brillo_sync": "músculo"
+   }
+  },
+  {
+   "texto": "¿Cuántas horas dormiste anoche? Escríbelo, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTAS HORAS?",
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme"
+   }
+  }
+ ]
+}

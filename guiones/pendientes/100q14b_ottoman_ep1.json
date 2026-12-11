@@ -1,0 +1,94 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How the Ottoman Empire Fell",
+ "pilar": "historia",
+ "titulo": "He was 21 when he took the richest city on Earth ⚔️ (How the Ottoman Empire Fell 1/7) #shorts",
+ "descripcion": "How the Ottoman Empire Fell, episode 1 of 7: The rise. A new episode every day. Images: Wikimedia Commons (public-domain paintings and miniatures; photos with their license shown on screen).",
+ "hashtags": "#ottomanempire #history #ottomans #economics #money #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+  "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+ ],
+ "fecha": "2026-12-14",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "In fourteen fifty three, a sultan of just twenty one took Constantinople, a city that had held out for a thousand years.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Conquest of Constantinople, Zonaro.jpg",
+    "titulo": "1453",
+    "titulo_sync": "fifty",
+    "chip": "Mehmed II, by Zonaro",
+    "chip_sync": "sultan",
+    "chip_color": "warm",
+    "tsize": 170,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "His name was Mehmed the Second. Giant bronze cannons broke the walls, and the city fell on May twenty ninth.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Dardanelles Gun Turkish Bronze 15c.png",
+    "titulo": "GIANT CANNONS",
+    "titulo_sync": "cannons",
+    "chip": "Ottoman cannon, 15th century",
+    "chip_sync": "bronze",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "At its peak, under Suleiman the Magnificent, from fifteen twenty to fifteen sixty six, the empire spanned three continents.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Battle of Mohacs 1526.png",
+    "titulo": "SULEIMAN",
+    "titulo_sync": "suleiman",
+    "chip": "Battle of Mohács, 1526",
+    "chip_sync": "continents",
+    "chip_color": "warm",
+    "tsize": 150,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "He ruled at least twenty five million people. More than almost any kingdom in Europe.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "Suleiman's subjects",
+    "from": 0,
+    "to": 25,
+    "suffix": "M",
+    "label": "at least",
+    "sync": "twenty"
+   }
+  },
+  {
+   "texto": "So how does a giant like that fall? Not in one battle. Through money. Tomorrow: the coin that lost its silver. Follow so you don't miss it.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "THE COIN",
+     "THAT SHRANK"
+    ],
+    "syncs": [
+     null,
+     "coin",
+     "silver"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

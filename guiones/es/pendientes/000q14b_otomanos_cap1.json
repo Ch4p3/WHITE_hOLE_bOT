@@ -1,0 +1,106 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo cayó el Imperio otomano",
+ "pilar": "historia",
+ "titulo": "Tenía 21 años y conquistó la ciudad más rica del mundo ⚔️ (Cómo cayó el Imperio otomano 1/7)",
+ "descripcion": "Cómo cayó el Imperio otomano, capítulo 1 de 7: El ascenso. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y miniaturas de dominio público; fotos con su licencia indicada en pantalla).",
+ "hashtags": "#imperiootomano #historia #otomanos #economia #dinero #WhiteHole #reels",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+  "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+ ],
+ "fecha": "2026-12-14",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "En mil cuatrocientos cincuenta y tres, un sultán de apenas veintiún años tomó Constantinopla, la ciudad que había resistido mil años.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Conquest of Constantinople, Zonaro.jpg",
+    "titulo": "1453",
+    "titulo_sync": "cincuenta",
+    "chip": "Mehmed II, por Zonaro",
+    "chip_sync": "sultán",
+    "chip_color": "warm",
+    "tsize": 170,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Se llamaba Mehmed el Segundo. Usó cañones gigantes de bronce contra las murallas, y la ciudad cayó el veintinueve de mayo.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Dardanelles Gun Turkish Bronze 15c.png",
+    "titulo": "CAÑONES GIGANTES",
+    "titulo_sync": "cañones",
+    "chip": "cañón otomano, siglo XV",
+    "chip_sync": "bronce",
+    "chip_color": "blue",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "Así empezó un imperio que llegó a tres continentes: Europa, Asia y África.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "el imperio otomano",
+    "word": "3 CONTINENTES",
+    "sub": "Europa · Asia · África",
+    "sync": "continentes",
+    "color": "warm",
+    "size": 150
+   }
+  },
+  {
+   "texto": "Su punto más alto llegó con Solimán el Magnífico, que gobernó cuarenta y seis años, de mil quinientos veinte a mil quinientos sesenta y seis.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Battle of Mohacs 1526.png",
+    "titulo": "SOLIMÁN",
+    "titulo_sync": "solimán",
+    "chip": "batalla de Mohács, 1526",
+    "chip_sync": "cuarenta",
+    "chip_color": "warm",
+    "tsize": 150,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Mandaba sobre al menos veinticinco millones de personas, más que casi cualquier reino de Europa.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "súbditos de Solimán",
+    "from": 0,
+    "to": 25,
+    "suffix": " M",
+    "label": "al menos",
+    "sync": "veinticinco"
+   }
+  },
+  {
+   "texto": "Entonces, ¿cómo se cae un gigante así? No fue una batalla. Fue el dinero. Mañana: la moneda que perdió su plata. Sígueme para no perdértelo.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "LA MONEDA",
+     "SIN PLATA"
+    ],
+    "syncs": [
+     null,
+     "moneda",
+     "plata"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

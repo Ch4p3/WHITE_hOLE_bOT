@@ -1,0 +1,112 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo cayó el Imperio otomano",
+ "pilar": "historia",
+ "titulo": "La moneda otomana perdió 44 % de su plata en un año 🪙 (Cómo cayó el Imperio otomano 2/7)",
+ "descripcion": "Cómo cayó el Imperio otomano, capítulo 2 de 7: La moneda sin plata. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y miniaturas de dominio público; fotos con su licencia indicada en pantalla).",
+ "hashtags": "#imperiootomano #historia #otomanos #economia #dinero #WhiteHole #reels",
+ "fuentes": [
+  "https://ata.bogazici.edu.tr/sites/ata.boun.edu.tr/files/faculty/sevket.pamuk/pamuk_price_revolution.pdf",
+  "https://en.wikipedia.org/wiki/Beylerbeyi_event"
+ ],
+ "fecha": "2026-12-15",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "La moneda del imperio era el akçe: una monedita de plata. Y su valor dependía de cuánta plata tenía.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Medieval coin, silver akce (FindID 950004).jpg",
+    "titulo": "EL AKÇE",
+    "titulo_sync": "akçe",
+    "chip": "akçe de Mehmed II",
+    "chip_sync": "plata",
+    "chip_color": "blue",
+    "tsize": 150,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Pero las guerras salían carísimas. Y en mil quinientos ochenta y cinco el gobierno hizo un truco: le quitó plata a la moneda.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "1585–1586",
+    "word": "EL TRUCO",
+    "sub": "menos plata en cada moneda",
+    "sub_sync": "plata",
+    "sync": "truco",
+    "color": "warm",
+    "size": 200
+   }
+  },
+  {
+   "texto": "Cada akçe pasó de cero coma sesenta y uno a cero coma treinta y cuatro gramos de plata. Perdió cuarenta y cuatro por ciento.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ANTES",
+     "value": "0,61 g",
+     "color": "grey",
+     "sync": "sesenta"
+    },
+    "right": {
+     "label": "DESPUÉS",
+     "value": "0,34 g",
+     "sub": "−44 % de plata",
+     "color": "warm",
+     "sync": "treinta"
+    }
+   }
+  },
+  {
+   "texto": "Al mismo tiempo, la plata que llegaba de América a Europa alimentaba una subida de precios. El pan y la ropa se encarecían.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "plata de América",
+    "word": "PRECIOS ↑",
+    "sub": "la inflación se aceleró",
+    "sync": "precios",
+    "color": "warm",
+    "size": 200
+   }
+  },
+  {
+   "texto": "Y a los soldados de élite les pagaron con esas monedas flojas. En mil quinientos ochenta y nueve se rebelaron en la capital.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Bremen, Staats- und Universitätsbibliothek, ms. Or. 9, fol. 34r.jpg",
+    "titulo": "REVUELTA DE 1589",
+    "titulo_sync": "ochenta",
+    "chip": "jenízaros, siglo XVI",
+    "chip_sync": "soldados",
+    "chip_color": "warm",
+    "tsize": 120,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Mañana: cómo un barco portugués le cambió las rutas al imperio. Sígueme para no perdértelo.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "LAS RUTAS",
+     "DEL MAR"
+    ],
+    "syncs": [
+     null,
+     "rutas",
+     "barco"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

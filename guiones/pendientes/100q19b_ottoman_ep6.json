@@ -1,0 +1,95 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How the Ottoman Empire Fell",
+ "pilar": "historia",
+ "titulo": "It lasted almost 470 years after 1453. Here's how it ended 🕯️ (How the Ottoman Empire Fell 6/7) #shorts",
+ "descripcion": "How the Ottoman Empire Fell, episode 6 of 7: The end. A new episode every day. Images: Wikimedia Commons (public-domain paintings and miniatures; photos with their license shown on screen).",
+ "hashtags": "#ottomanempire #history #ottomans #economics #money #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Ottoman_Empire_in_World_War_I",
+  "https://en.wikipedia.org/wiki/Abolition_of_the_Ottoman_sultanate"
+ ],
+ "fecha": "2026-12-19",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "By the early nineteen hundreds, the empire had lost almost all of its land in Europe.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Guerre balcaniche.png",
+    "titulo": "LAND LOST",
+    "titulo_sync": "land",
+    "chip": "the Balkans in 1913",
+    "chip_sync": "europe",
+    "chip_color": "warm",
+    "modo": "marco",
+    "tsize": 130,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "On October twenty ninth, nineteen fourteen, it made its last bet: it entered World War One on Germany's side.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "October 29, 1914",
+    "word": "THE LAST BET",
+    "sub": "on Germany's side",
+    "sub_sync": "germany",
+    "sync": "bet",
+    "color": "warm",
+    "size": 170
+   }
+  },
+  {
+   "texto": "It mobilized about three million soldiers. More than seven hundred seventy thousand died.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "Ottoman soldiers killed",
+    "from": 0,
+    "to": 770000,
+    "prefix": "+",
+    "label": "of about 3 million mobilized",
+    "sync": "seventy"
+   }
+  },
+  {
+   "texto": "It lost the war. On November first, nineteen twenty two, the sultanate was abolished. Almost four hundred seventy years after taking Constantinople.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Hagia-Sophia-Laengsschnitt.jpg",
+    "titulo": "1453 → 1922",
+    "titulo_sync": "abolished",
+    "chip": "Hagia Sophia, Istanbul",
+    "chip_sync": "constantinople",
+    "chip_color": "blue",
+    "modo": "marco",
+    "tsize": 150,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Tomorrow, the finale: Rome, Spain and the Ottomans. What all three did with their money. Follow so you don't miss it.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "ROME, SPAIN",
+     "& OTTOMANS"
+    ],
+    "syncs": [
+     null,
+     "spain",
+     "ottomans"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

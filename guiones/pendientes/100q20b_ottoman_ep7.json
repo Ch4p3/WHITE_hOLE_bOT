@@ -1,0 +1,101 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How the Ottoman Empire Fell",
+ "pilar": "historia",
+ "titulo": "Rome, Spain and the Ottomans made the same mistake 🪙 (How the Ottoman Empire Fell 7/7) #shorts",
+ "descripcion": "How the Ottoman Empire Fell, episode 7 of 7: Rome, Spain and the Ottomans. A new episode every day. Images: Wikimedia Commons (public-domain paintings and miniatures; photos with their license shown on screen). Educational content, not financial advice.",
+ "hashtags": "#ottomanempire #history #ottomans #economics #money #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Debasement",
+  "https://en.wikipedia.org/wiki/Price_revolution"
+ ],
+ "fecha": "2026-12-20",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "Rome, Spain and the Ottoman Empire. Three giants, three different eras. And all three made the same mistake with their money.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "three empires",
+    "word": "THE SAME MISTAKE",
+    "sub": "Rome · Spain · Ottomans",
+    "sub_sync": "ottoman",
+    "sync": "mistake",
+    "color": "warm",
+    "size": 150
+   }
+  },
+  {
+   "texto": "Rome's denarius started with about four and a half grams of nearly pure silver. Centuries later it was about two percent silver.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Fineness of early Roman Imperial silver coins.png",
+    "titulo": "ROME: 2% SILVER",
+    "titulo_sync": "two",
+    "chip": "silver in the Roman denarius",
+    "chip_sync": "denarius",
+    "chip_color": "warm",
+    "modo": "marco",
+    "tsize": 120,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Spain filled its coins with copper. And the Ottoman akçe went from point eight five grams of silver to point zero four eight. Ninety four percent gone.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "AT FIRST",
+     "value": "0.85 g",
+     "color": "grey",
+     "sync": "eight"
+    },
+    "right": {
+     "label": "IN THE END",
+     "value": "0.048 g",
+     "sub": "−94% silver",
+     "color": "warm",
+     "sync": "ninety"
+    }
+   }
+  },
+  {
+   "texto": "The lesson: when a government spends more than it has, it's tempted to make worse money. And sooner or later, ordinary people pay for it.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Hoxne Hoard coins 6a.jpg",
+    "titulo": "THE LESSON",
+    "titulo_sync": "lesson",
+    "chip": "late Roman silver coin",
+    "chip_sync": "government",
+    "chip_color": "blue",
+    "tsize": 150,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Which empire should the next series cover? Tell me in the comments, and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "WHICH",
+     "EMPIRE",
+     "IS NEXT?"
+    ],
+    "syncs": [
+     null,
+     "empire",
+     "next"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

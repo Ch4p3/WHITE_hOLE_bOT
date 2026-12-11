@@ -1,0 +1,114 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo cayó el Imperio otomano",
+ "pilar": "historia",
+ "titulo": "El barco que le cambió las rutas al Imperio otomano ⛵ (Cómo cayó el Imperio otomano 3/7)",
+ "descripcion": "Cómo cayó el Imperio otomano, capítulo 3 de 7: Las rutas del mar. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y miniaturas de dominio público; fotos con su licencia indicada en pantalla).",
+ "hashtags": "#imperiootomano #historia #otomanos #economia #dinero #WhiteHole #reels",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+  "https://ebsco.com/research-starters/history/turkish-capitulations-begin"
+ ],
+ "fecha": "2026-12-16",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "Durante siglos, las especias de Asia llegaban a Europa por tierra, y gran parte pasaba por territorio otomano, que cobraba por el camino.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "pimienta, canela, clavo",
+    "word": "LA RUTA DE LAS ESPECIAS",
+    "sub": "el sultán cobraba el paso",
+    "sub_sync": "cobraba",
+    "sync": "especias",
+    "color": "warm",
+    "size": 120
+   }
+  },
+  {
+   "texto": "Pero el veinte de mayo de mil cuatrocientos noventa y ocho, Vasco da Gama llegó a la India dando la vuelta a África por mar.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:A chegada de Vasco da Gama a Calicute em 1498.jpg",
+    "titulo": "1498",
+    "titulo_sync": "noventa",
+    "chip": "Vasco da Gama llega a Calicut",
+    "chip_sync": "gama",
+    "chip_color": "blue",
+    "tsize": 170,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Ahora Europa tenía otra puerta a Asia, sin pasar por las aduanas del sultán.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ANTES",
+     "value": "POR TIERRA",
+     "sub": "pagando al sultán",
+     "color": "warm",
+     "sync": "aduanas"
+    },
+    "right": {
+     "label": "DESDE 1498",
+     "value": "POR MAR",
+     "sub": "rodeando África",
+     "color": "blue",
+     "sync": "puerta"
+    }
+   }
+  },
+  {
+   "texto": "Ojo: el comercio otomano no se hundió de un día para otro. Pero poco a poco el dinero grande del mundo se fue al Atlántico.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "no fue de golpe",
+    "word": "POCO A POCO",
+    "sub": "el comercio se fue al Atlántico",
+    "sub_sync": "atlántico",
+    "sync": "ojo",
+    "color": "warm",
+    "size": 170
+   }
+  },
+  {
+   "texto": "Y en mil quinientos treinta y seis, el imperio les dio a los comerciantes franceses privilegios y aduanas de apenas cinco por ciento. Con los siglos, esos privilegios se volvieron una trampa.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Exterior of the Audience Chamber-Topkapı Palace.jpg",
+    "titulo": "ADUANA: 5 %",
+    "titulo_sync": "cinco",
+    "chip": "capitulaciones de 1536",
+    "chip_sync": "franceses",
+    "chip_color": "warm",
+    "tsize": 150,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Mañana: los soldados de élite que terminaron mandando más que el sultán. Sígueme para no perdértelo.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "LOS",
+     "JENÍZAROS"
+    ],
+    "syncs": [
+     null,
+     null,
+     "soldados"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

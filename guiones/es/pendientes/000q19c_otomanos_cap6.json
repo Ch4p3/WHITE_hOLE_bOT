@@ -1,0 +1,106 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo cayó el Imperio otomano",
+ "pilar": "historia",
+ "titulo": "Después de 1453 duró casi 470 años más. Así terminó 🕯️ (Cómo cayó el Imperio otomano 6/7)",
+ "descripcion": "Cómo cayó el Imperio otomano, capítulo 6 de 7: El final. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y miniaturas de dominio público; fotos con su licencia indicada en pantalla).",
+ "hashtags": "#imperiootomano #historia #otomanos #economia #dinero #WhiteHole #reels",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Ottoman_Empire_in_World_War_I",
+  "https://en.wikipedia.org/wiki/Abolition_of_the_Ottoman_sultanate"
+ ],
+ "fecha": "2026-12-19",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "A principios del siglo veinte el imperio ya había perdido casi todos sus territorios en Europa.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Guerre balcaniche.png",
+    "titulo": "TERRITORIOS PERDIDOS",
+    "titulo_sync": "territorios",
+    "chip": "los Balcanes en 1913",
+    "chip_sync": "europa",
+    "chip_color": "warm",
+    "modo": "marco",
+    "tsize": 110,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Y el veintinueve de octubre de mil novecientos catorce hizo su última apuesta: entró a la Primera Guerra Mundial del lado de Alemania.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "29 de octubre de 1914",
+    "word": "LA ÚLTIMA APUESTA",
+    "sub": "del lado de Alemania",
+    "sub_sync": "alemania",
+    "sync": "apuesta",
+    "color": "warm",
+    "size": 140
+   }
+  },
+  {
+   "texto": "Movilizó a unos tres millones de soldados. Más de setecientos setenta mil murieron.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "soldados otomanos muertos",
+    "from": 0,
+    "to": 770000,
+    "prefix": "+",
+    "label": "de unos 3 millones movilizados",
+    "sync": "setecientos"
+   }
+  },
+  {
+   "texto": "Perdió la guerra. Y el primero de noviembre de mil novecientos veintidós se abolió el sultanato.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "1 de noviembre de 1922",
+    "word": "FIN DEL SULTANATO",
+    "sync": "abolió",
+    "color": "warm",
+    "size": 140
+   }
+  },
+  {
+   "texto": "Desde la caída de Constantinopla habían pasado casi cuatrocientos setenta años. Un año después nació la República de Turquía.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Hagia-Sophia-Laengsschnitt.jpg",
+    "titulo": "1453 → 1922",
+    "titulo_sync": "setenta",
+    "chip": "Santa Sofía, Estambul",
+    "chip_sync": "turquía",
+    "chip_color": "blue",
+    "modo": "marco",
+    "tsize": 150,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Mañana, el cierre: Roma, España y los otomanos. Lo que los tres hicieron con su dinero. Sígueme para no perdértelo.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "ROMA, ESPAÑA",
+     "Y OTOMANOS"
+    ],
+    "syncs": [
+     null,
+     "españa",
+     "otomanos"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

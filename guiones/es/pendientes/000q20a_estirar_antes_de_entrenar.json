@@ -1,0 +1,95 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "titulo": "¿Estirar antes de entrenar te quita fuerza? Depende del tiempo ⏳",
+ "descripcion": "Behm et al., Applied Physiology, Nutrition, and Metabolism 2016 (revisión): estirar un músculo de forma estática 60 segundos o más bajó el rendimiento en promedio 4,6 %; menos de 60 segundos, solo 1,1 %. Antes de hacer deporte, conviene más un calentamiento dinámico (movimientos suaves que imitan el ejercicio).",
+ "hashtags": "#estiramiento #calentamiento #ejercicio #gimnasio #fuerza #WhiteHole #reels",
+ "fuentes": [
+  "https://ro.ecu.edu.au/ecuworkspost2013/2642"
+ ],
+ "fecha": "2026-12-20",
+ "turno": "10:15",
+ "escenas": [
+  {
+   "texto": "¿Estiras antes de entrenar? Puede que te esté quitando fuerza. Depende de cuánto tiempo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "¿ESTIRAR ANTES?",
+    "sub": "depende del tiempo",
+    "sub_sync": "tiempo"
+   }
+  },
+  {
+   "texto": "Una revisión encontró que estirar un músculo un minuto o más bajó el rendimiento casi cinco por ciento. Menos de un minuto, apenas uno.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "MENOS DE 60 s",
+     "value": "−1,1 %",
+     "color": "blue",
+     "sync": "apenas"
+    },
+    "right": {
+     "label": "60 s O MÁS",
+     "value": "−4,6 %",
+     "color": "warm",
+     "sync": "cinco"
+    }
+   }
+  },
+  {
+   "texto": "Antes de entrenar, mejor un calentamiento que se mueva: círculos de brazos, sentadillas suaves, caminar rápido.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.0,
+    "titulo": "CALIENTA MOVIÉNDOTE",
+    "titulo_size": 92,
+    "sub": "calentamiento dinámico",
+    "sub_sync": "calentamiento",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "sentadillas"
+   }
+  },
+  {
+   "texto": "Los estiramientos largos guárdalos para después, o para otro momento del día.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "feliz",
+    "titulo": "ESTIRA DESPUÉS",
+    "sub": "los largos, al final",
+    "sub_sync": "después"
+   }
+  },
+  {
+   "texto": "Y si te gusta estirar antes, que sea corto: menos de un minuto por músculo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "ANTES: < 1 MIN",
+    "sub": "por músculo",
+    "sub_sync": "músculo"
+   }
+  },
+  {
+   "texto": "¿Tú estiras antes o después? Escribe ANTES o DESPUÉS, y sígueme.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿ANTES O DESPUÉS?",
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme"
+   }
+  }
+ ]
+}

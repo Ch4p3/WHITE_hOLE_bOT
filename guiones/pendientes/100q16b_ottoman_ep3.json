@@ -1,0 +1,101 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How the Ottoman Empire Fell",
+ "pilar": "historia",
+ "titulo": "The voyage that rerouted the Ottoman Empire's money ⛵ (How the Ottoman Empire Fell 3/7) #shorts",
+ "descripcion": "How the Ottoman Empire Fell, episode 3 of 7: The sea route. A new episode every day. Images: Wikimedia Commons (public-domain paintings and miniatures; photos with their license shown on screen).",
+ "hashtags": "#ottomanempire #history #ottomans #economics #money #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+  "https://ebsco.com/research-starters/history/turkish-capitulations-begin"
+ ],
+ "fecha": "2026-12-16",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "For centuries, Asian spices reached Europe overland, and much of that trade crossed Ottoman land, paying tolls on the way.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "pepper, cinnamon, cloves",
+    "word": "THE SPICE ROUTE",
+    "sub": "the sultan took a cut",
+    "sub_sync": "tolls",
+    "sync": "spices",
+    "color": "warm",
+    "size": 130
+   }
+  },
+  {
+   "texto": "Then, on May twentieth, fourteen ninety eight, Vasco da Gama reached India by sailing around Africa.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:A chegada de Vasco da Gama a Calicute em 1498.jpg",
+    "titulo": "1498",
+    "titulo_sync": "ninety",
+    "chip": "Vasco da Gama in Calicut",
+    "chip_sync": "gama",
+    "chip_color": "blue",
+    "tsize": 170,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Europe now had a back door to Asia. Careful, though: Ottoman trade didn't collapse overnight. But the big money slowly moved to the Atlantic.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "BEFORE",
+     "value": "OVERLAND",
+     "sub": "paying the sultan",
+     "color": "warm",
+     "sync": "door"
+    },
+    "right": {
+     "label": "AFTER 1498",
+     "value": "BY SEA",
+     "sub": "around Africa",
+     "color": "blue",
+     "sync": "atlantic"
+    }
+   }
+  },
+  {
+   "texto": "And in fifteen thirty six, the empire gave French merchants privileges and customs of just five percent. Over the centuries, those deals became a trap.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Exterior of the Audience Chamber-Topkapı Palace.jpg",
+    "titulo": "CUSTOMS: 5%",
+    "titulo_sync": "five",
+    "chip": "the capitulations of 1536",
+    "chip_sync": "french",
+    "chip_color": "warm",
+    "tsize": 150,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Tomorrow: the elite soldiers who ended up more powerful than the sultan. Follow so you don't miss it.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "THE",
+     "JANISSARIES"
+    ],
+    "syncs": [
+     null,
+     null,
+     "soldiers"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "tech",
+ "titulo": "Dos naves acaban de separarse en Mercurio, a 200 millones de km 🚀",
+ "descripcion": "Agencia Espacial Europea, 10 de diciembre de 2026: la misión BepiColombo (ESA y JAXA) separó sus dos naves el 9 de diciembre a las 23:47 hora de Europa central, a 8.847 km de la superficie de Mercurio, controladas desde unos 200 millones de km. Lanzada el 20 de octubre de 2018. Es la primera misión con dos naves en Mercurio. La ciencia empieza en abril de 2027.",
+ "hashtags": "#espacio #mercurio #ciencia #ESA #astronomia #WhiteHole #reels",
+ "fuentes": [
+  "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+ ],
+ "fecha": "2026-12-17",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Esta semana, dos naves se separaron alrededor de Mercurio, el planeta más cercano al Sol. Y se controlaron desde la Tierra.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "noticia del espacio",
+    "word": "MERCURIO",
+    "sub": "dos naves, una misión",
+    "sub_sync": "naves",
+    "sync": "mercurio",
+    "color": "warm",
+    "size": 200
+   }
+  },
+  {
+   "texto": "La misión se llama BepiColombo, de las agencias espaciales de Europa y Japón. Despegó en dos mil dieciocho.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "EUROPA",
+     "value": "ESA",
+     "sub": "nave MPO",
+     "color": "blue",
+     "sync": "europa"
+    },
+    "right": {
+     "label": "JAPÓN",
+     "value": "JAXA",
+     "sub": "nave Mio",
+     "color": "warm",
+     "sync": "japón"
+    }
+   }
+  },
+  {
+   "texto": "Viajó más de ocho años. Y el nueve de diciembre, a las once y cuarenta y siete de la noche, las dos naves se soltaron.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "9 de diciembre de 2026",
+    "word": "23:47",
+    "sub": "hora de Europa central",
+    "sub_sync": "noche",
+    "sync": "nueve",
+    "color": "blue",
+    "size": 230
+   }
+  },
+  {
+   "texto": "Pasó a ocho mil ochocientos cuarenta y siete kilómetros de la superficie, y desde unos doscientos millones de kilómetros de distancia.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "distancia desde la Tierra",
+    "from": 0,
+    "to": 200,
+    "suffix": " M km",
+    "label": "controladas desde aquí",
+    "sync": "doscientos"
+   }
+  },
+  {
+   "texto": "Es la primera misión con dos naves en Mercurio. Y en abril de dos mil veintisiete empiezan a hacer ciencia.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "la ciencia empieza",
+    "word": "ABRIL 2027",
+    "sub": "primera misión doble en Mercurio",
+    "sub_sync": "primera",
+    "sync": "abril",
+    "color": "green",
+    "size": 190
+   }
+  },
+  {
+   "texto": "¿Sabías que había naves en Mercurio? Escribe SÍ o NO, y sígueme para más noticias del espacio.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿LO",
+     "SABÍAS?"
+    ],
+    "syncs": [
+     null,
+     "sabías"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

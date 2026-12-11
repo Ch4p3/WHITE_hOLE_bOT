@@ -1,0 +1,106 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "titulo": "Piernas más fuertes sin gimnasio: 2 ejercicios a una pierna 🦵",
+ "descripcion": "Distefano et al., JOSPT 2009: la sentadilla a una pierna y el peso muerto a una pierna activaron cerca del 59 % de la contracción máxima del glúteo mayor, más que muchos ejercicios a dos piernas. Haz de 2 a 3 series de 8 a 12 repeticiones por pierna, 2 o 3 veces por semana, como recomienda el Colegio Americano de Medicina del Deporte.",
+ "hashtags": "#piernas #gluteos #ejercicioencasa #fuerza #rutina #WhiteHole #reels",
+ "fuentes": [
+  "https://read.qxmd.com/read/19574661/gluteal-muscle-activation-during-common-therapeutic-exercises",
+  "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+ ],
+ "fecha": "2026-12-19",
+ "turno": "07:15",
+ "escenas": [
+  {
+   "texto": "¿Quieres piernas más fuertes sin ir al gimnasio? Entrénalas de a una.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "zancada",
+    "ritmo": 1.3,
+    "titulo": "PIERNAS FUERTES",
+    "sub": "sin gimnasio",
+    "sub_sync": "gimnasio",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "piernas"
+   }
+  },
+  {
+   "texto": "Uno: sentadilla a una pierna. Baja despacio, y si hace falta, apóyate en una silla.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.3,
+    "pastilla": "1 · 3 × 8 c/u",
+    "titulo": "SENTADILLA A UNA PIERNA",
+    "titulo_size": 86,
+    "sub": "con silla si hace falta",
+    "sub_sync": "silla",
+    "brillo": [
+     "piernas",
+     "gluteos"
+    ],
+    "brillo_sync": "sentadilla"
+   }
+  },
+  {
+   "texto": "Dos: peso muerto a una pierna. Inclínate hacia adelante con la espalda recta, y la otra pierna va hacia atrás.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "zancada",
+    "ritmo": 1.5,
+    "pastilla": "2 · 3 × 8 c/u",
+    "titulo": "PESO MUERTO A UNA PIERNA",
+    "titulo_size": 84,
+    "sub": "espalda recta",
+    "sub_sync": "recta",
+    "brillo": [
+     "gluteos",
+     "piernas"
+    ],
+    "brillo_sync": "muerto"
+   }
+  },
+  {
+   "texto": "En un estudio, los dos activaron cerca del cincuenta y nueve por ciento del glúteo mayor.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "activación del glúteo mayor",
+    "word": "59 %",
+    "sub": "en los dos ejercicios",
+    "sync": "cincuenta",
+    "color": "green",
+    "size": 230
+   }
+  },
+  {
+   "texto": "Haz de dos a tres series de ocho a doce por pierna, dos o tres veces por semana.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "feliz",
+    "titulo": "2–3 SERIES × 8–12",
+    "titulo_size": 96,
+    "sub": "2–3 veces por semana",
+    "sub_sync": "semana"
+   }
+  },
+  {
+   "texto": "¿Cuál te cuesta más? Escribe SENTADILLA o PESO MUERTO, y sígueme.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁL TE CUESTA?",
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme"
+   }
+  }
+ ]
+}

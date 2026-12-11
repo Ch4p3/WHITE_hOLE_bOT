@@ -1,0 +1,90 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "Magnificent 7, Inside",
+ "pilar": "dinero",
+ "titulo": "Inside Apple (3/3): $102 billion handed back to its owners 🍎 #shorts",
+ "descripcion": "Magnificent 7, Inside · Apple, part 3 of 3: where the cash goes. Fiscal 2026: share buybacks $86,390M and dividends $15,721M, about $102B in total, roughly 77% of net income ($132,175M). In October 2026 Apple's market value closed above $5 trillion; that number changes every day. Educational content, not financial advice.",
+ "hashtags": "#apple #iphone #stocks #business #money #shorts",
+ "fuentes": [
+  "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf",
+  "https://macrumors.com/2026/10/14/apple-5-trillion-close"
+ ],
+ "fecha": "2026-12-18",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Apple made one hundred thirty two billion dollars in profit in one year. What does it do with it? Part three of three.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "INSIDE APPLE · PART 3 OF 3",
+    "word": "$132.2B",
+    "sub": "profit. Now what?",
+    "sync": "profit",
+    "color": "green",
+    "size": 190
+   }
+  },
+  {
+   "texto": "Eighty six billion went to buying back its own shares. Fewer shares means each one owns a bigger slice of the company.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "share buybacks",
+    "word": "$86.4B",
+    "sub": "fewer shares out there",
+    "sub_sync": "slice",
+    "sync": "eighty",
+    "color": "blue",
+    "size": 200
+   }
+  },
+  {
+   "texto": "Almost sixteen billion more went out as dividends: cash paid straight to shareholders.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "dividends",
+    "word": "$15.7B",
+    "sub": "paid to shareholders",
+    "sub_sync": "shareholders",
+    "sync": "sixteen",
+    "color": "blue",
+    "size": 200
+   }
+  },
+  {
+   "texto": "All in, about one hundred two billion. That's seventy seven cents of every dollar it earned.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "returned to owners",
+    "from": 0,
+    "to": 77,
+    "suffix": "%",
+    "label": "of the year's profit",
+    "sync": "seventy"
+   }
+  },
+  {
+   "texto": "In October, Apple's market value passed five trillion dollars. That number moves every day, and this is education, not advice. Which company should I open up next? Comment it, and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "WHICH",
+     "COMPANY",
+     "IS NEXT?"
+    ],
+    "syncs": [
+     null,
+     "company",
+     "comment"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

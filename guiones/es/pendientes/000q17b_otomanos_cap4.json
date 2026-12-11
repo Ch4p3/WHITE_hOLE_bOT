@@ -1,0 +1,112 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo cayó el Imperio otomano",
+ "pilar": "historia",
+ "titulo": "Los soldados que mataron a su propio sultán 🗡️ (Cómo cayó el Imperio otomano 4/7)",
+ "descripcion": "Cómo cayó el Imperio otomano, capítulo 4 de 7: Los jenízaros. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y miniaturas de dominio público; fotos con su licencia indicada en pantalla).",
+ "hashtags": "#imperiootomano #historia #otomanos #economia #dinero #WhiteHole #reels",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Janissary",
+  "https://en.wikipedia.org/wiki/Auspicious_Incident"
+ ],
+ "fecha": "2026-12-17",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "Los jenízaros eran la infantería de élite del sultán. Al principio, niños reclutados en los Balcanes y entrenados desde pequeños.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Janissary Recruitment in the Balkans-Suleymanname.jpg",
+    "titulo": "LOS JENÍZAROS",
+    "titulo_sync": "jenízaros",
+    "chip": "reclutamiento de niños",
+    "chip_sync": "balcanes",
+    "chip_color": "warm",
+    "tsize": 130,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Eran pocos y cobraban sueldo fijo. En mil quinientos setenta y cuatro eran trece mil seiscientos. En mil seiscientos nueve, casi treinta y ocho mil.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1574",
+     "value": "13.599",
+     "color": "grey",
+     "sync": "trece"
+    },
+    "right": {
+     "label": "1609",
+     "value": "37.627",
+     "sub": "casi el triple",
+     "color": "warm",
+     "sync": "ocho"
+    }
+   }
+  },
+  {
+   "texto": "Más soldados, más sueldos. Y con la moneda perdiendo plata, el sueldo valía cada vez menos. La rabia crecía.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "más soldados + moneda floja",
+    "word": "RABIA",
+    "sub": "sueldos que valían menos",
+    "sync": "rabia",
+    "color": "warm",
+    "size": 220
+   }
+  },
+  {
+   "texto": "En mil seiscientos veintidós llegaron al extremo: mataron al sultán Osman el Segundo, que quería reformarlos.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Bremen, Staats- und Universitätsbibliothek, ms. Or. 9, fol. 34r.jpg",
+    "titulo": "1622",
+    "titulo_sync": "veintidós",
+    "chip": "mataron a Osman II",
+    "chip_sync": "osman",
+    "chip_color": "warm",
+    "tsize": 170,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Durante dos siglos más pusieron y quitaron sultanes. Hasta que el quince de junio de mil ochocientos veintiséis, el sultán los disolvió a cañonazos. Murieron unos cuatro mil.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "15 de junio de 1826",
+    "word": "FIN",
+    "sub": "unos 4.000 muertos",
+    "sub_sync": "cuatro",
+    "sync": "disolvió",
+    "color": "warm",
+    "size": 240
+   }
+  },
+  {
+   "texto": "Mañana: el imperio pide prestado a Europa, y ya no puede pagar. Sígueme para no perdértelo.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "LA",
+     "DEUDA"
+    ],
+    "syncs": [
+     null,
+     null,
+     "prestado"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

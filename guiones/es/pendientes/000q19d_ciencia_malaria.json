@@ -1,0 +1,113 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "tech",
+ "titulo": "La malaria mató a 634.000 personas en 2025, y 73 % eran niños pequeños 🦟",
+ "descripcion": "Organización Mundial de la Salud, informe mundial sobre la malaria, 9 de diciembre de 2026: en 2025 hubo unos 287 millones de casos y 634.000 muertes; unos 464.000 fueron niños menores de 5 años (73 %). La resistencia parcial a la artemisinina, el principal tratamiento, está confirmada o sospechada en 10 países de África (antes eran 8). Lo bueno: desde 2015, 13 países eliminaron la malaria, y las vacunas ya se aplican en 25 países.",
+ "hashtags": "#salud #malaria #ciencia #OMS #mosquitos #WhiteHole #reels",
+ "fuentes": [
+  "https://www.who.int/singapore/news/detail-global/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+  "https://www.who.int/publications/i/item/9789240127111"
+ ],
+ "fecha": "2026-12-19",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Un mosquito sigue siendo uno de los animales más mortales del mundo. La OMS acaba de dar las cifras de la malaria.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "informe mundial de la OMS",
+    "word": "MALARIA",
+    "sub": "las cifras de 2025",
+    "sub_sync": "cifras",
+    "sync": "malaria",
+    "color": "warm",
+    "size": 210
+   }
+  },
+  {
+   "texto": "En dos mil veinticinco hubo unos doscientos ochenta y siete millones de casos, y seiscientas treinta y cuatro mil muertes.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "muertes por malaria en 2025",
+    "from": 0,
+    "to": 634000,
+    "label": "287 millones de casos",
+    "sync": "seiscientas"
+   }
+  },
+  {
+   "texto": "Setenta y tres por ciento de los que murieron eran niños menores de cinco años.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "de las muertes",
+    "word": "73 %",
+    "sub": "niños menores de 5 años",
+    "sync": "setenta",
+    "color": "warm",
+    "size": 240
+   }
+  },
+  {
+   "texto": "Y hay una mala noticia: en diez países de África, el parásito ya resiste en parte al medicamento principal. Antes eran ocho.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ANTES",
+     "value": "8",
+     "sub": "países",
+     "color": "grey",
+     "sync": "ocho"
+    },
+    "right": {
+     "label": "AHORA",
+     "value": "10",
+     "sub": "países",
+     "color": "warm",
+     "sync": "diez"
+    }
+   }
+  },
+  {
+   "texto": "Pero también hay buenas: desde dos mil quince, trece países eliminaron la malaria, y las vacunas ya se aplican en veinticinco países.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ELIMINADA",
+     "value": "13",
+     "sub": "países desde 2015",
+     "color": "green",
+     "sync": "trece"
+    },
+    "right": {
+     "label": "VACUNAS",
+     "value": "25",
+     "sub": "países",
+     "color": "green",
+     "sync": "veinticinco"
+    }
+   }
+  },
+  {
+   "texto": "¿En tu país hay malaria? Escribe tu país en los comentarios, y sígueme para más ciencia.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿Y EN",
+     "TU PAÍS?"
+    ],
+    "syncs": [
+     null,
+     "país"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

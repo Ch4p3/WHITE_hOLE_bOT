@@ -1,0 +1,112 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How the Ottoman Empire Fell",
+ "pilar": "historia",
+ "titulo": "The Ottoman coin lost 44% of its silver in one year 🪙 (How the Ottoman Empire Fell 2/7) #shorts",
+ "descripcion": "How the Ottoman Empire Fell, episode 2 of 7: The coin that shrank. A new episode every day. Images: Wikimedia Commons (public-domain paintings and miniatures; photos with their license shown on screen).",
+ "hashtags": "#ottomanempire #history #ottomans #economics #money #shorts",
+ "fuentes": [
+  "https://ata.bogazici.edu.tr/sites/ata.boun.edu.tr/files/faculty/sevket.pamuk/pamuk_price_revolution.pdf",
+  "https://en.wikipedia.org/wiki/Beylerbeyi_event"
+ ],
+ "fecha": "2026-12-15",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "The empire's money was the akçe, a small silver coin. Its value depended on how much silver it held.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Medieval coin, silver akce (FindID 950004).jpg",
+    "titulo": "THE AKÇE",
+    "titulo_sync": "akçe",
+    "chip": "akçe of Mehmed II",
+    "chip_sync": "silver",
+    "chip_color": "blue",
+    "tsize": 150,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "But wars were expensive. So in fifteen eighty five, the government cut the silver in every coin.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "1585–1586",
+    "word": "THE TRICK",
+    "sub": "less silver per coin",
+    "sub_sync": "silver",
+    "sync": "cut",
+    "color": "warm",
+    "size": 200
+   }
+  },
+  {
+   "texto": "Each akçe went from point six one grams of silver to point three four. Forty four percent gone.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "BEFORE",
+     "value": "0.61 g",
+     "color": "grey",
+     "sync": "six"
+    },
+    "right": {
+     "label": "AFTER",
+     "value": "0.34 g",
+     "sub": "−44% silver",
+     "color": "warm",
+     "sync": "three"
+    }
+   }
+  },
+  {
+   "texto": "Meanwhile, silver from the Americas was feeding rising prices across Europe. Bread and cloth got pricier.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "silver from the Americas",
+    "word": "PRICES ↑",
+    "sub": "inflation sped up",
+    "sync": "prices",
+    "color": "warm",
+    "size": 200
+   }
+  },
+  {
+   "texto": "The elite soldiers were paid in those weak coins. In fifteen eighty nine, they revolted in the capital.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Bremen, Staats- und Universitätsbibliothek, ms. Or. 9, fol. 34r.jpg",
+    "titulo": "REVOLT OF 1589",
+    "titulo_sync": "eighty",
+    "chip": "Janissaries, 16th century",
+    "chip_sync": "soldiers",
+    "chip_color": "warm",
+    "tsize": 120,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Tomorrow: the Portuguese ship that rerouted the world. Follow so you don't miss it.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "THE SEA",
+     "ROUTE"
+    ],
+    "syncs": [
+     null,
+     null,
+     "ship"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

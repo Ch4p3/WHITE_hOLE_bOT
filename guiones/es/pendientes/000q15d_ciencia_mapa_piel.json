@@ -1,0 +1,104 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "tech",
+ "titulo": "Un mapa de 3,7 millones de células podría explicar por qué vuelven el eccema y la psoriasis 🔬",
+ "descripcion": "Wellcome Sanger Institute, 10 de diciembre de 2026 (revista Nature Medicine): un atlas de 3,7 millones de células de piel sana e inflamada, de más de 100 muestras. Con inteligencia artificial encontraron 26 «nichos» (pequeños ambientes) en la piel; dos eran nuevos, como uno con células T de memoria junto a las glándulas de grasa. Los autores proponen que estos nichos funcionarían como «bancos de memoria» que explicarían por qué el eccema y la psoriasis vuelven en los mismos lugares. Es una hipótesis que falta comprobar.",
+ "hashtags": "#ciencia #salud #piel #eccema #psoriasis #inteligenciaartificial #WhiteHole #reels",
+ "fuentes": [
+  "https://www.sanger.ac.uk/news_item/new-skin-map-could-hold-the-key-to-curative-eczema-and-psoriasis-treatments/",
+  "https://www.nature.com/articles/s41591-026-04738-3"
+ ],
+ "fecha": "2026-12-15",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "¿Por qué el eccema y la psoriasis vuelven justo en el mismo lugar? Un mapa nuevo de la piel podría tener la respuesta.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "noticia de ciencia",
+    "word": "¿POR QUÉ VUELVEN?",
+    "sub": "eccema y psoriasis",
+    "sub_sync": "psoriasis",
+    "sync": "vuelven",
+    "color": "warm",
+    "size": 150
+   }
+  },
+  {
+   "texto": "Científicos del Instituto Sanger mapearon tres coma siete millones de células de piel sana e inflamada.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "células mapeadas",
+    "from": 0,
+    "to": 3.7,
+    "decimals": 1,
+    "suffix": " M",
+    "label": "de piel sana e inflamada",
+    "sync": "tres"
+   }
+  },
+  {
+   "texto": "Con inteligencia artificial encontraron veintiséis nichos: pequeños barrios de células dentro de la piel. Dos eran nuevos.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "barrios de células",
+    "word": "26 NICHOS",
+    "sub": "2 nunca vistos",
+    "sub_sync": "nuevos",
+    "sync": "veintiséis",
+    "color": "blue",
+    "size": 200
+   }
+  },
+  {
+   "texto": "Uno guarda células de defensa con memoria junto a las glándulas de grasa. Los autores creen que funcionan como un banco de memoria de la enfermedad.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "la idea de los autores",
+    "word": "BANCO DE MEMORIA",
+    "sub": "células que recuerdan",
+    "sub_sync": "memoria",
+    "sync": "glándulas",
+    "color": "warm",
+    "size": 150
+   }
+  },
+  {
+   "texto": "Ojo: eso todavía es una hipótesis. Si se confirma, los tratamientos podrían apuntar a esas células para que la piel no vuelva a inflamarse.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "falta comprobarlo",
+    "word": "HIPÓTESIS",
+    "sub": "futuros tratamientos",
+    "sub_sync": "tratamientos",
+    "sync": "hipótesis",
+    "color": "grey",
+    "size": 190
+   }
+  },
+  {
+   "texto": "¿Tú o alguien cercano tiene eccema o psoriasis? Escribe SÍ o NO, y sígueme para más ciencia.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿TE",
+     "PASA",
+     "A TI?"
+    ],
+    "syncs": [
+     null,
+     "eccema",
+     "alguien"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

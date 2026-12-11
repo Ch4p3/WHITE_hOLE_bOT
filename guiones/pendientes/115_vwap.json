@@ -11,6 +11,8 @@
  "fuentes": [
   "https://www.investopedia.com/terms/v/vwap.asp"
  ],
+ "fecha": "2026-12-20",
+ "turno": "19:15",
  "escenas": [
   {
    "texto": "Big funds have a secret yardstick for a good price. It's called VWAP.",
@@ -120,5 +122,6 @@
     "button_sync": "comment"
    }
   }
- ]
+ ],
+ "pilar": "dinero"
 }

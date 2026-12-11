@@ -6,13 +6,17 @@
   "lang": "es",
   "velocidad": 1.05
  },
+ "pilar": "dinero",
  "titulo": "Las recompensas de tu tarjeta las pagan en parte quienes usan efectivo 💸",
- "descripcion": "Las tiendas pagan comisiones de intercambio por cada venta con tarjeta (alrededor del 2 % en Estados Unidos para crédito, con tope del 0,3 % en la Unión Europea) y las incluyen en sus precios. El video completo está en la página de White Hole.",
+ "descripcion": "En Estados Unidos, las tiendas pagan una comisión entre bancos (de intercambio) de alrededor de 2 a 2,5 % por cada compra con tarjeta de crédito, y la incluyen en sus precios. Un estudio del Banco de la Reserva Federal de Boston (2010) estimó con un modelo que cada hogar que paga en efectivo transfiere en promedio unos 149 dólares al año a quienes pagan con tarjeta. En la Unión Europea, el Reglamento 2015/751 limita esa comisión entre bancos al 0,3 % en tarjetas de crédito de consumo. Contenido educativo, no es consejo financiero.",
  "hashtags": "#tarjetadecrédito #dinero #economía #finanzas #WhiteHole #reels",
  "fuentes": [
-  "https://www.adyen.com/en_AU/knowledge-hub/interchange-fees-explained",
-  "https://www.eubusiness.com/focus/card-fees"
+  "https://www.bostonfed.org/publications/public-policy-discussion-paper/2010/who-gains-and-who-loses-from-credit-card-payments-theory-and-calibrations.aspx",
+  "https://eur-lex.europa.eu/eli/reg/2015/751/oj/eng",
+  "https://www.adyen.com/en_AU/knowledge-hub/interchange-fees-explained"
  ],
+ "fecha": "2026-12-20",
+ "turno": "19:15",
  "escenas": [
   {
    "texto": "En Estados Unidos, las recompensas de tu tarjeta de crédito las pagan, en parte, quienes pagan en efectivo.",
@@ -32,14 +36,16 @@
    }
   },
   {
-   "texto": "Cada vez que pasas la tarjeta, la tienda le paga una comisión a tu banco. En Estados Unidos, el promedio es de alrededor del dos por ciento en tarjetas de crédito.",
+   "texto": "Cada vez que pasas la tarjeta, la tienda paga una comisión que va a los bancos. En Estados Unidos, en tarjetas de crédito, suele estar entre el dos y el dos coma cinco por ciento.",
    "visual": {
-    "tipo": "counter",
-    "pre": "la tienda le paga a tu banco",
-    "to": 2,
-    "suffix": " %",
-    "label": "comisión promedio de crédito en EE. UU.",
-    "sync": "promedio"
+    "tipo": "bigword",
+    "pre": "la tienda paga por cada compra",
+    "word": "2–2,5 %",
+    "sub": "comisión entre bancos, crédito EE. UU.",
+    "sync": "comisión",
+    "sub_sync": "cinco",
+    "color": "warm",
+    "size": 210
    }
   },
   {
@@ -53,36 +59,49 @@
    }
   },
   {
-   "texto": "En Europa, esa comisión tiene un tope del cero coma tres por ciento, y las recompensas son mucho más pequeñas.",
+   "texto": "Un estudio de la Reserva Federal de Boston calculó con un modelo que cada hogar que paga en efectivo le transfiere unos ciento cuarenta y nueve dólares al año a los que usan tarjeta.",
    "visual": {
-    "tipo": "bars",
-    "items": [
-     {
-      "label": "Crédito EE. UU. (sin tope)",
-      "value": 2,
-      "value_text": "~2 %",
-      "color": "warm",
-      "sync": "europa"
-     },
-     {
-      "label": "Crédito UE (con tope)",
-      "value": 0.3,
-      "value_text": "0,3 %",
-      "sync": "tope"
-     }
-    ]
+    "tipo": "counter",
+    "pre": "cada hogar que paga en efectivo",
+    "from": 0,
+    "to": 149,
+    "prefix": "$",
+    "label": "al año, para quienes usan tarjeta",
+    "note": "estimación de la Fed de Boston, 2010",
+    "sync": "ciento"
    }
   },
   {
-   "texto": "¿Tú pagas casi siempre con tarjeta o en efectivo? Comenta TARJETA o EFECTIVO.",
+   "texto": "En Europa, la ley pone un tope: esa comisión entre bancos no puede pasar del cero coma tres por ciento en tarjetas de crédito personales. Por eso allá las recompensas son mucho más pequeñas.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "EE. UU.",
+     "value": "2–2,5 %",
+     "sub": "crédito, sin tope",
+     "color": "warm",
+     "sync": "europa"
+    },
+    "right": {
+     "label": "EUROPA",
+     "value": "0,3 %",
+     "sub": "tope por ley",
+     "color": "blue",
+     "sync": "tope"
+    }
+   }
+  },
+  {
+   "texto": "¿Tú pagas casi siempre con tarjeta o en efectivo? Comenta TARJETA o EFECTIVO, y sígueme para más.",
    "visual": {
     "tipo": "outro",
     "lines": [
-     "TU RESPUESTA,",
-     "EN LOS",
-     "COMENTARIOS"
+     "¿TARJETA",
+     "O",
+     "EFECTIVO?"
     ],
     "colors": [
+     "white",
      "white",
      "blue"
     ],
@@ -91,8 +110,8 @@
      null,
      "comenta"
     ],
-    "button": "COMENTA",
-    "button_sync": "comenta"
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
    }
   }
  ]

@@ -1,0 +1,88 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "titulo": "¿Cuánta proteína necesitas para ganar músculo? 🥚",
+ "descripcion": "Morton et al., British Journal of Sports Medicine 2018: análisis de 49 ensayos con 1.863 personas que entrenaban fuerza. Comer más proteína ayudó a ganar músculo, pero el beneficio dejó de crecer cerca de 1,6 gramos por kilo de peso al día (el rango llega hasta 2,2). Ejemplo: 70 kg × 1,6 ≈ 112 g al día. Si tienes enfermedad de los riñones, consulta a tu médico antes de subir la proteína.",
+ "hashtags": "#proteina #musculo #gimnasio #nutricion #fuerza #WhiteHole #reels",
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+ ],
+ "fecha": "2026-12-17",
+ "turno": "10:15",
+ "escenas": [
+  {
+   "texto": "¿Cuánta proteína necesitas para ganar músculo? Hay un número, y no es tanto como crees.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "¿CUÁNTA PROTEÍNA?",
+    "sub": "para ganar músculo",
+    "sub_sync": "músculo"
+   }
+  },
+  {
+   "texto": "Un análisis juntó cuarenta y nueve ensayos con casi mil novecientas personas que hacían pesas.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "49 ENSAYOS",
+    "sub": "1.863 personas",
+    "sub_sync": "novecientas",
+    "brillo": [
+     "brazos"
+    ],
+    "brillo_sync": "pesas"
+   }
+  },
+  {
+   "texto": "La proteína ayudó, pero el beneficio dejó de subir cerca de uno coma seis gramos por kilo al día.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "donde se aplana el beneficio",
+    "word": "1,6 g/kg",
+    "sub": "al día (rango hasta 2,2)",
+    "sync": "seis",
+    "color": "green",
+    "size": 200
+   }
+  },
+  {
+   "texto": "Si pesas setenta kilos, son unos ciento doce gramos al día, repartidos en tus comidas.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "si pesas 70 kg",
+    "from": 0,
+    "to": 112,
+    "suffix": " g",
+    "label": "de proteína al día",
+    "sync": "doce"
+   }
+  },
+  {
+   "texto": "Más que eso no te dio más músculo en estos estudios. Y si tienes problemas de riñón, pregúntale a tu médico.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "MÁS NO ES MEJOR",
+    "sub": "en estos estudios",
+    "sub_sync": "estudios"
+   }
+  },
+  {
+   "texto": "¿Cuánta proteína comes al día? Escríbelo, y sígueme para más.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTA COMES?",
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme"
+   }
+  }
+ ]
+}

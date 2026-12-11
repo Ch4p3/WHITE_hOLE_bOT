@@ -1,0 +1,98 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "titulo": "¿Qué ejercicio hacer si quieres más resistencia? 🫁",
+ "descripcion": "Recomendación de la Organización Mundial de la Salud para adultos: entre 150 y 300 minutos a la semana de actividad aeróbica moderada (caminar rápido, bici suave, bailar), o entre 75 y 150 minutos de actividad intensa (trotar, nadar rápido, subir escaleras), más ejercicios de fuerza al menos 2 días por semana. Moderada = te cuesta un poco hablar; intensa = solo puedes decir pocas palabras.",
+ "hashtags": "#resistencia #cardio #ejercicio #salud #OMS #WhiteHole #reels",
+ "fuentes": [
+  "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity"
+ ],
+ "fecha": "2026-12-15",
+ "turno": "16:15",
+ "escenas": [
+  {
+   "texto": "¿Te cansas rápido subiendo escaleras? La resistencia se entrena, y la Organización Mundial de la Salud dice cuánto.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "escalon",
+    "ritmo": 1.1,
+    "sudor": true,
+    "titulo": "MÁS RESISTENCIA",
+    "sub": "lo que dice la OMS",
+    "sub_sync": "salud"
+   }
+  },
+  {
+   "texto": "Opción uno: de ciento cincuenta a trescientos minutos a la semana de algo moderado. Caminar rápido, bici suave o bailar.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "ritmo": 1.4,
+    "pastilla": "OPCIÓN 1",
+    "titulo": "150–300 MIN",
+    "sub": "moderado, por semana",
+    "sub_sync": "moderado"
+   }
+  },
+  {
+   "texto": "Opción dos: de setenta y cinco a ciento cincuenta minutos de algo intenso. Trotar, nadar rápido o subir escaleras.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "ritmo": 0.8,
+    "sudor": true,
+    "pastilla": "OPCIÓN 2",
+    "titulo": "75–150 MIN",
+    "sub": "intenso, por semana",
+    "sub_sync": "intenso",
+    "brillo": [
+     "pecho"
+    ],
+    "brillo_sync": "trotar"
+   }
+  },
+  {
+   "texto": "¿Cómo sabes si es moderado? Te cuesta un poco hablar. Si solo puedes decir pocas palabras, ya es intenso.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "LA PRUEBA DE HABLAR",
+    "titulo_size": 96,
+    "sub": "moderado: hablas con esfuerzo",
+    "sub_sync": "hablar"
+   }
+  },
+  {
+   "texto": "Y suma fuerza al menos dos días por semana. Unos músculos más fuertes también te cansan menos.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "cara": "feliz",
+    "titulo": "+ FUERZA 2 DÍAS",
+    "sub": "a la semana",
+    "sub_sync": "semana",
+    "brillo": [
+     "brazos",
+     "piernas"
+    ],
+    "brillo_sync": "fuerza"
+   }
+  },
+  {
+   "texto": "¿Tú cuántos minutos haces a la semana? Escríbelo, y sígueme para armar tu rutina.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTOS MINUTOS?",
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme"
+   }
+  }
+ ]
+}

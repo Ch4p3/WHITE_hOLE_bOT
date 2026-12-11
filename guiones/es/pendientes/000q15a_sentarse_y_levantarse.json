@@ -1,0 +1,91 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "titulo": "¿Te levantas del piso sin manos? La prueba que predice cuánto vives 🪑",
+ "descripcion": "Brito et al., European Journal of Preventive Cardiology 2012: 2.002 adultos de 51 a 80 años hicieron la prueba de sentarse y levantarse del piso (se empieza con 10 puntos y se resta 1 por cada apoyo de manos, rodillas o antebrazos). En unos 6 años, los de puntaje más bajo tuvieron de 5 a 6 veces más riesgo de morir que los de puntaje más alto, y cada punto más se asoció con 21 % menos riesgo. Estudio de observación. Si tienes dolor de rodilla o cadera, hazla con cuidado o no la hagas.",
+ "hashtags": "#salud #longevidad #movilidad #ejercicio #quepasasi #WhiteHole #reels",
+ "fuentes": [
+  "https://escardio.org/The-ESC/Press-Office/Press-releases/Ability-to-sit-and-rise-from-the-floor-is-closely-correlated-with-all-cause-mort",
+  "https://journals.sagepub.com/doi/abs/10.1177/2047487312471759"
+ ],
+ "fecha": "2026-12-15",
+ "turno": "10:15",
+ "escenas": [
+  {
+   "texto": "Siéntate en el piso y vuelve a pararte sin usar las manos. Parece fácil, pero dice mucho de tu salud.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.4,
+    "titulo": "¿SIN MANOS?",
+    "sub": "siéntate y levántate",
+    "sub_sync": "pararte"
+   }
+  },
+  {
+   "texto": "Empiezas con diez puntos. Cada vez que te apoyas en una mano o una rodilla, pierdes uno.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "pastilla": "10 PUNTOS",
+    "titulo": "−1 POR CADA APOYO",
+    "titulo_size": 96,
+    "sub": "mano, rodilla o antebrazo",
+    "sub_sync": "rodilla"
+   }
+  },
+  {
+   "texto": "Se la hicieron a más de dos mil adultos de cincuenta y uno a ochenta años.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "2.002 ADULTOS",
+    "sub": "de 51 a 80 años",
+    "sub_sync": "ochenta"
+   }
+  },
+  {
+   "texto": "Los de puntaje más bajo tuvieron de cinco a seis veces más riesgo de morir en unos seis años. Y cada punto extra se asoció con veintiún por ciento menos riesgo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "sorprendido",
+    "titulo": "5 A 6 VECES MÁS",
+    "titulo_color": "warm",
+    "sub": "cada punto: −21 %",
+    "sub_sync": "veintiún"
+   }
+  },
+  {
+   "texto": "Es un estudio de observación, y si te duele la rodilla, hazla con cuidado. Lo que se entrena es la fuerza de piernas y la movilidad.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "cara": "feliz",
+    "titulo": "SE ENTRENA",
+    "sub": "fuerza de piernas + movilidad",
+    "sub_sync": "movilidad",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "piernas"
+   }
+  },
+  {
+   "texto": "¿Cuántos puntos sacaste? Escríbelo aquí, y sígueme para más pruebas.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁNTOS PUNTOS?",
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme"
+   }
+  }
+ ]
+}

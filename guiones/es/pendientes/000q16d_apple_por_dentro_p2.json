@@ -1,0 +1,116 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Las 7 magníficas por dentro",
+ "pilar": "dinero",
+ "titulo": "Apple por dentro (2/3): el negocio que le deja 76,2 % de margen 🍎",
+ "descripcion": "Las 7 magníficas por dentro · Apple, parte 2 de 3: los servicios. Año fiscal 2026 de Apple: margen bruto de servicios 76,2 % frente a 39,3 % en productos. Los servicios son cerca del 26 % de las ventas, pero cerca del 40 % de la ganancia bruta. En el juicio contra Google, el Departamento de Justicia de EE. UU. dijo que Google le pagó a Apple unos $20.000 millones en 2022 por ser el buscador de Safari. Contenido educativo, no es consejo financiero.",
+ "hashtags": "#apple #iphone #bolsa #empresas #economia #WhiteHole #reels",
+ "fuentes": [
+  "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf",
+  "https://www.justice.gov/atr/media/1384216/dl"
+ ],
+ "fecha": "2026-12-16",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Apple gana mucho más con sus servicios que con sus teléfonos. Mira la diferencia. Parte dos de tres.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "APPLE POR DENTRO · PARTE 2 DE 3",
+    "word": "SERVICIOS",
+    "sub": "el negocio escondido",
+    "sync": "servicios",
+    "color": "green",
+    "size": 180
+   }
+  },
+  {
+   "texto": "De cada cien dólares que vende en productos, le quedan treinta y nueve después de fabricarlos. En servicios, le quedan setenta y seis.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "PRODUCTOS",
+     "value": "39,3 %",
+     "sub": "margen bruto",
+     "color": "blue",
+     "sync": "treinta"
+    },
+    "right": {
+     "label": "SERVICIOS",
+     "value": "76,2 %",
+     "sub": "margen bruto",
+     "color": "green",
+     "sync": "setenta"
+    }
+   }
+  },
+  {
+   "texto": "Por eso, los servicios son solo una cuarta parte de las ventas, pero casi el cuarenta por ciento de la ganancia bruta.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "VENTAS",
+     "value": "≈ 26 %",
+     "color": "grey",
+     "sync": "cuarta"
+    },
+    "right": {
+     "label": "GANANCIA BRUTA",
+     "value": "≈ 40 %",
+     "color": "green",
+     "sync": "cuarenta"
+    }
+   }
+  },
+  {
+   "texto": "¿Y qué hay dentro? La App Store, iCloud, Apple Music, Apple Pay. Y un pago enorme de Google.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "dentro de servicios",
+    "word": "+ GOOGLE",
+    "sub": "App Store · iCloud · Pay",
+    "sub_sync": "icloud",
+    "sync": "google",
+    "color": "warm",
+    "size": 200
+   }
+  },
+  {
+   "texto": "Según el gobierno de Estados Unidos, Google le pagó a Apple unos veinte mil millones de dólares en dos mil veintidós por ser el buscador de Safari.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Google → Apple (2022)",
+    "word": "≈ $20.000 M",
+    "sub": "por ser el buscador de Safari",
+    "sub_sync": "safari",
+    "sync": "veinte",
+    "color": "warm",
+    "size": 170
+   }
+  },
+  {
+   "texto": "En la parte tres: qué hace Apple con tanta plata. ¿Cuántas suscripciones de Apple pagas? Escribe el número, y síguenos.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PARTE 3:",
+     "¿QUÉ HACE",
+     "CON LA PLATA?"
+    ],
+    "syncs": [
+     null,
+     "hace",
+     "plata"
+    ],
+    "button": "SÍGUENOS",
+    "button_sync": "síguenos"
+   }
+  }
+ ]
+}

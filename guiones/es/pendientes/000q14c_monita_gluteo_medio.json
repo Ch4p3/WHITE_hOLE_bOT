@@ -1,0 +1,107 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Rutinas",
+ "pilar": "cuerpo",
+ "titulo": "El glúteo que casi nadie entrena 🍑 (y 3 ejercicios para él)",
+ "descripcion": "Distefano et al., JOSPT 2009: midieron la activación del glúteo medio en 21 personas. La abducción de cadera acostada de lado llegó a 81 % de la contracción máxima; la sentadilla a una pierna, 64 %; la caminata lateral con banda, 61 %. El glúteo medio ayuda a estabilizar la cadera al caminar y al apoyarte en un pie. Haz 3 series de 12 por lado, 2 o 3 veces por semana. Guárdala y escribe HECHO 👇",
+ "hashtags": "#gluteos #gluteomedio #rutina #ejercicioencasa #cadera #WhiteHole #reels",
+ "fuentes": [
+  "https://read.qxmd.com/read/19574661/gluteal-muscle-activation-during-common-therapeutic-exercises",
+  "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+ ],
+ "fecha": "2026-12-14",
+ "turno": "16:15",
+ "escenas": [
+  {
+   "texto": "Hay un glúteo que casi nadie entrena: el glúteo medio. Está a los lados de la cadera.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "pastilla": "GLÚTEO MEDIO",
+    "titulo": "EL GLÚTEO OLVIDADO",
+    "sub": "a los lados de la cadera",
+    "sub_sync": "cadera",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Te sostiene la cadera cada vez que das un paso o te apoyas en un pie.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "ritmo": 1.2,
+    "titulo": "ESTABILIZA LA CADERA",
+    "titulo_size": 92,
+    "sub": "en cada paso",
+    "sub_sync": "paso",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Uno: acostada de lado, sube la pierna de arriba. En un estudio activó el ochenta y uno por ciento del músculo.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "pastilla": "1 · 3 × 12 c/u",
+    "titulo": "ABDUCCIÓN DE LADO",
+    "sub": "81 % de activación",
+    "sub_sync": "ochenta",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Dos: sentadilla a una pierna, despacio y apoyada en una silla si lo necesitas.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.2,
+    "pastilla": "2 · 3 × 8 c/u",
+    "titulo": "SENTADILLA A UNA PIERNA",
+    "titulo_size": 86,
+    "sub": "64 %",
+    "sub_sync": "silla",
+    "brillo": [
+     "gluteos",
+     "piernas"
+    ],
+    "brillo_sync": "sentadilla",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Tres: pasos de lado con una banda en las rodillas. Doce pasos a cada lado.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "ritmo": 1.0,
+    "pastilla": "3 · 3 × 12 c/u",
+    "titulo": "PASOS DE LADO",
+    "sub": "61 % · con banda",
+    "sub_sync": "banda",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "pasos",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Hazla dos o tres veces por semana. ¿Cuál te costó más? Escribe uno, dos o tres, y sígueme.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿CUÁL TE COSTÓ MÁS?",
+    "titulo_size": 92,
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme",
+    "personaje": "monita"
+   }
+  }
+ ]
+}

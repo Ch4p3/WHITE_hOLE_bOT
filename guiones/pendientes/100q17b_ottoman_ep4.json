@@ -1,0 +1,100 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How the Ottoman Empire Fell",
+ "pilar": "historia",
+ "titulo": "The soldiers who killed their own sultan 🗡️ (How the Ottoman Empire Fell 4/7) #shorts",
+ "descripcion": "How the Ottoman Empire Fell, episode 4 of 7: The Janissaries. A new episode every day. Images: Wikimedia Commons (public-domain paintings and miniatures; photos with their license shown on screen).",
+ "hashtags": "#ottomanempire #history #ottomans #economics #money #shorts",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Janissary",
+  "https://en.wikipedia.org/wiki/Auspicious_Incident"
+ ],
+ "fecha": "2026-12-17",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "The Janissaries were the sultan's elite infantry. Boys recruited in the Balkans and trained from childhood.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Janissary Recruitment in the Balkans-Suleymanname.jpg",
+    "titulo": "THE JANISSARIES",
+    "titulo_sync": "janissaries",
+    "chip": "recruiting boys, Süleymanname",
+    "chip_sync": "balkans",
+    "chip_color": "warm",
+    "tsize": 130,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "In fifteen seventy four there were about thirteen thousand six hundred. By sixteen oh nine, almost thirty eight thousand. All on salary.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1574",
+     "value": "13,599",
+     "color": "grey",
+     "sync": "thirteen"
+    },
+    "right": {
+     "label": "1609",
+     "value": "37,627",
+     "sub": "almost triple",
+     "color": "warm",
+     "sync": "eight"
+    }
+   }
+  },
+  {
+   "texto": "And with the coin losing silver, that salary bought less and less. In sixteen twenty two, they killed Sultan Osman the Second, who wanted to reform them.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Bremen, Staats- und Universitätsbibliothek, ms. Or. 9, fol. 34r.jpg",
+    "titulo": "1622",
+    "titulo_sync": "twenty",
+    "chip": "they killed Osman II",
+    "chip_sync": "osman",
+    "chip_color": "warm",
+    "tsize": 170,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "For two more centuries they made and unmade sultans. Until June fifteenth, eighteen twenty six, when the sultan crushed them. About four thousand died.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "June 15, 1826",
+    "word": "THE END",
+    "sub": "about 4,000 dead",
+    "sub_sync": "four",
+    "sync": "crushed",
+    "color": "warm",
+    "size": 220
+   }
+  },
+  {
+   "texto": "Tomorrow: the empire borrows from Europe, and can't pay. Follow so you don't miss it.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "THE",
+     "DEBT"
+    ],
+    "syncs": [
+     null,
+     null,
+     "borrows"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "titulo": "¿Pesas ligeras o pesadas para crecer músculo? 🏋️",
+ "descripcion": "Schoenfeld et al., Journal of Strength and Conditioning Research 2017: revisión de 21 estudios. Con cargas ligeras (más de 15 repeticiones) o pesadas (menos de 8), el aumento de masa muscular fue parecido cuando las series se llevaban cerca del fallo. Para la fuerza máxima, las cargas pesadas dieron más resultado.",
+ "hashtags": "#pesas #musculo #gimnasio #hipertrofia #fuerza #WhiteHole #reels",
+ "fuentes": [
+  "https://www.pubmed.gov/28834797/"
+ ],
+ "fecha": "2026-12-16",
+ "turno": "16:15",
+ "escenas": [
+  {
+   "texto": "¿Para crecer músculo necesitas cargar mucho peso? La respuesta te va a gustar.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "¿LIGERO O PESADO?",
+    "sub": "para crecer músculo",
+    "sub_sync": "músculo",
+    "brillo": [
+     "brazos"
+    ],
+    "brillo_sync": "peso"
+   }
+  },
+  {
+   "texto": "Una revisión juntó veintiún estudios que compararon pesas ligeras con pesas pesadas.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "21 ESTUDIOS",
+    "sub": "ligero vs. pesado",
+    "sub_sync": "ligeras"
+   }
+  },
+  {
+   "texto": "Para el tamaño del músculo, dio casi igual. Siempre que cada serie llegue cerca de no poder más.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "LIGERO",
+     "value": "≈",
+     "sub": "+15 repeticiones",
+     "color": "blue",
+     "sync": "tamaño"
+    },
+    "right": {
+     "label": "PESADO",
+     "value": "≈",
+     "sub": "menos de 8",
+     "color": "blue",
+     "sync": "igual"
+    }
+   }
+  },
+  {
+   "texto": "Pero para la fuerza máxima, ganó lo pesado.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "LIGERO",
+     "value": "−",
+     "sub": "fuerza máxima",
+     "color": "grey",
+     "sync": "fuerza"
+    },
+    "right": {
+     "label": "PESADO",
+     "value": "+",
+     "sub": "fuerza máxima",
+     "color": "green",
+     "sync": "pesado"
+    }
+   }
+  },
+  {
+   "texto": "Entonces, si entrenas en casa con poco peso, sí puedes crecer. La clave es acercarte al cansancio de verdad.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "ritmo": 1.0,
+    "sudor": true,
+    "titulo": "LA CLAVE: CERCA DEL FALLO",
+    "titulo_size": 84,
+    "sub": "no el peso",
+    "sub_sync": "cansancio",
+    "brillo": [
+     "pecho",
+     "brazos"
+    ],
+    "brillo_sync": "crecer"
+   }
+  },
+  {
+   "texto": "¿Tú entrenas con poco o mucho peso? Escribe POCO o MUCHO, y sígueme.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿POCO O MUCHO?",
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme"
+   }
+  }
+ ]
+}

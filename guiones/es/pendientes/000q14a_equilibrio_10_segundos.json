@@ -1,0 +1,88 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "titulo": "¿Aguantas 10 segundos en un pie? Un estudio lo ligó a 84 % más riesgo 🦩",
+ "descripcion": "Araújo et al., British Journal of Sports Medicine 2022: 1.702 personas de 51 a 75 años en Brasil. Cerca de 1 de cada 5 no logró sostenerse 10 segundos en un pie. En unos 7 años de seguimiento, no lograrlo se asoció con 84 % más riesgo de morir por cualquier causa, ya ajustado por edad, sexo y otras enfermedades. Es un estudio de observación: muestra una relación, no prueba que el equilibrio sea la causa.",
+ "hashtags": "#equilibrio #salud #longevidad #ejercicio #quepasasi #WhiteHole #reels",
+ "fuentes": [
+  "https://bjsm.bmj.com/content/early/2022/05/15/bjsports-2021-105360"
+ ],
+ "fecha": "2026-12-14",
+ "turno": "10:15",
+ "escenas": [
+  {
+   "texto": "Haz esta prueba ahora: párate en un solo pie durante diez segundos. Sin agarrarte de nada.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "pastilla": "PRUEBA DE 10 s",
+    "titulo": "¿AGUANTAS EN UN PIE?",
+    "sub": "sin agarrarte",
+    "sub_sync": "agarrarte"
+   }
+  },
+  {
+   "texto": "Un estudio se la hizo a más de mil setecientas personas de cincuenta y uno a setenta y cinco años.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "1.702 PERSONAS",
+    "sub": "de 51 a 75 años · BJSM 2022",
+    "sub_sync": "setenta"
+   }
+  },
+  {
+   "texto": "Casi una de cada cinco no pudo. Y en unos siete años, ese grupo tuvo ochenta y cuatro por ciento más riesgo de morir.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "sorprendido",
+    "titulo": "+84 % DE RIESGO",
+    "titulo_color": "warm",
+    "sub": "en unos 7 años",
+    "sub_sync": "ochenta"
+   }
+  },
+  {
+   "texto": "Ojo: es un estudio de observación. No prueba que el equilibrio sea la causa, pero sí es una señal fácil de medir.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "SEÑAL, NO CAUSA",
+    "sub": "estudio de observación",
+    "sub_sync": "observación"
+   }
+  },
+  {
+   "texto": "La buena noticia: el equilibrio se entrena. Practica en un pie mientras te lavas los dientes.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "cara": "feliz",
+    "titulo": "SE ENTRENA",
+    "sub": "en un pie al lavarte los dientes",
+    "sub_sync": "dientes",
+    "brillo": [
+     "piernas"
+    ],
+    "brillo_sync": "equilibrio"
+   }
+  },
+  {
+   "texto": "¿Aguantaste los diez segundos? Escribe SÍ o NO, y sígueme para más pruebas así.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿LO LOGRASTE?",
+    "boton": "SÍGUEME",
+    "boton_sync": "sígueme"
+   }
+  }
+ ]
+}

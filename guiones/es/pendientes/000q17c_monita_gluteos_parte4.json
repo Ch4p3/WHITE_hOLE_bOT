@@ -1,0 +1,116 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "ef_dora",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Rutinas",
+ "pilar": "cuerpo",
+ "titulo": "Rutina de glúteos PARTE 4: los 3 que más los activan 🍑🔥",
+ "descripcion": "Boren et al., International Journal of Sports Physical Therapy 2011: midieron la activación de los glúteos en 22 ejercicios. La plancha con elevación de pierna llegó a 106 % de la contracción máxima del glúteo mayor; la plancha lateral con la pierna arriba, 103 % del glúteo medio; la sentadilla a una pierna, entre 71 y 82 %. Haz 2 o 3 series de 8 a 12, 2 o 3 veces por semana (guía del Colegio Americano de Medicina del Deporte). Guárdala y escribe HECHO 👇",
+ "hashtags": "#gluteos #rutina #ejercicioencasa #plancha #fitness #WhiteHole #reels",
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3201064",
+  "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+ ],
+ "fecha": "2026-12-17",
+ "turno": "16:15",
+ "escenas": [
+  {
+   "texto": "Rutina de glúteos, parte cuatro: los tres ejercicios que más los activaron en un estudio. Guárdala.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "pastilla": "PARTE 4",
+    "titulo": "LOS 3 QUE MÁS ACTIVAN",
+    "titulo_size": 88,
+    "sub": "medidos en un estudio",
+    "sub_sync": "estudio",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "glúteos",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Uno: plancha y sube una pierna estirada. Activó el ciento seis por ciento del glúteo mayor. Sí, más que el máximo de prueba.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "pastilla": "1 · 3 × 10 c/u",
+    "titulo": "PLANCHA + PIERNA",
+    "sub": "106 % glúteo mayor",
+    "sub_sync": "ciento",
+    "brillo": [
+     "gluteos",
+     "abdomen"
+    ],
+    "brillo_sync": "pierna",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Dos: plancha de lado y sube la pierna de arriba. Ciento tres por ciento del glúteo medio.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "pastilla": "2 · 3 × 8 c/u",
+    "titulo": "PLANCHA LATERAL + PIERNA",
+    "titulo_size": 84,
+    "sub": "103 % glúteo medio",
+    "sub_sync": "tres",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "lado",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Tres: sentadilla a una pierna, despacio. Entre setenta y uno y ochenta y dos por ciento.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "ritmo": 1.3,
+    "pastilla": "3 · 3 × 8 c/u",
+    "titulo": "SENTADILLA A UNA PIERNA",
+    "titulo_size": 86,
+    "sub": "71–82 %",
+    "sub_sync": "ochenta",
+    "brillo": [
+     "gluteos",
+     "piernas"
+    ],
+    "brillo_sync": "sentadilla",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Haz de dos a tres series de ocho a doce, dos o tres veces por semana. Descansa un día entre sesiones.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "cansado",
+    "cara": "feliz",
+    "titulo": "2–3 SERIES × 8–12",
+    "titulo_size": 96,
+    "sub": "2–3 veces por semana",
+    "sub_sync": "semana",
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "¿Ya hiciste las partes uno, dos y tres? Escribe HECHO y sígueme para la próxima.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "¿LA HACES HOY?",
+    "boton": "ESCRIBE HECHO",
+    "boton_sync": "escribe",
+    "personaje": "monita"
+   }
+  }
+ ]
+}

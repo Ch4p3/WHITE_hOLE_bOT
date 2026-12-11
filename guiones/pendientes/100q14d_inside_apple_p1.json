@@ -1,0 +1,127 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "Magnificent 7, Inside",
+ "pilar": "dinero",
+ "titulo": "Inside Apple (1/3): where does the money come from? 🍎 #shorts",
+ "descripcion": "Magnificent 7, Inside · Apple, part 1 of 3: where the money comes from. Apple's fiscal year 2026 (October 2025 to September 2026), from its official financial statements. Sales $478,834M · iPhone $254,098M (53%) · Services $123,301M · Mac $37,929M · Wearables, Home and Accessories $35,577M · iPad $27,929M · Net income $132,175M. Educational content, not financial advice.",
+ "hashtags": "#apple #iphone #stocks #business #money #shorts",
+ "fuentes": [
+  "https://apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results",
+  "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf"
+ ],
+ "fecha": "2026-12-14",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Apple sold almost four hundred seventy nine billion dollars in one year. Where does it all come from? Part one of three.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "INSIDE APPLE · PART 1 OF 3",
+    "word": "$478.8B",
+    "sub": "in one year (Oct 2025–Sep 2026)",
+    "sync": "sold",
+    "color": "green",
+    "size": 190
+   }
+  },
+  {
+   "texto": "Two hundred fifty four billion from the iPhone. One twenty three from services. Thirty eight from the Mac. Thirty six from watches and earbuds. Twenty eight from the iPad.",
+   "visual": {
+    "tipo": "ranking",
+    "items": [
+     {
+      "label": "iPhone",
+      "value": 254.1,
+      "value_text": "$254.1B",
+      "color": "blue",
+      "sync": "iphone"
+     },
+     {
+      "label": "Services",
+      "value": 123.3,
+      "value_text": "$123.3B",
+      "color": "green",
+      "sync": "services"
+     },
+     {
+      "label": "Mac",
+      "value": 37.9,
+      "value_text": "$37.9B",
+      "color": "blue",
+      "sync": "mac"
+     },
+     {
+      "label": "Wearables",
+      "value": 35.6,
+      "value_text": "$35.6B",
+      "color": "blue",
+      "sync": "watches"
+     },
+     {
+      "label": "iPad",
+      "value": 27.9,
+      "value_text": "$27.9B",
+      "color": "blue",
+      "sync": "ipad"
+     }
+    ],
+    "pre": "where the money comes from (1 year)",
+    "titulo": "OVER HALF: THE IPHONE",
+    "nota": "Source: Apple financial statements, FY2026",
+    "nota_color": "grey",
+    "y": 600,
+    "alto_fila": 140,
+    "ancho_etiqueta": 380
+   }
+  },
+  {
+   "texto": "The iPhone alone is fifty three percent of everything Apple sells. That's a lot riding on one product.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "share of sales",
+    "word": "53%",
+    "sub": "is iPhone",
+    "sync": "fifty",
+    "color": "warm",
+    "size": 240
+   }
+  },
+  {
+   "texto": "And of all that, Apple kept one hundred thirty two billion as net profit. About twenty eight cents of every dollar.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "net income for the year",
+    "word": "$132.2B",
+    "sub": "≈ 28¢ of every $1",
+    "sub_sync": "eight",
+    "sync": "thirty",
+    "color": "green",
+    "size": 190
+   }
+  },
+  {
+   "texto": "Part two: why services are worth gold. Do you own an iPhone? Comment yes or no, and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PART 2:",
+     "SERVICES ARE",
+     "WORTH GOLD"
+    ],
+    "syncs": [
+     null,
+     "services",
+     "gold"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

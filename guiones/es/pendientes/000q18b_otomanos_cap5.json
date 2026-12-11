@@ -1,0 +1,104 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "Cómo cayó el Imperio otomano",
+ "pilar": "historia",
+ "titulo": "El imperio que dejó que sus acreedores cobraran sus impuestos 💸 (Cómo cayó el Imperio otomano 5/7)",
+ "descripcion": "Cómo cayó el Imperio otomano, capítulo 5 de 7: La deuda. Un capítulo cada día a la 1:15 p. m. Imágenes: Wikimedia Commons (pinturas y miniaturas de dominio público; fotos con su licencia indicada en pantalla).",
+ "hashtags": "#imperiootomano #historia #otomanos #economia #dinero #WhiteHole #reels",
+ "fuentes": [
+  "https://www.britannica.com/place/Ottoman-Empire/The-1875-78-crisis",
+  "https://www.britannica.com/topic/Decree-of-Muharrem"
+ ],
+ "fecha": "2026-12-18",
+ "turno": "13:15",
+ "escenas": [
+  {
+   "texto": "En mil ochocientos cincuenta y cuatro, en plena guerra de Crimea, el imperio pidió su primer préstamo a bancos de Europa.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Exterior of the Audience Chamber-Topkapı Palace.jpg",
+    "titulo": "EL PRIMER PRÉSTAMO",
+    "titulo_sync": "préstamo",
+    "chip": "palacio de Topkapi",
+    "chip_sync": "crimea",
+    "chip_color": "blue",
+    "tsize": 120,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Y después pidió otro, y otro, y otro. Para pagar los viejos préstamos, pedía nuevos.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "préstamo para pagar préstamo",
+    "word": "BOLA DE NIEVE",
+    "sub": "la deuda crecía sola",
+    "sync": "otro",
+    "sub_sync": "nuevos",
+    "color": "warm",
+    "size": 160
+   }
+  },
+  {
+   "texto": "Para mil ochocientos setenta y cinco, pagar la deuda se comía más de la mitad de lo que el gobierno recaudaba.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "pago de la deuda",
+    "word": "> 50 %",
+    "sub": "de todo lo que recaudaba",
+    "sync": "mitad",
+    "color": "warm",
+    "size": 240
+   }
+  },
+  {
+   "texto": "El seis de octubre de ese año, el imperio dejó de pagar. Quebró.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "6 de octubre de 1875",
+    "word": "QUIEBRA",
+    "sync": "pagar",
+    "color": "warm",
+    "size": 220
+   }
+  },
+  {
+   "texto": "Y en mil ochocientos ochenta y uno firmó un decreto que puso a una oficina de acreedores europeos a cobrar parte de los impuestos del imperio. Dentro de su propio país.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Topkapı Dagger.jpg",
+    "titulo": "COBRABAN SUS IMPUESTOS",
+    "titulo_sync": "impuestos",
+    "chip": "decreto de Muharrem, 1881",
+    "chip_sync": "decreto",
+    "chip_color": "warm",
+    "tsize": 110,
+    "brillo": 0.85
+   }
+  },
+  {
+   "texto": "Mañana: la última apuesta del imperio, y el final. Sígueme para no perdértelo.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "MAÑANA:",
+     "EL",
+     "FINAL"
+    ],
+    "syncs": [
+     null,
+     null,
+     "final"
+    ],
+    "button": "SÍGUEME",
+    "button_sync": "sígueme"
+   }
+  }
+ ]
+}

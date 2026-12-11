@@ -1,0 +1,115 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "How Spain Went Broke",
+ "titulo": "The Armada and the Moriscos ⚓ (How Spain Went Broke 4/6) #shorts",
+ "descripcion": "How Spain Went Broke, episode 4 of 6: The Armada and the Moriscos. A new episode every day. Images: Wikimedia Commons (public-domain paintings and engravings; photos with their license shown on screen).",
+ "hashtags": "#spain #history #spanishempire #economics #money #shorts",
+ "escenas": [
+  {
+   "texto": "In fifteen eighty eight, Philip the Second launched the Spanish Armada against England: about a hundred forty ships.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:English Ships and the Spanish Armada, August 1588 RMG BHC0262.jpg",
+    "titulo": "THE ARMADA",
+    "titulo_sync": "armada",
+    "chip": "1588 · episode 4",
+    "chip_sync": "hundred",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "It was a disaster. Between battles and storms, about forty four ships were lost, and between eleven and twenty thousand men died.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:De Spaanse Armada voor de Engelse kust, SK-A-1629.jpg",
+    "titulo": "A DISASTER",
+    "titulo_sync": "disaster",
+    "chip": "≈ 44 ships lost · 11,000–20,000 dead",
+    "chip_sync": "forty",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "Philip the Second died in fifteen ninety eight. His son, Philip the Third, inherited the wars, the debts, and in sixteen oh seven, another default.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Felipe III de España.jpg",
+    "titulo": "PHILIP III",
+    "titulo_sync": "third",
+    "chip": "1607: another default",
+    "chip_sync": "default",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 140
+   }
+  },
+  {
+   "texto": "And between sixteen oh nine and sixteen fourteen he expelled the Moriscos, descendants of converted Muslims: about three hundred thousand people.",
+   "visual": {
+    "tipo": "foto",
+    "src": "commons:File:Expulsió dels moriscos Vinaros 3.JPG",
+    "titulo": "THE EXPULSION",
+    "titulo_sync": "expelled",
+    "chip": "about 300,000 people · 1609–1614",
+    "chip_sync": "three",
+    "chip_color": "warm",
+    "brillo": 0.85,
+    "tsize": 130
+   }
+  },
+  {
+   "texto": "Many were farmers and craftsmen. Regions like Valencia suddenly lost hands that worked the land and paid taxes.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "GONE:",
+     "value": "FARMERS",
+     "color": "warm",
+     "sync": "farmers"
+    },
+    "right": {
+     "label": "AND WITH THEM",
+     "value": "TAXES",
+     "color": "warm",
+     "sync": "taxes"
+    }
+   }
+  },
+  {
+   "texto": "With less silver and fewer taxes, the Crown found a shortcut. The same one Rome used. Tomorrow: copper money. Follow so you don't miss it.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TOMORROW:",
+     "COPPER",
+     "MONEY"
+    ],
+    "syncs": [
+     null,
+     "rome",
+     "copper"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "tomorrow"
+   }
+  }
+ ],
+ "pilar": "historia",
+ "fecha": "2026-12-10",
+ "turno": "13:15",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Spanish_Armada",
+  "https://en.wikipedia.org/wiki/Expulsion_of_the_Moriscos",
+  "https://en.wikipedia.org/wiki/Spain_in_the_17th_century"
+ ]
+}

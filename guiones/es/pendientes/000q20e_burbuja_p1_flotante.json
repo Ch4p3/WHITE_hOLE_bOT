@@ -1,0 +1,219 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "IA vs. la burbuja .com",
+ "pilar": "dinero",
+ "titulo": "¿Por qué Anthropic «vale» US$1,6 billones? (1/6) 📈",
+ "descripcion": "IA vs. la burbuja .com · Parte 1 de 6: el truco del flotante. Anthropic salió a bolsa el 19 nov 2026 a $83 y cerró en $121,64 el 11 dic 2026 (Yahoo Finance). En la salida se vendió cerca del 7 % de las acciones; unos 15.500 millones de acciones bloqueadas se liberan en 23 fechas hasta nov 2027 (prospecto 424B4). Valor en bolsa estimado: precio × total de acciones.\nContenido educativo, no es consejo financiero.",
+ "hashtags": "#anthropic #ia #bolsa #acciones #burbuja #economia #WhiteHole #reels",
+ "fuentes": [
+  "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo",
+  "https://www.bit.com/knowledge-hub/anthropic-ipo-lockup-period",
+  "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
+  "https://marketchameleon.com/Overview/ANT/Summary/",
+  "https://finance.yahoo.com/quote/ANT/"
+ ],
+ "fecha": "2026-12-20",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Anthropic, la empresa detrás de Claude, vale en bolsa más de un billón y medio de dólares. Pero casi nadie puede comprar sus acciones. Parte uno de seis.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "IA VS. BURBUJA .COM · PARTE 1 DE 6",
+    "word": "US$1,6 BILLONES",
+    "sub": "valor en bolsa · 11 dic 2026",
+    "sync": "vale",
+    "color": "green",
+    "size": 120
+   }
+  },
+  {
+   "texto": "Salió a bolsa el diecinueve de noviembre a ochenta y tres dólares. Cayó por debajo de ese precio, y luego rebotó: el once de diciembre cerró en ciento veintiuno con sesenta y cuatro.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "19 nov",
+      97.17
+     ],
+     [
+      "20 nov",
+      88.91
+     ],
+     [
+      "23 nov",
+      87.64
+     ],
+     [
+      "24 nov",
+      81.91
+     ],
+     [
+      "25 nov",
+      82.79
+     ],
+     [
+      "27 nov",
+      91.88
+     ],
+     [
+      "30 nov",
+      106.45
+     ],
+     [
+      "1 dic",
+      110.76
+     ],
+     [
+      "2 dic",
+      111.78
+     ],
+     [
+      "3 dic",
+      121.04
+     ],
+     [
+      "4 dic",
+      126.0
+     ],
+     [
+      "7 dic",
+      115.68
+     ],
+     [
+      "8 dic",
+      116.8
+     ],
+     [
+      "9 dic",
+      118.47
+     ],
+     [
+      "10 dic",
+      116.2
+     ],
+     [
+      "11 dic",
+      121.64
+     ]
+    ],
+    "fuente": "Fuente: Yahoo Finance · ANT",
+    "ymin": 70,
+    "ymax": 135,
+    "fechas": [
+     0,
+     15
+    ],
+    "niveles": [
+     {
+      "precio": 83,
+      "texto": "salida: $83",
+      "color": "grey",
+      "abajo": true
+     }
+    ],
+    "marcas": [
+     {
+      "i": 3,
+      "texto": "▼",
+      "pos": "abajo",
+      "color": "warm",
+      "nota": "$81,91"
+     }
+    ],
+    "precio_cabeza": true,
+    "pre": "Anthropic (ANT) desde su salida",
+    "titulo": "+47 % SOBRE LA SALIDA",
+    "vel": 0.8
+   }
+  },
+  {
+   "texto": "Pero en la salida solo se vendió cerca del siete por ciento de la empresa. El resto, de fundadores, empleados y primeros inversionistas, quedó bloqueado.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "acciones que circulan",
+    "word": "7 %",
+    "sub": "el 93 % sigue bloqueado",
+    "sync": "siete",
+    "color": "blue",
+    "size": 280,
+    "sub_sync": "bloqueado"
+   }
+  },
+  {
+   "texto": "Y aquí está el truco. El precio lo fija ese siete por ciento que se compra y se vende. Pero el valor de la empresa es ese precio multiplicado por el cien por ciento de las acciones.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "el truco",
+    "word": "PRECIO × 100 %",
+    "sub": "pero el precio lo pone el 7 %",
+    "sync": "truco",
+    "color": "warm",
+    "size": 110,
+    "sub_sync": "multiplicado"
+   }
+  },
+  {
+   "texto": "Pocas acciones y muchos compradores empujan el precio. Y los fondos que copian índices, como el Nasdaq cien, están obligados a comprar.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "¿por qué sube?",
+    "titulo": "ESCASEZ",
+    "items": [
+     {
+      "texto": "Pocas acciones",
+      "emoji": "📉",
+      "sync": "pocas"
+     },
+     {
+      "texto": "Muchos compradores",
+      "emoji": "🙋",
+      "sync": "compradores"
+     },
+     {
+      "texto": "Fondos índice obligados",
+      "emoji": "🏦",
+      "sync": "fondos"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Pero esas acciones bloqueadas se van liberando: unos quince mil quinientos millones, en veintitrés fechas hasta noviembre de dos mil veintisiete.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "acciones bloqueadas",
+    "word": "15.500 M",
+    "sub": "se liberan en 23 fechas · hasta nov 2027",
+    "sync": "quince",
+    "color": "warm",
+    "size": 170,
+    "sub_sync": "veintitrés"
+   }
+  },
+  {
+   "texto": "En el año dos mil pasó algo parecido, y terminó mal. En la parte dos: quién le vendió a quién. ¿Crees que Anthropic vale eso? Escribe SÍ o NO, y síguenos.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PARTE 2:",
+     "QUIÉN LE VENDIÓ",
+     "A QUIÉN"
+    ],
+    "syncs": [
+     null,
+     "vendió",
+     null
+    ],
+    "button": "COMENTA",
+    "button_sync": "escribe"
+   }
+  }
+ ]
+}

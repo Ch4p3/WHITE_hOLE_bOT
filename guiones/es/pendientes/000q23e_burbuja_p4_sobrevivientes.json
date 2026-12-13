@@ -1,0 +1,1038 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "IA vs. la burbuja .com",
+ "pilar": "dinero",
+ "titulo": "¿Quién sobrevivió a la burbuja .com? (4/6) 🏚️",
+ "descripcion": "IA vs. la burbuja .com · Parte 4 de 6. Cálculo propio con precios ajustados por splits (Yahoo Finance): Nasdaq recuperó su máximo del 10 mar 2000 el 23 abr 2015 (15,1 años). Años para recuperar el máximo de 1999-2000: eBay 3,7 · Apple 4,8 · Nvidia 5,6 · Amazon 9,9 (cayó 94,4 %, hoy ~47 veces su pico) · Microsoft 16,8 · Cisco 25,7 (dic 2025). Akamai sigue en ~33 % de su máximo; Nokia en ~12 %. Pets.com, Webvan y Boo.com quebraron.\nContenido educativo, no es consejo financiero.",
+ "hashtags": "#amazon #cisco #burbuja #puntocom #bolsa #inversion #WhiteHole #reels",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/%5EIXIC/history/",
+  "https://finance.yahoo.com/quote/AMZN/history/",
+  "https://finance.yahoo.com/quote/CSCO/history/",
+  "https://en.wikipedia.org/wiki/Dot-com_bubble"
+ ],
+ "fecha": "2026-12-23",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Si comprabas el Nasdaq en el pico del dos mil, tardabas quince años en recuperar tu plata. Parte cuatro de seis.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "31 ene 99",
+      2506.0
+     ],
+     [
+      "28 feb 99",
+      2288.0
+     ],
+     [
+      "31 mar 99",
+      2461.0
+     ],
+     [
+      "30 abr 99",
+      2543.0
+     ],
+     [
+      "31 may 99",
+      2471.0
+     ],
+     [
+      "30 jun 99",
+      2686.0
+     ],
+     [
+      "31 jul 99",
+      2638.0
+     ],
+     [
+      "31 ago 99",
+      2739.0
+     ],
+     [
+      "30 sep 99",
+      2746.0
+     ],
+     [
+      "31 oct 99",
+      2966.0
+     ],
+     [
+      "30 nov 99",
+      3336.0
+     ],
+     [
+      "31 dic 99",
+      4069.0
+     ],
+     [
+      "31 ene 00",
+      3940.0
+     ],
+     [
+      "29 feb 00",
+      4697.0
+     ],
+     [
+      "31 mar 00",
+      4573.0
+     ],
+     [
+      "30 abr 00",
+      3861.0
+     ],
+     [
+      "31 may 00",
+      3401.0
+     ],
+     [
+      "30 jun 00",
+      3966.0
+     ],
+     [
+      "31 jul 00",
+      3767.0
+     ],
+     [
+      "31 ago 00",
+      4206.0
+     ],
+     [
+      "30 sep 00",
+      3673.0
+     ],
+     [
+      "31 oct 00",
+      3370.0
+     ],
+     [
+      "30 nov 00",
+      2598.0
+     ],
+     [
+      "31 dic 00",
+      2471.0
+     ],
+     [
+      "31 ene 01",
+      2773.0
+     ],
+     [
+      "28 feb 01",
+      2152.0
+     ],
+     [
+      "31 mar 01",
+      1840.0
+     ],
+     [
+      "30 abr 01",
+      2116.0
+     ],
+     [
+      "31 may 01",
+      2110.0
+     ],
+     [
+      "30 jun 01",
+      2161.0
+     ],
+     [
+      "31 jul 01",
+      2027.0
+     ],
+     [
+      "31 ago 01",
+      1805.0
+     ],
+     [
+      "30 sep 01",
+      1499.0
+     ],
+     [
+      "31 oct 01",
+      1690.0
+     ],
+     [
+      "30 nov 01",
+      1931.0
+     ],
+     [
+      "31 dic 01",
+      1950.0
+     ],
+     [
+      "31 ene 02",
+      1934.0
+     ],
+     [
+      "28 feb 02",
+      1731.0
+     ],
+     [
+      "31 mar 02",
+      1845.0
+     ],
+     [
+      "30 abr 02",
+      1688.0
+     ],
+     [
+      "31 may 02",
+      1616.0
+     ],
+     [
+      "30 jun 02",
+      1463.0
+     ],
+     [
+      "31 jul 02",
+      1328.0
+     ],
+     [
+      "31 ago 02",
+      1315.0
+     ],
+     [
+      "30 sep 02",
+      1172.0
+     ],
+     [
+      "31 oct 02",
+      1330.0
+     ],
+     [
+      "30 nov 02",
+      1479.0
+     ],
+     [
+      "31 dic 02",
+      1336.0
+     ],
+     [
+      "31 ene 03",
+      1321.0
+     ],
+     [
+      "28 feb 03",
+      1338.0
+     ],
+     [
+      "31 mar 03",
+      1341.0
+     ],
+     [
+      "30 abr 03",
+      1464.0
+     ],
+     [
+      "31 may 03",
+      1596.0
+     ],
+     [
+      "30 jun 03",
+      1623.0
+     ],
+     [
+      "31 jul 03",
+      1735.0
+     ],
+     [
+      "31 ago 03",
+      1810.0
+     ],
+     [
+      "30 sep 03",
+      1787.0
+     ],
+     [
+      "31 oct 03",
+      1932.0
+     ],
+     [
+      "30 nov 03",
+      1960.0
+     ],
+     [
+      "31 dic 03",
+      2003.0
+     ],
+     [
+      "31 ene 04",
+      2066.0
+     ],
+     [
+      "29 feb 04",
+      2030.0
+     ],
+     [
+      "31 mar 04",
+      1994.0
+     ],
+     [
+      "30 abr 04",
+      1920.0
+     ],
+     [
+      "31 may 04",
+      1987.0
+     ],
+     [
+      "30 jun 04",
+      2048.0
+     ],
+     [
+      "31 jul 04",
+      1887.0
+     ],
+     [
+      "31 ago 04",
+      1838.0
+     ],
+     [
+      "30 sep 04",
+      1897.0
+     ],
+     [
+      "31 oct 04",
+      1975.0
+     ],
+     [
+      "30 nov 04",
+      2097.0
+     ],
+     [
+      "31 dic 04",
+      2175.0
+     ],
+     [
+      "31 ene 05",
+      2062.0
+     ],
+     [
+      "28 feb 05",
+      2052.0
+     ],
+     [
+      "31 mar 05",
+      1999.0
+     ],
+     [
+      "30 abr 05",
+      1922.0
+     ],
+     [
+      "31 may 05",
+      2068.0
+     ],
+     [
+      "30 jun 05",
+      2057.0
+     ],
+     [
+      "31 jul 05",
+      2185.0
+     ],
+     [
+      "31 ago 05",
+      2152.0
+     ],
+     [
+      "30 sep 05",
+      2152.0
+     ],
+     [
+      "31 oct 05",
+      2120.0
+     ],
+     [
+      "30 nov 05",
+      2233.0
+     ],
+     [
+      "31 dic 05",
+      2205.0
+     ],
+     [
+      "31 ene 06",
+      2306.0
+     ],
+     [
+      "28 feb 06",
+      2281.0
+     ],
+     [
+      "31 mar 06",
+      2340.0
+     ],
+     [
+      "30 abr 06",
+      2323.0
+     ],
+     [
+      "31 may 06",
+      2179.0
+     ],
+     [
+      "30 jun 06",
+      2172.0
+     ],
+     [
+      "31 jul 06",
+      2091.0
+     ],
+     [
+      "31 ago 06",
+      2184.0
+     ],
+     [
+      "30 sep 06",
+      2258.0
+     ],
+     [
+      "31 oct 06",
+      2367.0
+     ],
+     [
+      "30 nov 06",
+      2432.0
+     ],
+     [
+      "31 dic 06",
+      2415.0
+     ],
+     [
+      "31 ene 07",
+      2464.0
+     ],
+     [
+      "28 feb 07",
+      2416.0
+     ],
+     [
+      "31 mar 07",
+      2422.0
+     ],
+     [
+      "30 abr 07",
+      2525.0
+     ],
+     [
+      "31 may 07",
+      2605.0
+     ],
+     [
+      "30 jun 07",
+      2603.0
+     ],
+     [
+      "31 jul 07",
+      2546.0
+     ],
+     [
+      "31 ago 07",
+      2596.0
+     ],
+     [
+      "30 sep 07",
+      2702.0
+     ],
+     [
+      "31 oct 07",
+      2859.0
+     ],
+     [
+      "30 nov 07",
+      2661.0
+     ],
+     [
+      "31 dic 07",
+      2652.0
+     ],
+     [
+      "31 ene 08",
+      2390.0
+     ],
+     [
+      "29 feb 08",
+      2271.0
+     ],
+     [
+      "31 mar 08",
+      2279.0
+     ],
+     [
+      "30 abr 08",
+      2413.0
+     ],
+     [
+      "31 may 08",
+      2523.0
+     ],
+     [
+      "30 jun 08",
+      2293.0
+     ],
+     [
+      "31 jul 08",
+      2326.0
+     ],
+     [
+      "31 ago 08",
+      2368.0
+     ],
+     [
+      "30 sep 08",
+      2092.0
+     ],
+     [
+      "31 oct 08",
+      1721.0
+     ],
+     [
+      "30 nov 08",
+      1536.0
+     ],
+     [
+      "31 dic 08",
+      1577.0
+     ],
+     [
+      "31 ene 09",
+      1476.0
+     ],
+     [
+      "28 feb 09",
+      1378.0
+     ],
+     [
+      "31 mar 09",
+      1529.0
+     ],
+     [
+      "30 abr 09",
+      1717.0
+     ],
+     [
+      "31 may 09",
+      1774.0
+     ],
+     [
+      "30 jun 09",
+      1835.0
+     ],
+     [
+      "31 jul 09",
+      1978.0
+     ],
+     [
+      "31 ago 09",
+      2009.0
+     ],
+     [
+      "30 sep 09",
+      2122.0
+     ],
+     [
+      "31 oct 09",
+      2045.0
+     ],
+     [
+      "30 nov 09",
+      2145.0
+     ],
+     [
+      "31 dic 09",
+      2269.0
+     ],
+     [
+      "31 ene 10",
+      2147.0
+     ],
+     [
+      "28 feb 10",
+      2238.0
+     ],
+     [
+      "31 mar 10",
+      2398.0
+     ],
+     [
+      "30 abr 10",
+      2461.0
+     ],
+     [
+      "31 may 10",
+      2257.0
+     ],
+     [
+      "30 jun 10",
+      2109.0
+     ],
+     [
+      "31 jul 10",
+      2255.0
+     ],
+     [
+      "31 ago 10",
+      2114.0
+     ],
+     [
+      "30 sep 10",
+      2369.0
+     ],
+     [
+      "31 oct 10",
+      2507.0
+     ],
+     [
+      "30 nov 10",
+      2498.0
+     ],
+     [
+      "31 dic 10",
+      2653.0
+     ],
+     [
+      "31 ene 11",
+      2700.0
+     ],
+     [
+      "28 feb 11",
+      2782.0
+     ],
+     [
+      "31 mar 11",
+      2781.0
+     ],
+     [
+      "30 abr 11",
+      2874.0
+     ],
+     [
+      "31 may 11",
+      2835.0
+     ],
+     [
+      "30 jun 11",
+      2774.0
+     ],
+     [
+      "31 jul 11",
+      2756.0
+     ],
+     [
+      "31 ago 11",
+      2579.0
+     ],
+     [
+      "30 sep 11",
+      2415.0
+     ],
+     [
+      "31 oct 11",
+      2684.0
+     ],
+     [
+      "30 nov 11",
+      2620.0
+     ],
+     [
+      "31 dic 11",
+      2605.0
+     ],
+     [
+      "31 ene 12",
+      2814.0
+     ],
+     [
+      "29 feb 12",
+      2967.0
+     ],
+     [
+      "31 mar 12",
+      3092.0
+     ],
+     [
+      "30 abr 12",
+      3046.0
+     ],
+     [
+      "31 may 12",
+      2827.0
+     ],
+     [
+      "30 jun 12",
+      2935.0
+     ],
+     [
+      "31 jul 12",
+      2940.0
+     ],
+     [
+      "31 ago 12",
+      3067.0
+     ],
+     [
+      "30 sep 12",
+      3116.0
+     ],
+     [
+      "31 oct 12",
+      2977.0
+     ],
+     [
+      "30 nov 12",
+      3010.0
+     ],
+     [
+      "31 dic 12",
+      3020.0
+     ],
+     [
+      "31 ene 13",
+      3142.0
+     ],
+     [
+      "28 feb 13",
+      3160.0
+     ],
+     [
+      "31 mar 13",
+      3268.0
+     ],
+     [
+      "30 abr 13",
+      3329.0
+     ],
+     [
+      "31 may 13",
+      3456.0
+     ],
+     [
+      "30 jun 13",
+      3403.0
+     ],
+     [
+      "31 jul 13",
+      3626.0
+     ],
+     [
+      "31 ago 13",
+      3590.0
+     ],
+     [
+      "30 sep 13",
+      3771.0
+     ],
+     [
+      "31 oct 13",
+      3920.0
+     ],
+     [
+      "30 nov 13",
+      4060.0
+     ],
+     [
+      "31 dic 13",
+      4177.0
+     ],
+     [
+      "31 ene 14",
+      4104.0
+     ],
+     [
+      "28 feb 14",
+      4308.0
+     ],
+     [
+      "31 mar 14",
+      4199.0
+     ],
+     [
+      "30 abr 14",
+      4115.0
+     ],
+     [
+      "31 may 14",
+      4243.0
+     ],
+     [
+      "30 jun 14",
+      4408.0
+     ],
+     [
+      "31 jul 14",
+      4370.0
+     ],
+     [
+      "31 ago 14",
+      4580.0
+     ],
+     [
+      "30 sep 14",
+      4493.0
+     ],
+     [
+      "31 oct 14",
+      4631.0
+     ],
+     [
+      "30 nov 14",
+      4792.0
+     ],
+     [
+      "31 dic 14",
+      4736.0
+     ],
+     [
+      "31 ene 15",
+      4635.0
+     ],
+     [
+      "28 feb 15",
+      4964.0
+     ],
+     [
+      "31 mar 15",
+      4901.0
+     ],
+     [
+      "30 abr 15",
+      4941.0
+     ],
+     [
+      "31 may 15",
+      5070.0
+     ],
+     [
+      "30 jun 15",
+      4987.0
+     ],
+     [
+      "31 jul 15",
+      5128.0
+     ],
+     [
+      "31 ago 15",
+      4777.0
+     ],
+     [
+      "30 sep 15",
+      4620.0
+     ],
+     [
+      "31 oct 15",
+      5054.0
+     ],
+     [
+      "30 nov 15",
+      5109.0
+     ],
+     [
+      "31 dic 15",
+      5007.0
+     ],
+     [
+      "31 ene 16",
+      4614.0
+     ],
+     [
+      "29 feb 16",
+      4558.0
+     ],
+     [
+      "31 mar 16",
+      4870.0
+     ],
+     [
+      "30 abr 16",
+      4775.0
+     ],
+     [
+      "31 may 16",
+      4948.0
+     ],
+     [
+      "30 jun 16",
+      4843.0
+     ]
+    ],
+    "fuente": "Fuente: Yahoo Finance · Nasdaq (mensual)",
+    "moneda": "",
+    "ymin": 800,
+    "ymax": 5600,
+    "fechas": [
+     0,
+     119,
+     209
+    ],
+    "niveles": [
+     {
+      "precio": 5048.62,
+      "texto": "máximo del 2000",
+      "color": "warm"
+     }
+    ],
+    "marcas": [
+     {
+      "i": 195,
+      "texto": "✓",
+      "pos": "abajo",
+      "color": "green",
+      "nota": "abr 2015"
+     }
+    ],
+    "pre": "IA VS. BURBUJA .COM · PARTE 4 DE 6",
+    "titulo": "15 AÑOS PARA VOLVER",
+    "vel": 0.85
+   }
+  },
+  {
+   "texto": "Amazon cayó noventa y cuatro por ciento. Tardó casi diez años en volver a su máximo. Pero hoy vale cuarenta y siete veces más que en aquel pico.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Amazon: cayó 94 %",
+    "word": "×47",
+    "sub": "hoy vs. su pico de dic 1999",
+    "sync": "cuarenta",
+    "color": "green",
+    "size": 300,
+    "sub_sync": "pico"
+   }
+  },
+  {
+   "texto": "eBay se recuperó en menos de cuatro años. Apple, en casi cinco. Nvidia, en cinco y medio. Pero las seguras tardaron muchísimo: Microsoft, casi diecisiete años. Cisco, más de veinticinco.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "años para recuperar su máximo del 2000",
+    "titulo": "LAS «SEGURAS» TARDARON MÁS",
+    "items": [
+     {
+      "label": "eBay",
+      "value": 3.7,
+      "value_text": "3,7",
+      "color": "green",
+      "sync": "ebay"
+     },
+     {
+      "label": "Apple",
+      "value": 4.8,
+      "value_text": "4,8",
+      "color": "green",
+      "sync": "apple"
+     },
+     {
+      "label": "Nvidia",
+      "value": 5.6,
+      "value_text": "5,6",
+      "color": "green",
+      "sync": "nvidia"
+     },
+     {
+      "label": "Amazon",
+      "value": 9.9,
+      "value_text": "9,9",
+      "color": "blue"
+     },
+     {
+      "label": "Microsoft",
+      "value": 16.8,
+      "value_text": "16,8",
+      "color": "warm",
+      "sync": "microsoft"
+     },
+     {
+      "label": "Cisco",
+      "value": 25.7,
+      "value_text": "25,7",
+      "color": "warm",
+      "sync": "cisco",
+      "resaltar": true
+     }
+    ],
+    "nota": "Cálculo propio · precios ajustados, Yahoo Finance",
+    "ancho_etiqueta": 260,
+    "y": 560,
+    "alto_fila": 120
+   }
+  },
+  {
+   "texto": "Cisco llegó a ser la empresa más valiosa del mundo en marzo del dos mil. Recuperó ese precio apenas en diciembre de dos mil veinticinco.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Cisco",
+    "word": "25,7 AÑOS",
+    "sub": "mar 2000 → dic 2025",
+    "sync": "cisco",
+    "color": "warm",
+    "size": 170,
+    "sub_sync": "recuperó"
+   }
+  },
+  {
+   "texto": "Y otras nunca volvieron. Akamai sigue en un tercio de su máximo. Nokia, en el doce por ciento. Y Pets.com, Webvan y Boo.com desaparecieron.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "nunca volvieron",
+    "titulo": "LAS QUE NO",
+    "items": [
+     {
+      "texto": "Akamai: ~33 % del máximo",
+      "emoji": "📉",
+      "sync": "akamai"
+     },
+     {
+      "texto": "Nokia: ~12 %",
+      "emoji": "📉",
+      "sync": "nokia"
+     },
+     {
+      "texto": "Pets.com, Webvan, Boo.com",
+      "emoji": "💀",
+      "sync": "pets"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "La lección: una gran empresa, comprada carísima, puede ser una mala inversión por décadas.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "la lección",
+    "word": "PRECIO ≠ VALOR",
+    "sub": "buena empresa, mal momento",
+    "sync": "lección",
+    "color": "blue",
+    "size": 130,
+    "sub_sync": "décadas"
+   }
+  },
+  {
+   "texto": "En la parte cinco: la resaca. Qué le pasó a la deuda y a la inflación de Estados Unidos. ¿Quién crees que será el Amazon de la IA? Comenta, y síguenos.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PARTE 5:",
+     "LA RESACA:",
+     "DEUDA E INFLACIÓN"
+    ],
+    "syncs": [
+     null,
+     "resaca",
+     "deuda"
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ]
+}

@@ -1,0 +1,993 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "AI vs. the Dot-Com Bubble",
+ "pilar": "dinero",
+ "titulo": "Who survived the dot-com crash? (4/6) #shorts",
+ "descripcion": "AI vs. the Dot-Com Bubble · Part 4 of 6. Own calculation, split-adjusted prices (Yahoo Finance). Nasdaq regained its Mar 10, 2000 peak on Apr 23, 2015 (15.1 years). Years to regain the 1999-2000 high: eBay 3.7 · Apple 4.8 · Nvidia 5.6 · Amazon 9.9 (fell 94.4%, now ~47× that peak) · Microsoft 16.8 · Cisco 25.7. Pets.com, Webvan and Boo.com went bust. Educational content, not financial advice.",
+ "hashtags": "#amazon #cisco #dotcom #stocks #investing #shorts",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/%5EIXIC/history/",
+  "https://finance.yahoo.com/quote/AMZN/history/",
+  "https://finance.yahoo.com/quote/CSCO/history/",
+  "https://en.wikipedia.org/wiki/Dot-com_bubble"
+ ],
+ "fecha": "2026-12-23",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Buy the Nasdaq at the two thousand peak, and you waited fifteen years to break even. Part four of six.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "31 Jan 99",
+      2506.0
+     ],
+     [
+      "28 Feb 99",
+      2288.0
+     ],
+     [
+      "31 Mar 99",
+      2461.0
+     ],
+     [
+      "30 Apr 99",
+      2543.0
+     ],
+     [
+      "31 May 99",
+      2471.0
+     ],
+     [
+      "30 Jun 99",
+      2686.0
+     ],
+     [
+      "31 Jul 99",
+      2638.0
+     ],
+     [
+      "31 Aug 99",
+      2739.0
+     ],
+     [
+      "30 Sep 99",
+      2746.0
+     ],
+     [
+      "31 Oct 99",
+      2966.0
+     ],
+     [
+      "30 Nov 99",
+      3336.0
+     ],
+     [
+      "31 Dec 99",
+      4069.0
+     ],
+     [
+      "31 Jan 00",
+      3940.0
+     ],
+     [
+      "29 Feb 00",
+      4697.0
+     ],
+     [
+      "31 Mar 00",
+      4573.0
+     ],
+     [
+      "30 Apr 00",
+      3861.0
+     ],
+     [
+      "31 May 00",
+      3401.0
+     ],
+     [
+      "30 Jun 00",
+      3966.0
+     ],
+     [
+      "31 Jul 00",
+      3767.0
+     ],
+     [
+      "31 Aug 00",
+      4206.0
+     ],
+     [
+      "30 Sep 00",
+      3673.0
+     ],
+     [
+      "31 Oct 00",
+      3370.0
+     ],
+     [
+      "30 Nov 00",
+      2598.0
+     ],
+     [
+      "31 Dec 00",
+      2471.0
+     ],
+     [
+      "31 Jan 01",
+      2773.0
+     ],
+     [
+      "28 Feb 01",
+      2152.0
+     ],
+     [
+      "31 Mar 01",
+      1840.0
+     ],
+     [
+      "30 Apr 01",
+      2116.0
+     ],
+     [
+      "31 May 01",
+      2110.0
+     ],
+     [
+      "30 Jun 01",
+      2161.0
+     ],
+     [
+      "31 Jul 01",
+      2027.0
+     ],
+     [
+      "31 Aug 01",
+      1805.0
+     ],
+     [
+      "30 Sep 01",
+      1499.0
+     ],
+     [
+      "31 Oct 01",
+      1690.0
+     ],
+     [
+      "30 Nov 01",
+      1931.0
+     ],
+     [
+      "31 Dec 01",
+      1950.0
+     ],
+     [
+      "31 Jan 02",
+      1934.0
+     ],
+     [
+      "28 Feb 02",
+      1731.0
+     ],
+     [
+      "31 Mar 02",
+      1845.0
+     ],
+     [
+      "30 Apr 02",
+      1688.0
+     ],
+     [
+      "31 May 02",
+      1616.0
+     ],
+     [
+      "30 Jun 02",
+      1463.0
+     ],
+     [
+      "31 Jul 02",
+      1328.0
+     ],
+     [
+      "31 Aug 02",
+      1315.0
+     ],
+     [
+      "30 Sep 02",
+      1172.0
+     ],
+     [
+      "31 Oct 02",
+      1330.0
+     ],
+     [
+      "30 Nov 02",
+      1479.0
+     ],
+     [
+      "31 Dec 02",
+      1336.0
+     ],
+     [
+      "31 Jan 03",
+      1321.0
+     ],
+     [
+      "28 Feb 03",
+      1338.0
+     ],
+     [
+      "31 Mar 03",
+      1341.0
+     ],
+     [
+      "30 Apr 03",
+      1464.0
+     ],
+     [
+      "31 May 03",
+      1596.0
+     ],
+     [
+      "30 Jun 03",
+      1623.0
+     ],
+     [
+      "31 Jul 03",
+      1735.0
+     ],
+     [
+      "31 Aug 03",
+      1810.0
+     ],
+     [
+      "30 Sep 03",
+      1787.0
+     ],
+     [
+      "31 Oct 03",
+      1932.0
+     ],
+     [
+      "30 Nov 03",
+      1960.0
+     ],
+     [
+      "31 Dec 03",
+      2003.0
+     ],
+     [
+      "31 Jan 04",
+      2066.0
+     ],
+     [
+      "29 Feb 04",
+      2030.0
+     ],
+     [
+      "31 Mar 04",
+      1994.0
+     ],
+     [
+      "30 Apr 04",
+      1920.0
+     ],
+     [
+      "31 May 04",
+      1987.0
+     ],
+     [
+      "30 Jun 04",
+      2048.0
+     ],
+     [
+      "31 Jul 04",
+      1887.0
+     ],
+     [
+      "31 Aug 04",
+      1838.0
+     ],
+     [
+      "30 Sep 04",
+      1897.0
+     ],
+     [
+      "31 Oct 04",
+      1975.0
+     ],
+     [
+      "30 Nov 04",
+      2097.0
+     ],
+     [
+      "31 Dec 04",
+      2175.0
+     ],
+     [
+      "31 Jan 05",
+      2062.0
+     ],
+     [
+      "28 Feb 05",
+      2052.0
+     ],
+     [
+      "31 Mar 05",
+      1999.0
+     ],
+     [
+      "30 Apr 05",
+      1922.0
+     ],
+     [
+      "31 May 05",
+      2068.0
+     ],
+     [
+      "30 Jun 05",
+      2057.0
+     ],
+     [
+      "31 Jul 05",
+      2185.0
+     ],
+     [
+      "31 Aug 05",
+      2152.0
+     ],
+     [
+      "30 Sep 05",
+      2152.0
+     ],
+     [
+      "31 Oct 05",
+      2120.0
+     ],
+     [
+      "30 Nov 05",
+      2233.0
+     ],
+     [
+      "31 Dec 05",
+      2205.0
+     ],
+     [
+      "31 Jan 06",
+      2306.0
+     ],
+     [
+      "28 Feb 06",
+      2281.0
+     ],
+     [
+      "31 Mar 06",
+      2340.0
+     ],
+     [
+      "30 Apr 06",
+      2323.0
+     ],
+     [
+      "31 May 06",
+      2179.0
+     ],
+     [
+      "30 Jun 06",
+      2172.0
+     ],
+     [
+      "31 Jul 06",
+      2091.0
+     ],
+     [
+      "31 Aug 06",
+      2184.0
+     ],
+     [
+      "30 Sep 06",
+      2258.0
+     ],
+     [
+      "31 Oct 06",
+      2367.0
+     ],
+     [
+      "30 Nov 06",
+      2432.0
+     ],
+     [
+      "31 Dec 06",
+      2415.0
+     ],
+     [
+      "31 Jan 07",
+      2464.0
+     ],
+     [
+      "28 Feb 07",
+      2416.0
+     ],
+     [
+      "31 Mar 07",
+      2422.0
+     ],
+     [
+      "30 Apr 07",
+      2525.0
+     ],
+     [
+      "31 May 07",
+      2605.0
+     ],
+     [
+      "30 Jun 07",
+      2603.0
+     ],
+     [
+      "31 Jul 07",
+      2546.0
+     ],
+     [
+      "31 Aug 07",
+      2596.0
+     ],
+     [
+      "30 Sep 07",
+      2702.0
+     ],
+     [
+      "31 Oct 07",
+      2859.0
+     ],
+     [
+      "30 Nov 07",
+      2661.0
+     ],
+     [
+      "31 Dec 07",
+      2652.0
+     ],
+     [
+      "31 Jan 08",
+      2390.0
+     ],
+     [
+      "29 Feb 08",
+      2271.0
+     ],
+     [
+      "31 Mar 08",
+      2279.0
+     ],
+     [
+      "30 Apr 08",
+      2413.0
+     ],
+     [
+      "31 May 08",
+      2523.0
+     ],
+     [
+      "30 Jun 08",
+      2293.0
+     ],
+     [
+      "31 Jul 08",
+      2326.0
+     ],
+     [
+      "31 Aug 08",
+      2368.0
+     ],
+     [
+      "30 Sep 08",
+      2092.0
+     ],
+     [
+      "31 Oct 08",
+      1721.0
+     ],
+     [
+      "30 Nov 08",
+      1536.0
+     ],
+     [
+      "31 Dec 08",
+      1577.0
+     ],
+     [
+      "31 Jan 09",
+      1476.0
+     ],
+     [
+      "28 Feb 09",
+      1378.0
+     ],
+     [
+      "31 Mar 09",
+      1529.0
+     ],
+     [
+      "30 Apr 09",
+      1717.0
+     ],
+     [
+      "31 May 09",
+      1774.0
+     ],
+     [
+      "30 Jun 09",
+      1835.0
+     ],
+     [
+      "31 Jul 09",
+      1978.0
+     ],
+     [
+      "31 Aug 09",
+      2009.0
+     ],
+     [
+      "30 Sep 09",
+      2122.0
+     ],
+     [
+      "31 Oct 09",
+      2045.0
+     ],
+     [
+      "30 Nov 09",
+      2145.0
+     ],
+     [
+      "31 Dec 09",
+      2269.0
+     ],
+     [
+      "31 Jan 10",
+      2147.0
+     ],
+     [
+      "28 Feb 10",
+      2238.0
+     ],
+     [
+      "31 Mar 10",
+      2398.0
+     ],
+     [
+      "30 Apr 10",
+      2461.0
+     ],
+     [
+      "31 May 10",
+      2257.0
+     ],
+     [
+      "30 Jun 10",
+      2109.0
+     ],
+     [
+      "31 Jul 10",
+      2255.0
+     ],
+     [
+      "31 Aug 10",
+      2114.0
+     ],
+     [
+      "30 Sep 10",
+      2369.0
+     ],
+     [
+      "31 Oct 10",
+      2507.0
+     ],
+     [
+      "30 Nov 10",
+      2498.0
+     ],
+     [
+      "31 Dec 10",
+      2653.0
+     ],
+     [
+      "31 Jan 11",
+      2700.0
+     ],
+     [
+      "28 Feb 11",
+      2782.0
+     ],
+     [
+      "31 Mar 11",
+      2781.0
+     ],
+     [
+      "30 Apr 11",
+      2874.0
+     ],
+     [
+      "31 May 11",
+      2835.0
+     ],
+     [
+      "30 Jun 11",
+      2774.0
+     ],
+     [
+      "31 Jul 11",
+      2756.0
+     ],
+     [
+      "31 Aug 11",
+      2579.0
+     ],
+     [
+      "30 Sep 11",
+      2415.0
+     ],
+     [
+      "31 Oct 11",
+      2684.0
+     ],
+     [
+      "30 Nov 11",
+      2620.0
+     ],
+     [
+      "31 Dec 11",
+      2605.0
+     ],
+     [
+      "31 Jan 12",
+      2814.0
+     ],
+     [
+      "29 Feb 12",
+      2967.0
+     ],
+     [
+      "31 Mar 12",
+      3092.0
+     ],
+     [
+      "30 Apr 12",
+      3046.0
+     ],
+     [
+      "31 May 12",
+      2827.0
+     ],
+     [
+      "30 Jun 12",
+      2935.0
+     ],
+     [
+      "31 Jul 12",
+      2940.0
+     ],
+     [
+      "31 Aug 12",
+      3067.0
+     ],
+     [
+      "30 Sep 12",
+      3116.0
+     ],
+     [
+      "31 Oct 12",
+      2977.0
+     ],
+     [
+      "30 Nov 12",
+      3010.0
+     ],
+     [
+      "31 Dec 12",
+      3020.0
+     ],
+     [
+      "31 Jan 13",
+      3142.0
+     ],
+     [
+      "28 Feb 13",
+      3160.0
+     ],
+     [
+      "31 Mar 13",
+      3268.0
+     ],
+     [
+      "30 Apr 13",
+      3329.0
+     ],
+     [
+      "31 May 13",
+      3456.0
+     ],
+     [
+      "30 Jun 13",
+      3403.0
+     ],
+     [
+      "31 Jul 13",
+      3626.0
+     ],
+     [
+      "31 Aug 13",
+      3590.0
+     ],
+     [
+      "30 Sep 13",
+      3771.0
+     ],
+     [
+      "31 Oct 13",
+      3920.0
+     ],
+     [
+      "30 Nov 13",
+      4060.0
+     ],
+     [
+      "31 Dec 13",
+      4177.0
+     ],
+     [
+      "31 Jan 14",
+      4104.0
+     ],
+     [
+      "28 Feb 14",
+      4308.0
+     ],
+     [
+      "31 Mar 14",
+      4199.0
+     ],
+     [
+      "30 Apr 14",
+      4115.0
+     ],
+     [
+      "31 May 14",
+      4243.0
+     ],
+     [
+      "30 Jun 14",
+      4408.0
+     ],
+     [
+      "31 Jul 14",
+      4370.0
+     ],
+     [
+      "31 Aug 14",
+      4580.0
+     ],
+     [
+      "30 Sep 14",
+      4493.0
+     ],
+     [
+      "31 Oct 14",
+      4631.0
+     ],
+     [
+      "30 Nov 14",
+      4792.0
+     ],
+     [
+      "31 Dec 14",
+      4736.0
+     ],
+     [
+      "31 Jan 15",
+      4635.0
+     ],
+     [
+      "28 Feb 15",
+      4964.0
+     ],
+     [
+      "31 Mar 15",
+      4901.0
+     ],
+     [
+      "30 Apr 15",
+      4941.0
+     ],
+     [
+      "31 May 15",
+      5070.0
+     ],
+     [
+      "30 Jun 15",
+      4987.0
+     ],
+     [
+      "31 Jul 15",
+      5128.0
+     ],
+     [
+      "31 Aug 15",
+      4777.0
+     ],
+     [
+      "30 Sep 15",
+      4620.0
+     ],
+     [
+      "31 Oct 15",
+      5054.0
+     ],
+     [
+      "30 Nov 15",
+      5109.0
+     ],
+     [
+      "31 Dec 15",
+      5007.0
+     ],
+     [
+      "31 Jan 16",
+      4614.0
+     ],
+     [
+      "29 Feb 16",
+      4558.0
+     ],
+     [
+      "31 Mar 16",
+      4870.0
+     ],
+     [
+      "30 Apr 16",
+      4775.0
+     ],
+     [
+      "31 May 16",
+      4948.0
+     ],
+     [
+      "30 Jun 16",
+      4843.0
+     ]
+    ],
+    "fuente": "Source: Yahoo Finance · Nasdaq (monthly)",
+    "moneda": "",
+    "ymin": 800,
+    "ymax": 5600,
+    "fechas": [
+     0,
+     119,
+     209
+    ],
+    "niveles": [
+     {
+      "precio": 5048.62,
+      "texto": "2000 peak",
+      "color": "warm"
+     }
+    ],
+    "marcas": [
+     {
+      "i": 195,
+      "texto": "✓",
+      "pos": "abajo",
+      "color": "green",
+      "nota": "Apr 2015"
+     }
+    ],
+    "pre": "AI VS. DOT-COM · PART 4 OF 6",
+    "titulo": "15 YEARS TO BREAK EVEN",
+    "vel": 0.85
+   }
+  },
+  {
+   "texto": "Amazon fell ninety four percent. Today it's worth forty seven times that peak.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Amazon: fell 94%",
+    "word": "×47",
+    "sub": "today vs. its Dec 1999 peak",
+    "sync": "forty",
+    "color": "green",
+    "size": 300,
+    "sub_sync": "peak"
+   }
+  },
+  {
+   "texto": "eBay recovered in under four years, Apple in five. But the safe ones took forever: Microsoft almost seventeen years, Cisco over twenty five.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "years to regain the 2000 high",
+    "titulo": "THE 'SAFE' ONES TOOK LONGEST",
+    "items": [
+     {
+      "label": "eBay",
+      "value": 3.7,
+      "value_text": "3.7",
+      "color": "green",
+      "sync": "ebay"
+     },
+     {
+      "label": "Apple",
+      "value": 4.8,
+      "value_text": "4.8",
+      "color": "green",
+      "sync": "apple"
+     },
+     {
+      "label": "Amazon",
+      "value": 9.9,
+      "value_text": "9.9",
+      "color": "blue"
+     },
+     {
+      "label": "Microsoft",
+      "value": 16.8,
+      "value_text": "16.8",
+      "color": "warm",
+      "sync": "microsoft"
+     },
+     {
+      "label": "Cisco",
+      "value": 25.7,
+      "value_text": "25.7",
+      "color": "warm",
+      "sync": "cisco",
+      "resaltar": true
+     }
+    ],
+    "nota": "Own calculation · adjusted prices, Yahoo Finance",
+    "ancho_etiqueta": 260,
+    "y": 580,
+    "alto_fila": 130
+   }
+  },
+  {
+   "texto": "And Pets.com, Webvan and Boo.com simply vanished. A great company bought too expensive can lose you decades.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "the lesson",
+    "word": "PRICE ≠ VALUE",
+    "sub": "great company, bad timing",
+    "sync": "vanished",
+    "color": "blue",
+    "size": 130,
+    "sub_sync": "decades"
+   }
+  },
+  {
+   "texto": "Part five: the hangover. Who will be the Amazon of AI? Comment, and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PART 5:",
+     "THE",
+     "HANGOVER"
+    ],
+    "syncs": [
+     null,
+     "hangover",
+     null
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

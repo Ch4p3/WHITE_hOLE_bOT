@@ -1,0 +1,153 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "IA vs. la burbuja .com",
+ "pilar": "dinero",
+ "titulo": "La resaca de la burbuja: deuda, inflación y la siguiente burbuja (5/6) 🏦",
+ "descripcion": "IA vs. la burbuja .com · Parte 5 de 6. Presupuesto federal de EE. UU.: superávit de US$236.000 M en el año fiscal 2000, el mayor de su historia, y déficit de US$158.000 M en 2002 (CBO). Deuda bruta: ~US$5,6 billones (2000) → US$10,3 billones (fin del año fiscal 2008, TreasuryDirect). Fed: tasa de 6,5 % (dic 2000) a 1 % (jun 2003). Inflación anual (IPC): 3,4 % en 2000, 1,1 % en ene 2002 (BLS). Bernanke, 21 nov 2002: «Deflation: Making Sure It Doesn't Happen Here». Estudio de la Fed (2009): la política monetaria contribuyó en parte a la burbuja inmobiliaria. Índice del dólar: 120,9 (jul 2001) → 71,3 (abr 2008), −41 %. Oro: $255 (feb 2001) → $1.889 (ago 2011), ×7,4 (Yahoo Finance).\nContenido educativo, no es consejo financiero.",
+ "hashtags": "#deuda #inflacion #fed #oro #dolar #burbuja #economia #WhiteHole #reels",
+ "fuentes": [
+  "https://sfa.senate.michigan.gov/Publications/Notes/2003Notes/NotesMarApr03gso.pdf",
+  "https://www.brookings.edu/articles/the-deficit-that-didnt-just-happen-a-sober-perspective-on-the-budget/",
+  "https://www.treasurydirect.gov/government/historical-debt-outstanding",
+  "https://www.federalreserve.gov/PUBS/FEDS/2009/200949/",
+  "https://www.bls.gov/opub/ted/2003/dec/wk3/art03.txt",
+  "https://www.federalreserve.gov/boarddocs/Speeches/2002/20021121/",
+  "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
+  "https://finance.yahoo.com/quote/GC%3DF/history/"
+ ],
+ "fecha": "2026-12-24",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "La burbuja punto com no solo quebró empresas. Cambió la deuda, las tasas y la inflación de Estados Unidos. Y armó la siguiente burbuja. Parte cinco de seis.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "IA VS. BURBUJA .COM · PARTE 5 DE 6",
+    "word": "LA RESACA",
+    "sub": "deuda · tasas · inflación",
+    "sync": "quebró",
+    "color": "warm",
+    "size": 200,
+    "sub_sync": "deuda"
+   }
+  },
+  {
+   "texto": "En el dos mil, el gobierno tuvo el mayor superávit de su historia: doscientos treinta y seis mil millones de dólares. Dos años después ya tenía un déficit de ciento cincuenta y ocho mil millones.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "presupuesto federal de EE. UU.",
+    "titulo": "DE SUPERÁVIT A DÉFICIT",
+    "items": [
+     {
+      "label": "2000",
+      "value": 236,
+      "value_text": "+$236.000 M",
+      "color": "green",
+      "sync": "superávit"
+     },
+     {
+      "label": "2002",
+      "value": 158,
+      "value_text": "−$158.000 M",
+      "color": "warm",
+      "sync": "déficit",
+      "resaltar": true
+     }
+    ],
+    "nota": "Fuente: Oficina de Presupuesto del Congreso (CBO)",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "Cayó la recaudación, bajaron impuestos y subió el gasto tras el once de septiembre. La deuda pasó de cinco coma seis billones de dólares a diez coma tres en dos mil ocho.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "deuda de EE. UU.",
+    "word": "×1,8",
+    "sub": "US$5,6 → 10,3 billones · 2000–2008",
+    "sync": "deuda",
+    "color": "warm",
+    "size": 280,
+    "sub_sync": "diez"
+   }
+  },
+  {
+   "texto": "Para reanimar la economía, la Fed bajó su tasa de seis coma cinco por ciento a uno por ciento, el nivel más bajo en décadas.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "tasa de la Fed",
+    "word": "6,5 % → 1 %",
+    "sub": "dic 2000 → jun 2003",
+    "sync": "bajó",
+    "color": "blue",
+    "size": 150,
+    "sub_sync": "uno"
+   }
+  },
+  {
+   "texto": "La inflación bajó de tres coma cuatro por ciento a uno coma uno. Tanto, que Bernanke dio un discurso sobre cómo evitar la deflación, y habló de la imprenta.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "inflación anual en EE. UU.",
+    "word": "3,4 % → 1,1 %",
+    "sub": "2000 → ene 2002 · miedo a la deflación",
+    "sync": "inflación",
+    "color": "blue",
+    "size": 140,
+    "sub_sync": "imprenta"
+   }
+  },
+  {
+   "texto": "Esa plata barata infló la siguiente burbuja: la de las casas, que reventó en dos mil ocho. Un estudio de la propia Fed reconoce que las tasas bajas contribuyeron en parte.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "la siguiente burbuja: las casas",
+    "word": "2008",
+    "sub": "plata barata → nueva burbuja",
+    "sync": "infló",
+    "color": "warm",
+    "size": 200,
+    "sub_sync": "estudio"
+   }
+  },
+  {
+   "texto": "Mientras tanto, el dólar cayó cuarenta y uno por ciento entre dos mil uno y dos mil ocho, y el oro se multiplicó por más de siete hasta dos mil once.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "dólar −41 % (2001–2008)",
+    "word": "ORO ×7,4",
+    "sub": "$255 → $1.889 · 2001–2011",
+    "sync": "oro",
+    "color": "green",
+    "size": 200,
+    "sub_sync": "dólar"
+   }
+  },
+  {
+   "texto": "El patrón: cada burbuja se apaga con plata barata que infla la siguiente. En la parte seis: dos mil veintisiete. ¿Lo ves pasando otra vez? SÍ o NO, y síguenos.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PARTE 6:",
+     "¿2027, LA GRAN",
+     "OFERTA?"
+    ],
+    "syncs": [
+     null,
+     "veintisiete",
+     null
+    ],
+    "button": "COMENTA",
+    "button_sync": "síguenos"
+   }
+  }
+ ]
+}

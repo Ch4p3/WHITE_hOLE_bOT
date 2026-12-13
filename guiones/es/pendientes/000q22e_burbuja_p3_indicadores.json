@@ -1,0 +1,1107 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "IA vs. la burbuja .com",
+ "pilar": "dinero",
+ "titulo": "Lo que gritaban el RSI, el MACD y el Cipher en el 2000 (3/6) 📉",
+ "descripcion": "IA vs. la burbuja .com · Parte 3 de 6. Cálculo propio con cierres semanales del Nasdaq Composite (Yahoo Finance): RSI(14) máximo 84,8 el 31 dic 1999 y 80,5 en el pico del 10 mar 2000 (divergencia bajista). RSI > 70 desde el 12 nov 1999 (3.221) hasta el pico (5.048): +57 %. Onda del Cipher B (WaveTrend 10/21): cruces bajistas en zona alta el 7 ene 2000 (83,9; el precio subió 30 % más) y el 17 mar 2000 (76,5). MACD (12/26/9) cruzó a la baja el 7 abr 2000, con el índice −12 % desde el pico. Elliott: conteo más común, onda 5 de 1.419 (oct 1998) a 5.048 (+256 %). Análisis en retrospectiva.\nContenido educativo, no es consejo financiero.",
+ "hashtags": "#rsi #macd #trading #analisistecnico #nasdaq #burbuja #WhiteHole #reels",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/%5EIXIC/history/"
+ ],
+ "fecha": "2026-12-22",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "El diez de marzo del dos mil, el Nasdaq tocó cinco mil cuarenta y ocho puntos. Pero sus indicadores avisaron diez semanas antes. Parte tres de seis.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "2 jul 99",
+      2741.0
+     ],
+     [
+      "9 jul 99",
+      2793.0
+     ],
+     [
+      "16 jul 99",
+      2864.0
+     ],
+     [
+      "23 jul 99",
+      2692.0
+     ],
+     [
+      "30 jul 99",
+      2638.0
+     ],
+     [
+      "6 ago 99",
+      2548.0
+     ],
+     [
+      "13 ago 99",
+      2638.0
+     ],
+     [
+      "20 ago 99",
+      2648.0
+     ],
+     [
+      "27 ago 99",
+      2759.0
+     ],
+     [
+      "3 sep 99",
+      2843.0
+     ],
+     [
+      "10 sep 99",
+      2887.0
+     ],
+     [
+      "17 sep 99",
+      2870.0
+     ],
+     [
+      "24 sep 99",
+      2740.0
+     ],
+     [
+      "1 oct 99",
+      2737.0
+     ],
+     [
+      "8 oct 99",
+      2887.0
+     ],
+     [
+      "15 oct 99",
+      2732.0
+     ],
+     [
+      "22 oct 99",
+      2817.0
+     ],
+     [
+      "29 oct 99",
+      2966.0
+     ],
+     [
+      "5 nov 99",
+      3102.0
+     ],
+     [
+      "12 nov 99",
+      3221.0
+     ],
+     [
+      "19 nov 99",
+      3369.0
+     ],
+     [
+      "26 nov 99",
+      3448.0
+     ],
+     [
+      "3 dic 99",
+      3521.0
+     ],
+     [
+      "10 dic 99",
+      3620.0
+     ],
+     [
+      "17 dic 99",
+      3753.0
+     ],
+     [
+      "24 dic 99",
+      3969.0
+     ],
+     [
+      "31 dic 99",
+      4069.0
+     ],
+     [
+      "7 ene 00",
+      3883.0
+     ],
+     [
+      "14 ene 00",
+      4064.0
+     ],
+     [
+      "21 ene 00",
+      4235.0
+     ],
+     [
+      "28 ene 00",
+      3887.0
+     ],
+     [
+      "4 feb 00",
+      4244.0
+     ],
+     [
+      "11 feb 00",
+      4395.0
+     ],
+     [
+      "18 feb 00",
+      4412.0
+     ],
+     [
+      "25 feb 00",
+      4590.0
+     ],
+     [
+      "3 mar 00",
+      4915.0
+     ],
+     [
+      "10 mar 00",
+      5049.0
+     ],
+     [
+      "17 mar 00",
+      4798.0
+     ],
+     [
+      "24 mar 00",
+      4963.0
+     ],
+     [
+      "31 mar 00",
+      4573.0
+     ],
+     [
+      "7 abr 00",
+      4446.0
+     ],
+     [
+      "14 abr 00",
+      3321.0
+     ],
+     [
+      "21 abr 00",
+      3644.0
+     ],
+     [
+      "28 abr 00",
+      3861.0
+     ],
+     [
+      "5 may 00",
+      3817.0
+     ],
+     [
+      "12 may 00",
+      3529.0
+     ],
+     [
+      "19 may 00",
+      3390.0
+     ],
+     [
+      "26 may 00",
+      3205.0
+     ],
+     [
+      "2 jun 00",
+      3813.0
+     ],
+     [
+      "9 jun 00",
+      3875.0
+     ],
+     [
+      "16 jun 00",
+      3861.0
+     ],
+     [
+      "23 jun 00",
+      3845.0
+     ],
+     [
+      "30 jun 00",
+      3966.0
+     ],
+     [
+      "7 jul 00",
+      4023.0
+     ],
+     [
+      "14 jul 00",
+      4246.0
+     ],
+     [
+      "21 jul 00",
+      4094.0
+     ],
+     [
+      "28 jul 00",
+      3663.0
+     ]
+    ],
+    "fuente": "Fuente: Yahoo Finance · Nasdaq (semanal)",
+    "moneda": "",
+    "ymin": 2400,
+    "ymax": 5400,
+    "fechas": [
+     0,
+     36,
+     56
+    ],
+    "pre": "IA VS. BURBUJA .COM · PARTE 3 DE 6",
+    "titulo": "EL PICO: 10 MAR 2000",
+    "marcas": [
+     {
+      "i": 36,
+      "texto": "▲",
+      "pos": "arriba",
+      "color": "green",
+      "nota": "5.048"
+     }
+    ],
+    "vel": 0.8
+   }
+  },
+  {
+   "texto": "El RSI semanal llegó a ochenta y cuatro coma ocho el treinta y uno de diciembre. En el pico de marzo, con el precio veinticuatro por ciento más arriba, ya estaba más bajo: ochenta coma cinco. Eso es una divergencia bajista.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "2 jul 99",
+      2741.0
+     ],
+     [
+      "9 jul 99",
+      2793.0
+     ],
+     [
+      "16 jul 99",
+      2864.0
+     ],
+     [
+      "23 jul 99",
+      2692.0
+     ],
+     [
+      "30 jul 99",
+      2638.0
+     ],
+     [
+      "6 ago 99",
+      2548.0
+     ],
+     [
+      "13 ago 99",
+      2638.0
+     ],
+     [
+      "20 ago 99",
+      2648.0
+     ],
+     [
+      "27 ago 99",
+      2759.0
+     ],
+     [
+      "3 sep 99",
+      2843.0
+     ],
+     [
+      "10 sep 99",
+      2887.0
+     ],
+     [
+      "17 sep 99",
+      2870.0
+     ],
+     [
+      "24 sep 99",
+      2740.0
+     ],
+     [
+      "1 oct 99",
+      2737.0
+     ],
+     [
+      "8 oct 99",
+      2887.0
+     ],
+     [
+      "15 oct 99",
+      2732.0
+     ],
+     [
+      "22 oct 99",
+      2817.0
+     ],
+     [
+      "29 oct 99",
+      2966.0
+     ],
+     [
+      "5 nov 99",
+      3102.0
+     ],
+     [
+      "12 nov 99",
+      3221.0
+     ],
+     [
+      "19 nov 99",
+      3369.0
+     ],
+     [
+      "26 nov 99",
+      3448.0
+     ],
+     [
+      "3 dic 99",
+      3521.0
+     ],
+     [
+      "10 dic 99",
+      3620.0
+     ],
+     [
+      "17 dic 99",
+      3753.0
+     ],
+     [
+      "24 dic 99",
+      3969.0
+     ],
+     [
+      "31 dic 99",
+      4069.0
+     ],
+     [
+      "7 ene 00",
+      3883.0
+     ],
+     [
+      "14 ene 00",
+      4064.0
+     ],
+     [
+      "21 ene 00",
+      4235.0
+     ],
+     [
+      "28 ene 00",
+      3887.0
+     ],
+     [
+      "4 feb 00",
+      4244.0
+     ],
+     [
+      "11 feb 00",
+      4395.0
+     ],
+     [
+      "18 feb 00",
+      4412.0
+     ],
+     [
+      "25 feb 00",
+      4590.0
+     ],
+     [
+      "3 mar 00",
+      4915.0
+     ],
+     [
+      "10 mar 00",
+      5049.0
+     ],
+     [
+      "17 mar 00",
+      4798.0
+     ],
+     [
+      "24 mar 00",
+      4963.0
+     ],
+     [
+      "31 mar 00",
+      4573.0
+     ],
+     [
+      "7 abr 00",
+      4446.0
+     ],
+     [
+      "14 abr 00",
+      3321.0
+     ],
+     [
+      "21 abr 00",
+      3644.0
+     ],
+     [
+      "28 abr 00",
+      3861.0
+     ],
+     [
+      "5 may 00",
+      3817.0
+     ],
+     [
+      "12 may 00",
+      3529.0
+     ],
+     [
+      "19 may 00",
+      3390.0
+     ],
+     [
+      "26 may 00",
+      3205.0
+     ],
+     [
+      "2 jun 00",
+      3813.0
+     ],
+     [
+      "9 jun 00",
+      3875.0
+     ],
+     [
+      "16 jun 00",
+      3861.0
+     ],
+     [
+      "23 jun 00",
+      3845.0
+     ],
+     [
+      "30 jun 00",
+      3966.0
+     ],
+     [
+      "7 jul 00",
+      4023.0
+     ],
+     [
+      "14 jul 00",
+      4246.0
+     ],
+     [
+      "21 jul 00",
+      4094.0
+     ],
+     [
+      "28 jul 00",
+      3663.0
+     ]
+    ],
+    "fuente": "Fuente: Yahoo Finance · Nasdaq (semanal)",
+    "moneda": "",
+    "ymin": 2400,
+    "ymax": 5400,
+    "fechas": [
+     0,
+     36,
+     56
+    ],
+    "estatico": true,
+    "indicador": {
+     "tipo": "rsi",
+     "valores": [
+      70.6,
+      72.4,
+      74.7,
+      61.5,
+      58.1,
+      52.7,
+      57.0,
+      57.4,
+      62.2,
+      65.4,
+      67.0,
+      65.7,
+      57.1,
+      56.8,
+      63.3,
+      54.3,
+      57.8,
+      63.2,
+      67.4,
+      70.5,
+      73.8,
+      75.4,
+      76.8,
+      78.6,
+      80.8,
+      83.6,
+      84.8,
+      74.4,
+      77.3,
+      79.7,
+      64.9,
+      70.9,
+      73.0,
+      73.2,
+      75.6,
+      79.2,
+      80.5,
+      71.6,
+      73.6,
+      62.1,
+      58.9,
+      39.4,
+      45.0,
+      48.5,
+      47.8,
+      43.6,
+      41.8,
+      39.3,
+      49.7,
+      50.7,
+      50.4,
+      50.2,
+      52.3,
+      53.3,
+      57.1,
+      53.9,
+      45.9
+     ],
+     "texto": "RSI (14) semanal"
+    },
+    "marcas": [
+     {
+      "i": 26,
+      "texto": "1",
+      "pos": "abajo",
+      "color": "warm",
+      "nota": "RSI 84,8"
+     },
+     {
+      "i": 36,
+      "texto": "2",
+      "pos": "abajo",
+      "color": "warm",
+      "nota": "RSI 80,5"
+     }
+    ],
+    "pre": "precio más alto, RSI más bajo",
+    "titulo": "DIVERGENCIA BAJISTA"
+   }
+  },
+  {
+   "texto": "Pero ojo: estuvo sobrecomprado, por encima de setenta, desde mediados de noviembre. Y el Nasdaq todavía subió cincuenta y siete por ciento. Quien vendió en corto por eso, quedó liquidado.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "en plena sobrecompra",
+    "word": "+57 %",
+    "sub": "nov 1999 → mar 2000",
+    "sync": "cincuenta",
+    "color": "green",
+    "size": 260,
+    "sub_sync": "liquidado"
+   }
+  },
+  {
+   "texto": "La onda del Cipher B cruzó a la baja dos veces en zona alta. El siete de enero fue una señal falsa: el precio subió treinta por ciento más. La segunda, el diecisiete de marzo, una semana después del pico. Esa sí.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "onda del Cipher B",
+    "titulo": "DOS SEÑALES",
+    "items": [
+     {
+      "texto": "7 ene: falsa (+30 % más)",
+      "emoji": "❌",
+      "sync": "enero"
+     },
+     {
+      "texto": "17 mar: la buena",
+      "emoji": "✅",
+      "sync": "segunda"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Y el MACD semanal cruzó a la baja el siete de abril, con el índice ya doce por ciento abajo. Confirma, pero tarde.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "2 jul 99",
+      2741.0
+     ],
+     [
+      "9 jul 99",
+      2793.0
+     ],
+     [
+      "16 jul 99",
+      2864.0
+     ],
+     [
+      "23 jul 99",
+      2692.0
+     ],
+     [
+      "30 jul 99",
+      2638.0
+     ],
+     [
+      "6 ago 99",
+      2548.0
+     ],
+     [
+      "13 ago 99",
+      2638.0
+     ],
+     [
+      "20 ago 99",
+      2648.0
+     ],
+     [
+      "27 ago 99",
+      2759.0
+     ],
+     [
+      "3 sep 99",
+      2843.0
+     ],
+     [
+      "10 sep 99",
+      2887.0
+     ],
+     [
+      "17 sep 99",
+      2870.0
+     ],
+     [
+      "24 sep 99",
+      2740.0
+     ],
+     [
+      "1 oct 99",
+      2737.0
+     ],
+     [
+      "8 oct 99",
+      2887.0
+     ],
+     [
+      "15 oct 99",
+      2732.0
+     ],
+     [
+      "22 oct 99",
+      2817.0
+     ],
+     [
+      "29 oct 99",
+      2966.0
+     ],
+     [
+      "5 nov 99",
+      3102.0
+     ],
+     [
+      "12 nov 99",
+      3221.0
+     ],
+     [
+      "19 nov 99",
+      3369.0
+     ],
+     [
+      "26 nov 99",
+      3448.0
+     ],
+     [
+      "3 dic 99",
+      3521.0
+     ],
+     [
+      "10 dic 99",
+      3620.0
+     ],
+     [
+      "17 dic 99",
+      3753.0
+     ],
+     [
+      "24 dic 99",
+      3969.0
+     ],
+     [
+      "31 dic 99",
+      4069.0
+     ],
+     [
+      "7 ene 00",
+      3883.0
+     ],
+     [
+      "14 ene 00",
+      4064.0
+     ],
+     [
+      "21 ene 00",
+      4235.0
+     ],
+     [
+      "28 ene 00",
+      3887.0
+     ],
+     [
+      "4 feb 00",
+      4244.0
+     ],
+     [
+      "11 feb 00",
+      4395.0
+     ],
+     [
+      "18 feb 00",
+      4412.0
+     ],
+     [
+      "25 feb 00",
+      4590.0
+     ],
+     [
+      "3 mar 00",
+      4915.0
+     ],
+     [
+      "10 mar 00",
+      5049.0
+     ],
+     [
+      "17 mar 00",
+      4798.0
+     ],
+     [
+      "24 mar 00",
+      4963.0
+     ],
+     [
+      "31 mar 00",
+      4573.0
+     ],
+     [
+      "7 abr 00",
+      4446.0
+     ],
+     [
+      "14 abr 00",
+      3321.0
+     ],
+     [
+      "21 abr 00",
+      3644.0
+     ],
+     [
+      "28 abr 00",
+      3861.0
+     ],
+     [
+      "5 may 00",
+      3817.0
+     ],
+     [
+      "12 may 00",
+      3529.0
+     ],
+     [
+      "19 may 00",
+      3390.0
+     ],
+     [
+      "26 may 00",
+      3205.0
+     ],
+     [
+      "2 jun 00",
+      3813.0
+     ],
+     [
+      "9 jun 00",
+      3875.0
+     ],
+     [
+      "16 jun 00",
+      3861.0
+     ],
+     [
+      "23 jun 00",
+      3845.0
+     ],
+     [
+      "30 jun 00",
+      3966.0
+     ],
+     [
+      "7 jul 00",
+      4023.0
+     ],
+     [
+      "14 jul 00",
+      4246.0
+     ],
+     [
+      "21 jul 00",
+      4094.0
+     ],
+     [
+      "28 jul 00",
+      3663.0
+     ]
+    ],
+    "fuente": "Fuente: Yahoo Finance · Nasdaq (semanal)",
+    "moneda": "",
+    "ymin": 2400,
+    "ymax": 5400,
+    "fechas": [
+     0,
+     36,
+     56
+    ],
+    "estatico": true,
+    "indicador": {
+     "tipo": "macd",
+     "macd": [
+      115.3,
+      127.5,
+      141.3,
+      136.8,
+      127.4,
+      111.4,
+      104.7,
+      99.1,
+      102.4,
+      110.6,
+      119.2,
+      123.2,
+      114.7,
+      106.4,
+      110.6,
+      100.3,
+      97.8,
+      106.8,
+      123.4,
+      144.5,
+      171.2,
+      196.4,
+      219.7,
+      243.5,
+      269.9,
+      304.7,
+      336.6,
+      342.8,
+      358.2,
+      379.9,
+      364.7,
+      377.2,
+      394.7,
+      405.3,
+      423.2,
+      458.3,
+      491.2,
+      491.4,
+      499.1,
+      468.4,
+      428.9,
+      303.3,
+      227.1,
+      182.2,
+      141.4,
+      84.9,
+      28.6,
+      -30.7,
+      -28.2,
+      -21.0,
+      -16.3,
+      -13.7,
+      -1.8,
+      12.1,
+      40.6,
+      50.4,
+      23.1
+     ],
+     "senal": [
+      120.1,
+      121.6,
+      125.6,
+      127.8,
+      127.7,
+      124.5,
+      120.5,
+      116.2,
+      113.5,
+      112.9,
+      114.2,
+      116.0,
+      115.7,
+      113.8,
+      113.2,
+      110.6,
+      108.1,
+      107.8,
+      110.9,
+      117.6,
+      128.3,
+      142.0,
+      157.5,
+      174.7,
+      193.7,
+      215.9,
+      240.1,
+      260.6,
+      280.1,
+      300.1,
+      313.0,
+      325.8,
+      339.6,
+      352.8,
+      366.8,
+      385.1,
+      406.3,
+      423.4,
+      438.5,
+      444.5,
+      441.4,
+      413.7,
+      376.4,
+      337.6,
+      298.3,
+      255.6,
+      210.2,
+      162.0,
+      124.0,
+      95.0,
+      72.7,
+      55.5,
+      44.0,
+      37.6,
+      38.2,
+      40.7,
+      37.1
+     ],
+     "hist": [
+      -4.8,
+      5.9,
+      15.8,
+      9.0,
+      -0.3,
+      -13.1,
+      -15.8,
+      -17.1,
+      -11.0,
+      -2.3,
+      5.1,
+      7.3,
+      -1.0,
+      -7.5,
+      -2.6,
+      -10.3,
+      -10.2,
+      -1.0,
+      12.5,
+      26.8,
+      42.8,
+      54.4,
+      62.2,
+      68.8,
+      76.1,
+      88.8,
+      96.5,
+      82.2,
+      78.1,
+      79.8,
+      51.7,
+      51.4,
+      55.1,
+      52.5,
+      56.3,
+      73.1,
+      84.9,
+      68.1,
+      60.6,
+      23.9,
+      -12.5,
+      -110.5,
+      -149.3,
+      -155.4,
+      -156.9,
+      -170.8,
+      -181.7,
+      -192.7,
+      -152.2,
+      -116.0,
+      -89.1,
+      -69.1,
+      -45.8,
+      -25.5,
+      2.4,
+      9.7,
+      -14.1
+     ],
+     "texto": "MACD semanal"
+    },
+    "marcas": [
+     {
+      "i": 40,
+      "texto": "▼",
+      "pos": "arriba",
+      "color": "warm",
+      "nota": "7 abr"
+     }
+    ],
+    "pre": "cruce bajista del MACD",
+    "titulo": "CONFIRMA, PERO TARDE"
+   }
+  },
+  {
+   "texto": "Y por Elliott, según el conteo más común, la subida final fue una onda cinco eufórica: más doscientos cincuenta y seis por ciento en diecisiete meses. Luego vino la caída hasta mil ciento catorce.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "onda 5 de Elliott",
+    "word": "+256 %",
+    "sub": "oct 1998 → mar 2000 · conteo más común",
+    "sync": "onda",
+    "color": "green",
+    "size": 230,
+    "sub_sync": "diecisiete"
+   }
+  },
+  {
+   "texto": "En la parte cuatro: qué empresas sobrevivieron y cuánto tardaron en recuperarse. ¿Cuál usas tú: RSI, MACD o Cipher? Comenta, y síguenos.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PARTE 4:",
+     "¿QUIÉN",
+     "SOBREVIVIÓ?"
+    ],
+    "syncs": [
+     null,
+     "sobrevivieron",
+     null
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ]
+}

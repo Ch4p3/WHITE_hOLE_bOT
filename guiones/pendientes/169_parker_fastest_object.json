@@ -1,0 +1,104 @@
+{
+ "titulo": "The fastest object humans ever built: 430,000 mph ☀️",
+ "descripcion": "On December 24, 2024, NASA's Parker Solar Probe flew just 3.8 million miles above the Sun's surface at about 430,000 mph (692,000 km/h), faster than any human-made object has ever moved. NASA says that's fast enough to go from New York to Tokyo in less than a minute.",
+ "hashtags": "#nasa #parkersolarprobe #sun #space #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://science.nasa.gov/missions/parker-solar-probe/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/",
+  "https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The fastest object humans have ever built moves at four hundred thirty thousand miles per hour.",
+   "visual": {
+    "tipo": "counter",
+    "to": 430000,
+    "sync": "four",
+    "suffix": " mph",
+    "label": "fastest human-made object",
+    "note": "≈ 692,000 km/h",
+    "note_sync": "miles"
+   }
+  },
+  {
+   "texto": "It's NASA's Parker Solar Probe, and it flies closer to the Sun than anything we've sent.",
+   "visual": {
+    "tipo": "card",
+    "title": "PARKER",
+    "tag": "NASA",
+    "panel": {
+     "label": "Parker Solar Probe",
+     "value": "THE SUN",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "Solar",
+     "value_sync": "closer"
+    }
+   }
+  },
+  {
+   "texto": "On Christmas Eve, twenty twenty four, it passed just three point eight million miles above the Sun's surface.",
+   "visual": {
+    "tipo": "counter",
+    "to": 3.8,
+    "sync": "three",
+    "decimals": 1,
+    "suffix": "M mi",
+    "label": "from the Sun's surface",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "At that speed, you could go from New York to Tokyo in less than a minute.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "< 1 min",
+    "sync": "minute",
+    "pre": "New York → Tokyo",
+    "sub": "at Parker's speed"
+   }
+  },
+  {
+   "texto": "If the distance from Earth to the Sun were a football field, Parker got within four yards of the end zone.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "EARTH → SUN",
+     "value": "100 yd",
+     "color": "grey",
+     "sync": "football"
+    },
+    "right": {
+     "label": "PARKER → SUN",
+     "value": "4 yd",
+     "color": "warm",
+     "sync": "four"
+    }
+   }
+  },
+  {
+   "texto": "Closer and faster than anything we've ever sent. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "CLOSER.",
+     "FASTER.",
+     "THAN EVER."
+    ],
+    "syncs": [
+     null,
+     "faster",
+     "ever"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

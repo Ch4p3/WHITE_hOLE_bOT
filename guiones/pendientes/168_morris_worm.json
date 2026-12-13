@@ -1,0 +1,125 @@
+{
+ "titulo": "In 1988, one program hit 10% of the internet 🐛",
+ "descripcion": "On November 2, 1988, the Morris worm, written by a 23-year-old Cornell graduate student, spread across the early internet. An estimated 6,000 of the roughly 60,000 computers then online were hit. Cleanup cost estimates ranged from $100,000 to $10 million. It was one of the first worms spread over the internet and the first to get major media attention.",
+ "hashtags": "#cybersecurity #internet #history #hacking #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Morris_worm",
+  "https://cdn.muckrock.com/outbound_composer_attachments/hexadecim8/76412/The20Morris20Worm20E2809420FBI.pdf"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "On November second, nineteen eighty eight, one program started spreading across the young internet.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1988",
+    "sync": "November",
+    "sub": "one program",
+    "sub2": "the young internet"
+   }
+  },
+  {
+   "texto": "It was the Morris worm, written by a twenty three year old Cornell grad student.",
+   "visual": {
+    "tipo": "card",
+    "title": "MORRIS WORM",
+    "tag": "Nov 2, 1988",
+    "panel": {
+     "label": "written by a Cornell grad student",
+     "value": "AGE 23",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "worm",
+     "value_sync": "twenty"
+    }
+   }
+  },
+  {
+   "texto": "Back then, about sixty thousand computers were on the internet.",
+   "visual": {
+    "tipo": "counter",
+    "to": 60000,
+    "sync": "sixty",
+    "label": "computers online",
+    "note": "estimate",
+    "note_sync": "internet"
+   }
+  },
+  {
+   "texto": "An estimated six thousand got hit. That's about one in ten.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "6,000 hit",
+      "sync": "estimated",
+      "color": "warm"
+     },
+     {
+      "text": "÷ 60,000 online",
+      "sync": "thousand"
+     }
+    ],
+    "result": {
+     "value": 10,
+     "suffix": "%",
+     "label": "of the internet",
+     "sync": "ten"
+    }
+   }
+  },
+  {
+   "texto": "Estimates of the cleanup cost ranged from one hundred thousand dollars to ten million.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "LOW ESTIMATE",
+     "value": "$100K",
+     "color": "grey",
+     "sync": "hundred"
+    },
+    "right": {
+     "label": "HIGH ESTIMATE",
+     "value": "$10M",
+     "color": "warm",
+     "sync": "million"
+    }
+   }
+  },
+  {
+   "texto": "It was one of the first worms to spread over the internet, and the first to grab major headlines.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "ONE OF THE",
+     "FIRST WORMS"
+    ],
+    "sync": "first"
+   }
+  },
+  {
+   "texto": "One program, six thousand computers. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "ONE PROGRAM.",
+     "6,000",
+     "COMPUTERS."
+    ],
+    "syncs": [
+     null,
+     "six",
+     "computers"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

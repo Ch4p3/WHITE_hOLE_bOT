@@ -1,0 +1,119 @@
+{
+ "titulo": "Those squiggly words? You were digitizing books 📚",
+ "descripcion": "reCAPTCHA, from Luis von Ahn's team at Carnegie Mellon, turned CAPTCHAs into work: one word was known, the other came from a scanned old text that OCR couldn't read. Per the 2008 paper in Science, people solved over 100 million CAPTCHAs a day and in its first year it transcribed over 440 million words, at 99.1% accuracy vs 83.5% for standard OCR. It helped digitize The New York Times archive, and Google acquired it in 2009.",
+ "hashtags": "#captcha #internet #books #computing #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.site.uottawa.ca/~stan/csi2911/reCaptcha_Science.pdf",
+  "https://en.wikipedia.org/wiki/ReCAPTCHA"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Every time you typed those squiggly CAPTCHA words, you might have been digitizing a book.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "CAPTCHA",
+    "sync": "CAPTCHA",
+    "size": 220,
+    "sub": "you were working"
+   }
+  },
+  {
+   "texto": "This was reCAPTCHA, from Luis von Ahn's team at Carnegie Mellon. One word was a test. The other came from an old scanned book.",
+   "visual": {
+    "tipo": "card",
+    "title": "reCAPTCHA",
+    "tag": "Carnegie Mellon",
+    "panel": {
+     "label": "1 test word + 1 word from an old book",
+     "value": "2 WORDS",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "reCAPTCHA",
+     "value_sync": "other"
+    }
+   }
+  },
+  {
+   "texto": "By two thousand eight, people were solving more than one hundred million CAPTCHAs every day.",
+   "visual": {
+    "tipo": "counter",
+    "to": 100,
+    "sync": "hundred",
+    "suffix": "M+",
+    "label": "CAPTCHAs per day",
+    "note": "in 2008",
+    "note_sync": "day"
+   }
+  },
+  {
+   "texto": "In its first year, reCAPTCHA transcribed over four hundred forty million words.",
+   "visual": {
+    "tipo": "counter",
+    "to": 440,
+    "sync": "four",
+    "suffix": "M+",
+    "label": "words transcribed",
+    "note": "in year one",
+    "note_sync": "words",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "Humans got ninety nine point one percent of the words right. Standard scanning software got eighty three point five.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Humans",
+      "value": 99.1,
+      "value_text": "99.1%",
+      "color": "blue",
+      "sync": "Humans"
+     },
+     {
+      "label": "Scanning software",
+      "value": 83.5,
+      "value_text": "83.5%",
+      "color": "grey",
+      "sync": "Standard"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "It helped digitize the New York Times archive, and Google bought it in two thousand nine.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "2009",
+    "sync": "Google",
+    "sub": "Google buys reCAPTCHA",
+    "sub2": "after it helped digitize archives"
+   }
+  },
+  {
+   "texto": "You weren't just proving you're human. You were working. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "NOT JUST A TEST.",
+     "YOU WERE",
+     "WORKING."
+    ],
+    "syncs": [
+     null,
+     "working",
+     "working"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

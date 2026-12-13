@@ -1,0 +1,116 @@
+{
+ "titulo": "The first black hole photo needed half a ton of hard drives 🖤",
+ "descripcion": "The Event Horizon Telescope linked eight radio telescopes into an Earth-sized virtual telescope. Its 2017 campaign recorded about 5 petabytes of data (each telescope about 350 TB a day), more than half a ton of hard drives, which were flown to supercomputers at MIT Haystack and the Max Planck Institute in Bonn. The image of M87* was released on April 10, 2019.",
+ "hashtags": "#blackhole #eht #space #data #science #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.nsf.gov/news/astronomers-capture-first-image-black-hole",
+  "https://news.mit.edu/2019/eht-astronomers-direct-image-black-hole-0410",
+  "https://sixcolors.com/post/2019/04/seeing-a-black-hole-with-half-a-ton-of-hard-drives/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "To take the first photo of a black hole, scientists filled more than half a ton of hard drives.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "½ TON",
+    "sync": "half",
+    "size": 280,
+    "sub": "of hard drives"
+   }
+  },
+  {
+   "texto": "Eight radio telescopes around the world worked together as one Earth sized telescope.",
+   "visual": {
+    "tipo": "card",
+    "title": "EHT",
+    "tag": "8 telescopes",
+    "panel": {
+     "label": "Event Horizon Telescope",
+     "value": "EARTH-SIZED",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "Eight",
+     "value_sync": "Earth"
+    }
+   }
+  },
+  {
+   "texto": "Together, they recorded about five petabytes of data.",
+   "visual": {
+    "tipo": "counter",
+    "to": 5,
+    "sync": "five",
+    "suffix": " PB",
+    "label": "of raw data",
+    "note": "= 5,000,000 GB",
+    "note_sync": "data"
+   }
+  },
+  {
+   "texto": "Each telescope produced about three hundred fifty terabytes per day.",
+   "visual": {
+    "tipo": "counter",
+    "to": 350,
+    "sync": "three",
+    "suffix": " TB",
+    "label": "per telescope, per day",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "The hard drives were flown to supercomputers at MIT Haystack in Massachusetts and in Bonn, Germany.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "MIT HAYSTACK",
+     "value": "USA",
+     "color": "blue",
+     "sync": "Haystack",
+     "sub": "Massachusetts"
+    },
+    "right": {
+     "label": "MAX PLANCK",
+     "value": "Germany",
+     "color": "blue",
+     "sync": "Bonn",
+     "sub": "Bonn"
+    }
+   }
+  },
+  {
+   "texto": "On April tenth, twenty nineteen, the world saw the result: the black hole at the heart of galaxy M eighty seven.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "M87*",
+    "sync": "April",
+    "size": 280,
+    "sub": "April 10, 2019"
+   }
+  },
+  {
+   "texto": "Sometimes the fastest network is an airplane. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "THE FASTEST",
+     "NETWORK?",
+     "AN AIRPLANE."
+    ],
+    "syncs": [
+     null,
+     "network",
+     "airplane"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

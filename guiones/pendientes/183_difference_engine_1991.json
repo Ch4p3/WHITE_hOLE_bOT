@@ -1,0 +1,111 @@
+{
+ "titulo": "Babbage's 1840s computer design was finally built in 1991 ⚙️",
+ "descripcion": "Charles Babbage designed his Difference Engine No. 2 in 1847–1849, but it was never built in his lifetime. The Science Museum in London completed its calculating section in 1991, faithfully built to his plans, and it worked as predicted, handling 31-digit numbers. With its printer, added in 2002, the full machine has 8,000 parts and weighs 5 tons.",
+ "hashtags": "#babbage #computing #history #engineering #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://collection.sciencemuseumgroup.org.uk/objects/co526657/difference-engine-no-2",
+  "https://www.computerhistory.org/babbage/modernsequel/",
+  "https://en.wikipedia.org/wiki/Difference_engine"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Charles Babbage designed a calculating machine in the eighteen forties, but it was never built in his lifetime.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1840s",
+    "sync": "forties",
+    "sub": "designed, never built"
+   }
+  },
+  {
+   "texto": "It was his Difference Engine Number Two, designed between eighteen forty seven and eighteen forty nine.",
+   "visual": {
+    "tipo": "card",
+    "title": "ENGINE No. 2",
+    "tag": "Babbage",
+    "panel": {
+     "label": "Difference Engine No. 2 · designed",
+     "value": "1847–49",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "Difference",
+     "value_sync": "nine"
+    }
+   }
+  },
+  {
+   "texto": "In nineteen ninety one, London's Science Museum built its calculating section from his plans.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1991",
+    "sync": "ninety",
+    "sub": "Science Museum, London",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "And it worked, exactly as predicted.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "IT",
+     "WORKED."
+    ],
+    "sync": "worked",
+    "size": 200
+   }
+  },
+  {
+   "texto": "It handles numbers up to thirty one digits long.",
+   "visual": {
+    "tipo": "counter",
+    "to": 31,
+    "sync": "thirty",
+    "label": "digits per number"
+   }
+  },
+  {
+   "texto": "With its printer, added in two thousand two, the full machine has eight thousand parts and weighs five tons.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "PARTS",
+     "value": "8,000",
+     "color": "blue",
+     "sync": "eight"
+    },
+    "right": {
+     "label": "WEIGHT",
+     "value": "5 tons",
+     "color": "warm",
+     "sync": "weighs"
+    }
+   }
+  },
+  {
+   "texto": "Babbage was right. He was just about one hundred forty years early. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "RIGHT,",
+     "JUST 140 YEARS",
+     "EARLY."
+    ],
+    "syncs": [
+     null,
+     "hundred",
+     "early"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

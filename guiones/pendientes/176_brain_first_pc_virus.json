@@ -1,0 +1,116 @@
+{
+ "titulo": "The first PC virus came with its authors' address 💾",
+ "descripcion": "Brain, released in January 1986, is considered the first virus for the IBM PC (MS-DOS). It was written by brothers Basit and Amjad Farooq Alvi, aged 17 and 24, who ran a computer store in Lahore, Pakistan. It spread through the boot sector of 5.25-inch floppy disks and its code included the text 'Welcome to the Dungeon', their names, address and phone numbers, and 'Contact us for vaccination'.",
+ "hashtags": "#computervirus #cybersecurity #history #floppydisk #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Brain_(computer_virus)",
+  "https://ethw.org/Computer_Virus_Infects_PCs",
+  "https://www.f-secure.com/v-descs/brain"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "The first virus for the IBM PC came with its authors' names, address, and phone numbers.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "SIGNED",
+    "sync": "first",
+    "size": 240,
+    "sub": "the first PC virus",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "It was called Brain, released in January nineteen eighty six.",
+   "visual": {
+    "tipo": "card",
+    "title": "BRAIN",
+    "tag": "Jan 1986",
+    "panel": {
+     "label": "boot sector virus · MS-DOS",
+     "value": "1986",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "Brain",
+     "value_sync": "eighty"
+    }
+   }
+  },
+  {
+   "texto": "It was written by two brothers, aged seventeen and twenty four, who ran a computer store in Lahore, Pakistan.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "BROTHER",
+     "value": "17",
+     "color": "blue",
+     "sync": "seventeen",
+     "sub": "Alvi"
+    },
+    "right": {
+     "label": "BROTHER",
+     "value": "24",
+     "color": "blue",
+     "sync": "twenty",
+     "sub": "Alvi"
+    }
+   }
+  },
+  {
+   "texto": "It spread on five and a quarter inch floppy disks, hiding in the boot sector.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "5.25\"",
+    "sync": "floppy",
+    "sub": "floppy disks",
+    "sub2": "hiding in the boot sector"
+   }
+  },
+  {
+   "texto": "Inside the code: the words Welcome to the Dungeon, plus the store's address and phone numbers.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "“WELCOME TO",
+     "THE DUNGEON”"
+    ],
+    "sync": "Welcome",
+    "size": 130
+   }
+  },
+  {
+   "texto": "It even said: Contact us for vaccination.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "CONTACT US",
+    "sync": "Contact",
+    "size": 200,
+    "sub": "for vaccination"
+   }
+  },
+  {
+   "texto": "The first PC virus came with a return address. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "A VIRUS",
+     "WITH A RETURN",
+     "ADDRESS."
+    ],
+    "syncs": [
+     null,
+     "return",
+     "address"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

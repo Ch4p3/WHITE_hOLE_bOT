@@ -1,0 +1,118 @@
+{
+ "titulo": "This mountain is taller than Everest… mostly underwater 🌋",
+ "descripcion": "Measured from its base on the ocean floor, Mauna Kea in Hawaii is nearly 33,500 feet (10,211 m) tall, more than Mount Everest's 29,032 feet above sea level. About 19,700 feet of it sits below sea level; only about 13,800 feet rise above the water. (USGS)",
+ "hashtags": "#maunakea #everest #earth #science #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes",
+  "https://en.wikipedia.org/wiki/Mauna_Kea"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Mount Everest is the highest mountain on Earth. But it's not the tallest.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "HIGHEST",
+     "IS NOT",
+     "TALLEST"
+    ],
+    "sync": "highest"
+   }
+  },
+  {
+   "texto": "Mauna Kea, a volcano in Hawaii, starts about nineteen thousand seven hundred feet below the waves.",
+   "visual": {
+    "tipo": "card",
+    "title": "MAUNA KEA",
+    "tag": "Hawaii",
+    "panel": {
+     "label": "volcano · starts on the ocean floor",
+     "value": "19,700 ft deep",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "volcano",
+     "value_sync": "below"
+    }
+   }
+  },
+  {
+   "texto": "Measured from its base, it's nearly thirty three thousand five hundred feet tall.",
+   "visual": {
+    "tipo": "counter",
+    "to": 33500,
+    "sync": "thirty",
+    "suffix": " ft",
+    "label": "base to summit",
+    "note": "≈ 10,211 m",
+    "note_sync": "tall"
+   }
+  },
+  {
+   "texto": "Everest stands twenty nine thousand thirty two feet above sea level. Mauna Kea beats it by more than four thousand feet.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Everest",
+      "value": 29032,
+      "value_text": "29,032 ft",
+      "color": "grey",
+      "sync": "Everest"
+     },
+     {
+      "label": "Mauna Kea",
+      "value": 33500,
+      "value_text": "33,500 ft",
+      "color": "blue",
+      "sync": "Mauna"
+     }
+    ],
+    "note": "+4,000 ft",
+    "note_sync": "beats"
+   }
+  },
+  {
+   "texto": "But above the water, you only see about thirteen thousand eight hundred feet. Most of the mountain is hidden.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ABOVE WATER",
+     "value": "13,800 ft",
+     "color": "grey",
+     "sync": "above"
+    },
+    "right": {
+     "label": "BELOW WATER",
+     "value": "19,700 ft",
+     "color": "blue",
+     "sync": "hidden"
+    }
+   }
+  },
+  {
+   "texto": "The tallest mountain on Earth hides under the sea. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "THE TALLEST",
+     "MOUNTAIN",
+     "IS HIDING."
+    ],
+    "syncs": [
+     null,
+     "mountain",
+     "hides"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "titulo": "A missing bar in the math helped doom an $18.5M mission 🚀",
+ "descripcion": "On July 22, 1962, NASA's Mariner 1, headed for Venus, was destroyed 293 seconds after launch. NASA says two problems combined: the Atlas booster's antenna lost lock with the ground, and the guidance equations were missing an overbar on the symbol R (not a hyphen, as often reported). The loss cost about $18.5 million in 1962 dollars.",
+ "hashtags": "#nasa #space #softwarebug #history #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.nasa.gov/history/60-years-ago-mariner-1-launch-attempt-to-venus/",
+  "https://science.nasa.gov/mission/mariner-1",
+  "https://en.wikipedia.org/wiki/Mariner_1"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "In nineteen sixty two, one tiny missing line helped destroy a spacecraft headed for Venus.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "1 MISSING",
+     "LINE"
+    ],
+    "sync": "missing",
+    "colors": [
+     "white",
+     "warm"
+    ]
+   }
+  },
+  {
+   "texto": "It was Mariner one, NASA's mission to Venus.",
+   "visual": {
+    "tipo": "card",
+    "title": "MARINER 1",
+    "tag": "July 22, 1962",
+    "panel": {
+     "label": "NASA · destination",
+     "value": "VENUS",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "Mariner",
+     "value_sync": "Venus"
+    }
+   }
+  },
+  {
+   "texto": "Two hundred ninety three seconds after launch, it was veering off course, and safety officers destroyed it.",
+   "visual": {
+    "tipo": "counter",
+    "to": 293,
+    "sync": "hundred",
+    "suffix": " s",
+    "label": "after launch",
+    "note": "destroyed for safety",
+    "note_sync": "destroyed",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "NASA says two problems combined: the booster's antenna lost its signal, and the guidance equations were missing a tiny bar over one symbol.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "Antenna lost signal",
+      "sync": "antenna"
+     },
+     {
+      "text": "+ missing overbar on R",
+      "sync": "bar",
+      "color": "warm"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The loss: about eighteen point five million dollars, in nineteen sixty two money.",
+   "visual": {
+    "tipo": "counter",
+    "to": 18.5,
+    "sync": "eighteen",
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "in 1962 dollars"
+   }
+  },
+  {
+   "texto": "It's often called the most expensive hyphen in history. But NASA says it was really an overbar.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "THE LEGEND",
+     "value": "a hyphen",
+     "color": "grey",
+     "sync": "hyphen"
+    },
+    "right": {
+     "label": "THE FACT",
+     "value": "an overbar",
+     "color": "blue",
+     "sync": "overbar"
+    }
+   }
+  },
+  {
+   "texto": "In code, one tiny mark can cost millions. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "ONE TINY MARK.",
+     "MILLIONS",
+     "LOST."
+    ],
+    "syncs": [
+     null,
+     "millions",
+     "millions"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

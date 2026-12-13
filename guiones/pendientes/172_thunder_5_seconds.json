@@ -1,0 +1,108 @@
+{
+ "titulo": "Count to 5 after lightning: that's 1 mile ⚡",
+ "descripcion": "Sound travels roughly 750 mph, about one mile every 5 seconds (one kilometer every 3 seconds), while the light from lightning reaches you almost instantly. Count the seconds between flash and thunder and divide by 5 to get the distance in miles. And remember the National Weather Service rule: when thunder roars, go indoors.",
+ "hashtags": "#lightning #thunder #weather #science #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.weather.gov/safety/lightning-science-thunder",
+  "https://www.noaa.gov/jetstream/learning-lesson-determining-distance-to-thunderstorm"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "See lightning? Start counting. Every five seconds means about one mile.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "5 s = 1 mi",
+    "sync": "five",
+    "size": 220,
+    "sub": "the thunder rule"
+   }
+  },
+  {
+   "texto": "The light reaches you almost instantly. Sound is much slower, about seven hundred fifty miles per hour.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "LIGHT",
+     "value": "instant",
+     "color": "ice",
+     "sync": "light",
+     "sub": "almost"
+    },
+    "right": {
+     "label": "SOUND",
+     "value": "~750 mph",
+     "color": "warm",
+     "sync": "Sound"
+    }
+   }
+  },
+  {
+   "texto": "So sound needs about five seconds to cover one mile.",
+   "visual": {
+    "tipo": "counter",
+    "to": 5,
+    "sync": "five",
+    "suffix": " s",
+    "label": "for sound to travel 1 mile"
+   }
+  },
+  {
+   "texto": "Count fifteen seconds between the flash and the boom? The storm is about three miles away.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "15 seconds",
+      "sync": "fifteen"
+     },
+     {
+      "text": "÷ 5",
+      "sync": "flash"
+     }
+    ],
+    "result": {
+     "value": 3,
+     "suffix": " miles",
+     "label": "away",
+     "sync": "three"
+    }
+   }
+  },
+  {
+   "texto": "In kilometers, it's about three seconds per kilometer.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "3 s = 1 km",
+    "sync": "kilometer",
+    "size": 220,
+    "color": "ice",
+    "sub": "the metric version"
+   }
+  },
+  {
+   "texto": "And remember: when thunder roars, go indoors. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "WHEN THUNDER",
+     "ROARS,",
+     "GO INDOORS."
+    ],
+    "syncs": [
+     null,
+     "roars",
+     "indoors"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

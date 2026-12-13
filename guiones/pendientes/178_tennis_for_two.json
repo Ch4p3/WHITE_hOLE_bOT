@@ -1,0 +1,109 @@
+{
+ "titulo": "One of the first video games ran on an oscilloscope 🎾",
+ "descripcion": "On October 18, 1958, physicist William Higinbotham showed Tennis for Two at Brookhaven National Laboratory's visitors' day. It ran on a small analog computer and was displayed on an oscilloscope screen only five inches in diameter. Hundreds of visitors lined up to play. Brookhaven calls it a forerunner of the modern video game.",
+ "hashtags": "#videogames #gaming #history #computing #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.bnl.gov/about/history/firstvideo.php",
+  "https://en.wikipedia.org/wiki/Tennis_for_Two"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "In nineteen fifty eight, a physicist built one of the first video games for a lab's visitors' day.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1958",
+    "sync": "fifty",
+    "sub": "one of the first video games"
+   }
+  },
+  {
+   "texto": "It was called Tennis for Two, made by William Higinbotham at Brookhaven National Laboratory.",
+   "visual": {
+    "tipo": "card",
+    "title": "TENNIS FOR TWO",
+    "tag": "Oct 18, 1958",
+    "panel": {
+     "label": "Brookhaven National Laboratory",
+     "value": "HIGINBOTHAM",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "Tennis",
+     "value_sync": "Higinbotham"
+    }
+   }
+  },
+  {
+   "texto": "The screen was an oscilloscope, just five inches across.",
+   "visual": {
+    "tipo": "counter",
+    "to": 5,
+    "sync": "five",
+    "suffix": " in",
+    "label": "screen size",
+    "note": "an oscilloscope",
+    "note_sync": "across",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "And its brain was a small analog computer.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "ANALOG",
+     "COMPUTER"
+    ],
+    "sync": "analog",
+    "pre": "its brain:",
+    "pre_sync": "brain"
+   }
+  },
+  {
+   "texto": "On visitors' day, hundreds of people lined up to play.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "HUNDREDS",
+    "sync": "hundreds",
+    "size": 200,
+    "sub": "lined up to play"
+   }
+  },
+  {
+   "texto": "Brookhaven calls it a forerunner of the modern video game.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "A FORERUNNER",
+     "OF VIDEO GAMES"
+    ],
+    "sync": "forerunner",
+    "size": 130
+   }
+  },
+  {
+   "texto": "Gaming started on a five inch lab screen. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "GAMING",
+     "STARTED",
+     "IN A LAB."
+    ],
+    "syncs": [
+     null,
+     "started",
+     "lab"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "titulo": "This computer checked 200 million chess positions a second ♟️",
+ "descripcion": "In May 1997, IBM's Deep Blue beat world chess champion Garry Kasparov 3.5–2.5 in a six-game rematch in New York; the final game, on May 11, lasted only 19 moves. Deep Blue could evaluate 200 million chess positions per second. A year earlier, Kasparov had won their first match 4–2.",
+ "hashtags": "#deepblue #chess #ai #computing #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://www.ibm.com/history/deep-blue",
+  "https://en.wikipedia.org/wiki/Deep_Blue_versus_Kasparov,_1997,_Game_6"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "In nineteen ninety seven, a computer beat world chess champion Garry Kasparov in a six game match.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1997",
+    "sync": "ninety",
+    "sub": "machine beats champion"
+   }
+  },
+  {
+   "texto": "IBM's Deep Blue could evaluate two hundred million chess positions every second.",
+   "visual": {
+    "tipo": "counter",
+    "to": 200,
+    "sync": "hundred",
+    "suffix": "M",
+    "label": "positions per second"
+   }
+  },
+  {
+   "texto": "A year earlier, Kasparov had won their first match, four to two. In the rematch, Deep Blue won, three and a half to two and a half.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1996",
+     "value": "4–2",
+     "color": "grey",
+     "sync": "earlier",
+     "sub": "Kasparov wins"
+    },
+    "right": {
+     "label": "1997",
+     "value": "3.5–2.5",
+     "color": "blue",
+     "sync": "rematch",
+     "sub": "Deep Blue wins"
+    }
+   }
+  },
+  {
+   "texto": "The final game, on May eleventh, lasted only nineteen moves.",
+   "visual": {
+    "tipo": "counter",
+    "to": 19,
+    "sync": "nineteen",
+    "label": "moves in the final game",
+    "note": "May 11, 1997",
+    "note_sync": "moves",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "In one minute, that speed adds up to twelve billion positions.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "200,000,000 / second",
+      "sync": "one"
+     },
+     {
+      "text": "× 60 seconds",
+      "sync": "minute"
+     }
+    ],
+    "result": {
+     "value": 12,
+     "suffix": " billion",
+     "label": "positions per minute",
+     "sync": "twelve"
+    }
+   }
+  },
+  {
+   "texto": "Two hundred million positions a second. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "200 MILLION",
+     "POSITIONS",
+     "A SECOND."
+    ],
+    "syncs": [
+     null,
+     "million",
+     "second"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

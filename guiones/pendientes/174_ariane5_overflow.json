@@ -1,0 +1,113 @@
+{
+ "titulo": "One number too big made a rocket self-destruct 💥",
+ "descripcion": "On June 4, 1996, the first Ariane 5 (flight 501, uncrewed) veered off course about 37 seconds after liftoff and broke up. The inquiry board found that software reused from Ariane 4 converted a 64-bit floating-point value into a 16-bit signed integer; the value was too large, and the inertial reference system failed. Ariane 5's early trajectory had much higher horizontal velocity than Ariane 4's.",
+ "hashtags": "#ariane5 #softwarebug #space #engineering #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://csapp.cs.cmu.edu/2e/docs/ariane5rep.html"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "About thirty seven seconds after liftoff, a brand new rocket veered off course and broke apart.",
+   "visual": {
+    "tipo": "counter",
+    "to": 37,
+    "sync": "thirty",
+    "suffix": " s",
+    "label": "after liftoff",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "It was the first flight of Europe's Ariane five rocket, in nineteen ninety six, with no crew aboard.",
+   "visual": {
+    "tipo": "card",
+    "title": "ARIANE 5",
+    "tag": "June 4, 1996",
+    "panel": {
+     "label": "maiden flight · uncrewed",
+     "value": "FLIGHT 501",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "first",
+     "value_sync": "aboard"
+    }
+   }
+  },
+  {
+   "texto": "The cause wasn't an engine. It was one number.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1 NUMBER",
+    "sync": "number",
+    "size": 230,
+    "sub": "not the engine"
+   }
+  },
+  {
+   "texto": "Software reused from Ariane four tried to squeeze a sixty four bit number into a sixteen bit space.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "64-BIT",
+     "value": "float",
+     "color": "blue",
+     "sync": "sixty"
+    },
+    "right": {
+     "label": "16-BIT",
+     "value": "integer",
+     "color": "warm",
+     "sync": "sixteen"
+    }
+   }
+  },
+  {
+   "texto": "A sixteen bit signed integer tops out at thirty two thousand seven hundred sixty seven. The value was too big, and the guidance system failed.",
+   "visual": {
+    "tipo": "counter",
+    "to": 32767,
+    "sync": "thirty",
+    "label": "max 16-bit signed integer",
+    "note": "value too big → failure",
+    "note_sync": "failed"
+   }
+  },
+  {
+   "texto": "The old code worked fine on Ariane four. But Ariane five moved sideways much faster.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "SAME CODE.",
+     "FASTER ROCKET."
+    ],
+    "sync": "faster",
+    "size": 140
+   }
+  },
+  {
+   "texto": "Old code, new rocket, one overflow. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "OLD CODE.",
+     "NEW ROCKET.",
+     "OVERFLOW."
+    ],
+    "syncs": [
+     null,
+     "rocket",
+     "overflow"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

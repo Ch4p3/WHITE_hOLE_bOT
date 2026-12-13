@@ -1,0 +1,122 @@
+{
+ "titulo": "A math error in a chip cost Intel $475 million 🧮",
+ "descripcion": "In 1994, math professor Thomas Nicely reported that Intel's Pentium sometimes divided wrong (the FDIV bug). Example: 4,195,835 ÷ 3,145,727 should be 1.333820…, but flawed chips gave 1.333739…. Intel said a typical user would hit it once every 27,000 years, but in January 1995 it took a $475 million pre-tax charge to replace and write off the chips.",
+ "hashtags": "#intel #pentium #bug #computing #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Pentium_FDIV_bug",
+  "https://www.righto.com/2024/12/this-die-photo-of-pentium-shows.html",
+  "https://course.khoury.northeastern.edu/cs5500f14/Notes/Testing2/FDIVbug.html"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "A tiny math mistake inside a computer chip cost Intel four hundred seventy five million dollars.",
+   "visual": {
+    "tipo": "counter",
+    "to": 475,
+    "sync": "hundred",
+    "prefix": "$",
+    "suffix": "M",
+    "label": "Intel's charge",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "The chip was the Pentium, and in nineteen ninety four, its divide instruction sometimes gave wrong answers.",
+   "visual": {
+    "tipo": "card",
+    "title": "PENTIUM",
+    "tag": "1994",
+    "panel": {
+     "label": "floating-point division (FDIV)",
+     "value": "BUG",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "divide",
+     "value_sync": "wrong"
+    }
+   }
+  },
+  {
+   "texto": "A math professor, Thomas Nicely, noticed and reported it.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "A PROFESSOR",
+     "NOTICED"
+    ],
+    "sync": "professor"
+   }
+  },
+  {
+   "texto": "Take these two numbers and divide them.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "4,195,835",
+      "sync": "Take"
+     },
+     {
+      "text": "÷ 3,145,727",
+      "sync": "divide"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The right answer starts one point three three three eight. The buggy chip said one point three three three seven.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "CORRECT",
+     "value": "1.33382",
+     "color": "blue",
+     "sync": "right"
+    },
+    "right": {
+     "label": "PENTIUM",
+     "value": "1.33373",
+     "color": "warm",
+     "sync": "buggy"
+    }
+   }
+  },
+  {
+   "texto": "Intel said a typical user would hit it once every twenty seven thousand years. Customers still wanted new chips, and Intel replaced them.",
+   "visual": {
+    "tipo": "counter",
+    "to": 27000,
+    "sync": "twenty",
+    "suffix": " yrs",
+    "label": "Intel's odds for a typical user",
+    "note": "people still wanted new chips",
+    "note_sync": "Customers"
+   }
+  },
+  {
+   "texto": "Even chips can get math wrong. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "EVEN CHIPS",
+     "GET MATH",
+     "WRONG."
+    ],
+    "syncs": [
+     null,
+     "math",
+     "wrong"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

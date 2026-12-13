@@ -1,0 +1,138 @@
+{
+ "titulo": "The first transatlantic message took 16 hours to send 📡",
+ "descripcion": "In August 1858, HMS Agamemnon and USS Niagara completed the first transatlantic telegraph cable (about 3,200 km). Queen Victoria's greeting to President James Buchanan, about 100 words, took about 16 hours to send. Steamships could take 10 days to cross. The cable failed after about three weeks; a lasting cable came in 1866 and sent about 8 words a minute, 80 times faster.",
+ "hashtags": "#telegraph #internet #history #cables #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://spectrum.ieee.org/tech-history/heroic-failures/the-first-transatlantic-telegraph-cable-was-a-bold-beautiful-failure",
+  "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable",
+  "https://www.pbs.org/wgbh/americanexperience/features/cable-how-early-cable-was-used"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "In eighteen fifty eight, sending a message of about one hundred words across the Atlantic took about sixteen hours.",
+   "visual": {
+    "tipo": "counter",
+    "to": 16,
+    "sync": "sixteen",
+    "suffix": " h",
+    "label": "to send ~100 words"
+   }
+  },
+  {
+   "texto": "That summer, two ships laid a telegraph cable about two thousand miles long across the ocean floor.",
+   "visual": {
+    "tipo": "card",
+    "title": "1858 CABLE",
+    "tag": "Aug 1858",
+    "panel": {
+     "label": "laid by HMS Agamemnon + USS Niagara",
+     "value": "~2,000 mi",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "ships",
+     "value_sync": "thousand"
+    }
+   }
+  },
+  {
+   "texto": "Queen Victoria's greeting to President Buchanan took about sixteen hours. That's roughly ten minutes per word.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "~100 words",
+      "sync": "greeting"
+     },
+     {
+      "text": "in ~16 hours",
+      "sync": "sixteen"
+     }
+    ],
+    "result": {
+     "value": 10,
+     "prefix": "~",
+     "suffix": " min",
+     "label": "per word",
+     "sync": "ten"
+    }
+   }
+  },
+  {
+   "texto": "Still, a steamship could take ten days to cross. The cable did it in hours.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "STEAMSHIP",
+     "value": "~10 days",
+     "color": "grey",
+     "sync": "steamship"
+    },
+    "right": {
+     "label": "1858 CABLE",
+     "value": "~16 hours",
+     "color": "blue",
+     "sync": "cable"
+    }
+   }
+  },
+  {
+   "texto": "But the cable died after about three weeks.",
+   "visual": {
+    "tipo": "counter",
+    "to": 3,
+    "sync": "three",
+    "suffix": " weeks",
+    "label": "before it failed",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "A lasting cable came in eighteen sixty six. It sent about eight words a minute, eighty times faster.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "1858",
+     "value": "0.1 wpm",
+     "color": "grey",
+     "sync": "lasting"
+    },
+    "right": {
+     "label": "1866",
+     "value": "8 wpm",
+     "color": "blue",
+     "sync": "minute"
+    },
+    "badge": {
+     "top": "FASTER",
+     "bottom": "80×",
+     "sync": "times"
+    }
+   }
+  },
+  {
+   "texto": "Sixteen hours then. Milliseconds now. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "16 HOURS THEN.",
+     "MILLISECONDS",
+     "NOW."
+    ],
+    "syncs": [
+     null,
+     "milliseconds",
+     "now"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

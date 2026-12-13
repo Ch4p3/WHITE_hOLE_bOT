@@ -1,0 +1,129 @@
+{
+ "titulo": "NASA lost a Mars probe over a units mix-up 📏",
+ "descripcion": "NASA lost contact with the Mars Climate Orbiter on September 23, 1999. Thruster data from the spacecraft team at Lockheed Martin was reported in English units (pound-force seconds) while JPL's navigation team expected metric (newton-seconds), a factor of about 4.45. The spacecraft came in far too low. The total mission cost was $327.6 million.",
+ "hashtags": "#nasa #mars #engineering #units #space #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf",
+  "https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/",
+  "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "NASA lost a spacecraft at Mars because two teams used different units.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "UNITS",
+    "sync": "units",
+    "size": 280,
+    "sub": "cost NASA a Mars probe",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "It was the Mars Climate Orbiter. Contact was lost on September twenty third, nineteen ninety nine.",
+   "visual": {
+    "tipo": "card",
+    "title": "CLIMATE ORBITER",
+    "tag": "Sep 23, 1999",
+    "panel": {
+     "label": "Mars Climate Orbiter · last contact",
+     "value": "LOST",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "Contact",
+     "value_sync": "lost"
+    }
+   }
+  },
+  {
+   "texto": "One team sent thruster data in English units, pound seconds. The navigation team expected metric, newton seconds.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "SENT",
+     "value": "lbf·s",
+     "color": "warm",
+     "sync": "pound",
+     "sub": "English units"
+    },
+    "right": {
+     "label": "EXPECTED",
+     "value": "N·s",
+     "color": "blue",
+     "sync": "newton",
+     "sub": "metric units"
+    }
+   }
+  },
+  {
+   "texto": "One pound second equals about four point four five newton seconds, so the numbers were off by that factor.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "1 lbf·s",
+      "sync": "pound"
+     },
+     {
+      "text": "= 4.45 N·s",
+      "sync": "equals"
+     }
+    ],
+    "result": {
+     "value": 4.45,
+     "decimals": 2,
+     "suffix": "×",
+     "label": "off in every number",
+     "sync": "factor"
+    }
+   }
+  },
+  {
+   "texto": "The probe came in far too low at Mars and was never heard from again.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "TOO LOW",
+    "sync": "low",
+    "size": 240,
+    "sub": "never heard from again"
+   }
+  },
+  {
+   "texto": "The whole mission cost three hundred twenty seven point six million dollars.",
+   "visual": {
+    "tipo": "counter",
+    "to": 327.6,
+    "sync": "three",
+    "decimals": 1,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "total mission cost"
+   }
+  },
+  {
+   "texto": "Always check your units. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "ALWAYS",
+     "CHECK YOUR",
+     "UNITS."
+    ],
+    "syncs": [
+     null,
+     "check",
+     "units"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

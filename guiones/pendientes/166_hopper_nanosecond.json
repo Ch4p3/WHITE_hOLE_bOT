@@ -1,0 +1,127 @@
+{
+ "titulo": "Grace Hopper handed out nanoseconds you could hold 📏",
+ "descripcion": "Computer pioneer Grace Hopper handed out pieces of wire about 30 cm (11.8 in) long: the farthest light can travel in one nanosecond. For a microsecond she showed a coil of wire 984 feet long. The Smithsonian keeps a set of her 'nanoseconds' from a 1985 lecture.",
+ "hashtags": "#gracehopper #computing #history #physics #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://si.edu/es/object/nanoseconds-associated-grace-hopper:nmah_692464",
+  "https://en.wikipedia.org/wiki/Grace_Hopper"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Computer pioneer Grace Hopper used to hand out nanoseconds.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1 ns",
+    "sync": "nanoseconds",
+    "size": 320,
+    "sub": "you could hold it"
+   }
+  },
+  {
+   "texto": "A nanosecond is one billionth of a second.",
+   "visual": {
+    "tipo": "counter",
+    "to": 1000000000,
+    "sync": "billionth",
+    "label": "nanoseconds in 1 second",
+    "size": 170
+   }
+  },
+  {
+   "texto": "Her nanosecond was a piece of wire about eleven point eight inches long.",
+   "visual": {
+    "tipo": "counter",
+    "to": 11.8,
+    "sync": "eleven",
+    "decimals": 1,
+    "suffix": " in",
+    "label": "one 'nanosecond' of wire",
+    "note": "≈ 30 cm",
+    "note_sync": "long",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "That's the farthest light can travel in one nanosecond.",
+   "visual": {
+    "tipo": "card",
+    "title": "NANOSECOND",
+    "tag": "Smithsonian",
+    "panel": {
+     "label": "how far light travels in 1 ns",
+     "value": "11.8 in",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "farthest",
+     "value_sync": "light"
+    }
+   }
+  },
+  {
+   "texto": "Think of a one gigahertz chip: it ticks once every nanosecond. In one tick, light moves less than a foot.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "1 GHz = 1 tick per ns",
+      "sync": "gigahertz"
+     },
+     {
+      "text": "light per tick ≤ 11.8 in",
+      "sync": "moves"
+     }
+    ],
+    "result": {
+     "value": 1,
+     "prefix": "< ",
+     "suffix": " foot",
+     "label": "per tick, at most",
+     "sync": "foot"
+    }
+   }
+  },
+  {
+   "texto": "And for a microsecond, she showed a coil of wire nine hundred eighty four feet long.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "NANOSECOND",
+     "value": "11.8 in",
+     "color": "grey",
+     "sync": "microsecond"
+    },
+    "right": {
+     "label": "MICROSECOND",
+     "value": "984 ft",
+     "color": "blue",
+     "sync": "coil"
+    }
+   }
+  },
+  {
+   "texto": "Even light has a speed limit. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "EVEN LIGHT",
+     "HAS A",
+     "SPEED LIMIT."
+    ],
+    "syncs": [
+     null,
+     "speed",
+     "limit"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "titulo": "A 2,000-year-old computer was found in a shipwreck ⚙️",
+ "descripcion": "Sponge divers found the Antikythera shipwreck off the Greek island of Antikythera in 1900. Among the finds: a bronze device from around the 2nd century BC with 30 surviving gears in 82 fragments. It predicted solar and lunar eclipses and is often called the oldest known analog computer. About a third of it survives; it is kept at the National Archaeological Museum in Athens.",
+ "hashtags": "#antikythera #ancientgreece #history #computing #science #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html",
+  "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+  "https://en.wikipedia.org/wiki/Antikythera_wreck"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Divers found a computer in a shipwreck. It's over two thousand years old.",
+   "visual": {
+    "tipo": "counter",
+    "to": 2000,
+    "sync": "thousand",
+    "suffix": "+",
+    "label": "years old"
+   }
+  },
+  {
+   "texto": "Sponge divers discovered the wreck off the Greek island of Antikythera in nineteen hundred.",
+   "visual": {
+    "tipo": "card",
+    "title": "ANTIKYTHERA",
+    "tag": "Greece",
+    "panel": {
+     "label": "shipwreck found by sponge divers",
+     "value": "1900",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "Sponge",
+     "value_sync": "nineteen"
+    }
+   }
+  },
+  {
+   "texto": "Inside lumps of corroded bronze were gears. Thirty of them survive today.",
+   "visual": {
+    "tipo": "counter",
+    "to": 30,
+    "sync": "Thirty",
+    "label": "bronze gears survive",
+    "note": "in 82 fragments",
+    "note_sync": "today",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "It's called the Antikythera mechanism, and it could predict eclipses of the Sun and the Moon.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "IT PREDICTED",
+     "ECLIPSES"
+    ],
+    "sync": "predict"
+   }
+  },
+  {
+   "texto": "It's often called the oldest known analog computer, and only about a third of it survives.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1/3",
+    "sync": "third",
+    "sub": "of it survives",
+    "sub2": "the oldest known analog computer"
+   }
+  },
+  {
+   "texto": "Ancient gears that could read the sky. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "ANCIENT GEARS.",
+     "READING",
+     "THE SKY."
+    ],
+    "syncs": [
+     null,
+     "read",
+     "sky"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

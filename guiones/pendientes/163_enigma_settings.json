@@ -1,0 +1,114 @@
+{
+ "titulo": "Enigma had 159 quintillion possible settings 🔐",
+ "descripcion": "The German Army's three-rotor Enigma with a plugboard had 158,962,555,217,826,360,000 possible settings, and the settings were usually changed every day. At one guess per second, trying them all would take about 5 trillion years. Codebreakers at Bletchley Park used math and machines instead.",
+ "hashtags": "#enigma #cryptography #history #cybersecurity #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Enigma_machine",
+  "https://www.pbs.org/wgbh/nova/article/how-enigma-works",
+  "https://bletchleypark.org.uk/our-story/6-facts-about-the-bombe"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "This machine had almost one hundred fifty nine quintillion ways to scramble a message.",
+   "visual": {
+    "tipo": "counter",
+    "to": 159,
+    "sync": "hundred",
+    "suffix": " quintillion",
+    "label": "possible settings",
+    "size": 180
+   }
+  },
+  {
+   "texto": "It was Enigma, a German cipher machine with three rotors and a plugboard.",
+   "visual": {
+    "tipo": "card",
+    "title": "ENIGMA",
+    "tag": "WWII",
+    "panel": {
+     "label": "German cipher machine · 3 rotors + plugboard",
+     "value": "3 ROTORS",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "German",
+     "value_sync": "rotors"
+    }
+   }
+  },
+  {
+   "texto": "The exact number has twenty one digits.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "158,962,555,217,826,360,000",
+    "sync": "exact",
+    "size": 120,
+    "sub": "21 digits",
+    "color": "warm"
+   }
+  },
+  {
+   "texto": "And the settings were changed every single day.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "NEW KEY",
+     "EVERY DAY"
+    ],
+    "sync": "changed"
+   }
+  },
+  {
+   "texto": "At one guess per second, trying them all would take about five trillion years. The universe is only thirteen point eight billion years old.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "ONE TRY / SECOND",
+     "value": "5 trillion yrs",
+     "color": "warm",
+     "sync": "guess"
+    },
+    "right": {
+     "label": "AGE OF UNIVERSE",
+     "value": "13.8 billion yrs",
+     "color": "grey",
+     "sync": "universe"
+    }
+   }
+  },
+  {
+   "texto": "So the codebreakers at Bletchley Park didn't guess. They used math and machines.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "MATH",
+    "sync": "math",
+    "sub": "not guessing",
+    "sub2": "Bletchley Park"
+   }
+  },
+  {
+   "texto": "Brute force loses. Brains win. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "BRUTE FORCE",
+     "LOSES.",
+     "BRAINS WIN."
+    ],
+    "syncs": [
+     null,
+     "loses",
+     "brains"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

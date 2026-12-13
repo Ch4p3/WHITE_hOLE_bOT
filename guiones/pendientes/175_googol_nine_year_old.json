@@ -1,0 +1,112 @@
+{
+ "titulo": "A 9-year-old named the number that inspired Google 🔢",
+ "descripcion": "The word googol (1 followed by 100 zeros) was coined in 1920 by nine-year-old Milton Sirotta, nephew of mathematician Edward Kasner, who popularized it in his 1940 book Mathematics and the Imagination. A googol is far more than the roughly 10^80 particles estimated in the observable universe. Google says its name was a play on that number; the search engine was first called BackRub.",
+ "hashtags": "#googol #math #numbers #google #tech #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Googol",
+  "https://about.google/our-story/"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "A nine year old boy named one of the most famous numbers in math.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "GOOGOL",
+    "sync": "nine",
+    "size": 230,
+    "sub": "named by a 9-year-old"
+   }
+  },
+  {
+   "texto": "In nineteen twenty, Milton Sirotta, the nephew of mathematician Edward Kasner, came up with the name.",
+   "visual": {
+    "tipo": "card",
+    "title": "GOOGOL",
+    "tag": "1920",
+    "panel": {
+     "label": "coined by Milton Sirotta, age 9",
+     "value": "1920",
+     "progress": 1.0,
+     "color": "blue",
+     "sync": "nephew",
+     "value_sync": "name"
+    }
+   }
+  },
+  {
+   "texto": "A googol is a one followed by one hundred zeros.",
+   "visual": {
+    "tipo": "counter",
+    "to": 100,
+    "sync": "hundred",
+    "label": "zeros after the 1",
+    "note": "10¹⁰⁰",
+    "note_sync": "zeros"
+   }
+  },
+  {
+   "texto": "That's way more than the roughly ten to the eightieth particles in the whole observable universe.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "GOOGOL",
+     "value": "10¹⁰⁰",
+     "color": "blue",
+     "sync": "more"
+    },
+    "right": {
+     "label": "PARTICLES IN UNIVERSE",
+     "value": "~10⁸⁰",
+     "color": "grey",
+     "sync": "particles"
+    }
+   }
+  },
+  {
+   "texto": "Decades later, Google's founders named their search engine as a play on that number.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "GOOGLE",
+    "sync": "Google",
+    "size": 230,
+    "sub": "a play on googol"
+   }
+  },
+  {
+   "texto": "Before that, the search engine was called BackRub.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "BackRub",
+    "sync": "BackRub",
+    "size": 220,
+    "color": "warm",
+    "sub": "the original name"
+   }
+  },
+  {
+   "texto": "A kid's word for a giant number. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "A KID'S WORD.",
+     "A GIANT",
+     "NUMBER."
+    ],
+    "syncs": [
+     null,
+     "giant",
+     "number"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

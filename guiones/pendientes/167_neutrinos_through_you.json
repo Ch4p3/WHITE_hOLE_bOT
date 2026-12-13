@@ -1,0 +1,99 @@
+{
+ "titulo": "100 trillion ghost particles pass through you every second 👻",
+ "descripcion": "About 100 trillion neutrinos pass through your body every second, most of them from the Sun. At Earth's surface, about 65 billion solar neutrinos cross every square centimeter each second. They almost never interact: one physicist estimates the chance that one interacts with your body in your whole life is about 1 in 4.",
+ "hashtags": "#neutrinos #physics #space #science #shorts",
+ "pilar": "tech",
+ "fuentes": [
+  "https://symmetrymagazine.org/2010/02/15/just-how-often-are-you-hit-by-a-neutrino",
+  "https://news.fnal.gov/wp-content/uploads/2015/08/Neutrino-Fact-Sheet.pdf",
+  "https://en.wikipedia.org/wiki/Neutrino"
+ ],
+ "velocidad": 0.9,
+ "escenas": [
+  {
+   "texto": "Right now, about one hundred trillion particles are flying through your body. Every second.",
+   "visual": {
+    "tipo": "counter",
+    "to": 100,
+    "sync": "hundred",
+    "suffix": " trillion",
+    "label": "particles per second",
+    "note": "through your body",
+    "note_sync": "body",
+    "size": 190
+   }
+  },
+  {
+   "texto": "They're called neutrinos, and most of them come from the Sun.",
+   "visual": {
+    "tipo": "card",
+    "title": "NEUTRINO",
+    "tag": "ghost particle",
+    "panel": {
+     "label": "main source",
+     "value": "THE SUN",
+     "progress": 1.0,
+     "color": "warm",
+     "sync": "neutrinos",
+     "value_sync": "Sun"
+    }
+   }
+  },
+  {
+   "texto": "On every square centimeter of your skin, about sixty five billion arrive from the Sun each second.",
+   "visual": {
+    "tipo": "counter",
+    "to": 65,
+    "sync": "sixty",
+    "suffix": " billion",
+    "label": "per cm² every second",
+    "size": 190
+   }
+  },
+  {
+   "texto": "And they almost never hit anything. They fly through you, through the Earth, through everything.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "THROUGH YOU.",
+     "THROUGH EARTH."
+    ],
+    "sync": "fly",
+    "size": 140
+   }
+  },
+  {
+   "texto": "One physicist estimated the chance that one interacts with your body in your whole life is about one in four.",
+   "visual": {
+    "tipo": "bigword",
+    "word": "1 in 4",
+    "sync": "four",
+    "sub": "chance one hits you",
+    "sub2": "in your entire lifetime"
+   }
+  },
+  {
+   "texto": "Trillions pass through you, and you never feel a thing. Follow for more tech secrets.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "TRILLIONS PASS.",
+     "YOU FEEL",
+     "NOTHING."
+    ],
+    "syncs": [
+     null,
+     "feel",
+     "thing"
+    ],
+    "button": "FOLLOW  +",
+    "button_sync": "follow"
+   }
+  }
+ ],
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ }
+}

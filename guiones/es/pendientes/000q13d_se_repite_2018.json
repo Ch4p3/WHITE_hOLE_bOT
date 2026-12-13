@@ -1,0 +1,528 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-13",
+ "turno": "19:15",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "titulo": "¿Se repite 2018? La Fed y la bolsa, punto por punto 📉",
+ "descripcion": "Cálculo propio con cierres del S&P 500 (Yahoo Finance) al 11 dic 2026. 47 días de bolsa después del máximo: 2018 −8,5 %, 2026 −9,6 %. VIX máximo: 36,07 (24 dic 2018) vs. 35,89 (20 nov 2026). En 2018 el S&P cayó 19,8 % hasta el 24 dic, recuperó su máximo el 23 abr 2019 y subió 28,9 % en 2019. Diferencia: letra a 3 meses 2,34 % en dic 2018 (bajo el centro del rango de la Fed, 2,375 %) vs. 4,24 % hoy (sobre el centro, 4,125 %); bono a 2 años 4,74 % vs. techo de la Fed 4,25 % (11 dic). Inflación: 3,7 % anual, −0,1 % mensual (BLS, nov 2026). Idea del video de Javier DV.\\nContenido educativo, no es consejo financiero.",
+ "hashtags": "#bolsa #fed #sp500 #inversion #economia #2018 #WhiteHole #reels",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/%5EGSPC/history/",
+  "https://finance.yahoo.com/quote/%5EVIX/history/",
+  "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+  "https://www.bls.gov/news.release/cpi.nr0.htm",
+  "https://www.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026",
+  "https://finance.yahoo.com/quote/%5EIRX/history/",
+  "https://www.youtube.com/watch?v=7ZAwVOxzOdQ"
+ ],
+ "escenas": [
+  {
+   "texto": "Diciembre de dos mil dieciocho: la Fed sube tasas, anuncia dos subidas más, y la bolsa se desploma. Ocho años después pasa lo mismo. Mira las dos líneas.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "6 oct",
+      100.0
+     ],
+     [
+      "7 oct",
+      99.78
+     ],
+     [
+      "8 oct",
+      99.31
+     ],
+     [
+      "9 oct",
+      99.91
+     ],
+     [
+      "12 oct",
+      99.85
+     ],
+     [
+      "13 oct",
+      99.83
+     ],
+     [
+      "14 oct",
+      98.72
+     ],
+     [
+      "15 oct",
+      99.04
+     ],
+     [
+      "16 oct",
+      97.96
+     ],
+     [
+      "19 oct",
+      98.36
+     ],
+     [
+      "20 oct",
+      98.64
+     ],
+     [
+      "21 oct",
+      99.21
+     ],
+     [
+      "22 oct",
+      98.01
+     ],
+     [
+      "23 oct",
+      97.5
+     ],
+     [
+      "26 oct",
+      98.18
+     ],
+     [
+      "27 oct",
+      98.77
+     ],
+     [
+      "28 oct",
+      99.04
+     ],
+     [
+      "29 oct",
+      98.74
+     ],
+     [
+      "30 oct",
+      96.95
+     ],
+     [
+      "2 nov",
+      96.45
+     ],
+     [
+      "3 nov",
+      96.8
+     ],
+     [
+      "4 nov",
+      98.33
+     ],
+     [
+      "5 nov",
+      94.05
+     ],
+     [
+      "6 nov",
+      94.35
+     ],
+     [
+      "9 nov",
+      96.56
+     ],
+     [
+      "10 nov",
+      96.19
+     ],
+     [
+      "11 nov",
+      97.45
+     ],
+     [
+      "12 nov",
+      97.1
+     ],
+     [
+      "13 nov",
+      96.71
+     ],
+     [
+      "16 nov",
+      94.85
+     ],
+     [
+      "17 nov",
+      93.88
+     ],
+     [
+      "18 nov",
+      93.67
+     ],
+     [
+      "19 nov",
+      91.78
+     ],
+     [
+      "20 nov",
+      88.38
+     ],
+     [
+      "23 nov",
+      92.56
+     ],
+     [
+      "24 nov",
+      92.1
+     ],
+     [
+      "25 nov",
+      91.86
+     ],
+     [
+      "27 nov",
+      93.33
+     ],
+     [
+      "30 nov",
+      93.94
+     ],
+     [
+      "1 dic",
+      94.7
+     ],
+     [
+      "2 dic",
+      94.66
+     ],
+     [
+      "3 dic",
+      94.72
+     ],
+     [
+      "4 dic",
+      93.33
+     ],
+     [
+      "7 dic",
+      92.37
+     ],
+     [
+      "8 dic",
+      92.81
+     ],
+     [
+      "9 dic",
+      92.83
+     ],
+     [
+      "10 dic",
+      90.12
+     ],
+     [
+      "11 dic",
+      90.37
+     ]
+    ],
+    "futuro": 102,
+    "futuro_txt": "",
+    "moneda": "",
+    "ymin": 78,
+    "ymax": 102,
+    "fechas": [
+     0,
+     47
+    ],
+    "vel": 0.75,
+    "fuente": "Fuente: Yahoo Finance · S&P 500, máximo = 100",
+    "fantasma": {
+     "valores": [
+      100.0,
+      99.96,
+      99.61,
+      99.48,
+      99.15,
+      99.43,
+      99.43,
+      99.79,
+      99.75,
+      99.82,
+      99.01,
+      98.46,
+      98.42,
+      98.28,
+      95.05,
+      93.09,
+      94.42,
+      93.86,
+      95.88,
+      95.85,
+      94.47,
+      94.44,
+      94.03,
+      93.51,
+      90.63,
+      92.32,
+      90.72,
+      90.12,
+      91.53,
+      92.53,
+      93.5,
+      92.91,
+      93.43,
+      94.02,
+      96.01,
+      95.77,
+      94.89,
+      93.02,
+      92.88,
+      92.18,
+      93.16,
+      93.36,
+      91.81,
+      90.14,
+      90.42,
+      89.83,
+      91.22,
+      91.52,
+      93.62,
+      93.42,
+      94.18,
+      95.21,
+      92.13,
+      91.99,
+      89.84,
+      90.0,
+      89.97,
+      90.46,
+      90.44,
+      88.71,
+      86.87,
+      86.88,
+      85.54,
+      84.19,
+      82.46,
+      80.22,
+      84.2,
+      84.92,
+      84.82,
+      85.54,
+      85.64,
+      83.52,
+      86.39,
+      87.0,
+      87.84,
+      88.2,
+      88.6,
+      88.59,
+      88.12,
+      89.07,
+      89.26,
+      89.94,
+      91.13,
+      89.84,
+      90.03,
+      90.16,
+      90.92,
+      90.21,
+      90.08,
+      91.48,
+      92.27,
+      92.35,
+      92.98,
+      93.41,
+      93.21,
+      92.33,
+      92.4,
+      92.46,
+      93.65,
+      93.94,
+      93.69,
+      94.71,
+      94.85,
+      95.02,
+      94.68,
+      95.29,
+      95.41,
+      95.33,
+      95.28,
+      95.01,
+      95.66,
+      95.29,
+      95.19,
+      94.56,
+      93.8,
+      93.6,
+      94.97,
+      95.25,
+      95.91,
+      95.83,
+      96.31,
+      96.66,
+      96.65,
+      96.37,
+      97.41,
+      95.56,
+      95.48,
+      96.17,
+      95.72,
+      96.07,
+      96.71,
+      97.83,
+      97.83,
+      98.04,
+      98.25,
+      98.7,
+      98.81,
+      98.21,
+      98.55,
+      98.55,
+      99.2,
+      99.14,
+      99.19,
+      98.97,
+      99.12,
+      99.22,
+      100.1,
+      99.88,
+      99.84,
+      100.31
+     ],
+     "texto": "2018",
+     "dur": 2.2,
+     "marcas": [
+      {
+       "i": 65,
+       "texto": "fondo: −19,8 %",
+       "pos": "abajo"
+      }
+     ]
+    },
+    "pre": "S&P 500 desde su máximo · 2026 vs. 2018",
+    "titulo": "¿SE REPITE 2018?"
+   }
+  },
+  {
+   "texto": "Cuarenta y siete días después del máximo, el S&P de dos mil dieciocho iba ocho coma cinco por ciento abajo. El de hoy, nueve coma seis.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "caída a 47 días del máximo",
+    "titulo": "CASI CALCADO",
+    "items": [
+     {
+      "label": "2018",
+      "value": 8.5,
+      "value_text": "−8,5 %",
+      "color": "grey",
+      "sync": "dieciocho"
+     },
+     {
+      "label": "2026",
+      "value": 9.6,
+      "value_text": "−9,6 %",
+      "color": "warm",
+      "sync": "hoy",
+      "resaltar": true
+     }
+    ],
+    "nota": "Cálculo propio · Yahoo Finance",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "Y el índice del miedo, el VIX, tocó casi lo mismo en los dos fondos: treinta y seis en dos mil dieciocho, y treinta y cinco coma nueve el veinte de noviembre.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "VIX máximo · índice del miedo",
+    "word": "36 vs. 35,9",
+    "sub": "24 dic 2018 · 20 nov 2026",
+    "sync": "miedo",
+    "color": "warm",
+    "size": 140,
+    "sub_sync": "noviembre"
+   }
+  },
+  {
+   "texto": "¿Qué pasó en dos mil diecinueve? La Fed no subió ni una vez: bajó tres. Y la bolsa subió veintinueve por ciento.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "S&P 500 en 2019",
+    "word": "+28,9 %",
+    "sub": "0 subidas · 3 bajadas de la Fed",
+    "sync": "veintinueve",
+    "color": "green",
+    "size": 230,
+    "sub_sync": "bajó"
+   }
+  },
+  {
+   "texto": "Pero hay una diferencia clave. En dos mil dieciocho, las tasas cortas ya le decían a la Fed basta. Hoy no: el bono a dos años está casi medio punto arriba del techo de la Fed, y la inflación sigue en tres coma siete.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "la diferencia",
+    "titulo": "EL MERCADO AÚN NO DICE «BASTA»",
+    "items": [
+     {
+      "texto": "2018: letra 3 meses bajo la Fed",
+      "emoji": "🟢",
+      "sync": "dieciocho"
+     },
+     {
+      "texto": "Hoy: bono 2 años 4,74 % vs. 4,25 %",
+      "emoji": "🔴",
+      "sync": "bono"
+     },
+     {
+      "texto": "Inflación: 3,7 %",
+      "emoji": "🔥",
+      "sync": "inflación"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Qué vigilar: que el bono a dos años baje hacia cuatro coma veinticinco, que el VIX pase de treinta y cinco, y el mínimo del S&P del veinte de noviembre, en seis mil novecientos diez.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "señales a vigilar",
+    "titulo": "EL TABLERO",
+    "items": [
+     {
+      "texto": "Bono 2 años → 4,25 %",
+      "emoji": "📉",
+      "sync": "bono"
+     },
+     {
+      "texto": "VIX > 35",
+      "emoji": "😱",
+      "sync": "vix"
+     },
+     {
+      "texto": "S&P: mínimo 6.910",
+      "emoji": "🧱",
+      "sync": "mínimo"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Contenido educativo, no es consejo financiero. ¿Se repite dos mil dieciocho? Escribe SÍ o NO, y síguenos.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿SE REPITE",
+     "2018?"
+    ],
+    "syncs": [
+     "repite",
+     null
+    ],
+    "button": "COMENTA",
+    "button_sync": "escribe"
+   }
+  }
+ ]
+}

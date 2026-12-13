@@ -15,6 +15,10 @@ Plantillas disponibles (ver README para ejemplos):
 """
 import json, math, os, re, subprocess, sys, wave, argparse
 import numpy as np
+try:
+    import cv2
+except ImportError:
+    cv2 = None
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -812,6 +816,24 @@ def v_mercado(img, d, t, sc, p):
                 f = font(30, "xbold"); tw = d.textlength(ln["texto"], font=f)
                 lx = min(lp[-1][0] + 14, bx1 - tw); ly = lp[-1][1] + ln.get("dy", 0)
                 d.text((lx, ly), ln["texto"], font=f, fill=col(ln.get("color"), GREY), anchor="lm", stroke_width=5, stroke_fill=BG)
+    fan = p.get("fantasma")  # serie de comparación (p. ej. 2018) dibujada en gris detrás
+    if fan:
+        fv = fan["valores"]; kf = ease_inout(prog(t, at(sc, fan.get("sync"), 0.0), fan.get("dur", 1.6)))
+        nf = 1 + (len(fv) - 1) * kf; lf = int(nf)
+        fp = [(X(i), Y(fv[i])) for i in range(0, min(len(fv), lf + 1))]
+        if lf < len(fv) - 1 and nf > lf:
+            fr = nf - lf; fp.append((X(lf) + (X(lf + 1) - X(lf)) * fr, Y(fv[lf] + (fv[lf + 1] - fv[lf]) * fr)))
+        fc = col(fan.get("color"), (120, 132, 160))
+        for a_, b_ in zip(fp[:-1], fp[1:]):
+            d.line([a_, b_], fill=fc, width=5)
+        for mk in fan.get("marcas", []):
+            if mk["i"] < nf:
+                mx, my = X(mk["i"]), Y(fv[mk["i"]])
+                d.ellipse([mx - 9, my - 9, mx + 9, my + 9], fill=fc)
+                text(d, (min(max(mx, bx0 + 80), bx1 - 80), my + (40 if mk.get("pos", "abajo") == "abajo" else -40)), mk["texto"], 30, fc, "xbold")
+        if fan.get("texto") and fp:
+            tx_, ty_ = fp[-1]
+            text(d, (min(tx_, bx1 - 70), ty_ - 36), fan["texto"], 32, fc, "black")
     if len(pts) > 1:
         d.line(pts, fill=cc, width=9, joint="curve")
     if ind:  # panel de indicador (RSI o MACD) debajo del precio
@@ -1038,6 +1060,109 @@ def captions(d, t, sc):
                stroke_width=8, stroke_fill=(0, 0, 0))
         x += wd
 
+# ---------------------------------------------------------------- estilo v2 (más cine, menos plantilla)
+def v2_layers():
+    """Viñeta, grano de película y estrellas que se mueven (precalculados una vez)."""
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    r2 = ((xx - W / 2) / (W * 0.78)) ** 2 + ((yy - H * 0.46) / (H * 0.60)) ** 2
+    vig = np.clip(1.06 - 0.40 * r2, 0.50, 1.0)
+    vig3 = np.repeat((vig * 255).astype(np.uint8)[..., None], 3, 2)
+    rng = np.random.default_rng(3)
+    grains = []
+    for _ in range(4):
+        a = rng.integers(0, 6, (H, W, 1), dtype=np.uint8); b = rng.integers(0, 6, (H, W, 1), dtype=np.uint8)
+        grains.append((np.repeat(a, 3, 2), np.repeat(b, 3, 2)))
+    stars = rng.uniform(0, 1, (150, 4))
+    return vig3, grains, stars
+
+def v2_background():
+    """Fondo base sin estrellas (las estrellas se dibujan vivas en cada cuadro)."""
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    r = np.sqrt(((xx - W / 2) / W) ** 2 + ((yy - H * 0.40) / H) ** 2)
+    glow = np.clip(1 - r * 1.6, 0, 1)[..., None]
+    base = np.array(BG, np.float32) + glow * np.array([12, 20, 44], np.float32)
+    img = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8))
+    ring = Image.new("L", (W, H), 0); rd = ImageDraw.Draw(ring)
+    for i, a in enumerate([22, 14, 8]):
+        rd.ellipse([W / 2 - 520 - i * 40, 1640 - 90 - i * 10, W / 2 + 520 + i * 40, 1640 + 90 + i * 10], outline=a, width=6)
+    img.paste((60, 120, 220), mask=ring)
+    return img
+
+def v2_stars(d, T, stars):
+    for x, y, s, ph in stars:
+        yy = (y * H - T * (6 + 14 * s)) % H  # deriva lenta hacia arriba, más rápido las "cercanas"
+        b = 28 + 60 * s * (0.75 + 0.25 * np.sin(T * (0.8 + s) + ph * 6.28))
+        r = 1 + 2 * s
+        d.ellipse([x * W - r, yy - r, x * W + r, yy + r], fill=(int(b), int(b + 8), int(b + 26)))
+
+def v2_camera(arr, t, dur, prev, TR=0.24):
+    """Empuje de cámara lento en cada escena + transición con zoom suave desde la escena anterior."""
+    z = 1.0 + 0.028 * ease_inout(clamp(t / max(dur, 0.1)))
+    trans = prev is not None and t < TR
+    if trans:
+        z += 0.06 * (1 - ease_out(t / TR))
+    if z > 1.001:
+        cw, ch = int(W / z), int(H / z); x0, y0 = (W - cw) // 2, int((H - ch) * 0.46)
+        arr = cv2.resize(arr[y0:y0 + ch, x0:x0 + cw], (W, H), interpolation=cv2.INTER_LINEAR)
+    if trans:
+        e = ease_out(t / TR)
+        arr = cv2.addWeighted(prev, 1 - e, arr, e, 0)
+    return arr
+
+def v2_finish(arr, fi, vig3, grains):
+    arr = cv2.multiply(arr, vig3, scale=1 / 255)
+    g1, g2 = grains[(fi // 2) % len(grains)]
+    arr = cv2.add(arr, g1); arr = cv2.subtract(arr, g2)
+    return arr
+
+def captions_v2(d, t, sc):
+    """Subtítulos que aparecen palabra por palabra; la palabra que suena va sobre una pastilla."""
+    words, times = sc["words"], sc["times"]
+    groups, cur = [], []
+    for i, w in enumerate(words):
+        cur.append(i)
+        if len(cur) == 3 or w.endswith((".", ",", "?", "!", ":")):
+            groups.append(cur); cur = []
+    if cur: groups.append(cur)
+    active = None
+    for g in groups:
+        if t >= times[g[0]] - 0.05: active = g
+    if active is None: return
+    cw = max([i for i in range(len(words)) if times[i] <= t + 0.02] or [active[0]])
+    parts = [re.sub(r"[,.;:]+$", "", words[i]).upper() for i in active]
+    size = 64
+    while size > 40 and sum(d.textlength(p_, font=font(size, "black")) for p_ in parts) + 34 * (len(parts) - 1) > 940:
+        size -= 4
+    f = font(size, "black"); gap = 34
+    widths = [d.textlength(p_, font=f) for p_ in parts]
+    x = W / 2 - (sum(widths) + gap * (len(parts) - 1)) / 2; y = 1450
+    for i, p_, wd in zip(active, parts, widths):
+        k = ease_out(prog(t, times[i] - 0.04, 0.14))
+        if k <= 0: x += wd + gap; continue
+        dy = 14 * (1 - k)
+        if i == cw:
+            d.rounded_rectangle([x - 16, y - size * 0.62 + dy, x + wd + 16, y + size * 0.62 + dy], radius=18, fill=BLUE)
+        else:
+            d.text((x + 3, y + 5 + dy), p_, font=f, fill=(4, 6, 14), anchor="lm")
+        d.text((x, y + dy), p_, font=f, fill=mix(BG, WHITE, k) if i != cw else WHITE, anchor="lm")
+        x += wd + gap
+
+def build_sfx(scenes, total, out, sr=44100):
+    """Whoosh suave en cada cambio de escena (ruido filtrado sintetizado aquí: sin derechos de nadie)."""
+    sig = np.zeros(int((total + 1) * sr), np.float32)
+    rng = np.random.default_rng(5)
+    n = int(0.42 * sr); tt = np.arange(n) / sr
+    noise = rng.standard_normal(n).astype(np.float32)
+    env = (np.sin(np.pi * np.clip(tt / 0.42, 0, 1)) ** 3).astype(np.float32)
+    lp = np.convolve(noise, np.ones(10, np.float32) / 10, "same")
+    w = lp * env * 0.22
+    for sc in scenes[1:]:
+        i = int(max(0, sc["start"] - 0.20) * sr); m = min(n, len(sig) - i)
+        sig[i:i + m] += w[:m]
+    with wave.open(out, "wb") as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(sr)
+        wf.writeframes((np.clip(sig, -1, 1) * 32767).astype(np.int16).tobytes())
+
 # ---------------------------------------------------------------- audio
 def synth_kokoro(scenes, kcfg, outdir):
     from kokoro_onnx import Kokoro
@@ -1116,24 +1241,51 @@ def render(script_path, out_path, voice_path, channel="@whitehole"):
     vw, mw = os.path.join(work, "voice.wav"), os.path.join(work, "music.wav")
     build_voice(scenes, sr, gap, vw); build_music(total, mw)
     print(f"   duración: {total:.1f}s")
-    bg = make_background()
-    print("2/3 Frames...")
+    v2 = (cfg.get("estilo") or os.environ.get("ESTILO", "")) == "v2" and cv2 is not None
+    bg = v2_background() if v2 else make_background()
+    print("2/3 Frames..." + (" (estilo v2)" if v2 else ""))
+    if v2:
+        sw = os.path.join(work, "sfx.wav"); build_sfx(scenes, total, sw)
+        vig3, grains, stars = v2_layers()
+        ains = ["-i", vw, "-i", mw, "-i", sw]
+        fc = ("[2:a]volume=0.08[m];[1:a]aresample=44100,highpass=f=70,acompressor=threshold=0.125:ratio=2.5:attack=5:release=80:makeup=1.3[v];"
+              "[3:a]volume=1.0[s];[v][m][s]amix=inputs=3:duration=longest:normalize=0,alimiter=limit=0.89[a]")
+    else:
+        ains = ["-i", vw, "-i", mw]
+        fc = "[2:a]volume=0.10[m];[1:a]aresample=44100[v];[v][m]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.89[a]"
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-           "-i", vw, "-i", mw,
-           "-filter_complex", "[2:a]volume=0.10[m];[1:a]aresample=44100[v];[v][m]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.89[a]",
+           *ains,
+           "-filter_complex", fc,
            "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_path]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    prev_last, cur_idx, last_arr = None, -1, None
     for fi in range(int(total * FPS)):
         T = fi / FPS
-        sc = scenes[max(i for i, s in enumerate(scenes) if s["start"] <= T)]
+        si = max(i for i, s in enumerate(scenes) if s["start"] <= T)
+        sc = scenes[si]
         t = T - sc["start"]
         img = bg.copy(); d = ImageDraw.Draw(img)
         vis = sc["visual"]
-        VISUALS[vis["tipo"]](img, d, t, sc, vis)
-        captions(d, t, sc)
-        text(d, (70, 250), channel, 34, GREY, "bold", "lm")
+        if v2:
+            if si != cur_idx:
+                prev_last = last_arr if cur_idx >= 0 else None; cur_idx = si
+            v2_stars(d, T, stars)
+            VISUALS[vis["tipo"]](img, d, t, sc, vis)
+            arr = v2_camera(np.asarray(img), t, sc["dur"], prev_last)
+            last_arr = arr
+            arr = v2_finish(arr, fi, vig3, grains)
+            img = Image.fromarray(arr); d = ImageDraw.Draw(img)
+            captions_v2(d, t, sc)
+            f = font(30, "bold"); tw = d.textlength(channel, font=f)
+            d.rounded_rectangle([56, 228, 56 + tw + 36, 272], radius=22, fill=(16, 22, 42))
+            d.text((74, 250), channel, font=f, fill=GREY, anchor="lm")
+            d.rectangle([0, 0, int(W * T / total), 7], fill=BLUE)
+        else:
+            VISUALS[vis["tipo"]](img, d, t, sc, vis)
+            captions(d, t, sc)
+            text(d, (70, 250), channel, 34, GREY, "bold", "lm")
         ff.stdin.write(img.tobytes())
     ff.stdin.close(); ff.wait()
     if CREDITOS:

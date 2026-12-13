@@ -1,0 +1,474 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-13",
+ "turno": "19:15",
+ "titulo": "Is 2018 repeating? The Fed and stocks, side by side #shorts",
+ "descripcion": "Own calculation, S&P 500 closes (Yahoo Finance) through Dec 11, 2026. 47 trading days after the peak: 2018 −8.5%, 2026 −9.6%. VIX peak: 36.07 (Dec 24, 2018) vs 35.89 (Nov 20, 2026). In 2019 the Fed cut three times and the S&P rose 28.9%. Key difference: today the 2-year yield (4.74%) sits well above the Fed's 4.25% ceiling. Educational content, not financial advice.",
+ "hashtags": "#stocks #fed #sp500 #investing #shorts",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/%5EGSPC/history/",
+  "https://finance.yahoo.com/quote/%5EVIX/history/",
+  "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+  "https://www.bls.gov/news.release/cpi.nr0.htm",
+  "https://www.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026",
+  "https://finance.yahoo.com/quote/%5EIRX/history/",
+  "https://www.youtube.com/watch?v=7ZAwVOxzOdQ"
+ ],
+ "escenas": [
+  {
+   "texto": "December twenty eighteen: the Fed hikes, signals two more, and stocks crash. Eight years later, the same thing. Look at these two lines.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "6 Oct",
+      100.0
+     ],
+     [
+      "7 Oct",
+      99.78
+     ],
+     [
+      "8 Oct",
+      99.31
+     ],
+     [
+      "9 Oct",
+      99.91
+     ],
+     [
+      "12 Oct",
+      99.85
+     ],
+     [
+      "13 Oct",
+      99.83
+     ],
+     [
+      "14 Oct",
+      98.72
+     ],
+     [
+      "15 Oct",
+      99.04
+     ],
+     [
+      "16 Oct",
+      97.96
+     ],
+     [
+      "19 Oct",
+      98.36
+     ],
+     [
+      "20 Oct",
+      98.64
+     ],
+     [
+      "21 Oct",
+      99.21
+     ],
+     [
+      "22 Oct",
+      98.01
+     ],
+     [
+      "23 Oct",
+      97.5
+     ],
+     [
+      "26 Oct",
+      98.18
+     ],
+     [
+      "27 Oct",
+      98.77
+     ],
+     [
+      "28 Oct",
+      99.04
+     ],
+     [
+      "29 Oct",
+      98.74
+     ],
+     [
+      "30 Oct",
+      96.95
+     ],
+     [
+      "2 Nov",
+      96.45
+     ],
+     [
+      "3 Nov",
+      96.8
+     ],
+     [
+      "4 Nov",
+      98.33
+     ],
+     [
+      "5 Nov",
+      94.05
+     ],
+     [
+      "6 Nov",
+      94.35
+     ],
+     [
+      "9 Nov",
+      96.56
+     ],
+     [
+      "10 Nov",
+      96.19
+     ],
+     [
+      "11 Nov",
+      97.45
+     ],
+     [
+      "12 Nov",
+      97.1
+     ],
+     [
+      "13 Nov",
+      96.71
+     ],
+     [
+      "16 Nov",
+      94.85
+     ],
+     [
+      "17 Nov",
+      93.88
+     ],
+     [
+      "18 Nov",
+      93.67
+     ],
+     [
+      "19 Nov",
+      91.78
+     ],
+     [
+      "20 Nov",
+      88.38
+     ],
+     [
+      "23 Nov",
+      92.56
+     ],
+     [
+      "24 Nov",
+      92.1
+     ],
+     [
+      "25 Nov",
+      91.86
+     ],
+     [
+      "27 Nov",
+      93.33
+     ],
+     [
+      "30 Nov",
+      93.94
+     ],
+     [
+      "1 Dec",
+      94.7
+     ],
+     [
+      "2 Dec",
+      94.66
+     ],
+     [
+      "3 Dec",
+      94.72
+     ],
+     [
+      "4 Dec",
+      93.33
+     ],
+     [
+      "7 Dec",
+      92.37
+     ],
+     [
+      "8 Dec",
+      92.81
+     ],
+     [
+      "9 Dec",
+      92.83
+     ],
+     [
+      "10 Dec",
+      90.12
+     ],
+     [
+      "11 Dec",
+      90.37
+     ]
+    ],
+    "futuro": 102,
+    "futuro_txt": "",
+    "moneda": "",
+    "ymin": 78,
+    "ymax": 102,
+    "fechas": [
+     0,
+     47
+    ],
+    "vel": 0.75,
+    "fuente": "Source: Yahoo Finance · S&P 500, peak = 100",
+    "fantasma": {
+     "valores": [
+      100.0,
+      99.96,
+      99.61,
+      99.48,
+      99.15,
+      99.43,
+      99.43,
+      99.79,
+      99.75,
+      99.82,
+      99.01,
+      98.46,
+      98.42,
+      98.28,
+      95.05,
+      93.09,
+      94.42,
+      93.86,
+      95.88,
+      95.85,
+      94.47,
+      94.44,
+      94.03,
+      93.51,
+      90.63,
+      92.32,
+      90.72,
+      90.12,
+      91.53,
+      92.53,
+      93.5,
+      92.91,
+      93.43,
+      94.02,
+      96.01,
+      95.77,
+      94.89,
+      93.02,
+      92.88,
+      92.18,
+      93.16,
+      93.36,
+      91.81,
+      90.14,
+      90.42,
+      89.83,
+      91.22,
+      91.52,
+      93.62,
+      93.42,
+      94.18,
+      95.21,
+      92.13,
+      91.99,
+      89.84,
+      90.0,
+      89.97,
+      90.46,
+      90.44,
+      88.71,
+      86.87,
+      86.88,
+      85.54,
+      84.19,
+      82.46,
+      80.22,
+      84.2,
+      84.92,
+      84.82,
+      85.54,
+      85.64,
+      83.52,
+      86.39,
+      87.0,
+      87.84,
+      88.2,
+      88.6,
+      88.59,
+      88.12,
+      89.07,
+      89.26,
+      89.94,
+      91.13,
+      89.84,
+      90.03,
+      90.16,
+      90.92,
+      90.21,
+      90.08,
+      91.48,
+      92.27,
+      92.35,
+      92.98,
+      93.41,
+      93.21,
+      92.33,
+      92.4,
+      92.46,
+      93.65,
+      93.94,
+      93.69,
+      94.71,
+      94.85,
+      95.02,
+      94.68,
+      95.29,
+      95.41,
+      95.33,
+      95.28,
+      95.01,
+      95.66,
+      95.29,
+      95.19,
+      94.56,
+      93.8,
+      93.6,
+      94.97,
+      95.25,
+      95.91,
+      95.83,
+      96.31,
+      96.66,
+      96.65,
+      96.37,
+      97.41,
+      95.56,
+      95.48,
+      96.17,
+      95.72,
+      96.07,
+      96.71,
+      97.83,
+      97.83,
+      98.04,
+      98.25,
+      98.7,
+      98.81,
+      98.21,
+      98.55,
+      98.55,
+      99.2,
+      99.14,
+      99.19,
+      98.97,
+      99.12,
+      99.22,
+      100.1,
+      99.88,
+      99.84,
+      100.31
+     ],
+     "texto": "2018",
+     "dur": 2.2,
+     "marcas": [
+      {
+       "i": 65,
+       "texto": "low: −19.8%",
+       "pos": "abajo"
+      }
+     ]
+    },
+    "pre": "S&P 500 from its peak · 2026 vs. 2018",
+    "titulo": "IS 2018 REPEATING?"
+   }
+  },
+  {
+   "texto": "Forty seven days after the peak, twenty eighteen was down eight and a half percent. Today, nine point six.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "drop 47 days after the peak",
+    "titulo": "ALMOST IDENTICAL",
+    "items": [
+     {
+      "label": "2018",
+      "value": 8.5,
+      "value_text": "−8.5%",
+      "color": "grey",
+      "sync": "eighteen"
+     },
+     {
+      "label": "2026",
+      "value": 9.6,
+      "value_text": "−9.6%",
+      "color": "warm",
+      "sync": "today",
+      "resaltar": true
+     }
+    ],
+    "nota": "Own calculation · Yahoo Finance",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "The fear index peaked at thirty six both times. In twenty nineteen, the Fed cut three times and stocks rose twenty nine percent.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "VIX peak, then 2019",
+    "word": "+28.9%",
+    "sub": "VIX 36 vs 35.9 · Fed cut 3×",
+    "sync": "fear",
+    "color": "green",
+    "size": 230,
+    "sub_sync": "cut"
+   }
+  },
+  {
+   "texto": "The difference: the two year yield is still half a point above the Fed's ceiling. The market isn't saying stop yet.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "2-year yield vs Fed ceiling",
+    "word": "4.74% vs 4.25%",
+    "sub": "the market still expects hikes",
+    "sync": "difference",
+    "color": "warm",
+    "size": 130,
+    "sub_sync": "stop"
+   }
+  },
+  {
+   "texto": "Not financial advice. Is twenty eighteen repeating? Comment yes or no, and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "IS 2018",
+     "REPEATING?"
+    ],
+    "syncs": [
+     "repeating",
+     null
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

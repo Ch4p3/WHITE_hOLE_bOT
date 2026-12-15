@@ -1,6 +1,78 @@
 {
- "generado": "2026-12-15 02:38 UTC",
+ "generado": "2026-12-15 23:47 UTC",
  "facebook": [
+  {
+   "id": "1220589523679264",
+   "tipo": "video_reels",
+   "fecha": "2026-12-15T21:16:10+0000",
+   "duracion": 38.2,
+   "texto": "¿Qué ejercicio hacer si quieres más resistencia? 🫁",
+   "link": "/reel/1220589523679264/",
+   "metricas": {
+    "post_video_avg_time_watched": 4044,
+    "post_video_view_time": 161794,
+    "blue_reels_play_count": 88,
+    "fb_reels_total_plays": 92,
+    "fb_reels_replay_count": 4,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1987558645957407",
+   "tipo": "video_reels",
+   "fecha": "2026-12-15T18:19:38+0000",
+   "duracion": 40.2,
+   "texto": "La moneda otomana perdió 44 % de su plata en un año 🪙 (Cómo cayó el Imperio otomano 2/7)",
+   "link": "/reel/1987558645957407/",
+   "metricas": {
+    "post_video_avg_time_watched": 9005,
+    "post_video_view_time": 2008204,
+    "blue_reels_play_count": 223,
+    "fb_reels_total_plays": 250,
+    "fb_reels_replay_count": 27,
+    "post_video_followers": 2
+   },
+   "likes": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "1729189508541218",
+   "tipo": "video_reels",
+   "fecha": "2026-12-15T15:15:40+0000",
+   "duracion": 37.366,
+   "texto": "¿Te levantas del piso sin manos? La prueba que predice cuánto vives 🪑",
+   "link": "/reel/1729189508541218/",
+   "metricas": {
+    "post_video_avg_time_watched": 1243,
+    "post_video_view_time": 1243,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1169585129269704",
+   "tipo": "video_reels",
+   "fecha": "2026-12-15T12:28:07+0000",
+   "duracion": 34.333,
+   "texto": "Tu chatbot de IA nunca ha leído ni una palabra de lo que escribes 🔢",
+   "link": "/reel/1169585129269704/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "2292461971331834",
    "tipo": "video_reels",
@@ -9,10 +81,10 @@
    "texto": "Apple por dentro (1/3): ¿de dónde sale su plata? 🍎",
    "link": "/reel/2292461971331834/",
    "metricas": {
-    "post_video_avg_time_watched": 293,
-    "post_video_view_time": 293,
-    "blue_reels_play_count": 1,
-    "fb_reels_total_plays": 1,
+    "post_video_avg_time_watched": 1081,
+    "post_video_view_time": 2163,
+    "blue_reels_play_count": 2,
+    "fb_reels_total_plays": 2,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -27,11 +99,11 @@
    "texto": "El glúteo que casi nadie entrena 🍑 (y 3 ejercicios para él)",
    "link": "/reel/1095571523504083/",
    "metricas": {
-    "post_video_avg_time_watched": 5306,
-    "post_video_view_time": 1135688,
-    "blue_reels_play_count": 214,
-    "fb_reels_total_plays": 243,
-    "fb_reels_replay_count": 29,
+    "post_video_avg_time_watched": 5153,
+    "post_video_view_time": 1200764,
+    "blue_reels_play_count": 233,
+    "fb_reels_total_plays": 265,
+    "fb_reels_replay_count": 32,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -45,11 +117,11 @@
    "texto": "Tenía 21 años y conquistó la ciudad más rica del mundo ⚔️ (Cómo cayó el Imperio otomano 1/7)",
    "link": "/reel/1654070296471735/",
    "metricas": {
-    "post_video_avg_time_watched": 6825,
-    "post_video_view_time": 2232087,
-    "blue_reels_play_count": 328,
-    "fb_reels_total_plays": 352,
-    "fb_reels_replay_count": 24,
+    "post_video_avg_time_watched": 8239,
+    "post_video_view_time": 2933267,
+    "blue_reels_play_count": 356,
+    "fb_reels_total_plays": 394,
+    "fb_reels_replay_count": 38,
     "post_video_followers": 0
    },
    "likes": 3,
@@ -63,10 +135,10 @@
    "texto": "¿Aguantas 10 segundos en un pie? Un estudio lo ligó a 84 % más riesgo 🦩",
    "link": "/reel/1699743248269953/",
    "metricas": {
-    "post_video_avg_time_watched": 7404,
-    "post_video_view_time": 1466180,
-    "blue_reels_play_count": 198,
-    "fb_reels_total_plays": 216,
+    "post_video_avg_time_watched": 7373,
+    "post_video_view_time": 1467229,
+    "blue_reels_play_count": 199,
+    "fb_reels_total_plays": 217,
     "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
@@ -81,10 +153,10 @@
    "texto": "Una IA es solo un archivo de 810 GB lleno de números 🤯",
    "link": "/reel/1513874073984012/",
    "metricas": {
-    "post_video_avg_time_watched": 6079,
-    "post_video_view_time": 875488,
-    "blue_reels_play_count": 144,
-    "fb_reels_total_plays": 163,
+    "post_video_avg_time_watched": 6040,
+    "post_video_view_time": 875924,
+    "blue_reels_play_count": 145,
+    "fb_reels_total_plays": 164,
     "fb_reels_replay_count": 19,
     "post_video_followers": 0
    },
@@ -99,10 +171,10 @@
    "texto": "¿Se repite 2018? La Fed y la bolsa, punto por punto 📉",
    "link": "/reel/1538321618219158/",
    "metricas": {
-    "post_video_avg_time_watched": 8972,
-    "post_video_view_time": 1722655,
-    "blue_reels_play_count": 192,
-    "fb_reels_total_plays": 206,
+    "post_video_avg_time_watched": 8884,
+    "post_video_view_time": 1723604,
+    "blue_reels_play_count": 194,
+    "fb_reels_total_plays": 208,
     "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
@@ -135,10 +207,10 @@
    "texto": "Tener plata no es ser rico 🏛️ (Cómo quebró España 6/6)",
    "link": "/reel/1149644964493689/",
    "metricas": {
-    "post_video_avg_time_watched": 7390,
-    "post_video_view_time": 2704956,
-    "blue_reels_play_count": 366,
-    "fb_reels_total_plays": 398,
+    "post_video_avg_time_watched": 7371,
+    "post_video_view_time": 2705322,
+    "blue_reels_play_count": 367,
+    "fb_reels_total_plays": 399,
     "fb_reels_replay_count": 32,
     "post_video_followers": 0
    },
@@ -243,10 +315,10 @@
    "texto": "Brazos fuertes sin pesas: rutina de 5 minutos en casa 💪",
    "link": "/reel/1000532369405405/",
    "metricas": {
-    "post_video_avg_time_watched": 6180,
-    "post_video_view_time": 1267083,
-    "blue_reels_play_count": 205,
-    "fb_reels_total_plays": 234,
+    "post_video_avg_time_watched": 6156,
+    "post_video_view_time": 1268246,
+    "blue_reels_play_count": 206,
+    "fb_reels_total_plays": 235,
     "fb_reels_replay_count": 29,
     "post_video_followers": 1
    },
@@ -441,10 +513,10 @@
    "texto": "Tu apretón de mano dice cuánto podrías vivir ✊",
    "link": "/reel/1919791989011539/",
    "metricas": {
-    "post_video_avg_time_watched": 5523,
-    "post_video_view_time": 1419458,
-    "blue_reels_play_count": 257,
-    "fb_reels_total_plays": 278,
+    "post_video_avg_time_watched": 5503,
+    "post_video_view_time": 1419839,
+    "blue_reels_play_count": 258,
+    "fb_reels_total_plays": 279,
     "fb_reels_replay_count": 21,
     "post_video_followers": 0
    },
@@ -513,11 +585,11 @@
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
    "metricas": {
-    "post_video_avg_time_watched": 3687,
-    "post_video_view_time": 947652,
-    "blue_reels_play_count": 257,
-    "fb_reels_total_plays": 289,
-    "fb_reels_replay_count": 32,
+    "post_video_avg_time_watched": 3691,
+    "post_video_view_time": 956192,
+    "blue_reels_play_count": 259,
+    "fb_reels_total_plays": 292,
+    "fb_reels_replay_count": 33,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -531,11 +603,11 @@
    "texto": "¿Qué pasa si haces 1 minuto de plancha al día? ⏱️",
    "link": "/reel/1820393779243865/",
    "metricas": {
-    "post_video_avg_time_watched": 7076,
-    "post_video_view_time": 1896398,
-    "blue_reels_play_count": 268,
-    "fb_reels_total_plays": 296,
-    "fb_reels_replay_count": 28,
+    "post_video_avg_time_watched": 7189,
+    "post_video_view_time": 1941152,
+    "blue_reels_play_count": 270,
+    "fb_reels_total_plays": 299,
+    "fb_reels_replay_count": 29,
     "post_video_followers": 0
    },
    "likes": 4,
@@ -729,10 +801,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 3942,
-    "post_video_view_time": 906767,
-    "blue_reels_play_count": 230,
-    "fb_reels_total_plays": 247,
+    "post_video_avg_time_watched": 3900,
+    "post_video_view_time": 912773,
+    "blue_reels_play_count": 234,
+    "fb_reels_total_plays": 251,
     "fb_reels_replay_count": 17,
     "post_video_followers": 1
    },
@@ -981,10 +1053,10 @@
    "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪",
    "link": "/reel/1723015222721937/",
    "metricas": {
-    "post_video_avg_time_watched": 4987,
-    "post_video_view_time": 977535,
-    "blue_reels_play_count": 196,
-    "fb_reels_total_plays": 210,
+    "post_video_avg_time_watched": 4962,
+    "post_video_view_time": 977617,
+    "blue_reels_play_count": 197,
+    "fb_reels_total_plays": 211,
     "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
@@ -1511,17 +1583,7 @@
     "post_video_followers": 11
    },
    "likes": 54,
-   "comentarios": 1,
-   "lista_comentarios": [
-    {
-     "id": "122099176893565148_1652567029697977",
-     "de": null,
-     "texto": "Este es mi record de pasos de este año",
-     "respuestas": [
-      "White Hole: ¡Qué récord, Marisol! 👏 Esos números van muy por encima de los 30 minutos del video. ¡Felicitaciones y sigue así! 🚶‍♀️"
-     ]
-    }
-   ]
+   "comentarios": 1
   },
   {
    "id": "1180950808235829",
@@ -1603,11 +1665,11 @@
    "texto": "¿Quieres pararte de manos? Empieza con esta flexión 🤸 (parte 1)",
    "link": "/reel/1662371042032903/",
    "metricas": {
-    "post_video_avg_time_watched": 8880,
-    "post_video_view_time": 15993974,
-    "blue_reels_play_count": 1801,
-    "fb_reels_total_plays": 1973,
-    "fb_reels_replay_count": 172,
+    "post_video_avg_time_watched": 8852,
+    "post_video_view_time": 16005539,
+    "blue_reels_play_count": 1808,
+    "fb_reels_total_plays": 1981,
+    "fb_reels_replay_count": 173,
     "post_video_followers": 3
    },
    "likes": 18,
@@ -1738,81 +1800,94 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "1617746526214015",
-   "tipo": "video_reels",
-   "fecha": "2026-11-26T12:25:27+0000",
-   "duracion": 56.966,
-   "texto": "La IA diseñó una llave nueva para un receptor de insulina roto 🧬",
-   "link": "/reel/1617746526214015/",
-   "metricas": {
-    "post_video_avg_time_watched": 15855,
-    "post_video_view_time": 63422,
-    "blue_reels_play_count": 4,
-    "fb_reels_total_plays": 4,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "2227709778159957",
-   "tipo": "video_reels",
-   "fecha": "2026-11-26T03:28:58+0000",
-   "duracion": 440.9,
-   "texto": "Lo que realmente pasa en los 2 segundos en que pagas con tu tarjeta",
-   "link": "/reel/2227709778159957/",
-   "metricas": {
-    "post_video_avg_time_watched": 2534,
-    "post_video_view_time": 5069,
-    "blue_reels_play_count": 2,
-    "fb_reels_total_plays": 2,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "1588899549950321",
-   "tipo": "video_reels",
-   "fecha": "2026-11-26T03:00:06+0000",
-   "duracion": 386.466,
-   "texto": "Cómo cayó Roma de verdad: el dinero detrás del colapso",
-   "link": "/reel/1588899549950321/",
-   "metricas": {
-    "post_video_avg_time_watched": 20577,
-    "post_video_view_time": 3950934,
-    "blue_reels_play_count": 192,
-    "fb_reels_total_plays": 199,
-    "fb_reels_replay_count": 7,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "29331672863160829",
-   "tipo": "video_reels",
-   "fecha": "2026-11-26T02:24:02+0000",
-   "duracion": 26.5,
-   "texto": "El ejercicio que más trabaja la cola NO es la sentadilla 🍑",
-   "link": "/reel/29331672863160829/",
-   "metricas": {
-    "post_video_avg_time_watched": 11377,
-    "post_video_view_time": 6007395,
-    "blue_reels_play_count": 528,
-    "fb_reels_total_plays": 645,
-    "fb_reels_replay_count": 117,
-    "post_video_followers": 1
-   },
-   "likes": 7,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18162088957513862",
+   "fecha": "2026-12-15T21:17:49+0000",
+   "tipo": "REELS",
+   "texto": "¿Qué ejercicio hacer si quieres más resistencia? 🫁\n\nRecomendación de la Organización Mundial de la Salud para adultos: entre 150 y 300 minut",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dg--YOEpW0n/",
+   "metricas": {
+    "views": 35,
+    "reach": 29,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6704
+   }
+  },
+  {
+   "id": "18042491417853322",
+   "fecha": "2026-12-15T18:20:45+0000",
+   "tipo": "REELS",
+   "texto": "La moneda otomana perdió 44 % de su plata en un año 🪙 (Cómo cayó el Imperio otomano 2/7)\n\nCómo cayó el Imperio otomano, capítulo 2 de 7: La ",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dg-qH2qhVcB/",
+   "metricas": {
+    "views": 9,
+    "reach": 9,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4996
+   }
+  },
+  {
+   "id": "18174346432470795",
+   "fecha": "2026-12-15T15:16:46+0000",
+   "tipo": "REELS",
+   "texto": "¿Te levantas del piso sin manos? La prueba que predice cuánto vives 🪑\n\nBrito et al., European Journal of Preventive Cardiology 2012: 2.002 a",
+   "likes": 2,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dg-VEqOOl3O/",
+   "metricas": {
+    "views": 129,
+    "reach": 114,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6859
+   }
+  },
+  {
+   "id": "18166692430498669",
+   "fecha": "2026-12-15T12:29:01+0000",
+   "tipo": "REELS",
+   "texto": "Tu chatbot de IA nunca ha leído ni una palabra de lo que escribes 🔢\n\nAntes de llegar al modelo, tu mensaje se corta en tokens y cada uno se ",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dg-B4EDpCGI/",
+   "metricas": {
+    "views": 5,
+    "reach": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7496
+   }
+  },
+  {
+   "id": "18125437636968740",
+   "fecha": "2026-12-15T12:27:09+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + RSI 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dg-BpbEBD5w/",
+   "metricas": {
+    "views": 25,
+    "reach": 25,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7903
+   }
+  },
   {
    "id": "17896198011459163",
    "fecha": "2026-12-15T00:12:27+0000",
@@ -1835,16 +1910,16 @@
    "fecha": "2026-12-14T21:17:17+0000",
    "tipo": "REELS",
    "texto": "El glúteo que casi nadie entrena 🍑 (y 3 ejercicios para él)\n\nDistefano et al., JOSPT 2009: midieron la activación del glúteo medio en 21 per",
-   "likes": 4,
+   "likes": 8,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
-    "views": 124,
-    "reach": 107,
-    "saved": 1,
-    "shares": 1,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 19496
+    "views": 445,
+    "reach": 385,
+    "saved": 11,
+    "shares": 5,
+    "total_interactions": 24,
+    "ig_reels_avg_watch_time": 13463
    }
   },
   {
@@ -1852,16 +1927,16 @@
    "fecha": "2026-12-14T18:20:47+0000",
    "tipo": "REELS",
    "texto": "Tenía 21 años y conquistó la ciudad más rica del mundo ⚔️ (Cómo cayó el Imperio otomano 1/7)\n\nCómo cayó el Imperio otomano, capítulo 1 de 7:",
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8FVYJqimn/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 119,
+    "reach": 100,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9955
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 10106
    }
   },
   {
@@ -1873,12 +1948,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg7wIvdoe1T/",
    "metricas": {
-    "views": 2,
-    "reach": 2,
+    "views": 5,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2071
+    "ig_reels_avg_watch_time": 2561
    }
   },
   {
@@ -1890,12 +1965,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg7c5tdNI5V/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 481
+    "ig_reels_avg_watch_time": 4489
    }
   },
   {
@@ -1907,12 +1982,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg7cqhrhFbN/",
    "metricas": {
-    "views": 119,
-    "reach": 108,
+    "views": 123,
+    "reach": 113,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 13866
+    "ig_reels_avg_watch_time": 14082
    }
   },
   {
@@ -1924,12 +1999,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg50ns1zL2N/",
    "metricas": {
-    "views": 136,
-    "reach": 122,
+    "views": 137,
+    "reach": 123,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 8503
+    "ig_reels_avg_watch_time": 8473
    }
   },
   {
@@ -1941,12 +2016,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg5gqrFqdHS/",
    "metricas": {
-    "views": 1028,
-    "reach": 954,
+    "views": 1031,
+    "reach": 956,
     "saved": 3,
     "shares": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 12911
+    "ig_reels_avg_watch_time": 12904
    }
   },
   {
@@ -2128,12 +2203,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg0BwpNKqjg/",
    "metricas": {
-    "views": 167,
-    "reach": 156,
+    "views": 169,
+    "reach": 157,
     "saved": 5,
     "shares": 1,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 5193
+    "ig_reels_avg_watch_time": 5305
    }
   },
   {
@@ -2372,17 +2447,7 @@
     "shares": 0,
     "total_interactions": 9,
     "ig_reels_avg_watch_time": 17164
-   },
-   "lista_comentarios": [
-    {
-     "id": "17891311692492329",
-     "usuario": "zonlab_478",
-     "texto": "Es increíble que siga cayendo, si cae aún más definitivamente morira",
-     "respuestas": [
-      "whi.tehole1: @zonlab_478 ¡Ha sido una semana brutal! 😮 El 5 de diciembre tocó 40.864, lo más bajo desde enero de 2024, y el RSI diario bajó a 11,5, una sobreventa rarísima. Desde ahí rebotó cerca de 20 % y hoy anda por los 49.500. Nadie sabe si ya tocó fondo (no es recomendación), pero no es la primera vez que cae así: en 2022 llegó a −77 % y en 2018 a más de −80 % 📊 ¿Tú crees que este rebote aguanta?"
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "18380157586246220",
@@ -2614,12 +2679,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgnfJ7mhYZ-/",
    "metricas": {
-    "views": 32,
-    "reach": 30,
+    "views": 34,
+    "reach": 31,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8704
+    "ig_reels_avg_watch_time": 8474
    }
   },
   {
@@ -2835,31 +2900,13 @@
    "comentarios": 4,
    "link": "https://www.instagram.com/reel/DghtRSLoB8S/",
    "metricas": {
-    "views": 1163,
+    "views": 1164,
     "reach": 1038,
     "saved": 8,
     "shares": 3,
     "total_interactions": 52,
-    "ig_reels_avg_watch_time": 7316
-   },
-   "lista_comentarios": [
-    {
-     "id": "18136060222667327",
-     "usuario": "algis_072010",
-     "texto": "Aja pero la técnica tiene q ser la del vídeo 🤔",
-     "respuestas": [
-      "whi.tehole1: ¡Buen punto! 👀 No, en la flexión real los codos van hacia atrás (unos 45° respecto al cuerpo), nunca hacia adelante. Fue un error de la animación en este video que ya corregimos para los próximos. La progresión (pared → mesa → rodillas → piso) sí es tal cual 💪"
-     ]
-    },
-    {
-     "id": "18357429349249274",
-     "usuario": "francisco_rivera8242",
-     "texto": "Quien hace push ups con los codos doblados haci al frente?????",
-     "respuestas": [
-      "whi.tehole1: ¡Muy buen ojo! 👀 Tienes toda la razón: en la flexión los codos van hacia atrás, en un ángulo de unos 45° con el cuerpo, no hacia el frente. Fue un error de la animación y ya lo corregimos para los próximos videos. ¡Gracias por avisar! 💪"
-     ]
-    }
-   ]
+    "ig_reels_avg_watch_time": 7309
+   }
   },
   {
    "id": "18132873079895192",
@@ -2870,12 +2917,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dghs4UzBCHa/",
    "metricas": {
-    "views": 183,
-    "reach": 162,
+    "views": 184,
+    "reach": 163,
     "saved": 2,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 12099
+    "ig_reels_avg_watch_time": 12282
    }
   },
   {
@@ -2884,27 +2931,16 @@
    "tipo": "REELS",
    "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉\n\nBTC vs ETH vs SOL en la caída. Idea de @zonlab_478 🙌 Hoy 3 dic 2026 (datos a las 13:15 Bogo",
    "likes": 3,
-   "comentarios": 3,
+   "comentarios": 4,
    "link": "https://www.instagram.com/reel/DggYysFAh4h/",
    "metricas": {
     "views": 167,
     "reach": 142,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 7,
+    "total_interactions": 8,
     "ig_reels_avg_watch_time": 16663
-   },
-   "lista_comentarios": [
-    {
-     "id": "18135426103758489",
-     "usuario": "zonlab_478",
-     "texto": "Tengo Sol y ETH, será posible que el mundo cripto se está desangrando? Lo que fue un proyecto de descentralización  con futuro se convertirá en la mayor laguna de sangre. Me parece poco probable pero esto está raro.",
-     "respuestas": [
-      "whi.tehole1: @zonlab_478 Te entiendo, se siente raro 😅 Pero así suelen sentirse los mercados bajistas: es cuando más gente pierde la esperanza. Para darte contexto, no es recomendación: en el bajista de 2022 ETH llegó a caer 79 % y SOL 96 % desde su máximo; hoy van −67 % y −75 %. Y el RSI diario de ETH y SOL está en sobreventa. Eso no marca el piso, pero sí dice que la caída está muy estirada. Aquí toca paciencia y mirar los indicadores con calma 📊 ¿Las tienes para largo plazo o para trading?",
-      "zonlab_478: @whi.tehole1 eth tengo en Holding y sol ya la tengo descentralizada con márgenes altos de apy en Kamino, osea dentro de sol. Sol es un gran proyecto puedo esperar con calma su recuperación, es un excelente componente."
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "18038524901670489",
@@ -2963,37 +2999,16 @@
    "tipo": "REELS",
    "texto": "Bitcoin en diciembre: los niveles que importan 📊 (parte 2)\n\nParte 2: niveles para diciembre. Doble piso de cierres en ~US$58.500 (30 jun y 2",
    "likes": 3,
-   "comentarios": 8,
+   "comentarios": 9,
    "link": "https://www.instagram.com/reel/Dgd0OZ2Igk4/",
    "metricas": {
-    "views": 441,
+    "views": 442,
     "reach": 365,
     "saved": 2,
     "shares": 0,
-    "total_interactions": 13,
-    "ig_reels_avg_watch_time": 26893
-   },
-   "lista_comentarios": [
-    {
-     "id": "17921149800470209",
-     "usuario": "zonlab_478",
-     "texto": null,
-     "respuestas": []
-    },
-    {
-     "id": "18085300307534079",
-     "usuario": "zonlab_478",
-     "texto": "Hoy cayó a 52😢😢🔥",
-     "respuestas": [
-      "whi.tehole1: ¡Así es! 😮 Hoy perdió el mínimo de noviembre (55.150) y en el día llegó a tocar unos 50.900: justo el escenario 2 del video. Gracias por comentar 🙌 ¿Crees que recupera los 55 mil o sigue bajando?",
-      "zonlab_478: @whi.tehole1 BTC está fuerte, quedará en rojo asimilando su entorno por mucho rato. Ahora los que si tendrán un leve levantamiento es sol y eth, le gente o entiende que uno es método de reserva y lo otro son de liquides.",
-      "whi.tehole1: @zonlab_478 Buen punto 👌 Es la vieja discusión: BTC como reserva de valor y ETH o SOL más ligados al uso de sus redes. El corto plazo nadie lo sabe, por eso miramos niveles 📊 ¿Te gustaría un video comparando cómo les fue a BTC, ETH y SOL en esta caída?",
-      "zonlab_478: @whi.tehole1 sería excelente deberías hacerlo.",
-      "whi.tehole1: @zonlab_478 ¡Hecho! 🙌 Lo preparo con los datos reales de las tres y te etiqueto cuando salga. Gracias por la idea 🔥",
-      "zonlab_478: @whi.tehole1 excelente te apoyo 👏."
-     ]
-    }
-   ]
+    "total_interactions": 14,
+    "ig_reels_avg_watch_time": 26873
+   }
   },
   {
    "id": "18134554900870015",
@@ -3174,12 +3189,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgZ_GZ9tqYD/",
    "metricas": {
-    "views": 178,
+    "views": 179,
     "reach": 150,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 17383
+    "ig_reels_avg_watch_time": 17650
    }
   },
   {
@@ -3487,101 +3502,46 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 14388
    }
-  },
-  {
-   "id": "18102224969099816",
-   "fecha": "2026-11-27T18:23:20+0000",
-   "tipo": "REELS",
-   "texto": "¿Quieres pararte de manos? Empieza con esta flexión 🤸 (parte 1)\n\nFlexión pseudo plancha: empiezas con las manos debajo de los hombros y, sem",
-   "likes": 2,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgQUENrSBbH/",
-   "metricas": {
-    "views": 134,
-    "reach": 120,
-    "saved": 2,
-    "shares": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 8510
-   }
-  },
-  {
-   "id": "18093592763250935",
-   "fecha": "2026-11-27T15:14:31+0000",
-   "tipo": "REELS",
-   "texto": "La respuesta del reto: 7 + 7 ÷ 7 + 7 × 7 − 7 (no es 56) 🧠\n\nSolución: primero divisiones y multiplicaciones (7 ÷ 7 = 1 y 7 × 7 = 49), después",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgP-fr4A79v/",
-   "metricas": {
-    "views": 91,
-    "reach": 77,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 10330
-   }
-  },
-  {
-   "id": "18004024134012676",
-   "fecha": "2026-11-27T12:28:26+0000",
-   "tipo": "REELS",
-   "texto": "Nvidia PARTE 2: ¿hasta dónde subiría si se cumple Elliott? 🎯\n\nAnálisis educativo con precios reales (Yahoo Finance). No es recomendación de ",
-   "likes": 46,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgPrasivP1v/",
-   "metricas": {
-    "views": 2736,
-    "reach": 2202,
-    "saved": 31,
-    "shares": 9,
-    "total_interactions": 89,
-    "ig_reels_avg_watch_time": 29486
-   }
-  },
-  {
-   "id": "18181637779449752",
-   "fecha": "2026-11-27T01:04:27+0000",
-   "tipo": "FEED",
-   "texto": "No necesitas 10.000 pasos: la ciencia dice 7.000 👟\n\nUn metaanálisis de 57 estudios (The Lancet Public Health, 2025) encontró que, frente a 2",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/p/DgOdQW-jTly/",
-   "metricas": {
-    "views": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "17908764999352681",
-   "fecha": "2026-11-27T00:14:15+0000",
-   "tipo": "REELS",
-   "texto": "Nvidia onda por onda, PARTE 1: ¿la caída respetó a Elliott? 📉\n\nAnálisis educativo con precios reales (Yahoo Finance). No es recomendación de",
-   "likes": 3,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgOXb1tyCu2/",
-   "metricas": {
-    "views": 181,
-    "reach": 145,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 21038
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "rSoJbhfrWgc",
+   "titulo": "Your head weighs 11 pounds… until you look at your phone 📱 #shorts",
+   "fecha": "2026-12-15T21:20:02Z",
+   "duracion": "PT32S",
+   "estado": "public",
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "jy8zF-PyE7Q",
+   "titulo": "The Ottoman coin lost 44% of its silver in one year 🪙 (How the Ottoman Empire Fell 2/7) #shorts",
+   "fecha": "2026-12-15T18:19:06Z",
+   "duracion": "PT41S",
+   "estado": "public",
+   "vistas": 2,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "D3qSPHn0Tjc",
+   "titulo": "Strong arms without weights: 5-minute home routine 💪 #shorts",
+   "fecha": "2026-12-15T12:25:32Z",
+   "duracion": "PT27S",
+   "estado": "public",
+   "vistas": 303,
+   "likes": 6,
+   "comentarios": 0
+  },
   {
    "id": "LXz4Uqx4pNg",
    "titulo": "Inside Apple (1/3): where does the money come from? 🍎 #shorts",
    "fecha": "2026-12-15T00:11:23Z",
    "duracion": "PT43S",
    "estado": "public",
-   "programado": null,
-   "vistas": 1,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -3591,9 +3551,8 @@
    "fecha": "2026-12-14T21:19:08Z",
    "duracion": "PT22S",
    "estado": "public",
-   "programado": null,
-   "vistas": 99,
-   "likes": 2,
+   "vistas": 375,
+   "likes": 5,
    "comentarios": 0
   },
   {
@@ -3602,8 +3561,7 @@
    "fecha": "2026-12-14T18:19:15Z",
    "duracion": "PT40S",
    "estado": "public",
-   "programado": null,
-   "vistas": 12,
+   "vistas": 27,
    "likes": 0,
    "comentarios": 0
   },
@@ -3613,9 +3571,8 @@
    "fecha": "2026-12-14T12:24:40Z",
    "duracion": "PT24S",
    "estado": "public",
-   "programado": null,
-   "vistas": 337,
-   "likes": 7,
+   "vistas": 516,
+   "likes": 6,
    "comentarios": 0
   },
   {
@@ -3624,8 +3581,7 @@
    "fecha": "2026-12-14T00:11:37Z",
    "duracion": "PT40S",
    "estado": "public",
-   "programado": null,
-   "vistas": 83,
+   "vistas": 87,
    "likes": 0,
    "comentarios": 0
   },
@@ -3635,9 +3591,8 @@
    "fecha": "2026-12-13T21:17:40Z",
    "duracion": "PT23S",
    "estado": "public",
-   "programado": null,
-   "vistas": 915,
-   "likes": 20,
+   "vistas": 1015,
+   "likes": 24,
    "comentarios": 0
   },
   {
@@ -3646,8 +3601,7 @@
    "fecha": "2026-12-13T18:19:21Z",
    "duracion": "PT30S",
    "estado": "public",
-   "programado": null,
-   "vistas": 44,
+   "vistas": 45,
    "likes": 0,
    "comentarios": 0
   },
@@ -3657,7 +3611,6 @@
    "fecha": "2026-12-13T12:25:11Z",
    "duracion": "PT28S",
    "estado": "public",
-   "programado": null,
    "vistas": 48,
    "likes": 2,
    "comentarios": 0
@@ -3668,7 +3621,6 @@
    "fecha": "2026-12-13T00:11:10Z",
    "duracion": "PT43S",
    "estado": "public",
-   "programado": null,
    "vistas": 10,
    "likes": 0,
    "comentarios": 0
@@ -3679,7 +3631,6 @@
    "fecha": "2026-12-12T21:18:56Z",
    "duracion": "PT31S",
    "estado": "public",
-   "programado": null,
    "vistas": 127,
    "likes": 1,
    "comentarios": 0
@@ -3690,7 +3641,6 @@
    "fecha": "2026-12-12T18:19:15Z",
    "duracion": "PT51S",
    "estado": "public",
-   "programado": null,
    "vistas": 16,
    "likes": 0,
    "comentarios": 0
@@ -3701,7 +3651,6 @@
    "fecha": "2026-12-12T12:24:41Z",
    "duracion": "PT34S",
    "estado": "public",
-   "programado": null,
    "vistas": 117,
    "likes": 1,
    "comentarios": 0
@@ -3712,7 +3661,6 @@
    "fecha": "2026-12-12T00:11:11Z",
    "duracion": "PT47S",
    "estado": "public",
-   "programado": null,
    "vistas": 40,
    "likes": 0,
    "comentarios": 0
@@ -3723,7 +3671,6 @@
    "fecha": "2026-12-11T21:18:11Z",
    "duracion": "PT48S",
    "estado": "public",
-   "programado": null,
    "vistas": 10,
    "likes": 0,
    "comentarios": 0
@@ -3734,7 +3681,6 @@
    "fecha": "2026-12-11T18:19:32Z",
    "duracion": "PT55S",
    "estado": "public",
-   "programado": null,
    "vistas": 2,
    "likes": 0,
    "comentarios": 0
@@ -3745,7 +3691,6 @@
    "fecha": "2026-12-11T12:26:32Z",
    "duracion": "PT41S",
    "estado": "public",
-   "programado": null,
    "vistas": 89,
    "likes": 1,
    "comentarios": 0
@@ -3756,7 +3701,6 @@
    "fecha": "2026-12-11T00:11:02Z",
    "duracion": "PT45S",
    "estado": "public",
-   "programado": null,
    "vistas": 14,
    "likes": 0,
    "comentarios": 0
@@ -3767,7 +3711,6 @@
    "fecha": "2026-12-10T18:19:10Z",
    "duracion": "PT55S",
    "estado": "public",
-   "programado": null,
    "vistas": 2,
    "likes": 0,
    "comentarios": 0
@@ -3778,7 +3721,6 @@
    "fecha": "2026-12-10T12:25:41Z",
    "duracion": "PT39S",
    "estado": "public",
-   "programado": null,
    "vistas": 309,
    "likes": 4,
    "comentarios": 0
@@ -3789,7 +3731,6 @@
    "fecha": "2026-12-10T00:11:05Z",
    "duracion": "PT44S",
    "estado": "public",
-   "programado": null,
    "vistas": 34,
    "likes": 0,
    "comentarios": 0
@@ -3800,7 +3741,6 @@
    "fecha": "2026-12-09T18:18:52Z",
    "duracion": "PT41S",
    "estado": "public",
-   "programado": null,
    "vistas": 0,
    "likes": 0,
    "comentarios": 0
@@ -3811,7 +3751,6 @@
    "fecha": "2026-12-09T12:25:56Z",
    "duracion": "PT40S",
    "estado": "public",
-   "programado": null,
    "vistas": 1027,
    "likes": 19,
    "comentarios": 2
@@ -3822,7 +3761,6 @@
    "fecha": "2026-12-09T00:11:19Z",
    "duracion": "PT50S",
    "estado": "public",
-   "programado": null,
    "vistas": 57,
    "likes": 0,
    "comentarios": 0
@@ -3833,7 +3771,6 @@
    "fecha": "2026-12-08T18:19:37Z",
    "duracion": "PT48S",
    "estado": "public",
-   "programado": null,
    "vistas": 24,
    "likes": 0,
    "comentarios": 0
@@ -3844,10 +3781,9 @@
    "fecha": "2026-12-08T12:26:00Z",
    "duracion": "PT38S",
    "estado": "public",
-   "programado": null,
    "vistas": 1059,
    "likes": 32,
-   "comentarios": 3
+   "comentarios": 4
   },
   {
    "id": "bAgBP2PE5PA",
@@ -3855,7 +3791,6 @@
    "fecha": "2026-12-08T00:11:09Z",
    "duracion": "PT41S",
    "estado": "public",
-   "programado": null,
    "vistas": 106,
    "likes": 2,
    "comentarios": 0
@@ -3866,7 +3801,6 @@
    "fecha": "2026-12-07T18:19:11Z",
    "duracion": "PT48S",
    "estado": "public",
-   "programado": null,
    "vistas": 10,
    "likes": 0,
    "comentarios": 0
@@ -3877,8 +3811,7 @@
    "fecha": "2026-12-07T12:25:57Z",
    "duracion": "PT43S",
    "estado": "public",
-   "programado": null,
-   "vistas": 1030,
+   "vistas": 1031,
    "likes": 19,
    "comentarios": 4
   },
@@ -3888,7 +3821,6 @@
    "fecha": "2026-12-07T00:11:19Z",
    "duracion": "PT47S",
    "estado": "public",
-   "programado": null,
    "vistas": 16,
    "likes": 1,
    "comentarios": 2
@@ -3899,7 +3831,6 @@
    "fecha": "2026-12-06T18:19:28Z",
    "duracion": "PT52S",
    "estado": "public",
-   "programado": null,
    "vistas": 34,
    "likes": 0,
    "comentarios": 0
@@ -3910,7 +3841,6 @@
    "fecha": "2026-12-06T12:25:24Z",
    "duracion": "PT30S",
    "estado": "public",
-   "programado": null,
    "vistas": 420,
    "likes": 2,
    "comentarios": 0
@@ -3921,7 +3851,6 @@
    "fecha": "2026-12-06T00:10:57Z",
    "duracion": "PT50S",
    "estado": "public",
-   "programado": null,
    "vistas": 23,
    "likes": 0,
    "comentarios": 0
@@ -3932,7 +3861,6 @@
    "fecha": "2026-12-05T18:19:06Z",
    "duracion": "PT43S",
    "estado": "public",
-   "programado": null,
    "vistas": 24,
    "likes": 0,
    "comentarios": 2
@@ -3943,7 +3871,6 @@
    "fecha": "2026-12-05T12:24:37Z",
    "duracion": "PT55S",
    "estado": "public",
-   "programado": null,
    "vistas": 67,
    "likes": 1,
    "comentarios": 0
@@ -3954,7 +3881,6 @@
    "fecha": "2026-12-05T00:11:15Z",
    "duracion": "PT47S",
    "estado": "public",
-   "programado": null,
    "vistas": 235,
    "likes": 2,
    "comentarios": 0
@@ -3965,7 +3891,6 @@
    "fecha": "2026-12-04T12:25:31Z",
    "duracion": "PT41S",
    "estado": "public",
-   "programado": null,
    "vistas": 97,
    "likes": 1,
    "comentarios": 0
@@ -3976,7 +3901,6 @@
    "fecha": "2026-12-04T00:10:47Z",
    "duracion": "PT36S",
    "estado": "public",
-   "programado": null,
    "vistas": 34,
    "likes": 0,
    "comentarios": 0
@@ -3987,7 +3911,6 @@
    "fecha": "2026-12-03T18:19:07Z",
    "duracion": "PT52S",
    "estado": "public",
-   "programado": null,
    "vistas": 6,
    "likes": 0,
    "comentarios": 0
@@ -3998,7 +3921,6 @@
    "fecha": "2026-12-03T12:25:40Z",
    "duracion": "PT31S",
    "estado": "public",
-   "programado": null,
    "vistas": 22,
    "likes": 0,
    "comentarios": 0
@@ -4009,7 +3931,6 @@
    "fecha": "2026-12-03T00:11:24Z",
    "duracion": "PT50S",
    "estado": "public",
-   "programado": null,
    "vistas": 68,
    "likes": 0,
    "comentarios": 0
@@ -4020,7 +3941,6 @@
    "fecha": "2026-12-02T18:19:36Z",
    "duracion": "PT50S",
    "estado": "public",
-   "programado": null,
    "vistas": 18,
    "likes": 0,
    "comentarios": 0
@@ -4031,7 +3951,6 @@
    "fecha": "2026-12-02T12:25:26Z",
    "duracion": "PT36S",
    "estado": "public",
-   "programado": null,
    "vistas": 30,
    "likes": 1,
    "comentarios": 0
@@ -4042,7 +3961,6 @@
    "fecha": "2026-12-02T00:11:31Z",
    "duracion": "PT52S",
    "estado": "public",
-   "programado": null,
    "vistas": 42,
    "likes": 3,
    "comentarios": 0
@@ -4053,7 +3971,6 @@
    "fecha": "2026-12-01T18:19:32Z",
    "duracion": "PT47S",
    "estado": "public",
-   "programado": null,
    "vistas": 11,
    "likes": 0,
    "comentarios": 3
@@ -4064,8 +3981,7 @@
    "fecha": "2026-12-01T12:30:05Z",
    "duracion": "PT37S",
    "estado": "public",
-   "programado": null,
-   "vistas": 387,
+   "vistas": 388,
    "likes": 9,
    "comentarios": 0
   },
@@ -4075,7 +3991,6 @@
    "fecha": "2026-12-01T00:11:08Z",
    "duracion": "PT43S",
    "estado": "public",
-   "programado": null,
    "vistas": 19,
    "likes": 0,
    "comentarios": 0
@@ -4086,19 +4001,17 @@
    "fecha": "2026-11-30T23:00:04Z",
    "duracion": "PT3M56S",
    "estado": "public",
-   "programado": null,
    "vistas": 0,
    "likes": 0,
    "comentarios": 0
   },
   {
-   "id": "1pZEGBq7T3M",
-   "titulo": "Inside Google (3/3): is it winning AI? Is the stock cheap? 🏆 #shorts",
-   "fecha": "2026-11-30T18:19:58Z",
-   "duracion": "PT1M19S",
+   "id": "VAygFBm-HMA",
+   "titulo": "What happens to your body if you do 20 push-ups a day? (backed by science)",
+   "fecha": "2026-11-30T23:00:04Z",
+   "duracion": "PT3M56S",
    "estado": "public",
-   "programado": null,
-   "vistas": 32,
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0
   },
@@ -4108,7 +4021,6 @@
    "fecha": "2026-11-30T12:25:40Z",
    "duracion": "PT1M6S",
    "estado": "public",
-   "programado": null,
    "vistas": 4,
    "likes": 0,
    "comentarios": 0
@@ -4119,20 +4031,18 @@
    "fecha": "2026-11-30T10:57:28Z",
    "duracion": "PT1M25S",
    "estado": "public",
-   "programado": null,
    "vistas": 21,
    "likes": 1,
    "comentarios": 0
   },
   {
-   "id": "VAygFBm-HMA",
-   "titulo": "What happens to your body if you do 20 push-ups a day? (backed by science)",
-   "fecha": "2026-11-30T23:00:04Z",
-   "duracion": "PT3M56S",
+   "id": "Gt-9zR_Q1eI",
+   "titulo": "Is Russia building a nuclear bomb for space? It already happened in 1962 ☢️🛰️ #shorts",
+   "fecha": "2026-11-30T00:13:25Z",
+   "duracion": "PT1M35S",
    "estado": "public",
-   "programado": null,
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 54,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -4141,7 +4051,6 @@
    "fecha": "2026-11-30T00:00:06Z",
    "duracion": "PT6M55S",
    "estado": "public",
-   "programado": null,
    "vistas": 0,
    "likes": 0,
    "comentarios": 0
@@ -4152,7 +4061,6 @@
    "fecha": "2026-11-29T18:20:32Z",
    "duracion": "PT1M30S",
    "estado": "public",
-   "programado": null,
    "vistas": 13,
    "likes": 0,
    "comentarios": 0
@@ -4163,7 +4071,6 @@
    "fecha": "2026-11-29T12:26:10Z",
    "duracion": "PT52S",
    "estado": "public",
-   "programado": null,
    "vistas": 83,
    "likes": 2,
    "comentarios": 0
@@ -4174,7 +4081,6 @@
    "fecha": "2026-11-29T04:39:30Z",
    "duracion": "PT1M33S",
    "estado": "public",
-   "programado": null,
    "vistas": 32,
    "likes": 0,
    "comentarios": 0
@@ -4185,7 +4091,6 @@
    "fecha": "2026-11-29T04:15:20Z",
    "duracion": "PT1M23S",
    "estado": "public",
-   "programado": null,
    "vistas": 40,
    "likes": 1,
    "comentarios": 0
@@ -4196,7 +4101,6 @@
    "fecha": "2026-11-29T00:12:15Z",
    "duracion": "PT1M24S",
    "estado": "public",
-   "programado": null,
    "vistas": 63,
    "likes": 0,
    "comentarios": 0
@@ -4207,7 +4111,6 @@
    "fecha": "2026-11-28T18:19:38Z",
    "duracion": "PT1M41S",
    "estado": "public",
-   "programado": null,
    "vistas": 174,
    "likes": 3,
    "comentarios": 4
@@ -4218,7 +4121,6 @@
    "fecha": "2026-11-28T17:00:36Z",
    "duracion": "PT59S",
    "estado": "public",
-   "programado": null,
    "vistas": 22,
    "likes": 2,
    "comentarios": 0
@@ -4229,7 +4131,6 @@
    "fecha": "2026-11-28T12:25:32Z",
    "duracion": "PT1M14S",
    "estado": "public",
-   "programado": null,
    "vistas": 72,
    "likes": 1,
    "comentarios": 0
@@ -4240,7 +4141,6 @@
    "fecha": "2026-11-28T00:12:59Z",
    "duracion": "PT50S",
    "estado": "public",
-   "programado": null,
    "vistas": 1052,
    "likes": 17,
    "comentarios": 1
@@ -4251,7 +4151,6 @@
    "fecha": "2026-11-27T23:00:23Z",
    "duracion": "PT32S",
    "estado": "public",
-   "programado": null,
    "vistas": 134,
    "likes": 2,
    "comentarios": 0
@@ -4262,7 +4161,6 @@
    "fecha": "2026-11-27T18:19:31Z",
    "duracion": "PT1M32S",
    "estado": "public",
-   "programado": null,
    "vistas": 279,
    "likes": 6,
    "comentarios": 4
@@ -4273,7 +4171,6 @@
    "fecha": "2026-11-27T17:00:07Z",
    "duracion": "PT7M28S",
    "estado": "public",
-   "programado": null,
    "vistas": 2,
    "likes": 0,
    "comentarios": 0
@@ -4284,7 +4181,6 @@
    "fecha": "2026-11-27T12:24:42Z",
    "duracion": "PT1M40S",
    "estado": "public",
-   "programado": null,
    "vistas": 152,
    "likes": 1,
    "comentarios": 0
@@ -4295,8 +4191,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "programado": null,
-   "vistas": 1009,
+   "vistas": 1012,
    "likes": 17,
    "comentarios": 0
   },
@@ -4306,8 +4201,7 @@
    "fecha": "2026-11-26T23:00:31Z",
    "duracion": "PT26S",
    "estado": "public",
-   "programado": null,
-   "vistas": 1070,
+   "vistas": 1071,
    "likes": 14,
    "comentarios": 0
   },
@@ -4317,7 +4211,6 @@
    "fecha": "2026-11-26T18:19:23Z",
    "duracion": "PT44S",
    "estado": "public",
-   "programado": null,
    "vistas": 268,
    "likes": 4,
    "comentarios": 0
@@ -4328,7 +4221,6 @@
    "fecha": "2026-11-26T17:00:15Z",
    "duracion": "PT38S",
    "estado": "public",
-   "programado": null,
    "vistas": 60,
    "likes": 4,
    "comentarios": 0
@@ -4339,7 +4231,6 @@
    "fecha": "2026-11-26T14:50:21Z",
    "duracion": "PT47S",
    "estado": "public",
-   "programado": null,
    "vistas": 1064,
    "likes": 18,
    "comentarios": 0
@@ -4350,7 +4241,6 @@
    "fecha": "2026-11-26T01:26:09Z",
    "duracion": "PT6M48S",
    "estado": "public",
-   "programado": null,
    "vistas": 1,
    "likes": 1,
    "comentarios": 0
@@ -4361,7 +4251,6 @@
    "fecha": "2026-11-26T00:56:02Z",
    "duracion": "PT38S",
    "estado": "public",
-   "programado": null,
    "vistas": 1142,
    "likes": 13,
    "comentarios": 3
@@ -4372,7 +4261,6 @@
    "fecha": "2026-11-25T15:03:05Z",
    "duracion": "PT41S",
    "estado": "public",
-   "programado": null,
    "vistas": 459,
    "likes": 6,
    "comentarios": 0
@@ -4383,7 +4271,6 @@
    "fecha": "2026-11-25T13:45:35Z",
    "duracion": "PT43S",
    "estado": "public",
-   "programado": null,
    "vistas": 1267,
    "likes": 19,
    "comentarios": 0
@@ -4394,7 +4281,6 @@
    "fecha": "2026-11-25T13:12:12Z",
    "duracion": "PT7M49S",
    "estado": "public",
-   "programado": null,
    "vistas": 6,
    "likes": 1,
    "comentarios": 0
@@ -4405,7 +4291,6 @@
    "fecha": "2026-11-25T13:03:59Z",
    "duracion": "PT58S",
    "estado": "public",
-   "programado": null,
    "vistas": 1326,
    "likes": 18,
    "comentarios": 2
@@ -4416,7 +4301,6 @@
    "fecha": "2026-11-24T21:07:49Z",
    "duracion": "PT33S",
    "estado": "public",
-   "programado": null,
    "vistas": 3,
    "likes": 1,
    "comentarios": 0
@@ -4427,7 +4311,6 @@
    "fecha": "2026-11-24T21:05:39Z",
    "duracion": "PT33S",
    "estado": "public",
-   "programado": null,
    "vistas": 3,
    "likes": 1,
    "comentarios": 0
@@ -4438,8 +4321,7 @@
    "fecha": "2026-11-24T20:52:02Z",
    "duracion": "PT8M8S",
    "estado": "public",
-   "programado": null,
-   "vistas": 10,
+   "vistas": 11,
    "likes": 1,
    "comentarios": 1
   },
@@ -4449,7 +4331,6 @@
    "fecha": "2026-11-24T20:24:49Z",
    "duracion": "PT50S",
    "estado": "public",
-   "programado": null,
    "vistas": 8,
    "likes": 1,
    "comentarios": 0
@@ -4460,7 +4341,6 @@
    "fecha": "2026-11-24T19:49:51Z",
    "duracion": "PT44S",
    "estado": "public",
-   "programado": null,
    "vistas": 9,
    "likes": 0,
    "comentarios": 0
@@ -4471,7 +4351,6 @@
    "fecha": "2026-11-24T18:29:02Z",
    "duracion": "PT2M30S",
    "estado": "public",
-   "programado": null,
    "vistas": 9,
    "likes": 1,
    "comentarios": 0
@@ -4482,7 +4361,6 @@
    "fecha": "2026-11-24T13:49:46Z",
    "duracion": "PT22S",
    "estado": "public",
-   "programado": null,
    "vistas": 18,
    "likes": 2,
    "comentarios": 0
@@ -4493,7 +4371,6 @@
    "fecha": "2026-11-24T03:27:10Z",
    "duracion": "PT36S",
    "estado": "public",
-   "programado": null,
    "vistas": 1297,
    "likes": 25,
    "comentarios": 2
@@ -4504,7 +4381,6 @@
    "fecha": "2026-11-24T03:26:12Z",
    "duracion": "PT31S",
    "estado": "public",
-   "programado": null,
    "vistas": 804,
    "likes": 13,
    "comentarios": 0
@@ -4515,7 +4391,6 @@
    "fecha": "2026-11-24T03:24:35Z",
    "duracion": "PT24S",
    "estado": "public",
-   "programado": null,
    "vistas": 723,
    "likes": 9,
    "comentarios": 3
@@ -4523,18 +4398,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 47,
-  "fan_count": 47
+  "followers_count": 49,
+  "fan_count": 49
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
-  "followers_count": 60,
-  "media_count": 121
+  "followers_count": 61,
+  "media_count": 126
  },
  "youtube_canal": {
-  "viewCount": "19412",
+  "viewCount": "20291",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "86"
+  "videoCount": "89"
  }
 }

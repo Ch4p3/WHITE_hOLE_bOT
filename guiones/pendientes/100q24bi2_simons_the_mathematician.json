@@ -1,0 +1,128 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-24",
+ "turno": "13:15",
+ "titulo": "Jim Simons: the mathematician who beat everyone 🧮 (2/4) #shorts",
+ "descripcion": "Medallion (Renaissance Technologies): 66.1% gross and 39.1% net annually, 1988–2018 (Zuckerman; estimates for an unaudited private fund). Early years: +8.8% (1988), −4.1% (1989), then ~39%, 34%, 39%. Fees: 5% plus up to 44% of profits. Closed to outsiders since 1993; last outside investor bought out in 2005. Historical figures for private funds are estimates, not audited. Educational content, not financial advice.",
+ "hashtags": "#investing #simons #math #shorts",
+ "fuentes": [
+  "https://www.institutionalinvestor.com/index%2ephp/article/chris-hohns-tci-tops-hedge-fund-gains-2025",
+  "https://hedgefundalpha.com/news/top-20-hedge-funds-earn-115b-in-2025/",
+  "https://www.wealthmanagement.com/alternative-investments/jim-simons-built-the-best-hedge-fund-ever",
+  "https://www.quantt.co.uk/resources/medallion-fund-history",
+  "https://www.bloombergquint.com/markets/how-renaissance-s-medallion-fund-became-finance-s-blackest-box",
+  "https://www.pressreader.com/thailand/bangkok-post/20161122/281994672084794",
+  "https://en.wikipedia.org/wiki/Fidelity_Magellan_Fund",
+  "https://www.aol.com/articles/investor-beat-market-3-decades-173801883.html",
+  "https://www.fool.com/investing/how-to-invest/famous-investors/stanley-druckenmiller",
+  "https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc",
+  "https://citywire.com/wealth-manager/news/soros-highlights-of-an-illustrious-career/a511507",
+  "https://benzinga.com/z/433825",
+  "https://www.webull.com/news/16024321455383552",
+  "https://www.ibtimes.com/berkshire-hathaway-1000-investment-buffett-returns-3810398",
+  "https://www.itiger.com/news/1176086449",
+  "https://www.nasdaq.com/articles/how-berkshire-hathaway-performed-during-buffetts-final-quarter"
+ ],
+ "escenas": [
+  {
+   "texto": "Jim Simons was a mathematician and codebreaker. His Medallion fund returned sixty six percent a year before fees, from eighty eight to twenty eighteen.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Medallion · 1988–2018",
+    "word": "66%",
+    "sub": "before fees · 39% net",
+    "sync": "sixty",
+    "color": "blue",
+    "size": 230,
+    "sub_sync": "fees"
+   }
+  },
+  {
+   "texto": "It started shaky: plus eight point eight percent, then minus four. But the early nineties brought thirty nine and thirty four percent.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "early years",
+    "titulo": "NOT PERFECT",
+    "items": [
+     {
+      "texto": "1988: +8.8%",
+      "emoji": "📈",
+      "sync": "plus"
+     },
+     {
+      "texto": "1989: −4.1%",
+      "emoji": "📉",
+      "sync": "minus"
+     },
+     {
+      "texto": "Early 90s: 39%, 34%, 39%",
+      "emoji": "🚀",
+      "sync": "nineties"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The secret: math, not hunches. Physicists and signal experts, with frequent short trades.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "the method",
+    "titulo": "MATH, NOT HUNCHES",
+    "items": [
+     {
+      "texto": "Mathematical models",
+      "emoji": "🧮",
+      "sync": "math"
+     },
+     {
+      "texto": "Physicists and signal experts",
+      "emoji": "🔬",
+      "sync": "Physicists"
+     },
+     {
+      "texto": "Frequent short trades",
+      "emoji": "⚡",
+      "sync": "short"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But these are unaudited estimates from a private fund, and fees were huge: five percent plus forty four percent of profits.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Medallion fees",
+    "word": "5% + 44%",
+    "sub": "fixed + share of profits",
+    "sync": "fees",
+    "color": "warm",
+    "size": 200,
+    "sub_sync": "profits"
+   }
+  },
+  {
+   "texto": "Closed to outsiders since nineteen ninety three. Employees only. Not financial advice. Who impresses you more? Comment.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "WHO",
+     "IMPRESSES YOU?"
+    ],
+    "syncs": [
+     "impresses",
+     null
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

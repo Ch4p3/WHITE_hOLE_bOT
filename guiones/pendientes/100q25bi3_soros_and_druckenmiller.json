@@ -1,0 +1,116 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-25",
+ "turno": "13:15",
+ "titulo": "Soros and Druckenmiller: two ways to win 🇬🇧 (3/4) #shorts",
+ "descripcion": "Soros: Quantum, 1969 with $4M; 1969–1980 +3,365% vs +47% for the S&P (Encyclopedia.com); ~20%/yr over four decades; Sep 16, 1992 bet against the pound: about $1B. Druckenmiller: Duquesne 1981 with $800,000 and 2 clients; ~30%/yr; no losing year per press reports; closed in 2010 when down 5% for the year, returning $12B. Nov 2026: flat stocks, short copper. Historical figures for private funds are estimates, not audited. Educational content, not financial advice.",
+ "hashtags": "#investing #soros #druckenmiller #shorts",
+ "fuentes": [
+  "https://www.institutionalinvestor.com/index%2ephp/article/chris-hohns-tci-tops-hedge-fund-gains-2025",
+  "https://hedgefundalpha.com/news/top-20-hedge-funds-earn-115b-in-2025/",
+  "https://www.wealthmanagement.com/alternative-investments/jim-simons-built-the-best-hedge-fund-ever",
+  "https://www.quantt.co.uk/resources/medallion-fund-history",
+  "https://www.bloombergquint.com/markets/how-renaissance-s-medallion-fund-became-finance-s-blackest-box",
+  "https://www.pressreader.com/thailand/bangkok-post/20161122/281994672084794",
+  "https://en.wikipedia.org/wiki/Fidelity_Magellan_Fund",
+  "https://www.aol.com/articles/investor-beat-market-3-decades-173801883.html",
+  "https://www.fool.com/investing/how-to-invest/famous-investors/stanley-druckenmiller",
+  "https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc",
+  "https://citywire.com/wealth-manager/news/soros-highlights-of-an-illustrious-career/a511507",
+  "https://benzinga.com/z/433825",
+  "https://www.webull.com/news/16024321455383552",
+  "https://www.ibtimes.com/berkshire-hathaway-1000-investment-buffett-returns-3810398",
+  "https://www.itiger.com/news/1176086449",
+  "https://www.nasdaq.com/articles/how-berkshire-hathaway-performed-during-buffetts-final-quarter"
+ ],
+ "escenas": [
+  {
+   "texto": "George Soros started his fund in nineteen sixty nine with four million dollars. By eighty it was up over three thousand percent, versus forty seven for the S&P.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Quantum · 1969–1980",
+    "word": "+3,365%",
+    "sub": "vs +47% for the S&P 500",
+    "sync": "Soros",
+    "color": "green",
+    "size": 200,
+    "sub_sync": "forty"
+   }
+  },
+  {
+   "texto": "In nineteen ninety two he bet against the pound and made about a billion dollars in a day.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Black Wednesday · Sep 16, 1992",
+    "word": "+$1B",
+    "sub": "bet against the pound",
+    "sync": "pound",
+    "color": "green",
+    "size": 230,
+    "sub_sync": "day"
+   }
+  },
+  {
+   "texto": "Stanley Druckenmiller started his own fund in nineteen eighty one with eight hundred thousand dollars and two clients. He averaged about thirty percent a year.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Duquesne · 1981–2010",
+    "word": "30%",
+    "sub": "a year · started with $800,000",
+    "sync": "thirty",
+    "color": "blue",
+    "size": 230,
+    "sub_sync": "eight"
+   }
+  },
+  {
+   "texto": "No losing year, the press says. But when he closed in twenty ten, he was down five percent, and returned twelve billion.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "his record",
+    "titulo": "30 YEARS WITHOUT LOSSES",
+    "items": [
+     {
+      "texto": "No losing year, per press",
+      "emoji": "✅",
+      "sync": "losing"
+     },
+     {
+      "texto": "2010: down 5% at the close",
+      "emoji": "⚠️",
+      "sync": "five"
+     },
+     {
+      "texto": "Returned $12B",
+      "emoji": "💵",
+      "sync": "twelve"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Today he says he has less clarity than in nearly fifty years. Not financial advice. Your take? Comment.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "YOUR",
+     "TAKE?"
+    ],
+    "syncs": [
+     "take",
+     null
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

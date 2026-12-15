@@ -1,0 +1,200 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-23",
+ "turno": "13:15",
+ "titulo": "¿Quién es el inversor más rentable de la historia? 📈 (1/4)",
+ "descripcion": "Tres rankings: porcentaje anual (Medallion 66 % bruto / 39 % neto 1988–2018; Druckenmiller ~30 %; Lynch 29,2 % 1977–90; Soros ~20 %; Buffett 19,7 % 1965–2025), dólares ganados (LCH Investments a dic 2025: Citadel US$ 90.400 M, D.E. Shaw 79.900 M, Bridgewater 79.100 M, TCI 68.400 M) y tiempo (Buffett, 61 años). Cifras históricas de fondos privados: estimaciones, no auditadas. Contenido educativo, no es consejo financiero.",
+ "hashtags": "#inversion #bolsa #buffett #simons #WhiteHole #reels",
+ "fuentes": [
+  "https://www.institutionalinvestor.com/index%2ephp/article/chris-hohns-tci-tops-hedge-fund-gains-2025",
+  "https://hedgefundalpha.com/news/top-20-hedge-funds-earn-115b-in-2025/",
+  "https://www.wealthmanagement.com/alternative-investments/jim-simons-built-the-best-hedge-fund-ever",
+  "https://www.quantt.co.uk/resources/medallion-fund-history",
+  "https://www.bloombergquint.com/markets/how-renaissance-s-medallion-fund-became-finance-s-blackest-box",
+  "https://www.pressreader.com/thailand/bangkok-post/20161122/281994672084794",
+  "https://en.wikipedia.org/wiki/Fidelity_Magellan_Fund",
+  "https://www.aol.com/articles/investor-beat-market-3-decades-173801883.html",
+  "https://www.fool.com/investing/how-to-invest/famous-investors/stanley-druckenmiller",
+  "https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc",
+  "https://citywire.com/wealth-manager/news/soros-highlights-of-an-illustrious-career/a511507",
+  "https://benzinga.com/z/433825",
+  "https://www.webull.com/news/16024321455383552",
+  "https://www.ibtimes.com/berkshire-hathaway-1000-investment-buffett-returns-3810398",
+  "https://www.itiger.com/news/1176086449",
+  "https://www.nasdaq.com/articles/how-berkshire-hathaway-performed-during-buffetts-final-quarter"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Quién es el inversor más rentable de la historia? Depende de cómo lo midas: por porcentaje, por dólares o por tiempo.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "tres formas de medirlo",
+    "word": "3 RANKINGS",
+    "sub": "porcentaje · dólares · tiempo",
+    "sync": "porcentaje",
+    "color": "blue",
+    "size": 170,
+    "sub_sync": "tiempo"
+   }
+  },
+  {
+   "texto": "Por porcentaje anual gana Jim Simons, con sesenta y seis por ciento antes de comisiones y treinta y nueve después. Druckenmiller y Peter Lynch le siguen con cerca de treinta.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "rentabilidad anual media",
+    "titulo": "POR PORCENTAJE",
+    "items": [
+     {
+      "label": "Simons",
+      "value": 39,
+      "value_text": "39 % neto",
+      "color": "green",
+      "sync": "Simons",
+      "resaltar": true
+     },
+     {
+      "label": "Druckenmiller",
+      "value": 30,
+      "value_text": "~30 %",
+      "color": "blue",
+      "sync": "Druckenmiller"
+     },
+     {
+      "label": "Lynch",
+      "value": 29.2,
+      "value_text": "29,2 %",
+      "color": "blue",
+      "sync": "Lynch"
+     },
+     {
+      "label": "Soros",
+      "value": 20,
+      "value_text": "~20 %",
+      "color": "grey",
+      "sync": null
+     },
+     {
+      "label": "Buffett",
+      "value": 19.7,
+      "value_text": "19,7 %",
+      "color": "grey",
+      "sync": null
+     }
+    ],
+    "nota": "Medallion 1988–2018 neto · estimaciones",
+    "ancho_etiqueta": 240,
+    "y": 560,
+    "alto_fila": 130
+   }
+  },
+  {
+   "texto": "Por dólares ganados para sus clientes gana Citadel: noventa mil millones. Después, D.E. Shaw y Bridgewater, con casi ochenta mil millones cada uno.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "ganancias netas desde su inicio",
+    "titulo": "POR DÓLARES",
+    "items": [
+     {
+      "label": "Citadel",
+      "value": 90.4,
+      "value_text": "US$ 90,4 mil M",
+      "color": "green",
+      "sync": "Citadel",
+      "resaltar": true
+     },
+     {
+      "label": "D.E. Shaw",
+      "value": 79.9,
+      "value_text": "79,9 mil M",
+      "color": "blue",
+      "sync": "Shaw"
+     },
+     {
+      "label": "Bridgewater",
+      "value": 79.1,
+      "value_text": "79,1 mil M",
+      "color": "blue",
+      "sync": "Bridgewater"
+     },
+     {
+      "label": "TCI",
+      "value": 68.4,
+      "value_text": "68,4 mil M",
+      "color": "grey",
+      "sync": null
+     }
+    ],
+    "nota": "LCH Investments · dic 2025",
+    "ancho_etiqueta": 240,
+    "y": 580,
+    "alto_fila": 140
+   }
+  },
+  {
+   "texto": "Y por tiempo gana Buffett: diecinueve coma siete por ciento anual durante sesenta y un años. Mil dólares de mil novecientos sesenta y cuatro serían sesenta y un millones.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Berkshire · 1965–2025",
+    "word": "19,7 %",
+    "sub": "US$ 1.000 → US$ 61 millones",
+    "sync": "Buffett",
+    "color": "green",
+    "size": 230,
+    "sub_sync": "millones"
+   }
+  },
+  {
+   "texto": "La trampa: Medallion era solo para empleados. Los fondos de Soros y Druckenmiller, para pocos clientes. Pero Lynch y Buffett estaban abiertos a cualquiera.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "¿podías invertir?",
+    "titulo": "EL ACCESO IMPORTA",
+    "items": [
+     {
+      "texto": "Medallion: solo empleados",
+      "emoji": "🔒",
+      "sync": "empleados"
+     },
+     {
+      "texto": "Soros y Druckenmiller: pocos clientes",
+      "emoji": "🤝",
+      "sync": "clientes"
+     },
+     {
+      "texto": "Lynch y Buffett: abiertos",
+      "emoji": "🌍",
+      "sync": "abiertos"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Contenido educativo, no es consejo financiero. Mañana: el matemático que le ganó a todos. Comenta a quién admiras y síguenos.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿A QUIÉN",
+     "ADMIRAS?"
+    ],
+    "syncs": [
+     "admiras",
+     null
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ],
+ "redes": [
+  "instagram",
+  "facebook"
+ ]
+}

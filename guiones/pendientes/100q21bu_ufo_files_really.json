@@ -1,0 +1,132 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "pilar": "tech",
+ "estilo": "v2",
+ "fecha": "2026-12-21",
+ "turno": "13:15",
+ "titulo": "The Pentagon's UFO files: what they REALLY say #shorts",
+ "descripcion": "Ninth PURSUE release (Dec 11, 2026): 81 files (78 PDFs and 3 audios; 67 Department of War, 12 FAA, 2 National Archives). 58 cover the 1952 Washington wave. Gen. Samford (Jul 29, 1952) said he was satisfied there was a natural cause. The viral letter is a 2006 message in the George W. Bush library retelling what a third person said: no proof. The AARO memo describes an object seen in 2005. Unexplained does not mean non-human.",
+ "hashtags": "#ufo #uap #pentagon #science #shorts",
+ "fuentes": [
+  "https://aa.com.tr/en/world/pentagon-releases-fresh-batch-of-ufo-files/4155925",
+  "https://newspaceeconomy.ca/2026/12/11/what-does-the-ninth-pursue-release-reveal-about-declassified-uap-encounters/",
+  "https://katu.com/news/nation-world/silent-smoke-like-object-near-sensitive-national-security-site-among-new-ufo-files-department-of-war-unidentified-anomalous-phenomena-trump-administration-transprency-secretary-hegseth-witnesses-washington-dc-virginia-unresolved-cases",
+  "https://ibtimes.co.uk/declassified-letter-alleges-alien-body-minot-air-force-base-1838259",
+  "https://digital.bentley.umich.edu/midaily/mdp.39015071756733/113",
+  "https://wjcash.org/WJCash20/Charlotte.News.Articles/7-30-52.htm",
+  "https://war.gov/UFO/"
+ ],
+ "escenas": [
+  {
+   "texto": "The Pentagon just released its ninth batch of UFO files: eighty one files, seventy eight documents, three audios. Proof of aliens?",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "ninth batch · Dec 11, 2026",
+    "word": "81 files",
+    "sub": "78 documents · 3 audios",
+    "sync": "files",
+    "color": "blue",
+    "size": 190,
+    "sub_sync": "audios"
+   }
+  },
+  {
+   "texto": "Fifty eight cover Washington's nineteen fifty two wave: radar and pilots seeing lights over the capital.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Washington · July 1952",
+    "word": "58 of 81",
+    "sub": "lights, radar and F-94 jets",
+    "sync": "fifty",
+    "color": "blue",
+    "size": 200,
+    "sub_sync": "radar"
+   }
+  },
+  {
+   "texto": "But General Samford said the cause was probably natural, like heat fooling radar. One fifth of sightings came from credible witnesses.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "press conference · Jul 29, 1952",
+    "titulo": "WHAT SAMFORD SAID",
+    "items": [
+     {
+      "texto": "Heat fooling radar",
+      "emoji": "🌡️",
+      "sync": "heat"
+     },
+     {
+      "texto": "Natural cause, he said",
+      "emoji": "🌿",
+      "sync": "natural"
+     },
+     {
+      "texto": "One fifth: credible witnesses",
+      "emoji": "👀",
+      "sync": "fifth"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Modern files: eight Navy reports, twelve from the FAA, and a memo about a silent object four feet off the ground.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "most recent",
+    "titulo": "FROM THE NAVY TO AARO",
+    "items": [
+     {
+      "texto": "8 Navy reports",
+      "emoji": "⚓",
+      "sync": "Navy"
+     },
+     {
+      "texto": "12 FAA reports",
+      "emoji": "✈️",
+      "sync": "FAA"
+     },
+     {
+      "texto": "AARO memo: silent object",
+      "emoji": "🤫",
+      "sync": "silent"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The viral letter? A two thousand six message about what someone else said. Secondhand, no proof.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "the viral letter",
+    "word": "SECONDHAND",
+    "sub": "George W. Bush Library · 2006",
+    "sync": "letter",
+    "color": "warm",
+    "size": 150,
+    "sub_sync": "proof"
+   }
+  },
+  {
+   "texto": "Verdict: fascinating, but no proof of aliens. Unexplained doesn't mean non human. Your take? Comment and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "YOUR",
+     "TAKE?"
+    ],
+    "syncs": [
+     "take",
+     null
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "tech",
+ "estilo": "v2",
+ "fecha": "2026-12-21",
+ "turno": "13:15",
+ "titulo": "Archivos OVNI del Pentágono: qué dicen REALMENTE 🛸",
+ "descripcion": "Novena tanda PURSUE (11 dic 2026): 81 archivos (78 PDF y 3 audios; 67 del Departamento de Guerra, 12 de la FAA, 2 de los Archivos Nacionales). 58 son sobre la oleada de Washington de 1952. Samford (29 jul 1952) dijo estar convencido de una causa natural. La carta viral es un mensaje de 2006 en la biblioteca de George W. Bush que cuenta lo que dijo un tercero: sin pruebas. El memo de la AARO describe un objeto visto en 2005. Inexplicado no equivale a no humano. Contenido informativo.",
+ "hashtags": "#ovni #uap #pentagono #ciencia #WhiteHole #reels",
+ "fuentes": [
+  "https://aa.com.tr/en/world/pentagon-releases-fresh-batch-of-ufo-files/4155925",
+  "https://newspaceeconomy.ca/2026/12/11/what-does-the-ninth-pursue-release-reveal-about-declassified-uap-encounters/",
+  "https://katu.com/news/nation-world/silent-smoke-like-object-near-sensitive-national-security-site-among-new-ufo-files-department-of-war-unidentified-anomalous-phenomena-trump-administration-transprency-secretary-hegseth-witnesses-washington-dc-virginia-unresolved-cases",
+  "https://ibtimes.co.uk/declassified-letter-alleges-alien-body-minot-air-force-base-1838259",
+  "https://digital.bentley.umich.edu/midaily/mdp.39015071756733/113",
+  "https://wjcash.org/WJCash20/Charlotte.News.Articles/7-30-52.htm",
+  "https://war.gov/UFO/"
+ ],
+ "escenas": [
+  {
+   "texto": "El once de diciembre el Pentágono publicó la novena tanda de archivos ovni: ochenta y un archivos, setenta y ocho documentos y tres audios. ¿Hay pruebas de extraterrestres? Veamos qué dicen de verdad.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "novena tanda · 11 dic 2026",
+    "word": "81 archivos",
+    "sub": "78 documentos · 3 audios",
+    "sync": "archivos",
+    "color": "blue",
+    "size": 190,
+    "sub_sync": "audios"
+   }
+  },
+  {
+   "texto": "Cincuenta y ocho archivos tratan de lo mismo: la oleada de Washington de mil novecientos cincuenta y dos. Radares y pilotos vieron luces sobre la capital, y hasta veinte personas llamaron por un solo objeto.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "sobre Washington · julio de 1952",
+    "word": "58 de 81",
+    "sub": "luces, radares y cazas F-94",
+    "sync": "cincuenta",
+    "color": "blue",
+    "size": 200,
+    "sub_sync": "radares"
+   }
+  },
+  {
+   "texto": "Pero en su rueda de prensa, el general Samford dijo estar convencido de una causa natural, como el calor que engaña al radar. Y que una quinta parte de los avistamientos venía de testigos creíbles.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "rueda de prensa · 29 jul 1952",
+    "titulo": "LO QUE DIJO SAMFORD",
+    "items": [
+     {
+      "texto": "El calor engaña al radar",
+      "emoji": "🌡️",
+      "sync": "calor"
+     },
+     {
+      "texto": "Causa natural, según él",
+      "emoji": "🌿",
+      "sync": "natural"
+     },
+     {
+      "texto": "Una quinta parte: testigos creíbles",
+      "emoji": "👀",
+      "sync": "quinta"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Lo reciente: ocho reportes de la Marina, doce de la FAA y un memo de la AARO sobre un objeto silencioso a poco más de un metro del suelo, visto en dos mil cinco. La AARO dice que merece más investigación.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "lo más reciente",
+    "titulo": "DE LA MARINA A LA AARO",
+    "items": [
+     {
+      "texto": "8 reportes de la Marina",
+      "emoji": "⚓",
+      "sync": "Marina"
+     },
+     {
+      "texto": "12 reportes de la FAA",
+      "emoji": "✈️",
+      "sync": "FAA"
+     },
+     {
+      "texto": "Memo AARO: objeto silencioso",
+      "emoji": "🤫",
+      "sync": "silencioso"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "¿Y la carta viral? No es un encuentro con un alienígena. Es un mensaje de dos mil seis en la biblioteca de George W. Bush, donde alguien cuenta lo que le dijo otra persona. Segunda mano, sin pruebas.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "la carta viral",
+    "word": "SEGUNDA MANO",
+    "sub": "Biblioteca de George W. Bush · 2006",
+    "sync": "carta",
+    "color": "warm",
+    "size": 120,
+    "sub_sync": "pruebas"
+   }
+  },
+  {
+   "texto": "Veredicto: material real e interesante, pero sin pruebas de nada extraterrestre. Que algo no esté explicado no significa que sea no humano.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "el veredicto",
+    "word": "SIN PRUEBAS",
+    "sub": "lo inexplicado no prueba alienígenas",
+    "sync": "veredicto",
+    "color": "warm",
+    "size": 150,
+    "sub_sync": "extraterrestre"
+   }
+  },
+  {
+   "texto": "Contenido informativo. ¿Tú qué opinas de los archivos? Comenta y síguenos.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿TÚ QUÉ",
+     "OPINAS?"
+    ],
+    "syncs": [
+     "opinas",
+     null
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ],
+ "redes": [
+  "instagram",
+  "facebook"
+ ]
+}

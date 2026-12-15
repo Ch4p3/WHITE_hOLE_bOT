@@ -1,0 +1,667 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-22",
+ "turno": "13:15",
+ "titulo": "Los 5 termómetros de Druckenmiller, con datos reales 🌡️",
+ "descripcion": "Cálculo propio con cierres de Yahoo Finance al 14 dic 2026. Cobre (HG=F): máximo 9 sep 6,80 $/lb → 5,29 (−22,2 %). PIB nominal T3 2026: 6,2 % anualizado (BEA, 2.ª estimación) vs. bono a 10 años 4,86 %. Desde el máximo del S&P (6 oct): SPY −10,5 %, RSP (igual ponderado) −1,0 %. HYG/IEF −4,6 % (HYG −1,5 %, IEF +3,3 %). XLP +8,9 % vs. XLK −24,2 %. Druckenmiller (TomorrowX, 18 nov 2026): neutral en acciones, corto en cobre, 'menos claridad en casi cinco décadas'. Contenido educativo, no es consejo financiero.",
+ "hashtags": "#bolsa #druckenmiller #inversion #economia #WhiteHole #reels",
+ "fuentes": [
+  "https://ceoworld.biz/2026/11/23/billionaire-stanley-druckenmiller-goes-flat-on-stocks-as-the-fed-tightens-under-warsh/",
+  "https://www.odaily.news/en/post/5214011",
+  "https://pro.edgex.exchange/en-US/news/article/druckenmiller-goes-neutral-on-stocks",
+  "https://www.bea.gov/index.ph%70/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+  "https://finance.yahoo.com/quote/HG%3DF/history/",
+  "https://finance.yahoo.com/quote/SPY/history/",
+  "https://finance.yahoo.com/quote/RSP/history/",
+  "https://finance.yahoo.com/quote/HYG/history/",
+  "https://finance.yahoo.com/quote/IEF/history/",
+  "https://finance.yahoo.com/quote/XLP/history/",
+  "https://finance.yahoo.com/quote/XLK/history/",
+  "https://finance.yahoo.com/quote/%5ETNX/history/",
+  "https://www.aol.com/articles/investor-beat-market-3-decades-173801883.html"
+ ],
+ "escenas": [
+  {
+   "texto": "Druckenmiller promedió treinta por ciento anual sin un año perdedor, y hoy dice que está en modo preservación de capital. ¿Qué mira? Cinco termómetros, con datos reales.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Druckenmiller · modo preservación",
+    "word": "30 % anual",
+    "sub": "sin año perdedor · 1981–2010",
+    "sync": "treinta",
+    "color": "blue",
+    "size": 200,
+    "sub_sync": "perdedor"
+   }
+  },
+  {
+   "texto": "Uno, el cobre. Él está en corto. Desde su máximo de septiembre, el cobre cayó veintidós por ciento, hasta cinco dólares con veintinueve la libra.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "1 jul",
+      6.123
+     ],
+     [
+      "2 jul",
+      6.115
+     ],
+     [
+      "6 jul",
+      6.178
+     ],
+     [
+      "7 jul",
+      6.172
+     ],
+     [
+      "8 jul",
+      6.055
+     ],
+     [
+      "9 jul",
+      6.215
+     ],
+     [
+      "10 jul",
+      6.234
+     ],
+     [
+      "13 jul",
+      6.233
+     ],
+     [
+      "14 jul",
+      6.33
+     ],
+     [
+      "15 jul",
+      6.293
+     ],
+     [
+      "16 jul",
+      6.296
+     ],
+     [
+      "17 jul",
+      6.22
+     ],
+     [
+      "20 jul",
+      6.299
+     ],
+     [
+      "21 jul",
+      6.511
+     ],
+     [
+      "22 jul",
+      6.451
+     ],
+     [
+      "23 jul",
+      6.305
+     ],
+     [
+      "24 jul",
+      6.32
+     ],
+     [
+      "27 jul",
+      6.339
+     ],
+     [
+      "28 jul",
+      6.322
+     ],
+     [
+      "29 jul",
+      6.273
+     ],
+     [
+      "30 jul",
+      6.444
+     ],
+     [
+      "31 jul",
+      6.436
+     ],
+     [
+      "3 ago",
+      6.514
+     ],
+     [
+      "4 ago",
+      6.619
+     ],
+     [
+      "5 ago",
+      6.703
+     ],
+     [
+      "6 ago",
+      6.687
+     ],
+     [
+      "7 ago",
+      6.57
+     ],
+     [
+      "10 ago",
+      6.595
+     ],
+     [
+      "11 ago",
+      6.612
+     ],
+     [
+      "12 ago",
+      6.597
+     ],
+     [
+      "13 ago",
+      6.593
+     ],
+     [
+      "14 ago",
+      6.6
+     ],
+     [
+      "17 ago",
+      6.604
+     ],
+     [
+      "18 ago",
+      6.483
+     ],
+     [
+      "19 ago",
+      6.488
+     ],
+     [
+      "20 ago",
+      6.46
+     ],
+     [
+      "21 ago",
+      6.58
+     ],
+     [
+      "24 ago",
+      6.599
+     ],
+     [
+      "25 ago",
+      6.709
+     ],
+     [
+      "26 ago",
+      6.595
+     ],
+     [
+      "27 ago",
+      6.587
+     ],
+     [
+      "28 ago",
+      6.562
+     ],
+     [
+      "31 ago",
+      6.594
+     ],
+     [
+      "1 sep",
+      6.506
+     ],
+     [
+      "2 sep",
+      6.501
+     ],
+     [
+      "3 sep",
+      6.577
+     ],
+     [
+      "4 sep",
+      6.597
+     ],
+     [
+      "8 sep",
+      6.739
+     ],
+     [
+      "9 sep",
+      6.804
+     ],
+     [
+      "10 sep",
+      6.467
+     ],
+     [
+      "11 sep",
+      6.47
+     ],
+     [
+      "14 sep",
+      6.33
+     ],
+     [
+      "15 sep",
+      6.369
+     ],
+     [
+      "16 sep",
+      6.431
+     ],
+     [
+      "17 sep",
+      6.587
+     ],
+     [
+      "18 sep",
+      6.615
+     ],
+     [
+      "21 sep",
+      6.687
+     ],
+     [
+      "22 sep",
+      6.76
+     ],
+     [
+      "23 sep",
+      6.678
+     ],
+     [
+      "24 sep",
+      6.719
+     ],
+     [
+      "25 sep",
+      6.695
+     ],
+     [
+      "28 sep",
+      6.566
+     ],
+     [
+      "29 sep",
+      6.543
+     ],
+     [
+      "30 sep",
+      6.559
+     ],
+     [
+      "1 oct",
+      6.482
+     ],
+     [
+      "2 oct",
+      6.492
+     ],
+     [
+      "5 oct",
+      6.585
+     ],
+     [
+      "6 oct",
+      6.595
+     ],
+     [
+      "7 oct",
+      6.596
+     ],
+     [
+      "8 oct",
+      6.519
+     ],
+     [
+      "9 oct",
+      6.642
+     ],
+     [
+      "12 oct",
+      6.699
+     ],
+     [
+      "13 oct",
+      6.678
+     ],
+     [
+      "14 oct",
+      6.611
+     ],
+     [
+      "15 oct",
+      6.511
+     ],
+     [
+      "16 oct",
+      6.531
+     ],
+     [
+      "19 oct",
+      6.538
+     ],
+     [
+      "20 oct",
+      6.567
+     ],
+     [
+      "21 oct",
+      6.543
+     ],
+     [
+      "22 oct",
+      6.363
+     ],
+     [
+      "23 oct",
+      6.476
+     ],
+     [
+      "26 oct",
+      6.508
+     ],
+     [
+      "27 oct",
+      6.622
+     ],
+     [
+      "28 oct",
+      6.641
+     ],
+     [
+      "29 oct",
+      6.581
+     ],
+     [
+      "30 oct",
+      6.458
+     ],
+     [
+      "2 nov",
+      6.543
+     ],
+     [
+      "3 nov",
+      6.378
+     ],
+     [
+      "4 nov",
+      6.403
+     ],
+     [
+      "5 nov",
+      6.249
+     ],
+     [
+      "6 nov",
+      6.218
+     ],
+     [
+      "9 nov",
+      6.328
+     ],
+     [
+      "10 nov",
+      6.22
+     ],
+     [
+      "11 nov",
+      6.274
+     ],
+     [
+      "12 nov",
+      6.182
+     ],
+     [
+      "13 nov",
+      6.08
+     ],
+     [
+      "16 nov",
+      5.997
+     ],
+     [
+      "17 nov",
+      5.976
+     ],
+     [
+      "18 nov",
+      5.66
+     ],
+     [
+      "19 nov",
+      5.625
+     ],
+     [
+      "20 nov",
+      5.477
+     ],
+     [
+      "23 nov",
+      5.627
+     ],
+     [
+      "24 nov",
+      5.363
+     ],
+     [
+      "25 nov",
+      5.332
+     ],
+     [
+      "27 nov",
+      5.517
+     ],
+     [
+      "30 nov",
+      5.462
+     ],
+     [
+      "1 dic",
+      5.504
+     ],
+     [
+      "2 dic",
+      5.589
+     ],
+     [
+      "3 dic",
+      5.618
+     ],
+     [
+      "4 dic",
+      5.578
+     ],
+     [
+      "7 dic",
+      5.469
+     ],
+     [
+      "8 dic",
+      5.503
+     ],
+     [
+      "9 dic",
+      5.578
+     ],
+     [
+      "10 dic",
+      5.475
+     ],
+     [
+      "11 dic",
+      5.389
+     ],
+     [
+      "14 dic",
+      5.292
+     ]
+    ],
+    "futuro": 0,
+    "futuro_txt": "",
+    "moneda": "$",
+    "ymin": 4.8,
+    "ymax": 7.0,
+    "fechas": [
+     0,
+     115
+    ],
+    "vel": 0.75,
+    "marcas": [
+     {
+      "i": 48,
+      "texto": "1",
+      "nota": "máx. 6,80",
+      "pos": "abajo",
+      "sync": "máximo"
+     },
+     {
+      "i": 115,
+      "texto": "2",
+      "nota": "5,29 · −22 %",
+      "pos": "abajo",
+      "sync": "veintidós"
+     }
+    ],
+    "fuente": "Fuente: Yahoo Finance · cobre HG=F, dólares por libra",
+    "pre": "Cobre · 2026",
+    "titulo": "TERMÓMETRO 1: COBRE"
+   }
+  },
+  {
+   "texto": "Dos, crecimiento contra tasas. La economía nominal creció seis coma dos por ciento anual en el tercer trimestre, y el bono a diez años rinde cuatro coma nueve. Por ahora, el crecimiento supera a las tasas.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "termómetro 2 · crecimiento vs. tasas",
+    "titulo": "CRECIMIENTO VS. TASAS",
+    "items": [
+     {
+      "label": "PIB nominal",
+      "value": 6.2,
+      "value_text": "6,2 %",
+      "color": "green",
+      "sync": "crecimiento",
+      "resaltar": true
+     },
+     {
+      "label": "Bono 10 años",
+      "value": 4.86,
+      "value_text": "4,9 %",
+      "color": "grey",
+      "sync": "bono"
+     }
+    ],
+    "nota": "BEA · Yahoo Finance",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "Tres, amplitud. Desde el seis de octubre, el S&P cayó diez y medio por ciento, pero el S&P con todas las empresas por igual, solo uno. La caída es de tecnología, no de todo el mercado.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "termómetro 3 · caída desde el 6 oct",
+    "titulo": "AMPLITUD",
+    "items": [
+     {
+      "label": "S&P 500",
+      "value": 10.5,
+      "value_text": "−10,5 %",
+      "color": "warm",
+      "sync": "cayó"
+     },
+     {
+      "label": "Igual peso",
+      "value": 1.0,
+      "value_text": "−1,0 %",
+      "color": "green",
+      "sync": "igual",
+      "resaltar": true
+     }
+    ],
+    "nota": "SPY vs. RSP · Yahoo Finance",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "Cuatro, crédito. Los bonos basura frente a los del Tesoro perdieron cuatro coma seis por ciento. Piden más prima por riesgo, pero el bono basura solo bajó uno coma cinco.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "termómetro 4 · bonos basura vs. Tesoro",
+    "word": "−4,6 %",
+    "sub": "desde el 6 oct · HYG / IEF",
+    "sync": "basura",
+    "color": "warm",
+    "size": 230,
+    "sub_sync": "Tesoro"
+   }
+  },
+  {
+   "texto": "Cinco, sectores. Consumo básico subió ocho coma nueve por ciento y tecnología bajó veinticuatro. El giro hacia lo defensivo es la señal más fuerte del tablero.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "termómetro 5 · desde el 6 oct",
+    "titulo": "DEFENSIVAS VS. TECNOLOGÍA",
+    "items": [
+     {
+      "label": "Básicos",
+      "value": 8.9,
+      "value_text": "+8,9 %",
+      "color": "green",
+      "sync": "básico",
+      "resaltar": true
+     },
+     {
+      "label": "Tecnología",
+      "value": 24.2,
+      "value_text": "−24,2 %",
+      "color": "warm",
+      "sync": "tecnología"
+     }
+    ],
+    "nota": "XLP vs. XLK · Yahoo Finance",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "En resumen: cobre y defensivas piden cautela; amplitud y crédito no muestran pánico. Eso es poca claridad. Contenido educativo, no es consejo financiero. ¿Cuál vigilas? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿CUÁL",
+     "VIGILAS?"
+    ],
+    "syncs": [
+     "vigilas",
+     null
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ],
+ "redes": [
+  "instagram",
+  "facebook"
+ ]
+}

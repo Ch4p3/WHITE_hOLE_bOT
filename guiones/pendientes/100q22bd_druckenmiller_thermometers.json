@@ -1,0 +1,663 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-22",
+ "turno": "13:15",
+ "titulo": "Druckenmiller's 5 thermometers, with real data #shorts",
+ "descripcion": "Own calculation, Yahoo Finance closes through Dec 14, 2026. Copper: Sep 9 peak $6.80/lb → $5.29 (−22.2%). Q3 2026 nominal GDP 6.2% annualized (BEA) vs 10-year yield 4.86%. Since the S&P peak (Oct 6): SPY −10.5%, RSP (equal weight) −1.0%. HYG/IEF −4.6%. XLP +8.9% vs XLK −24.2%. Druckenmiller (Nov 18, 2026): flat stocks, short copper. Educational content, not financial advice.",
+ "hashtags": "#stocks #investing #economy #shorts",
+ "fuentes": [
+  "https://ceoworld.biz/2026/11/23/billionaire-stanley-druckenmiller-goes-flat-on-stocks-as-the-fed-tightens-under-warsh/",
+  "https://www.odaily.news/en/post/5214011",
+  "https://pro.edgex.exchange/en-US/news/article/druckenmiller-goes-neutral-on-stocks",
+  "https://www.bea.gov/index.ph%70/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+  "https://finance.yahoo.com/quote/HG%3DF/history/",
+  "https://finance.yahoo.com/quote/SPY/history/",
+  "https://finance.yahoo.com/quote/RSP/history/",
+  "https://finance.yahoo.com/quote/HYG/history/",
+  "https://finance.yahoo.com/quote/IEF/history/",
+  "https://finance.yahoo.com/quote/XLP/history/",
+  "https://finance.yahoo.com/quote/XLK/history/",
+  "https://finance.yahoo.com/quote/%5ETNX/history/",
+  "https://www.aol.com/articles/investor-beat-market-3-decades-173801883.html"
+ ],
+ "escenas": [
+  {
+   "texto": "Druckenmiller averaged thirty percent a year with no losing year. Now he says he's in capital preservation. Five thermometers, real data.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Druckenmiller · capital preservation",
+    "word": "30% a year",
+    "sub": "no losing year · 1981–2010",
+    "sync": "thirty",
+    "color": "blue",
+    "size": 200,
+    "sub_sync": "losing"
+   }
+  },
+  {
+   "texto": "One, copper. He's short. From its September peak, copper fell twenty two percent, to five twenty nine a pound.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "1 Jul",
+      6.123
+     ],
+     [
+      "2 Jul",
+      6.115
+     ],
+     [
+      "6 Jul",
+      6.178
+     ],
+     [
+      "7 Jul",
+      6.172
+     ],
+     [
+      "8 Jul",
+      6.055
+     ],
+     [
+      "9 Jul",
+      6.215
+     ],
+     [
+      "10 Jul",
+      6.234
+     ],
+     [
+      "13 Jul",
+      6.233
+     ],
+     [
+      "14 Jul",
+      6.33
+     ],
+     [
+      "15 Jul",
+      6.293
+     ],
+     [
+      "16 Jul",
+      6.296
+     ],
+     [
+      "17 Jul",
+      6.22
+     ],
+     [
+      "20 Jul",
+      6.299
+     ],
+     [
+      "21 Jul",
+      6.511
+     ],
+     [
+      "22 Jul",
+      6.451
+     ],
+     [
+      "23 Jul",
+      6.305
+     ],
+     [
+      "24 Jul",
+      6.32
+     ],
+     [
+      "27 Jul",
+      6.339
+     ],
+     [
+      "28 Jul",
+      6.322
+     ],
+     [
+      "29 Jul",
+      6.273
+     ],
+     [
+      "30 Jul",
+      6.444
+     ],
+     [
+      "31 Jul",
+      6.436
+     ],
+     [
+      "3 Aug",
+      6.514
+     ],
+     [
+      "4 Aug",
+      6.619
+     ],
+     [
+      "5 Aug",
+      6.703
+     ],
+     [
+      "6 Aug",
+      6.687
+     ],
+     [
+      "7 Aug",
+      6.57
+     ],
+     [
+      "10 Aug",
+      6.595
+     ],
+     [
+      "11 Aug",
+      6.612
+     ],
+     [
+      "12 Aug",
+      6.597
+     ],
+     [
+      "13 Aug",
+      6.593
+     ],
+     [
+      "14 Aug",
+      6.6
+     ],
+     [
+      "17 Aug",
+      6.604
+     ],
+     [
+      "18 Aug",
+      6.483
+     ],
+     [
+      "19 Aug",
+      6.488
+     ],
+     [
+      "20 Aug",
+      6.46
+     ],
+     [
+      "21 Aug",
+      6.58
+     ],
+     [
+      "24 Aug",
+      6.599
+     ],
+     [
+      "25 Aug",
+      6.709
+     ],
+     [
+      "26 Aug",
+      6.595
+     ],
+     [
+      "27 Aug",
+      6.587
+     ],
+     [
+      "28 Aug",
+      6.562
+     ],
+     [
+      "31 Aug",
+      6.594
+     ],
+     [
+      "1 Sep",
+      6.506
+     ],
+     [
+      "2 Sep",
+      6.501
+     ],
+     [
+      "3 Sep",
+      6.577
+     ],
+     [
+      "4 Sep",
+      6.597
+     ],
+     [
+      "8 Sep",
+      6.739
+     ],
+     [
+      "9 Sep",
+      6.804
+     ],
+     [
+      "10 Sep",
+      6.467
+     ],
+     [
+      "11 Sep",
+      6.47
+     ],
+     [
+      "14 Sep",
+      6.33
+     ],
+     [
+      "15 Sep",
+      6.369
+     ],
+     [
+      "16 Sep",
+      6.431
+     ],
+     [
+      "17 Sep",
+      6.587
+     ],
+     [
+      "18 Sep",
+      6.615
+     ],
+     [
+      "21 Sep",
+      6.687
+     ],
+     [
+      "22 Sep",
+      6.76
+     ],
+     [
+      "23 Sep",
+      6.678
+     ],
+     [
+      "24 Sep",
+      6.719
+     ],
+     [
+      "25 Sep",
+      6.695
+     ],
+     [
+      "28 Sep",
+      6.566
+     ],
+     [
+      "29 Sep",
+      6.543
+     ],
+     [
+      "30 Sep",
+      6.559
+     ],
+     [
+      "1 Oct",
+      6.482
+     ],
+     [
+      "2 Oct",
+      6.492
+     ],
+     [
+      "5 Oct",
+      6.585
+     ],
+     [
+      "6 Oct",
+      6.595
+     ],
+     [
+      "7 Oct",
+      6.596
+     ],
+     [
+      "8 Oct",
+      6.519
+     ],
+     [
+      "9 Oct",
+      6.642
+     ],
+     [
+      "12 Oct",
+      6.699
+     ],
+     [
+      "13 Oct",
+      6.678
+     ],
+     [
+      "14 Oct",
+      6.611
+     ],
+     [
+      "15 Oct",
+      6.511
+     ],
+     [
+      "16 Oct",
+      6.531
+     ],
+     [
+      "19 Oct",
+      6.538
+     ],
+     [
+      "20 Oct",
+      6.567
+     ],
+     [
+      "21 Oct",
+      6.543
+     ],
+     [
+      "22 Oct",
+      6.363
+     ],
+     [
+      "23 Oct",
+      6.476
+     ],
+     [
+      "26 Oct",
+      6.508
+     ],
+     [
+      "27 Oct",
+      6.622
+     ],
+     [
+      "28 Oct",
+      6.641
+     ],
+     [
+      "29 Oct",
+      6.581
+     ],
+     [
+      "30 Oct",
+      6.458
+     ],
+     [
+      "2 Nov",
+      6.543
+     ],
+     [
+      "3 Nov",
+      6.378
+     ],
+     [
+      "4 Nov",
+      6.403
+     ],
+     [
+      "5 Nov",
+      6.249
+     ],
+     [
+      "6 Nov",
+      6.218
+     ],
+     [
+      "9 Nov",
+      6.328
+     ],
+     [
+      "10 Nov",
+      6.22
+     ],
+     [
+      "11 Nov",
+      6.274
+     ],
+     [
+      "12 Nov",
+      6.182
+     ],
+     [
+      "13 Nov",
+      6.08
+     ],
+     [
+      "16 Nov",
+      5.997
+     ],
+     [
+      "17 Nov",
+      5.976
+     ],
+     [
+      "18 Nov",
+      5.66
+     ],
+     [
+      "19 Nov",
+      5.625
+     ],
+     [
+      "20 Nov",
+      5.477
+     ],
+     [
+      "23 Nov",
+      5.627
+     ],
+     [
+      "24 Nov",
+      5.363
+     ],
+     [
+      "25 Nov",
+      5.332
+     ],
+     [
+      "27 Nov",
+      5.517
+     ],
+     [
+      "30 Nov",
+      5.462
+     ],
+     [
+      "1 Dec",
+      5.504
+     ],
+     [
+      "2 Dec",
+      5.589
+     ],
+     [
+      "3 Dec",
+      5.618
+     ],
+     [
+      "4 Dec",
+      5.578
+     ],
+     [
+      "7 Dec",
+      5.469
+     ],
+     [
+      "8 Dec",
+      5.503
+     ],
+     [
+      "9 Dec",
+      5.578
+     ],
+     [
+      "10 Dec",
+      5.475
+     ],
+     [
+      "11 Dec",
+      5.389
+     ],
+     [
+      "14 Dec",
+      5.292
+     ]
+    ],
+    "futuro": 0,
+    "futuro_txt": "",
+    "moneda": "$",
+    "ymin": 4.8,
+    "ymax": 7.0,
+    "fechas": [
+     0,
+     115
+    ],
+    "vel": 0.75,
+    "marcas": [
+     {
+      "i": 48,
+      "texto": "1",
+      "nota": "peak 6.80",
+      "pos": "abajo",
+      "sync": "peak"
+     },
+     {
+      "i": 115,
+      "texto": "2",
+      "nota": "5.29 · −22%",
+      "pos": "abajo",
+      "sync": "twenty"
+     }
+    ],
+    "fuente": "Source: Yahoo Finance · copper HG=F, dollars per pound",
+    "pre": "Copper · 2026",
+    "titulo": "THERMOMETER 1: COPPER"
+   }
+  },
+  {
+   "texto": "Two, growth versus rates. Nominal GDP grew six point two percent in the third quarter; the ten year yields four point nine.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "thermometer 2 · growth vs rates",
+    "titulo": "GROWTH VS. RATES",
+    "items": [
+     {
+      "label": "Nominal GDP",
+      "value": 6.2,
+      "value_text": "6.2%",
+      "color": "green",
+      "sync": "growth",
+      "resaltar": true
+     },
+     {
+      "label": "10-year yield",
+      "value": 4.86,
+      "value_text": "4.9%",
+      "color": "grey",
+      "sync": "yields"
+     }
+    ],
+    "nota": "BEA · Yahoo Finance",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "Three, breadth. Since October sixth the S&P fell ten and a half percent, the equal weight one just one.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "thermometer 3 · drop since Oct 6",
+    "titulo": "BREADTH",
+    "items": [
+     {
+      "label": "S&P 500",
+      "value": 10.5,
+      "value_text": "−10.5%",
+      "color": "warm",
+      "sync": "fell"
+     },
+     {
+      "label": "Equal weight",
+      "value": 1.0,
+      "value_text": "−1.0%",
+      "color": "green",
+      "sync": "equal",
+      "resaltar": true
+     }
+    ],
+    "nota": "SPY vs RSP · Yahoo Finance",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "Four, credit. Junk bonds versus Treasuries lost four point six percent. A small warning.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "thermometer 4 · junk vs Treasuries",
+    "word": "−4.6%",
+    "sub": "since Oct 6 · HYG / IEF",
+    "sync": "junk",
+    "color": "warm",
+    "size": 230,
+    "sub_sync": "Treasuries"
+   }
+  },
+  {
+   "texto": "Five, sectors. Staples rose almost nine percent, tech fell twenty four. Defensives are leading.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "thermometer 5 · since Oct 6",
+    "titulo": "DEFENSIVES VS. TECH",
+    "items": [
+     {
+      "label": "Staples",
+      "value": 8.9,
+      "value_text": "+8.9%",
+      "color": "green",
+      "sync": "staples",
+      "resaltar": true
+     },
+     {
+      "label": "Tech",
+      "value": 24.2,
+      "value_text": "−24.2%",
+      "color": "warm",
+      "sync": "tech"
+     }
+    ],
+    "nota": "XLP vs XLK · Yahoo Finance",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "Not financial advice. Which one do you watch? Comment.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "WHICH ONE",
+     "DO YOU WATCH?"
+    ],
+    "syncs": [
+     "watch",
+     null
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

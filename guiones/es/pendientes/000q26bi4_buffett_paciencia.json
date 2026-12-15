@@ -1,0 +1,165 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-26",
+ "turno": "13:15",
+ "titulo": "Buffett: 61 años de paciencia ⏳ (4/4)",
+ "descripcion": "Buffett murió el 1 de diciembre de 2026 a los 96 años (Berkshire). Valor por acción de Berkshire: +19,7 % anual 1965–2025 vs. 10,5 % del S&P 500 con dividendos (carta de Abel, 28 feb 2026). US$ 1.000 a finales de 1964 → ~US$ 61 M vs. US$ 461.610 en el S&P. En 2025 Berkshire subió ~10,9 % vs. 17,9 % del S&P. Último trimestre: aumentó Chevron. Cifras históricas de fondos privados: estimaciones, no auditadas. Contenido educativo, no es consejo financiero.",
+ "hashtags": "#inversion #buffett #berkshire #WhiteHole #reels",
+ "fuentes": [
+  "https://www.institutionalinvestor.com/index%2ephp/article/chris-hohns-tci-tops-hedge-fund-gains-2025",
+  "https://hedgefundalpha.com/news/top-20-hedge-funds-earn-115b-in-2025/",
+  "https://www.wealthmanagement.com/alternative-investments/jim-simons-built-the-best-hedge-fund-ever",
+  "https://www.quantt.co.uk/resources/medallion-fund-history",
+  "https://www.bloombergquint.com/markets/how-renaissance-s-medallion-fund-became-finance-s-blackest-box",
+  "https://www.pressreader.com/thailand/bangkok-post/20161122/281994672084794",
+  "https://en.wikipedia.org/wiki/Fidelity_Magellan_Fund",
+  "https://www.aol.com/articles/investor-beat-market-3-decades-173801883.html",
+  "https://www.fool.com/investing/how-to-invest/famous-investors/stanley-druckenmiller",
+  "https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc",
+  "https://citywire.com/wealth-manager/news/soros-highlights-of-an-illustrious-career/a511507",
+  "https://benzinga.com/z/433825",
+  "https://www.webull.com/news/16024321455383552",
+  "https://www.ibtimes.com/berkshire-hathaway-1000-investment-buffett-returns-3810398",
+  "https://www.itiger.com/news/1176086449",
+  "https://www.nasdaq.com/articles/how-berkshire-hathaway-performed-during-buffetts-final-quarter"
+ ],
+ "escenas": [
+  {
+   "texto": "Warren Buffett murió el primero de diciembre, a los noventa y seis años. Su gran número: diecinueve coma siete por ciento anual, de mil novecientos sesenta y cinco a dos mil veinticinco.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Berkshire · 1965–2025",
+    "word": "19,7 %",
+    "sub": "anual · el S&P 500: 10,5 %",
+    "sync": "diecinueve",
+    "color": "blue",
+    "size": 230,
+    "sub_sync": "anual"
+   }
+  },
+  {
+   "texto": "Mil dólares en Berkshire a finales de mil novecientos sesenta y cuatro valdrían unos sesenta y un millones. En el S&P 500, con dividendos, cuatrocientos sesenta y un mil.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "US$ 1.000 invertidos a fines de 1964",
+    "titulo": "61 AÑOS DESPUÉS",
+    "items": [
+     {
+      "label": "Berkshire",
+      "value": 61.0,
+      "value_text": "US$ 61 millones",
+      "color": "green",
+      "sync": "Berkshire",
+      "resaltar": true
+     },
+     {
+      "label": "S&P 500",
+      "value": 0.46,
+      "value_text": "US$ 461 mil",
+      "color": "grey",
+      "sync": "S&P"
+     }
+    ],
+    "nota": "Carta de Berkshire 2025",
+    "ancho_etiqueta": 220,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "Su método: pocas apuestas grandes y décadas de paciencia. Berkshire mantiene pocas posiciones a propósito, y en su último trimestre aumentó Chevron.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "su método",
+    "titulo": "PACIENCIA Y CONCENTRACIÓN",
+    "items": [
+     {
+      "texto": "Pocas apuestas grandes",
+      "emoji": "🎯",
+      "sync": "apuestas"
+     },
+     {
+      "texto": "Décadas, no meses",
+      "emoji": "⏳",
+      "sync": "décadas"
+     },
+     {
+      "texto": "Último trimestre: más Chevron",
+      "emoji": "🛢️",
+      "sync": "Chevron"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Pero ojo: en dos mil veinticinco Berkshire subió diez coma nueve por ciento y el S&P diecisiete coma nueve. Incluso Buffett tiene años malos.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "2025 · valor por acción",
+    "titulo": "INCLUSO BUFFETT PIERDE AÑOS",
+    "items": [
+     {
+      "label": "Berkshire",
+      "value": 10.9,
+      "value_text": "+10,9 %",
+      "color": "warm",
+      "sync": "Berkshire"
+     },
+     {
+      "label": "S&P 500",
+      "value": 17.9,
+      "value_text": "+17,9 %",
+      "color": "green",
+      "sync": "S&P",
+      "resaltar": true
+     }
+    ],
+    "nota": "Carta de Berkshire 2026",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "La lección de la serie: no gana el mejor porcentaje ni el fondo más grande, sino quien tiene paciencia y tiempo. Ahora Greg Abel dirige Berkshire.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "lo que aprendimos",
+    "word": "PACIENCIA",
+    "sub": "interés compuesto · tiempo",
+    "sync": "paciencia",
+    "color": "green",
+    "size": 170,
+    "sub_sync": "tiempo"
+   }
+  },
+  {
+   "texto": "Contenido educativo, no es consejo financiero. Gracias por ver la serie. ¿Cuál de los cuatro te gustó más? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿CUÁL TE",
+     "GUSTÓ MÁS?"
+    ],
+    "syncs": [
+     "gustó",
+     null
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ],
+ "redes": [
+  "instagram",
+  "facebook"
+ ]
+}

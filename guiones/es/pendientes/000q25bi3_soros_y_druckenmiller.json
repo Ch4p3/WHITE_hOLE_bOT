@@ -1,0 +1,133 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-25",
+ "turno": "13:15",
+ "titulo": "Soros y Druckenmiller: dos formas de ganar 🇬🇧 (3/4)",
+ "descripcion": "Soros: Double Eagle/Quantum, 1969 con US$ 4 M; de 1969 a 1980 +3.365 % vs. +47 % del S&P (Encyclopedia.com); ~20 % anual en cuatro décadas; 16 sep 1992, apuesta contra la libra: cerca de US$ 1.000 M. Druckenmiller: Duquesne 1981 con US$ 800.000 y 2 clientes; ~30 % anual; sin año perdedor según la prensa; cerró en 2010 cuando iba −5 % en el año y devolvió US$ 12.000 M. Nov 2026: neutral en acciones, corto en cobre. Cifras históricas de fondos privados: estimaciones, no auditadas. Contenido educativo, no es consejo financiero.",
+ "hashtags": "#inversion #soros #druckenmiller #WhiteHole #reels",
+ "fuentes": [
+  "https://www.institutionalinvestor.com/index%2ephp/article/chris-hohns-tci-tops-hedge-fund-gains-2025",
+  "https://hedgefundalpha.com/news/top-20-hedge-funds-earn-115b-in-2025/",
+  "https://www.wealthmanagement.com/alternative-investments/jim-simons-built-the-best-hedge-fund-ever",
+  "https://www.quantt.co.uk/resources/medallion-fund-history",
+  "https://www.bloombergquint.com/markets/how-renaissance-s-medallion-fund-became-finance-s-blackest-box",
+  "https://www.pressreader.com/thailand/bangkok-post/20161122/281994672084794",
+  "https://en.wikipedia.org/wiki/Fidelity_Magellan_Fund",
+  "https://www.aol.com/articles/investor-beat-market-3-decades-173801883.html",
+  "https://www.fool.com/investing/how-to-invest/famous-investors/stanley-druckenmiller",
+  "https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc",
+  "https://citywire.com/wealth-manager/news/soros-highlights-of-an-illustrious-career/a511507",
+  "https://benzinga.com/z/433825",
+  "https://www.webull.com/news/16024321455383552",
+  "https://www.ibtimes.com/berkshire-hathaway-1000-investment-buffett-returns-3810398",
+  "https://www.itiger.com/news/1176086449",
+  "https://www.nasdaq.com/articles/how-berkshire-hathaway-performed-during-buffetts-final-quarter"
+ ],
+ "escenas": [
+  {
+   "texto": "George Soros fundó su fondo en mil novecientos sesenta y nueve con cuatro millones de dólares. Hasta mil novecientos ochenta ganó tres mil trescientos sesenta y cinco por ciento, frente a cuarenta y siete del S&P.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Quantum · 1969–1980",
+    "word": "+3.365 %",
+    "sub": "frente a +47 % del S&P 500",
+    "sync": "Soros",
+    "color": "green",
+    "size": 200,
+    "sub_sync": "cuarenta"
+   }
+  },
+  {
+   "texto": "En mil novecientos noventa y dos apostó contra la libra esterlina y ganó cerca de mil millones en un día. Lo llamaron el hombre que quebró al Banco de Inglaterra.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "miércoles negro · 16 sep 1992",
+    "word": "+US$ 1.000 M",
+    "sub": "apuesta contra la libra",
+    "sync": "libra",
+    "color": "green",
+    "size": 170,
+    "sub_sync": "Inglaterra"
+   }
+  },
+  {
+   "texto": "A su lado trabajó Druckenmiller, que fundó su propio fondo en mil novecientos ochenta y uno con ochocientos mil dólares y dos clientes. Promedió cerca de treinta por ciento anual.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Duquesne · 1981–2010",
+    "word": "30 %",
+    "sub": "anual · empezó con US$ 800.000",
+    "sync": "treinta",
+    "color": "blue",
+    "size": 220,
+    "sub_sync": "ochocientos"
+   }
+  },
+  {
+   "texto": "Ningún año en pérdidas, según la prensa financiera. Pero cuando cerró en dos mil diez, iba cinco por ciento abajo, y devolvió doce mil millones a sus clientes.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "su récord",
+    "titulo": "30 AÑOS SIN PÉRDIDAS",
+    "items": [
+     {
+      "texto": "Ningún año perdedor, según la prensa",
+      "emoji": "✅",
+      "sync": "Ningún"
+     },
+     {
+      "texto": "2010: iba −5 % al cerrar",
+      "emoji": "⚠️",
+      "sync": "cinco"
+     },
+     {
+      "texto": "Devolvió US$ 12.000 M",
+      "emoji": "💵",
+      "sync": "doce"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Hoy, con la Fed subiendo tasas, Druckenmiller dice tener menos claridad que en casi cincuenta años y prioriza preservar capital. Hasta los mejores esperan.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "noviembre de 2026",
+    "word": "MODO PRESERVACIÓN",
+    "sub": "menos claridad en casi 50 años",
+    "sync": "claridad",
+    "color": "warm",
+    "size": 110,
+    "sub_sync": "capital"
+   }
+  },
+  {
+   "texto": "Contenido educativo, no es consejo financiero. Mañana: Buffett. ¿Qué opinas de su estrategia? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿QUÉ",
+     "OPINAS?"
+    ],
+    "syncs": [
+     "opinas",
+     null
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ],
+ "redes": [
+  "instagram",
+  "facebook"
+ ]
+}

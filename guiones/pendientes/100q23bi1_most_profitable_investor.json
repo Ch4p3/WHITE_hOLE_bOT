@@ -1,0 +1,196 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-23",
+ "turno": "13:15",
+ "titulo": "Who is the most profitable investor ever? 📈 (1/4) #shorts",
+ "descripcion": "Three rankings: annual return (Medallion 66% gross / 39% net 1988–2018; Druckenmiller ~30%; Lynch 29.2% 1977–90; Soros ~20%; Buffett 19.7% 1965–2025), dollars made (LCH Investments, Dec 2025: Citadel $90.4B, D.E. Shaw $79.9B, Bridgewater $79.1B, TCI $68.4B) and time (Buffett, 61 years). Historical figures for private funds are estimates, not audited. Educational content, not financial advice.",
+ "hashtags": "#investing #stocks #buffett #shorts",
+ "fuentes": [
+  "https://www.institutionalinvestor.com/index%2ephp/article/chris-hohns-tci-tops-hedge-fund-gains-2025",
+  "https://hedgefundalpha.com/news/top-20-hedge-funds-earn-115b-in-2025/",
+  "https://www.wealthmanagement.com/alternative-investments/jim-simons-built-the-best-hedge-fund-ever",
+  "https://www.quantt.co.uk/resources/medallion-fund-history",
+  "https://www.bloombergquint.com/markets/how-renaissance-s-medallion-fund-became-finance-s-blackest-box",
+  "https://www.pressreader.com/thailand/bangkok-post/20161122/281994672084794",
+  "https://en.wikipedia.org/wiki/Fidelity_Magellan_Fund",
+  "https://www.aol.com/articles/investor-beat-market-3-decades-173801883.html",
+  "https://www.fool.com/investing/how-to-invest/famous-investors/stanley-druckenmiller",
+  "https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc",
+  "https://citywire.com/wealth-manager/news/soros-highlights-of-an-illustrious-career/a511507",
+  "https://benzinga.com/z/433825",
+  "https://www.webull.com/news/16024321455383552",
+  "https://www.ibtimes.com/berkshire-hathaway-1000-investment-buffett-returns-3810398",
+  "https://www.itiger.com/news/1176086449",
+  "https://www.nasdaq.com/articles/how-berkshire-hathaway-performed-during-buffetts-final-quarter"
+ ],
+ "escenas": [
+  {
+   "texto": "Who is the most profitable investor ever? It depends how you measure: percentage, dollars, or time.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "three ways to measure",
+    "word": "3 RANKINGS",
+    "sub": "percentage · dollars · time",
+    "sync": "percentage",
+    "color": "blue",
+    "size": 170,
+    "sub_sync": "time"
+   }
+  },
+  {
+   "texto": "By annual percentage, Jim Simons wins: sixty six percent before fees, thirty nine after. Druckenmiller and Lynch follow near thirty.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "average annual return",
+    "titulo": "BY PERCENTAGE",
+    "items": [
+     {
+      "label": "Simons",
+      "value": 39,
+      "value_text": "39% net",
+      "color": "green",
+      "sync": "Simons",
+      "resaltar": true
+     },
+     {
+      "label": "Druckenmiller",
+      "value": 30,
+      "value_text": "~30%",
+      "color": "blue",
+      "sync": "Druckenmiller"
+     },
+     {
+      "label": "Lynch",
+      "value": 29.2,
+      "value_text": "29.2%",
+      "color": "blue",
+      "sync": "Lynch"
+     },
+     {
+      "label": "Soros",
+      "value": 20,
+      "value_text": "~20%",
+      "color": "grey",
+      "sync": null
+     },
+     {
+      "label": "Buffett",
+      "value": 19.7,
+      "value_text": "19.7%",
+      "color": "grey",
+      "sync": null
+     }
+    ],
+    "nota": "Medallion 1988–2018 net · estimates",
+    "ancho_etiqueta": 240,
+    "y": 560,
+    "alto_fila": 130
+   }
+  },
+  {
+   "texto": "By dollars made for clients, Citadel leads with ninety billion. Then D.E. Shaw and Bridgewater, almost eighty billion each.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "net gains since inception",
+    "titulo": "BY DOLLARS",
+    "items": [
+     {
+      "label": "Citadel",
+      "value": 90.4,
+      "value_text": "$90.4B",
+      "color": "green",
+      "sync": "Citadel",
+      "resaltar": true
+     },
+     {
+      "label": "D.E. Shaw",
+      "value": 79.9,
+      "value_text": "$79.9B",
+      "color": "blue",
+      "sync": "Shaw"
+     },
+     {
+      "label": "Bridgewater",
+      "value": 79.1,
+      "value_text": "$79.1B",
+      "color": "blue",
+      "sync": "Bridgewater"
+     },
+     {
+      "label": "TCI",
+      "value": 68.4,
+      "value_text": "$68.4B",
+      "color": "grey",
+      "sync": null
+     }
+    ],
+    "nota": "LCH Investments · Dec 2025",
+    "ancho_etiqueta": 240,
+    "y": 580,
+    "alto_fila": 140
+   }
+  },
+  {
+   "texto": "And by time, Buffett: nineteen point seven percent a year for sixty one years. A thousand dollars in nineteen sixty four became sixty one million.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Berkshire · 1965–2025",
+    "word": "19.7%",
+    "sub": "$1,000 → $61 million",
+    "sync": "Buffett",
+    "color": "green",
+    "size": 230,
+    "sub_sync": "million"
+   }
+  },
+  {
+   "texto": "The catch: Medallion was employees only. Soros and Druckenmiller served few clients. Lynch and Buffett were open to anyone.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "could you invest?",
+    "titulo": "ACCESS MATTERS",
+    "items": [
+     {
+      "texto": "Medallion: employees only",
+      "emoji": "🔒",
+      "sync": "employees"
+     },
+     {
+      "texto": "Soros, Druckenmiller: few clients",
+      "emoji": "🤝",
+      "sync": "clients"
+     },
+     {
+      "texto": "Lynch, Buffett: open",
+      "emoji": "🌍",
+      "sync": "open"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Not financial advice. Who do you admire? Comment and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "WHO DO",
+     "YOU ADMIRE?"
+    ],
+    "syncs": [
+     "admire",
+     null
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

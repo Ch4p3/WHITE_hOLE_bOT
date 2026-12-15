@@ -1,0 +1,145 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-24",
+ "turno": "13:15",
+ "titulo": "Jim Simons: el matemático que le ganó a todos 🧮 (2/4)",
+ "descripcion": "Medallion (Renaissance Technologies): 66,1 % anual bruto y 39,1 % neto de 1988 a 2018 (Zuckerman, estimaciones de un fondo privado no auditado). Primeros años: +8,8 % (1988) y −4,1 % (1989), luego ~39 %, 34 %, 39 % a inicios de los 90. Comisiones: 5 % fijo + hasta 44 % de las ganancias. Cerrado a externos desde 1993; último inversionista externo recomprado en 2005. Cifras históricas de fondos privados: estimaciones, no auditadas. Contenido educativo, no es consejo financiero.",
+ "hashtags": "#inversion #simons #matematicas #WhiteHole #reels",
+ "fuentes": [
+  "https://www.institutionalinvestor.com/index%2ephp/article/chris-hohns-tci-tops-hedge-fund-gains-2025",
+  "https://hedgefundalpha.com/news/top-20-hedge-funds-earn-115b-in-2025/",
+  "https://www.wealthmanagement.com/alternative-investments/jim-simons-built-the-best-hedge-fund-ever",
+  "https://www.quantt.co.uk/resources/medallion-fund-history",
+  "https://www.bloombergquint.com/markets/how-renaissance-s-medallion-fund-became-finance-s-blackest-box",
+  "https://www.pressreader.com/thailand/bangkok-post/20161122/281994672084794",
+  "https://en.wikipedia.org/wiki/Fidelity_Magellan_Fund",
+  "https://www.aol.com/articles/investor-beat-market-3-decades-173801883.html",
+  "https://www.fool.com/investing/how-to-invest/famous-investors/stanley-druckenmiller",
+  "https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc",
+  "https://citywire.com/wealth-manager/news/soros-highlights-of-an-illustrious-career/a511507",
+  "https://benzinga.com/z/433825",
+  "https://www.webull.com/news/16024321455383552",
+  "https://www.ibtimes.com/berkshire-hathaway-1000-investment-buffett-returns-3810398",
+  "https://www.itiger.com/news/1176086449",
+  "https://www.nasdaq.com/articles/how-berkshire-hathaway-performed-during-buffetts-final-quarter"
+ ],
+ "escenas": [
+  {
+   "texto": "Jim Simons era matemático y descifraba códigos. Fundó Renaissance, y su fondo Medallion rindió sesenta y seis por ciento anual antes de comisiones, de mil novecientos ochenta y ocho a dos mil dieciocho.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Medallion · 1988–2018",
+    "word": "66 %",
+    "sub": "antes de comisiones · 39 % neto",
+    "sync": "sesenta",
+    "color": "blue",
+    "size": 230,
+    "sub_sync": "comisiones"
+   }
+  },
+  {
+   "texto": "Empezó con tropiezos: ganó ocho coma ocho por ciento el primer año y perdió cuatro el segundo. Pero en los noventa llegó a treinta y nueve y treinta y cuatro por ciento.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "sus primeros años",
+    "titulo": "NO FUE PERFECTO",
+    "items": [
+     {
+      "texto": "1988: +8,8 %",
+      "emoji": "📈",
+      "sync": "primer"
+     },
+     {
+      "texto": "1989: −4,1 %",
+      "emoji": "📉",
+      "sync": "segundo"
+     },
+     {
+      "texto": "Años 90: 39 %, 34 %, 39 %",
+      "emoji": "🚀",
+      "sync": "noventa"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "¿El secreto? Matemáticas, no corazonadas: físicos y expertos en señales que operaban miles de veces con operaciones cortas y frecuentes.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "el método",
+    "titulo": "MATEMÁTICAS, NO CORAZONADAS",
+    "items": [
+     {
+      "texto": "Modelos matemáticos",
+      "emoji": "🧮",
+      "sync": "Matemáticas"
+     },
+     {
+      "texto": "Físicos y expertos en señales",
+      "emoji": "🔬",
+      "sync": "físicos"
+     },
+     {
+      "texto": "Operaciones cortas y frecuentes",
+      "emoji": "⚡",
+      "sync": "cortas"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Pero ojo: son estimaciones de un fondo privado, no auditadas. Y las comisiones eran enormes: cinco por ciento fijo más cuarenta y cuatro por ciento de las ganancias.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "comisiones de Medallion",
+    "word": "5 % + 44 %",
+    "sub": "fijo + de las ganancias",
+    "sync": "comisiones",
+    "color": "warm",
+    "size": 200,
+    "sub_sync": "ganancias"
+   }
+  },
+  {
+   "texto": "Desde mil novecientos noventa y tres no aceptó dinero de afuera, y en dos mil cinco recompró a los últimos inversionistas. Solo empleados.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "cerrado a externos",
+    "word": "SOLO EMPLEADOS",
+    "sub": "desde 1993 · el último externo salió en 2005",
+    "sync": "empleados",
+    "color": "blue",
+    "size": 130,
+    "sub_sync": "afuera"
+   }
+  },
+  {
+   "texto": "Contenido educativo, no es consejo financiero. Mañana: Soros y Druckenmiller. ¿Quién te impresiona más? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "¿QUIÉN TE",
+     "IMPRESIONA?"
+    ],
+    "syncs": [
+     "impresiona",
+     null
+    ],
+    "button": "COMENTA",
+    "button_sync": "comenta"
+   }
+  }
+ ],
+ "redes": [
+  "instagram",
+  "facebook"
+ ]
+}

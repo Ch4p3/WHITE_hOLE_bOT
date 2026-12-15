@@ -157,6 +157,11 @@ def pose(kind, t, p):
 
     if kind == "sentadilla":
         k = float(p["fija"]) if p.get("fija") is not None else _osc(t, per)      # fija: postura quieta (0.9 ≈ sentadilla en la pared)
+        if p.get("fija") is None and 0 < p.get("bajada",0) < per:
+            tramo = t % per
+            descenso = p["bajada"]
+            fase = tramo/descenso if tramo < descenso else (per-tramo)/(per-descenso)
+            k = .5-.5*math.cos(math.pi*fase)
         A = (30, -34)
         hip = (-15 - 125 * k, -300 + 150 * k)
         c1, c2 = _ik(hip, A, 150, 150, 1), _ik(hip, A, 150, 150, -1)

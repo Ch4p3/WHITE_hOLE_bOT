@@ -1,0 +1,94 @@
+{
+ "idioma": "es",
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1
+ },
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "titulo": "Mil pasos cada uno. ¿Quién llega más lejos?",
+ "descripcion": "Dos pasos de distinta longitud cambian la distancia. Ejemplo con valores supuestos.",
+ "fuentes": [
+  "Cálculo propio con dos longitudes de paso hipotéticas de 60 y 80 centímetros."
+ ],
+ "escenas": [
+  {
+   "texto": "Los dos relojes marcan mil pasos, pero una persona caminó doscientos metros más. ¿Cómo?",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "1.000 PASOS",
+    "sub": "¿Misma distancia?",
+    "escala": 0.94,
+    "ritmo": 1.1
+   }
+  },
+  {
+   "texto": "Imagina que cada paso de Ana mide sesenta centímetros y cada paso de Leo mide ochenta.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "Ana",
+     "value": "60 cm",
+     "color": "warm"
+    },
+    "right": {
+     "label": "Leo",
+     "value": "80 cm",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "texto": "Mil pasos de Ana suman seiscientos metros. Leo recorre ochocientos con el mismo número de pasos.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Ana",
+      "value": 600,
+      "value_text": "600 m",
+      "color": "warm"
+     },
+     {
+      "label": "Leo",
+      "value": 800,
+      "value_text": "800 m",
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Veinte centímetros de diferencia por paso se convierten en doscientos metros.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "1.000 × 20 cm"
+     }
+    ],
+    "result": {
+     "value": 200,
+     "suffix": " m",
+     "label": "de diferencia",
+     "sync": "doscientos"
+    }
+   }
+  },
+  {
+   "texto": "Y tú, ¿cuántos pasos das en diez metros? Divide diez entre tus pasos para estimar tu paso en metros.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "10 m ÷ PASOS",
+    "sub": "metros por paso",
+    "escala": 0.94,
+    "personaje": "monita",
+    "ritmo": 1.25
+   }
+  }
+ ],
+ "hashtags": "#Movimiento #Matemáticas #WhiteHole #reels"
+}

@@ -1,0 +1,79 @@
+{
+ "idioma": "en",
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1
+ },
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "titulo": "Three squats each. How many seconds apart?",
+ "descripcion": "A timing puzzle about how long a rep takes.",
+ "fuentes": [
+  "Original timing comparison of three two-second reps with three four-second reps."
+ ],
+ "escenas": [
+  {
+   "texto": "Three squats each. Blue goes down in one second and comes back up in one.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "1 s + 1 s",
+    "sub": "2 seconds per rep",
+    "escala": 0.94,
+    "ritmo": 2
+   }
+  },
+  {
+   "texto": "Pink takes three seconds to go down, then one to come up. How far apart do they finish?",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "3 s + 1 s",
+    "sub": "4 seconds per rep",
+    "escala": 0.94,
+    "ritmo": 4,
+    "bajada": 3,
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "Blue finishes in six seconds. Pink takes twelve.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "3 × 2 s",
+      "value": 6,
+      "value_text": "6 s",
+      "color": "blue"
+     },
+     {
+      "label": "3 × 4 s",
+      "value": 12,
+      "value_text": "12 s",
+      "color": "warm"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Each descent added two seconds. Multiply by three and you get a six second gap.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "3 × (3 − 1)"
+     }
+    ],
+    "result": {
+     "value": 6,
+     "suffix": " s",
+     "label": "apart",
+     "sync": "six"
+    }
+   }
+  }
+ ],
+ "hashtags": "#Movement #Math #WhiteHole #shorts"
+}

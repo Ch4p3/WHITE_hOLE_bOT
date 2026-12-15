@@ -1,0 +1,79 @@
+{
+ "idioma": "es",
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1
+ },
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "titulo": "Tres sentadillas cada uno. ¿Cuántos segundos los separan?",
+ "descripcion": "Una comparación cronometrada del tiempo por repetición.",
+ "fuentes": [
+  "Cronometraje propio. Tres repeticiones de dos segundos y tres de cuatro segundos."
+ ],
+ "escenas": [
+  {
+   "texto": "Tres sentadillas cada uno. El azul baja en un segundo y sube en otro.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "1 s + 1 s",
+    "sub": "2 segundos por repetición",
+    "escala": 0.94,
+    "ritmo": 2
+   }
+  },
+  {
+   "texto": "La de rosa tarda tres en bajar y uno en subir. ¿Cuántos segundos los separan al final?",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "3 s + 1 s",
+    "sub": "4 segundos por repetición",
+    "escala": 0.94,
+    "ritmo": 4,
+    "bajada": 3,
+    "personaje": "monita"
+   }
+  },
+  {
+   "texto": "El azul termina en seis segundos. La de rosa en doce.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "3 × 2 s",
+      "value": 6,
+      "value_text": "6 s",
+      "color": "blue"
+     },
+     {
+      "label": "3 × 4 s",
+      "value": 12,
+      "value_text": "12 s",
+      "color": "warm"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Cada bajada añadió dos segundos. Multiplica por tres y tienes seis segundos de diferencia.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "3 × (3 − 1)"
+     }
+    ],
+    "result": {
+     "value": 6,
+     "suffix": " s",
+     "label": "de diferencia",
+     "sync": "seis"
+    }
+   }
+  }
+ ],
+ "hashtags": "#Movimiento #Matemáticas #WhiteHole #reels"
+}

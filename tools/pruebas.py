@@ -106,6 +106,9 @@ class Local(unittest.TestCase):
         self.assertEqual(corte48.medir(datos,{}),{})
 
     def test_apoyos(self):
+        lenta = {"ritmo":4,"bajada":3}
+        self.assertEqual(monitos.pose("sentadilla",3,lenta)["baja"],1)
+        self.assertAlmostEqual(monitos.pose("sentadilla",3.5,lenta)["baja"],.5)
         inicio,fin=[monitos.pose("flexion_pared",t,{"ritmo":2.8}) for t in (0,1.4)]
         self.assertEqual(inicio["hand"],fin["hand"])
         self.assertEqual(inicio["foot"],fin["foot"])
@@ -220,6 +223,27 @@ class Local(unittest.TestCase):
             self.assertIsNone(h["yt_vistas"])
             self.assertIsNone(h["fb_likes"])
             self.assertEqual((h["yt_subs"], h["ig_vistas"]), (0, 0))
+
+    def test_distribucion(self):
+        from collections import Counter
+        for red,conteos in [("youtube",[10,5,4,1]),("instagram",[11,5,3,1]),("facebook",[7,5,4,4])]:
+            turnos=["07:15","13:15","16:15","19:15"]
+            if red!="youtube": turnos.insert(1,"10:15")
+            total=Counter(daily.objetivo(red,dt.date(2026,12,16)+dt.timedelta(days=i),t)
+                          for i in range(20//len(turnos)) for t in turnos)
+            self.assertEqual([total[k] for k in ("cuerpo","dinero","tech","historia")],conteos)
+
+    def test_pareja(self):
+        Reloj.hora = Reloj(2026,12,16,21,15)
+        with patch.object(daily,"PEND_ES","cola"):
+            cfg=guion(pilar="cuerpo",idioma="es")
+            ig=self.guardar("cola/ig.json",cfg)
+            self.guardar("cola/reservado.json",guion(pilar="tech",idioma="es",fecha="2026-12-22"))
+            self.assertIsNone(daily.pareja_meta(ig,cfg))
+            fb=self.guardar("cola/tec.json",guion(pilar="tech",idioma="es"))
+            self.assertEqual(daily.pareja_meta(ig,cfg),fb)
+            self.assertIsNone(daily.pareja_meta(ig,dict(cfg,redes=["instagram"])))
+            self.assertIsNone(daily.pareja_meta(ig,dict(cfg,turno="16:15")))
 
     def test_panel(self):
         subprocess.run(["node", str(HERE/"prueba_panel.js")], check=True)

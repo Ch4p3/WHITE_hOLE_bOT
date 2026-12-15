@@ -1,0 +1,391 @@
+{
+ "titulo": "Why 6 and 12 Can Average 8 | Three Traps Hidden in Plain Sight",
+ "idioma": "en",
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 0.91
+ },
+ "pausa": 0.35,
+ "intro_capitulo": "The nine that disappears",
+ "descripcion": "A two-kilometer run, two trades and a video dashboard all hide the same trick. Guess each answer before the bars move. The examples use invented numbers so you can check the math yourself.",
+ "fuentes": [
+  "https://www.physicsclassroom.com/getattachment/curriculum/1Dkin/Kinematics-Packet/1DKinPacket.pdf?lang=en-US#page=4",
+  "https://www.investopedia.com/terms/v/vwap.asp"
+ ],
+ "hashtags": [
+  "#Math",
+  "#DataVisualization",
+  "#WhiteHole"
+ ],
+ "miniatura": {
+  "estilo": "promedios"
+ },
+ "escenas": [
+  {
+   "texto": "You run one kilometer at six kilometers an hour. You turn around and run home at twelve. Did you average nine?",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "What's your average speed?",
+    "left": "6 km/h",
+    "right": "12 km/h",
+    "a": 1,
+    "b": 1,
+    "pie": "1 km out    /    1 km back",
+    "mode": "race",
+    "laps": [
+     0.5,
+     1
+    ]
+   }
+  },
+  {
+   "texto": "If you said nine, you did the arithmetic perfectly. But your watch says eight. So, what exactly did you average?",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Two different answers",
+    "left": "9 km/h",
+    "right": "8 km/h",
+    "a": 1,
+    "b": 1,
+    "pie": "Which one is on your watch?",
+    "mode": "choice",
+    "symbol": "•"
+   }
+  },
+  {
+   "texto": "Keep score. There are three puzzles. The last one can make the same two videos look like a huge success or a total flop.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Three chances to spot it",
+    "left": "01  Running",
+    "right": "02  Prices",
+    "a": 1,
+    "b": 1,
+    "pie": "03   /   The video dashboard",
+    "mode": "choice",
+    "symbol": "•"
+   }
+  },
+  {
+   "texto": "First, let's rewind the run. We need a stopwatch.",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 1,
+    "titulo": "The return trip",
+    "sub": "Same distance. Different times."
+   }
+  },
+  {
+   "texto": "At six kilometers an hour, you cover six equal kilometers in sixty minutes. Each block is a kilometer. Divide sixty by six. That first kilometer takes ten minutes.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "One kilometer out",
+    "left": "60 min",
+    "right": "6 km",
+    "a": 6,
+    "b": 1,
+    "pie": "60 ÷ 6 = 10 min per km",
+    "mode": "ticks",
+    "division": true
+   }
+  },
+  {
+   "texto": "On the way home, you double your speed. Watch how long the second kilometer takes. Half the time, just five minutes.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "One kilometer back",
+    "left": "10 min",
+    "right": "5 min",
+    "a": 10,
+    "b": 5,
+    "pie": "12 km/h covers 1 km in 5 min",
+    "mode": "race",
+    "laps": [
+     0.5,
+     1
+    ]
+   }
+  },
+  {
+   "texto": "Here's the whole trip on a timeline. Each little block represents a minute. Count the orange ones. You spent ten of your fifteen minutes moving at the slower speed.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Where the time went",
+    "left": "10 min",
+    "right": "5 min",
+    "a": 10,
+    "b": 5,
+    "pie": "15 minutes in total",
+    "mode": "ticks"
+   }
+  },
+  {
+   "texto": "You traveled two kilometers in a quarter of an hour. Imagine doing the exact same round trip four times, with no stops. That's eight kilometers in one hour.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Repeat the trip four times",
+    "left": "2 km",
+    "right": "15 min",
+    "a": 2,
+    "b": 15,
+    "pie": "4 × 2 km = 8 km in one hour",
+    "mode": "laps"
+   }
+  },
+  {
+   "texto": "The simple average gave each speed half the vote. Your watch gave the slower speed twice as much time. That's why the answer moved toward six.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Each minute gets a vote",
+    "left": "6 km/h",
+    "right": "12 km/h",
+    "a": 10,
+    "b": 5,
+    "pie": "Average speed = 8 km/h",
+    "mode": "bars"
+   }
+  },
+  {
+   "texto": "Can we make nine correct without changing either speed? Yes. Run for five minutes at each speed. This time you cover half a kilometer, then a whole kilometer.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Change the rule",
+    "equal_time": true,
+    "left": "0.5 km",
+    "right": "1 km",
+    "a": 5,
+    "b": 5,
+    "pie": "5 minutes at each speed",
+    "mode": "race",
+    "laps": [
+     0.5,
+     1
+    ]
+   }
+  },
+  {
+   "texto": "That's one and a half kilometers in ten minutes. Six of those ten minute blocks fit into an hour. Six times one and a half is nine.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Now the average is nine",
+    "left": "1.5 km",
+    "right": "10 min",
+    "a": 1,
+    "b": 1,
+    "pie": "1.5 × 6 = 9 km/h",
+    "mode": "choice",
+    "symbol": "•"
+   }
+  },
+  {
+   "texto": "Next, let's put a price on the same mistake.",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 2,
+    "titulo": "The price puzzle",
+    "sub": "Two trades. Four hundred shares."
+   }
+  },
+  {
+   "texto": "Picture a tiny market where exactly two trades happen. Someone buys shares for ten dollars each. Someone else pays twelve. What's the average price paid per share?",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Which price is closer?",
+    "left": "$10",
+    "right": "$12",
+    "a": 1,
+    "b": 1,
+    "pie": "First guess   /   $11?",
+    "mode": "choice",
+    "symbol": "?"
+   }
+  },
+  {
+   "texto": "Here's the missing detail. The first trade was for one hundred shares. The second was for three hundred. Each square here stands for a hundred shares.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Look inside each trade",
+    "left": "100 shares",
+    "right": "300 shares",
+    "a": 1,
+    "b": 3,
+    "pie": "Each square = 100 shares",
+    "mode": "ticks"
+   }
+  },
+  {
+   "texto": "If you pick a share at random, three times out of four you'll land on a twelve dollar share. So the answer had better be closer to twelve.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Give every share one vote",
+    "left": "$10",
+    "right": "$12",
+    "a": 1,
+    "b": 3,
+    "pie": "One quarter versus three quarters",
+    "mode": "bars"
+   }
+  },
+  {
+   "texto": "Check the receipt. A hundred times ten is a thousand dollars. Three hundred times twelve is thirty-six hundred. Altogether, forty-six hundred dollars changed hands.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Follow the dollars",
+    "left": "$1,000",
+    "right": "$3,600",
+    "a": 1,
+    "b": 3,
+    "pie": "Total paid = $4,600",
+    "mode": "choice",
+    "symbol": "+"
+   }
+  },
+  {
+   "texto": "Divide by all four hundred shares. You get eleven dollars and fifty cents per share. That's the volume weighted average price for our little market.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Volume-weighted average price",
+    "left": "$4,600",
+    "right": "400 shares",
+    "a": 1,
+    "b": 1,
+    "pie": "$4,600 ÷ 400 = $11.50",
+    "mode": "choice",
+    "symbol": "÷"
+   }
+  },
+  {
+   "texto": "One quick test. Swap the sizes of those two trades. Keep the prices exactly the same. Would the average go up, down, or stay put?",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "What if we swap the sizes?",
+    "left": "$10",
+    "right": "$12",
+    "a": 3,
+    "b": 1,
+    "pie": "300 shares at $10   /   100 at $12",
+    "mode": "bars"
+   }
+  },
+  {
+   "texto": "It drops to ten dollars and fifty cents. The list of prices never changed. Only the number of shares behind each price changed.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Same prices, new average",
+    "left": "$3,000",
+    "right": "$1,200",
+    "a": 3,
+    "b": 1,
+    "pie": "$4,200 ÷ 400 = $10.50",
+    "mode": "choice",
+    "symbol": "+"
+   }
+  },
+  {
+   "texto": "Last puzzle. You're running a video channel.",
+   "visual": {
+    "tipo": "capitulo",
+    "num": 3,
+    "titulo": "The dashboard",
+    "sub": "Which number would you report?"
+   }
+  },
+  {
+   "texto": "One video gets ten views and five likes. Another gets nine hundred and ninety views and ninety-nine likes. These are made up numbers, but the mistake is real.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Two videos, one channel",
+    "left": "5 / 10",
+    "right": "99 / 990",
+    "a": 10,
+    "b": 990,
+    "pie": "Likes divided by views",
+    "mode": "choice",
+    "symbol": "•"
+   }
+  },
+  {
+   "texto": "That's fifty percent on the small video, and ten percent on the big one. A teammate averages those rates and reports thirty percent. Would you sign off on that?",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Is the channel rate 30%?",
+    "left": "50%",
+    "right": "10%",
+    "a": 1,
+    "b": 1,
+    "pie": "One vote per video",
+    "mode": "choice",
+    "symbol": "?"
+   }
+  },
+  {
+   "texto": "Ask what the number is supposed to describe. If it's the mean of two video rates, thirty percent works. But now imagine every view gets a vote.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "One vote per view",
+    "left": "10 views",
+    "right": "990 views",
+    "a": 10,
+    "b": 990,
+    "pie": "Only 1 in 100 views came from the first video",
+    "mode": "bars"
+   }
+  },
+  {
+   "texto": "Add the likes. Five plus ninety-nine gives you a hundred and four. Add the views. Ten plus nine hundred and ninety gives you a thousand.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Rebuild the totals",
+    "left": "104 likes",
+    "right": "1,000 views",
+    "a": 1,
+    "b": 1,
+    "pie": "104 ÷ 1,000 = 10.4%",
+    "mode": "choice",
+    "symbol": "÷"
+   }
+  },
+  {
+   "texto": "So the overall rate is ten point four percent. It sits right beside the bigger video's rate, because that's where almost all the views came from.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Both answers have a job",
+    "left": "30%",
+    "right": "10.4%",
+    "a": 1,
+    "b": 1,
+    "pie": "Mean video rate    /    Overall like rate",
+    "mode": "choice",
+    "symbol": "•"
+   }
+  },
+  {
+   "texto": "Here's the question to take away. What gets one vote? On the run, it was a minute. In the market, a share. On the dashboard, a view.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "What gets one vote?",
+    "left": "1 minute",
+    "right": "1 share",
+    "a": 1,
+    "b": 1,
+    "pie": "And on the dashboard, one view",
+    "mode": "choice",
+    "symbol": "?"
+   }
+  },
+  {
+   "texto": "Back to that first run. One kilometer out and one back. If you can explain why eight wins without touching a calculator, you've cracked all three puzzles.",
+   "visual": {
+    "tipo": "promedios",
+    "titulo": "Why does eight win?",
+    "left": "10 min",
+    "right": "5 min",
+    "a": 10,
+    "b": 5,
+    "pie": "Tell us in one sentence.",
+    "mode": "ticks"
+   }
+  }
+ ]
+}

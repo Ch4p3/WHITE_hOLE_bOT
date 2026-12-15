@@ -1,0 +1,93 @@
+{
+ "idioma": "es",
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1
+ },
+ "velocidad": 0.95,
+ "pilar": "historia",
+ "titulo": "La milla que rompió los cuatro minutos por seis décimas",
+ "descripcion": "El 6 de mayo de 1954, Roger Bannister corrió la milla en 3:59,4 en Oxford. Solo 46 días después John Landy rebajó el récord en Turku. Se muestran tiempos oficiales de la época.",
+ "fuentes": [
+  "https://worldathletics.org/news/news/50-years-on-john-landy-reflects"
+ ],
+ "escenas": [
+  {
+   "texto": "Seis décimas de segundo. Eso separó a Roger Bannister de una barrera que nadie había roto en la milla.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Una milla en menos de 4 minutos",
+    "word": "0,6 s",
+    "sub": "Oxford · 1954",
+    "size": 210,
+    "sync": 0
+   }
+  },
+  {
+   "texto": "El seis de mayo de mil novecientos cincuenta y cuatro, dos compañeros le marcaron el ritmo en Oxford.",
+   "visual": {
+    "tipo": "title",
+    "lines": [
+     "6 DE MAYO",
+     "DE 1954",
+     "OXFORD"
+    ],
+    "colors": [
+     "white",
+     "blue",
+     "white"
+    ],
+    "size": 108
+   }
+  },
+  {
+   "texto": "El cronómetro se detuvo en tres minutos, cincuenta y nueve segundos y cuatro décimas. Por primera vez, un hombre bajaba de cuatro minutos.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "Barrera",
+     "value": "4:00,0",
+     "color": "warm"
+    },
+    "right": {
+     "label": "Bannister",
+     "value": "3:59,4",
+     "color": "blue",
+     "sync": "tres"
+    }
+   }
+  },
+  {
+   "texto": "¿Cuánto duró el récord? Apenas cuarenta y seis días.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "El récord duró",
+    "to": 46,
+    "suffix": " días",
+    "sync": "apenas",
+    "dur": 1.1
+   }
+  },
+  {
+   "texto": "En Finlandia, el australiano John Landy logró una marca oficial de tres minutos y cincuenta y ocho segundos. Dos corredores bajo la barrera en menos de siete semanas.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "6 de mayo",
+     "value": "3:59,4",
+     "sub": "Bannister",
+     "color": "warm"
+    },
+    "right": {
+     "label": "21 de junio",
+     "value": "3:58,0",
+     "sub": "Landy",
+     "color": "blue",
+     "sync": "Landy"
+    }
+   }
+  }
+ ],
+ "hashtags": "#Atletismo #Historia #WhiteHole #reels"
+}

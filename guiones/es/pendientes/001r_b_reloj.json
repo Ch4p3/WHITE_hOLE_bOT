@@ -1,0 +1,89 @@
+{
+ "idioma": "es",
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1
+ },
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "titulo": "¿Dónde se fueron los últimos 20 segundos de la rutina?",
+ "descripcion": "Seis bloques de 40 segundos. Cuenta los descansos entre bloques.",
+ "fuentes": [
+  "Ejemplo propio de cronometraje. 6 × 40 s + 5 × 20 s = 340 s."
+ ],
+ "escenas": [
+  {
+   "texto": "El reloj dice cinco minutos y cuarenta segundos. La rutina prometía seis. ¿Qué pasó?",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "5:40 ¿O 6:00?",
+    "sub": "El descanso invisible",
+    "escala": 0.94,
+    "ritmo": 3.4
+   }
+  },
+  {
+   "texto": "Tienes seis bloques de cuarenta segundos de movimiento. Son doscientos cuarenta segundos.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "6 × 40 s"
+     }
+    ],
+    "result": {
+     "value": 240,
+     "suffix": " s",
+     "label": "en movimiento",
+     "sync": "doscientos"
+    }
+   }
+  },
+  {
+   "texto": "Ahora cuenta los espacios entre los seis bloques. Hay cinco. Un descanso en cada espacio.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "6 bloques",
+    "word": "1 · 2 · 3 · 4 · 5 · 6",
+    "size": 95,
+    "sub": "5 descansos"
+   }
+  },
+  {
+   "texto": "Cinco descansos de veinte segundos añaden cien. En total son trescientos cuarenta segundos.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "240 + 5 × 20"
+     }
+    ],
+    "result": {
+     "value": 340,
+     "suffix": " s",
+     "label": "5 min 40 s",
+     "sync": "trescientos"
+    }
+   }
+  },
+  {
+   "texto": "Si cuentas otro descanso después de terminar, ahí sí salen los seis minutos. ¿Tu reloj lo cuenta?",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "Sin pausa final",
+     "value": "5:40",
+     "color": "warm"
+    },
+    "right": {
+     "label": "Con pausa final",
+     "value": "6:00",
+     "color": "blue"
+    }
+   }
+  }
+ ],
+ "hashtags": "#Movimiento #Matemáticas #WhiteHole #reels"
+}

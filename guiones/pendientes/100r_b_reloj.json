@@ -1,0 +1,89 @@
+{
+ "idioma": "en",
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1
+ },
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "titulo": "Where did the last 20 seconds of your workout go?",
+ "descripcion": "Six 40-second intervals. Count the breaks between them.",
+ "fuentes": [
+  "Original timer example. 6 × 40 s + 5 × 20 s = 340 s."
+ ],
+ "escenas": [
+  {
+   "texto": "Your timer says five minutes and forty seconds. You expected six minutes. What happened?",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla",
+    "titulo": "5:40 OR 6:00?",
+    "sub": "The missing break",
+    "escala": 0.94,
+    "ritmo": 3.4
+   }
+  },
+  {
+   "texto": "You have six rounds of movement, forty seconds each. That gives you two hundred forty seconds.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "6 × 40 s"
+     }
+    ],
+    "result": {
+     "value": 240,
+     "suffix": " s",
+     "label": "moving",
+     "sync": "two"
+    }
+   }
+  },
+  {
+   "texto": "Now count the gaps between the six rounds. Only five. Each gap gets a break.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "6 rounds",
+    "word": "1 · 2 · 3 · 4 · 5 · 6",
+    "size": 95,
+    "sub": "5 breaks"
+   }
+  },
+  {
+   "texto": "Five breaks of twenty seconds add another hundred. That brings the total to three hundred forty seconds.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "240 + 5 × 20"
+     }
+    ],
+    "result": {
+     "value": 340,
+     "suffix": " s",
+     "label": "5 min 40 s",
+     "sync": "three"
+    }
+   }
+  },
+  {
+   "texto": "Include a final rest after the last round and you get six minutes. Does your timer count it?",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "No final rest",
+     "value": "5:40",
+     "color": "warm"
+    },
+    "right": {
+     "label": "With final rest",
+     "value": "6:00",
+     "color": "blue"
+    }
+   }
+  }
+ ],
+ "hashtags": "#Movement #Math #WhiteHole #shorts"
+}

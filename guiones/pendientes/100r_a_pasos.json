@@ -1,0 +1,94 @@
+{
+ "idioma": "en",
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1
+ },
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "titulo": "Same step count. Who walked farther?",
+ "descripcion": "A made-up example of how step length changes the distance on a walk.",
+ "fuentes": [
+  "Original calculation using hypothetical step lengths of 60 and 80 centimeters."
+ ],
+ "escenas": [
+  {
+   "texto": "Both watches show a thousand steps. One walker covered two hundred extra meters. How?",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "1,000 STEPS",
+    "sub": "Same distance?",
+    "escala": 0.94,
+    "ritmo": 1.1
+   }
+  },
+  {
+   "texto": "Imagine Ana takes sixty centimeter steps, while Leo takes eighty centimeter steps.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "Ana",
+     "value": "60 cm",
+     "color": "warm"
+    },
+    "right": {
+     "label": "Leo",
+     "value": "80 cm",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "texto": "Multiply each length by a thousand. Ana covers six hundred meters. Leo covers eight hundred.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "Ana",
+      "value": 600,
+      "value_text": "600 m",
+      "color": "warm"
+     },
+     {
+      "label": "Leo",
+      "value": 800,
+      "value_text": "800 m",
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "An extra twenty centimeters per step adds up to two hundred meters.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "1,000 × 20 cm"
+     }
+    ],
+    "result": {
+     "value": 200,
+     "suffix": " m",
+     "label": "farther",
+     "sync": "two"
+    }
+   }
+  },
+  {
+   "texto": "How long is your step? Count your steps over ten meters. Divide ten by that count to estimate your step length in meters.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "caminar",
+    "titulo": "10 m ÷ STEPS",
+    "sub": "meters per step",
+    "escala": 0.94,
+    "personaje": "monita",
+    "ritmo": 1.25
+   }
+  }
+ ],
+ "hashtags": "#Movement #Math #WhiteHole #shorts"
+}

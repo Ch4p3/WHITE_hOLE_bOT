@@ -1114,6 +1114,74 @@ def v_monito_panel(img, d, t, sc, p):
 
 VISUALS["monito_panel"] = v_monito_panel
 
+
+def v_promedios(img, d, t, sc, p):
+    """Dos magnitudes y la unidad que determina el peso de cada una."""
+    orange, ice = (255,165,82), (84,207,255)
+    surface, line = (24,34,59), (52,69,101)
+    def label(x,y,s,size,c=WHITE,width=1620):
+        text(d,(x,y),s,fit(d,s,size,"black",width),c)
+    def box(x,y,w,h,c):
+        d.rounded_rectangle((x,y,x+w,y+h),radius=min(24,h/2,w/2),fill=c)
+    a,b = p["a"], p["b"]
+    phase = clamp(t / max(.3,sc["dur"]-.5))
+    key = p["mode"]
+    label(960,210,p["titulo"],94)
+    for i,(x,s,c) in enumerate(((535,p["left"],orange),(1385,p["right"],ice))):
+        k = ease_out(prog(t,.05+i*.48,.65))
+        label(x,405+int(28*(1-k)),s,135,mix(line,c,k),730)
+    if key == "ticks":
+        total = a+b
+        if p.get("division"):
+            total = 6
+        for i in range(total):
+            width = 1560/total
+            x = int(180+i*width)+5
+            k = ease_out(prog(phase,.06+.57*i/total,.13))
+            c = orange if i<a else ice
+            box(x,547,width-10,140,mix(surface,c,k))
+            if k>.65:
+                s = "10 min" if p.get("division") else str(i+1)
+                label(x+width/2-5,618,s,43,BG,width-22)
+    elif key == "race":
+        for i,(ratio,c) in enumerate(zip(p.get("laps",[.5,1]),(orange,ice))):
+            y = 550+i*124
+            box(195,y,1530,24,surface)
+            dist = min(1,phase*1.52)*ratio if p.get("equal_time") else min(1,phase*2.5*ratio)
+            x = 195+1530*dist
+            box(195,y,max(2,x-195),24,c)
+            for j in range(11):
+                xx = 195+j*153
+                d.line((xx,y+31,xx,y+44),line,4)
+            d.ellipse((x-28,y-16,x+28,y+40),fill=WHITE,outline=c,width=9)
+    elif key == "laps":
+        for i in range(4):
+            x=189+392*i
+            box(x,525,360,170,surface)
+            k = clamp((phase-.03)*6-i)
+            box(x,666,max(3,360*k),12,ice)
+            label(x+180,598,str((i+1)*2)+" km",63,ice if k==1 else GREY)
+    elif key == "bars":
+        pct = .5+(a/(a+b)-.5)*ease_inout(prog(phase,.08,.55))
+        cut = 180+1560*pct
+        box(180,555,cut-185,108,orange)
+        box(cut+5,555,1735-cut,108,ice)
+        d.line((960,518,960,700),WHITE,4)
+        share = round(100*pct)
+        label(285,714,str(share)+"%",49,orange)
+        label(1635,714,str(100-share)+"%",49,ice)
+    else:
+        for x,c in ((535,orange),(1385,ice)):
+            w = 620*ease_out(prog(t,.2,.85))
+            box(x-w/2,531,max(w,2),9,c)
+        label(960,617,p.get("symbol","?"),116,ICE)
+    k = ease_out(prog(phase,.54,.16))
+    if k>0:
+        label(960,829+int(32*(1-k)),p["pie"],68,mix(BG,WHITE,k))
+
+
+VISUALS["promedios"] = v_promedios
+
 def _thumb_monito(cfg, path):
     """Miniatura estilo dibujo: fondo claro, texto enorme negro/rojo y el monito grande a la derecha."""
     m = cfg.get("miniatura", {})
@@ -1140,6 +1208,19 @@ def _thumb_monito(cfg, path):
 
 _thumb_original = thumbnail
 def thumbnail(cfg, path):
+    if cfg.get("miniatura", {}).get("estilo") == "promedios":
+        im=make_background()
+        d=ImageDraw.Draw(im)
+        text(d,(118,145),"WHITE HOLE    /    THE AVERAGE TRAP",48,ICE,"black","lm")
+        text(d,(100,389),"6 & 12",290,WHITE,"black","lm")
+        text(d,(115,735),"WHY 8?",230,WARM,"black","lm")
+        for i,(c,s,f) in enumerate(((WARM,"10 min",1),(BLUE,"5 min",.5))):
+            y=350+i*320
+            text(d,(1205,y-90),s,82,c,"black","lm")
+            d.rounded_rectangle((1200,y,1800,y+120),radius=24,fill=(31,47,78))
+            d.rounded_rectangle((1200,y,1200+600*f,y+120),radius=24,fill=c)
+        im.resize((1280,720),Image.LANCZOS).save(path,quality=94)
+        return
     if cfg.get("miniatura", {}).get("estilo") == "monito":
         return _thumb_monito(cfg, path)
     return _thumb_original(cfg, path)
@@ -1213,7 +1294,7 @@ def render(script_path, out_path, channel="WHITE HOLE", frames_only=False):
             wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(44100); wf.writeframes(b"\x00\x00" * int((total + 1) * 44100))
     print(f"   duración: {total:.1f}s ({total / 60:.1f} min)", flush=True)
     print("2/4 Frames...", flush=True)
-    cmd = ["ffmpeg", "-y", "-loglevel", "error",
+    cmd = [os.environ.get("WHITE_HOLE_FFMPEG","ffmpeg"), "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-i", vw, "-i", mw,
            "-filter_complex", "[2:a]volume=0.07[m];[1:a]aresample=44100[v];[v][m]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.89[a]",
@@ -1227,7 +1308,9 @@ def render(script_path, out_path, channel="WHITE HOLE", frames_only=False):
         sc = scenes[si]
         ff.stdin.write(draw_frame(bg, sc, T - sc["start"], T, total, channel).tobytes())
         if fi % (FPS * 30) == 0: print(f"   {T / 60:.1f}/{total / 60:.1f} min", flush=True)
-    ff.stdin.close(); ff.wait()
+    ff.stdin.close()
+    if ff.wait() != 0 or not os.path.isfile(out_path) or not os.path.getsize(out_path):
+        raise RuntimeError("FFmpeg no pudo terminar el video horizontal")
     print("3/4 Miniatura...", flush=True)
     thumbnail(cfg, out_path + ".jpg")
     meta = {"titulo": cfg.get("titulo", ""), "duracion": round(total, 1),

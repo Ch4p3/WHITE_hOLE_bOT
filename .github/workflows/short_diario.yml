@@ -113,11 +113,11 @@ jobs:
         run: python scripts/daily.py
 
       - name: Guardar el video en la rama previews (para subirlo a YouTube/TikTok desde el navegador)
-        if: ${{ !inputs.solo_verificar_youtube && !inputs.solo_es }}
+        if: ${{ !inputs.solo_verificar_youtube && !inputs.solo_es && hashFiles('out/ultimo.txt') != '' }}
         run: |
           git config user.name "white-hole-bot"
           git config user.email "white-hole-bot@users.noreply.github.com"
-          n=$(cat out/ultimo.txt 2>/dev/null || true); [ -n "$n" ] || { n=$(ls -t guiones/publicados | head -1); n=${n%.json}; }
+          n=$(cat out/ultimo.txt)
           cp out/short.mp4 /tmp/$n.mp4; cp guiones/publicados/$n.json /tmp/$n.json
           git stash -q -u || true
           git fetch -q origin previews && git checkout -q previews

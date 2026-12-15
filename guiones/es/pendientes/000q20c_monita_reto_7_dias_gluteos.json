@@ -37,29 +37,72 @@
    }
   },
   {
-   "texto": "Días uno, tres y cinco: fuerza. Puente, tres series de doce. Y plancha subiendo una pierna, diez por lado.",
+   "texto": "Días uno, tres y cinco: fuerza. Puente, tres series de doce.",
    "visual": {
     "tipo": "monito",
-    "pose": "plancha",
+    "pose": "puente",
     "pastilla": "DÍAS 1 · 3 · 5",
-    "titulo": "FUERZA",
-    "sub": "puente + plancha con pierna",
-    "sub_sync": "plancha",
+    "titulo": "PUENTE",
+    "sub": "3 × 12",
+    "sub_sync": "series",
     "brillo": [
      "gluteos"
     ],
     "brillo_sync": "puente",
-    "personaje": "monita"
+    "personaje": "monita",
+    "ritmo": 2.8,
+    "escala": 1.15,
+    "colchoneta": true
    }
   },
   {
-   "texto": "Esos mismos días suma plancha de lado con la pierna arriba, y sentadilla a una pierna. Ocho por lado.",
+   "texto": "Y plancha subiendo una pierna, diez por lado.",
    "visual": {
     "tipo": "monito",
-    "pose": "sentadilla",
-    "ritmo": 1.3,
+    "pose": "plancha_pierna",
     "pastilla": "DÍAS 1 · 3 · 5",
-    "titulo": "+ LATERAL Y A UNA PIERNA",
+    "titulo": "PLANCHA + PIERNA",
+    "sub": "10 por lado",
+    "sub_sync": "diez",
+    "brillo": [
+     "gluteos"
+    ],
+    "brillo_sync": "pierna",
+    "personaje": "monita",
+    "ritmo": 2.8,
+    "escala": 1.15,
+    "colchoneta": true
+   }
+  },
+  {
+   "texto": "Esos mismos días suma plancha de lado con la pierna arriba,",
+   "visual": {
+    "tipo": "monito",
+    "pose": "lateral_pierna",
+    "ritmo": 2.8,
+    "pastilla": "DÍAS 1 · 3 · 5",
+    "titulo": "PLANCHA LATERAL + PIERNA",
+    "titulo_size": 82,
+    "sub": "pierna de arriba",
+    "sub_sync": "pierna",
+    "brillo": [
+     "gluteos",
+     "piernas"
+    ],
+    "brillo_sync": "lado",
+    "personaje": "monita",
+    "escala": 1.15,
+    "colchoneta": true
+   }
+  },
+  {
+   "texto": "y sentadilla a una pierna. Ocho por lado.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "sentadilla_unilateral",
+    "ritmo": 3.6,
+    "pastilla": "DÍAS 1 · 3 · 5",
+    "titulo": "SENTADILLA A UNA PIERNA",
     "titulo_size": 82,
     "sub": "8 por lado",
     "sub_sync": "ocho",
@@ -68,7 +111,8 @@
      "piernas"
     ],
     "brillo_sync": "sentadilla",
-    "personaje": "monita"
+    "personaje": "monita",
+    "escala": 0.98
    }
   },
   {

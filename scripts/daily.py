@@ -98,9 +98,23 @@ def preferencias(es):
 
 def turno_actual(es):
     h, _ = turno_bogota()
+    if not es and os.environ.get("EXTRA_EN") == "1":
+        return "16:15"
     if es:
         return "07:15" if h < 9 else "10:15" if h < 12 else "13:15" if h < 15 else "16:15" if h < 18 else "19:15"
     return "07:15" if h < 11 else "13:15" if h < 17 else "19:15"
+
+def calendario(g, es):
+    if g.get("fecha") is not None:
+        try:
+            if datetime.date.fromisoformat(g["fecha"]).isoformat() != g["fecha"]:
+                return "fecha fuera del formato AAAA-MM-DD"
+        except (ValueError, TypeError):
+            return "fecha inválida"
+    turnos = ("07:15", "13:15", "16:15", "19:15") + (("10:15",) if es else ())
+    if g.get("turno") is not None and g["turno"] not in turnos:
+        return "turno desconocido para este idioma"
+
 
 def elegir(pendientes, es):
     """Primero un guion fijado a este turno (campos "fecha" AAAA-MM-DD y "turno" HH:MM); luego por pilar; luego FIFO."""
@@ -108,17 +122,32 @@ def elegir(pendientes, es):
         return None
     hoy = (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).date().isoformat()
     t = turno_actual(es)
-    fijados = []
+    libres, atrasados = [], []
     for g in pendientes:
         try:
-            c = json.load(open(g, encoding="utf-8"))
-        except Exception:
+            with open(g, encoding="utf-8") as f:
+                c = json.load(f)
+        except (OSError, ValueError):
+            libres.append(g)  # verificar() informa el error antes de publicar
+            continue
+        if not isinstance(c, dict) or calendario(c, es):
+            libres.append(g)
+            continue
+        fecha = c.get("fecha") or hoy
+        if fecha > hoy:
             continue
         if c.get("turno"):
-            fijados.append(g)
-            if c.get("turno") == t and c.get("fecha", hoy) <= hoy:
+            if c["turno"] != t:
+                continue
+            if fecha == hoy:
                 return g
-    libres = [g for g in pendientes if g not in fijados] or pendientes
+            atrasados.append((fecha, g))
+        else:
+            libres.append(g)
+    if atrasados:
+        return min(atrasados)[1]
+    if not libres:
+        return None
     pendientes = libres
     for pref in preferencias(es):
         for g in pendientes:
@@ -134,6 +163,17 @@ def verificar(ruta, es):
         g = json.load(open(ruta, encoding="utf-8"))
     except Exception as e:
         return [f"JSON inválido: {e}"], []
+    if not isinstance(g, dict) or not isinstance(g.get("escenas"), list) or not g["escenas"]:
+        return ["falta una lista de escenas"], []
+    if any(not isinstance(e, dict) or not isinstance(e.get("visual"), dict)
+           or not e["visual"].get("tipo") or not isinstance(e.get("texto"), str)
+           or not e["texto"].strip() for e in g["escenas"]):
+        return ["escena sin narración o visual válido"], []
+    if not isinstance(g.get("titulo"), str) or not g["titulo"].strip():
+        return ["falta el título"], []
+    problema = calendario(g, es)
+    if problema:
+        errores.append(problema)
     idioma = g.get("idioma", "en")
     if es and idioma != "es":
         errores.append(f"guion en '{idioma}' dentro de la cola en español")
@@ -150,12 +190,21 @@ def verificar(ruta, es):
         v = e.get("visual", {})
         if v.get("tipo") == "counter" and "to" in v:
             extra.append(f"{v['to']}{v.get('suffix', '')}")
+        if v.get("tipo") == "equation" and isinstance(v.get("result"), dict):
+            r = v["result"]
+            extra.append(f"{r.get('value', '')}{r.get('suffix', '')}")
     tv = norm(texto_visual + " " + " ".join(extra))
     for n in re.findall(r"[-−]?\d[\d.,]*\s?%", g.get("titulo", "")):
         if norm(n) not in tv:
             errores.append(f"el número del título '{n}' no aparece en el video")
-    if not g.get("fuentes"):
-        avisos.append("no tiene fuentes")
+    if (not isinstance(g.get("fuentes"), list) or not g["fuentes"]
+            or not all(isinstance(f, str) and f.strip() for f in g["fuentes"])):
+        errores.append("no tiene fuentes")
+    if not es and len(g.get("titulo", "")) > 100:
+        errores.append("el publicador de YouTube recortaría el título")
+    if (re.search(r"\b(?:sin|no|without)(?: un solo| a single| hacer un solo)? crunch(?:es)?\b", g.get("titulo", ""), re.I)
+            and any(e["visual"].get("pose") in ("abdominal", "abdominal_mcgill") for e in g["escenas"])):
+        errores.append("la rutina promete evitar los crunches pero incluye un abdominal corto")
     n_pal = len(texto_voz.split())
     if es and n_pal > 245:
         avisos.append(f"texto largo ({n_pal} palabras): puede pasar de 90 s")
@@ -165,11 +214,11 @@ def verificar(ruta, es):
         avisos.append(f"Short de YouTube algo largo ({n_pal} palabras ≈ {n_pal * 0.41:.0f} s)")
     return errores, avisos
 
-def tomar(pend_dir, es, token=None, chat=None):
+def tomar(pend_dir, es, token=None, chat=None, prueba=False):
     """Elige el guion del turno, saltando (y apartando en revisar/) los que no pasen la verificación."""
     revisar = os.path.join(os.path.dirname(pend_dir), "revisar")
+    pend = sorted(glob.glob(os.path.join(pend_dir, "*.json")))
     while True:
-        pend = sorted(glob.glob(os.path.join(pend_dir, "*.json")))
         g = elegir(pend, es)
         if not g:
             return None
@@ -180,6 +229,10 @@ def tomar(pend_dir, es, token=None, chat=None):
             print(f"Turno: pilar '{pilar(g)}' → {os.path.basename(g)}")
             return g
         msg = f"⛔ White Hole: aparté {os.path.basename(g)} para revisión:\n- " + "\n- ".join(err)
+        pend.remove(g)
+        if prueba:
+            print("Prueba, se omite sin mover:", os.path.basename(g), err)
+            continue
         print(msg)
         os.makedirs(revisar, exist_ok=True)
         shutil.move(g, os.path.join(revisar, os.path.basename(g)))
@@ -202,10 +255,11 @@ def main():
                          "(Settings → Secrets and variables → Actions).")
 
     pendientes = sorted(glob.glob(os.path.join(PEND, "*.json")))
-    elegido = tomar(PEND, False, token, chat) if pendientes else None
+    elegido = tomar(PEND, False, token, chat, prueba=a.prueba) if pendientes else None
     pendientes = sorted(glob.glob(os.path.join(PEND, "*.json")))
     if not pendientes or not elegido:
-        msg = "⚠️ White Hole: no quedan guiones pendientes. Pídele a Claude un nuevo lote."
+        msg = ("White Hole: no hay guiones en inglés disponibles en este turno." if pendientes
+               else "White Hole: la cola en inglés está vacía.")
         print(msg)
         if not a.prueba:
             try:
@@ -224,7 +278,7 @@ def main():
     quedan = len(pendientes) - 1
     yt_line = ""
     conf = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("youtube", {})
-    if conf.get("subir") and youtube.creds_disponibles() and not a.prueba:
+    if not a.prueba and conf.get("subir") and youtube.creds_disponibles():
         try:
             tags = [t.lstrip("#") for t in cfg.get("hashtags", "").split()]
             desc = (cfg.get("descripcion", "") + "\n\n" + cfg.get("hashtags", "") +
@@ -240,7 +294,7 @@ def main():
     fb_conf, tt_conf = todo.get("facebook", {}), todo.get("tiktok", {})
     texto_social = (cfg.get("titulo", "") + "\n\n" + cfg.get("descripcion", "") + "\n\n" +
                     cfg.get("hashtags", ""))
-    if fb_conf.get("subir") and facebook.creds_disponibles() and not a.prueba:
+    if not a.prueba and fb_conf.get("subir") and facebook.creds_disponibles():
         try:
             fid, est = facebook.subir_reel(video, texto_social)
             yt_line += f"\n📘 Facebook ({est}): https://www.facebook.com/reel/{fid}"
@@ -248,7 +302,7 @@ def main():
         except Exception as e:
             yt_line += f"\n⚠️ No se pudo subir a Facebook: {str(e)[:200]}"
             print("Facebook:", e)
-    if tt_conf.get("subir") and not tt_conf.get("solo_es") and tiktok.creds_disponibles() and not a.prueba:
+    if not a.prueba and tt_conf.get("subir") and not tt_conf.get("solo_es") and tiktok.creds_disponibles():
         try:
             pid, est = tiktok.subir(video, cfg.get("titulo", "") + " " + cfg.get("hashtags", ""),
                                     tt_conf.get("privacidad", "PUBLIC_TO_EVERYONE"),
@@ -300,9 +354,10 @@ def reel_es(_otra=True):
     tok0, chat0 = os.environ.get("TELEGRAM_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     guion = tomar(PEND_ES, True, tok0, chat0)
     if not guion:
-        print("Facebook: no quedan guiones en español.")
+        print("No hay guiones en español disponibles en este turno.")
         return
     cfg = json.load(open(guion, encoding="utf-8"))
+    os.makedirs(OUT, exist_ok=True)
     video = os.path.join(OUT, "reel_es.mp4")
     print("Generando Reel en español:", os.path.basename(guion))
     redes = cfg.get("redes", ["facebook", "instagram"])
@@ -359,7 +414,9 @@ def reel_es(_otra=True):
         reel_es(_otra=False)
 
 if __name__ == "__main__":
-    if os.environ.get("SOLO_ES") == "1":      # turnos extra: el Reel en español (FB + IG)
+    if "--prueba" in sys.argv:
+        main()
+    elif os.environ.get("SOLO_ES") == "1":      # turnos extra: el Reel en español (FB + IG)
         reel_es()
         if 16 <= turno_bogota()[0] < 18:      # + a las 16:15, un Short extra de cuerpo para YouTube (canal verificado)
             os.environ["EXTRA_EN"] = "1"
@@ -369,5 +426,4 @@ if __name__ == "__main__":
                 pass
     else:
         main()
-        if "--prueba" not in sys.argv:
-            reel_es()
+        reel_es()

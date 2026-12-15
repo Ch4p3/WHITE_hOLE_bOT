@@ -70,8 +70,8 @@
    "texto": "Three: single leg glute bridge. Twelve per side, squeeze at the top.",
    "visual": {
     "tipo": "monito",
-    "pose": "puente",
-    "ritmo": 1.4,
+    "pose": "puente_unilateral",
+    "ritmo": 2.8,
     "colchoneta": true,
     "pastilla": "3 · 3 × 12 each",
     "titulo": "ONE-LEG BRIDGE",
@@ -79,7 +79,8 @@
      "gluteos"
     ],
     "brillo_sync": "bridge",
-    "personaje": "monita"
+    "personaje": "monita",
+    "escala": 1.15
    }
   },
   {
@@ -87,7 +88,7 @@
    "visual": {
     "tipo": "monito",
     "pose": "sentadilla",
-    "ritmo": 0.9,
+    "ritmo": 6,
     "pastilla": "4 · 3 × 10",
     "titulo": "SLOW SQUAT",
     "sub": "3 seconds down",

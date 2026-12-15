@@ -19,7 +19,9 @@ import math
 from PIL import Image, ImageDraw, ImageFilter
 
 SS = 2                       # supermuestreo para bordes suaves
-LADO = ("flexion", "abdominal", "sentadilla", "puente", "caminar", "plancha", "escalon", "zancada")
+VARIANTES = ("plancha_pierna", "plancha_lateral", "lateral_pierna", "perro_pajaro",
+             "sentadilla_unilateral", "peso_muerto_unilateral", "puente_unilateral", "abdominal_mcgill")
+LADO = ("flexion", "abdominal", "sentadilla", "puente", "caminar", "plancha", "escalon", "zancada") + VARIANTES
 BOX = ((255, 176, 72), (214, 132, 40))   # cajón del step-up (cara, sombra)
 HAIR = (78, 50, 44)
 SKINS = {"monito": ((88, 166, 255), (58, 120, 205), (34, 48, 92)),
@@ -56,6 +58,75 @@ def _ik(root, target, l1, l2, bend=1):
     return (root[0] + l1 * math.cos(a), root[1] + l1 * math.sin(a))
 
 
+def _variante(kind, t, per):
+    """Dos cadenas independientes por par de extremidades. El sufijo 2 indica el plano lejano."""
+    k = _osc(t, per)
+    P = dict(vista="lado", baja=k, reps=t / per, cara_dx=(18, 3))
+    if kind in ("sentadilla_unilateral", "peso_muerto_unilateral"):
+        pie = (0, -25)
+        squat = kind == "sentadilla_unilateral"
+        hip = (-8 - 98*k, -318 + 152*k) if squat else (-10 - 49*k, -318 + 18*k)
+        a = math.radians(5 + (34 if squat else 77)*k)
+        eje = (math.sin(a), -math.cos(a))
+        S = _add(hip, eje, 202)
+        if squat:
+            b = math.radians(28 + 50*k)
+            libre = _add(hip, (math.sin(b), math.cos(b)), 292)
+            mano = _add(S, (188, 50 - 22*k))
+        else:
+            b = math.radians(18 + 64*k)
+            libre = _add(hip, (-math.sin(b), math.cos(b)), 292)
+            mano = _add(S, (25, 185))
+        E = _add(_lerp(S, mano, .5), (-15, 15))
+        P.update(hip=hip, S=S, head=_add(S, eje, 112), cara_dx=(23, 8 + 14*k),
+                 knee=_ik(hip, pie, 150, 150, -1), foot=pie, foot2=libre, knee2=_lerp(hip, libre, .5),
+                 E=E, hand=mano, E2=_add(E, (25, -8)), hand2=_add(mano, (28, -10)))
+    elif kind in ("plancha_pierna", "plancha_lateral", "lateral_pierna"):
+        lateral = kind != "plancha_pierna"
+        S = (160, -179 if lateral else -132)
+        pie = (-324, -26)
+        hip = _lerp(S, pie, .398)
+        if kind == "plancha_lateral":
+            k = 0.0
+        ang = math.atan2(pie[1]-hip[1], hip[0]-pie[0]) - math.radians(50 if lateral else 28)*k
+        libre = _add(hip, (-math.cos(ang), math.sin(ang)), _len(_v(hip, pie)))
+        if lateral:
+            libre = _add(libre, (0, -39))
+        P.update(hip=hip, S=S, head=_add(S, (106, -42)), cara_dx=(0, 0) if lateral else (18, 23),
+                 foot=libre, knee=_lerp(hip, libre, .5), foot2=pie, knee2=_lerp(hip, pie, .5),
+                 E2=(161, -26), hand2=(278, -26), S2=_add(S, (0, 43)) if lateral else S,
+                 brazo=_add(S, (0, -37)) if lateral else S,
+                 E=(80, -268) if lateral else (132, -25),
+                 hand=_add(hip, (33, -32)) if lateral else (236, -25), baja=k)
+    elif kind == "perro_pajaro":
+        # El brazo del fondo y la pierna cercana se extienden juntos y hacen una pausa.
+        k = min(1, k * 1.55)
+        hip, S = (-100, -184), (100, -184)
+        a = math.pi * k / 2
+        rodilla = _add(hip, (-math.sin(a), math.cos(a)), 151)
+        pie = _add(rodilla, (-150, 0))
+        mano = _add(S, (math.sin(a), math.cos(a)), 158 + 79*k)
+        P.update(hip=hip, S=S, head=(181, -266), cara_dx=(16, 24), knee=rodilla, foot=pie,
+                 knee2=(-83, -32), foot2=(-228, -27), E=(86, -103), hand=(87, -26),
+                 E2=_lerp(S, mano, .5), hand2=mano)
+    elif kind == "puente_unilateral":
+        S, pie = (-178, -62), (157, -25)
+        a = math.radians(2 + 19*k)
+        hip = _add(S, (math.cos(a), -math.sin(a)), 185)
+        libre = _add(hip, (math.cos(a+.28), -math.sin(a+.28)), 288)
+        P.update(hip=hip, S=S, head=(-283, -96), cara_dx=(14, -14),
+                 foot=pie, knee=_ik(hip, pie, 150, 150, -1), foot2=libre, knee2=_lerp(hip, libre, .5),
+                 E=(-98, -26), hand=(1, -26), E2=(-102, -27), hand2=(-8, -27))
+    elif kind == "abdominal_mcgill":
+        hip, pie = (-4, -65), (155, -26)
+        a = math.radians(2 + 10*k)
+        S = _add(hip, (-math.cos(a), -math.sin(a)), 173)
+        P.update(hip=hip, S=S, head=_add(S, (-106, -27 - 16*k)), cara_dx=(20, -15),
+                 foot=pie, knee=_ik(hip, pie, 148, 148, -1), foot2=(288, -26), knee2=(142, -33),
+                 E=(-114, -26), hand=(-42, -26), E2=(-105, -26), hand2=(-40, -26))
+    return P
+
+
 # ------------------------------------------------------------------ poses
 def pose(kind, t, p):
     """Devuelve puntos del esqueleto (coordenadas relativas: x a la derecha, y hacia arriba negativo; suelo y=0)."""
@@ -63,6 +134,8 @@ def pose(kind, t, p):
     if kind in LADO:
         P["vista"] = "lado"
     per = float(p.get("ritmo", 1.15))
+    if kind in VARIANTES:
+        return _variante(kind, t, per)
 
     if kind == "sentadilla":
         k = float(p["fija"]) if p.get("fija") is not None else _osc(t, per)      # fija: postura quieta (0.9 ≈ sentadilla en la pared)
@@ -342,7 +415,32 @@ def _draw_front(pen, P, kind, cara, t):
     _head(pen, P["head"], cara, t, P["cara_dx"])
 
 
+def _draw_variante(pen, P, kind, cara, t):
+    hip, S = P["hip"], P["S"]
+    lateral = kind in ("plancha_lateral", "lateral_pierna")
+    atras = kind in ("perro_pajaro", "plancha_pierna") or lateral
+    _limb(pen, [P.get("S2", S), P["E2"], P["hand2"]], 39, FAR)
+    for suf, color in (("2", FAR), ("", BODY)):
+        pie = P["foot" + suf]
+        _limb(pen, [hip, P["knee" + suf], pie], 48, color)
+        _shoe(pen, pie, -1 if atras or (suf and kind == "peso_muerto_unilateral") else 1)
+    for suf in ("2", ""):
+        muslo = _lerp(hip, P["knee" + suf], .31)
+        _limb(pen, [hip, muslo], 78, SHORTS)
+    _limb(pen, [S, hip], 100, SHIRT)
+    if lateral:
+        pen.seg(P["S2"], P["brazo"], 68, SHIRT)
+    brazo = P.get("brazo", S)
+    _limb(pen, [brazo, P["E"], P["hand"]], 39, BODY)
+    pen.dot(brazo, 29, SHIRT)
+    pen.dot(P["hand"], 25, LINE)
+    pen.dot(P["hand"], 20, BODY)
+    _head(pen, P["head"], cara, t, P["cara_dx"], side=not lateral)
+
+
 def _draw_side(pen, P, kind, cara, t):
+    if kind in VARIANTES:
+        return _draw_variante(pen, P, kind, cara, t)
     if kind == "flexion":
         # brazo del fondo
         off = (16, -6)

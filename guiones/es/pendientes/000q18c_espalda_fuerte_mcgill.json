@@ -35,8 +35,8 @@
    "texto": "Uno: el abdominal corto. Una rodilla doblada, manos bajo la espalda baja, y levanta apenas la cabeza y los hombros.",
    "visual": {
     "tipo": "monito",
-    "pose": "abdominal",
-    "ritmo": 1.6,
+    "pose": "abdominal_mcgill",
+    "ritmo": 2.8,
     "colchoneta": true,
     "pastilla": "1",
     "titulo": "ABDOMINAL CORTO",
@@ -45,14 +45,15 @@
     "brillo": [
      "abdomen"
     ],
-    "brillo_sync": "abdominal"
+    "brillo_sync": "abdominal",
+    "escala": 1.15
    }
   },
   {
    "texto": "Dos: plancha de lado, sobre el antebrazo. Empieza con diez segundos por lado.",
    "visual": {
     "tipo": "monito",
-    "pose": "plancha",
+    "pose": "plancha_lateral",
     "pastilla": "2",
     "titulo": "PLANCHA LATERAL",
     "sub": "10 s por lado",
@@ -60,14 +61,17 @@
     "brillo": [
      "abdomen"
     ],
-    "brillo_sync": "lado"
+    "brillo_sync": "lado",
+    "ritmo": 2.8,
+    "escala": 1.15,
+    "colchoneta": true
    }
   },
   {
    "texto": "Tres: el perro-pájaro. En cuatro apoyos, estira un brazo y la pierna contraria, y aguanta.",
    "visual": {
     "tipo": "monito",
-    "pose": "plancha",
+    "pose": "perro_pajaro",
     "pastilla": "3",
     "titulo": "PERRO-PÁJARO",
     "sub": "brazo y pierna contraria",
@@ -76,7 +80,10 @@
      "abdomen",
      "gluteos"
     ],
-    "brillo_sync": "pierna"
+    "brillo_sync": "pierna",
+    "ritmo": 3.6,
+    "escala": 1.15,
+    "colchoneta": true
    }
   },
   {

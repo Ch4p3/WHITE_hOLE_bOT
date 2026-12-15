@@ -20,7 +20,7 @@ def g(url, **params):
     try:
         return r.json()
     except Exception:
-        return {"error": r.text[:300]}
+        return {"error": True}
 
 
 def facebook():
@@ -31,7 +31,7 @@ def facebook():
         params = {"fields": "id,description,title,created_time,length,permalink_url", "limit": 100, "access_token": token}
         d = g(url, **params)
         if "error" in d:
-            OUT["errores"].append({"fb_" + edge: d["error"]})
+            OUT["errores"].append("fb_" + edge)
             continue
         for v in d.get("data", []):
             if v["id"] in vistos:
@@ -48,16 +48,11 @@ def facebook():
                     if isinstance(val, (int, float)):
                         met[m["name"]] = val
             if "error" in ins:
-                item["insights_error"] = ins["error"].get("message", "")[:160]
+                item["insights_error"] = True
             item["metricas"] = met
             soc = g(f"{GRAPH}/{v['id']}", fields="likes.summary(true).limit(0),comments.summary(true).limit(0)", access_token=token)
             item["likes"] = (soc.get("likes") or {}).get("summary", {}).get("total_count")
             item["comentarios"] = (soc.get("comments") or {}).get("summary", {}).get("total_count")
-            if item["comentarios"]:
-                cm = g(f"{GRAPH}/{v['id']}/comments", fields="id,from,message,comments{from,message}", limit=50, access_token=token)
-                item["lista_comentarios"] = [{"id": c["id"], "de": (c.get("from") or {}).get("name"), "texto": c.get("message"),
-                                              "respuestas": [((r.get("from") or {}).get("name") or "?") + ": " + r.get("message", "") for r in (c.get("comments") or {}).get("data", [])]}
-                                             for c in cm.get("data", [])]
             OUT["facebook"].append(item)
     pg = g(f"{GRAPH}/{page_id}", fields="followers_count,fan_count", access_token=token)
     OUT["facebook_pagina"] = {k: pg.get(k) for k in ("followers_count", "fan_count")}
@@ -68,11 +63,14 @@ def instagram():
     d = g(f"{GRAPH}/{page_id}", fields="instagram_business_account{id,username,followers_count,media_count}", access_token=token)
     acc = d.get("instagram_business_account")
     if not acc:
-        OUT["errores"].append({"ig": d.get("error", "sin cuenta")})
+        OUT["errores"].append("ig_cuenta")
         return
     OUT["instagram_cuenta"] = {k: acc.get(k) for k in ("username", "followers_count", "media_count")}
     m = g(f"{GRAPH}/{acc['id']}/media", fields="id,caption,timestamp,media_product_type,like_count,comments_count,permalink",
           limit=100, access_token=token)
+    if "error" in m:
+        OUT["errores"].append("ig_media")
+        return
     for x in m.get("data", []):
         item = {"id": x["id"], "fecha": x.get("timestamp"), "tipo": x.get("media_product_type"),
                 "texto": (x.get("caption") or "")[:140], "likes": x.get("like_count"), "comentarios": x.get("comments_count"),
@@ -83,13 +81,7 @@ def instagram():
             ins = g(f"{GRAPH}/{x['id']}/insights", metric="views,reach,saved,shares,total_interactions", access_token=token)
         item["metricas"] = {i["name"]: (i.get("values") or [{}])[0].get("value") for i in ins.get("data", [])}
         if "error" in ins:
-            item["insights_error"] = ins["error"].get("message", "")[:160]
-        if x.get("comments_count"):
-            cm = g(f"{GRAPH}/{x['id']}/comments", fields="id,text,username,timestamp,replies{username,text}", limit=50, access_token=token)
-            item["lista_comentarios"] = [{"id": c["id"], "usuario": c.get("username"), "texto": c.get("text"),
-                                          "respuestas": [r.get("username") + ": " + r.get("text", "") for r in (c.get("replies") or {}).get("data", [])]}
-                                         for c in cm.get("data", [])]
-            if "error" in cm: item["comentarios_error"] = cm["error"].get("message", "")[:160]
+            item["insights_error"] = True
         OUT["instagram"].append(item)
 
 
@@ -108,6 +100,8 @@ def youtube():
         if token:
             p["pageToken"] = token
         r = requests.get(f"{api}/playlistItems", params=p, headers=h, timeout=60).json()
+        if "error" in r:
+            raise RuntimeError("playlistItems")
         ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
         token = r.get("nextPageToken")
         if not token:
@@ -115,22 +109,34 @@ def youtube():
     for i in range(0, len(ids), 50):
         r = requests.get(f"{api}/videos", params={"part": "snippet,statistics,contentDetails,status", "id": ",".join(ids[i:i + 50])},
                          headers=h, timeout=60).json()
+        if "error" in r:
+            raise RuntimeError("videos")
         for v in r.get("items", []):
+            if v["status"].get("privacyStatus") != "public":
+                continue
             s = v.get("statistics", {})
             OUT["youtube"].append({"id": v["id"], "titulo": v["snippet"]["title"], "fecha": v["snippet"]["publishedAt"],
                                    "duracion": v["contentDetails"]["duration"], "estado": v["status"].get("privacyStatus"),
-                                   "programado": v["status"].get("publishAt"),
-                                   "vistas": int(s.get("viewCount", 0)), "likes": int(s.get("likeCount", 0)),
-                                   "comentarios": int(s.get("commentCount", 0))})
+                                   "vistas": int(s["viewCount"]) if "viewCount" in s else None,
+                                   "likes": int(s["likeCount"]) if "likeCount" in s else None,
+                                   "comentarios": int(s["commentCount"]) if "commentCount" in s else None})
 
 
-for nombre, fn in (("facebook", facebook), ("instagram", instagram), ("youtube", youtube)):
-    try:
-        fn()
-    except Exception as e:  # noqa: BLE001
-        OUT["errores"].append({nombre: repr(e)[:300]})
+def main():
+    # El JSON y el registro de la tarea son públicos. Nunca guardar respuestas
+    # de error de las API, que pueden contener URLs de la consulta completa.
+    for nombre, fn in (("facebook", facebook), ("instagram", instagram), ("youtube", youtube)):
+        try:
+            fn()
+        except Exception:
+            OUT["errores"].append(nombre)
+    if not any(OUT[k] for k in ("youtube", "instagram", "facebook")):
+        raise SystemExit("Sin publicaciones disponibles. Se conserva el último informe.")
+    os.makedirs("out", exist_ok=True)
+    with open("out/stats.json", "w", encoding="utf-8") as f:
+        json.dump(OUT, f, ensure_ascii=False, indent=1)
+    print({k: len(OUT[k]) for k in ("youtube", "instagram", "facebook", "errores")})
 
-os.makedirs("out", exist_ok=True)
-with open("out/stats.json", "w", encoding="utf-8") as f:
-    json.dump(OUT, f, ensure_ascii=False, indent=1)
-print(json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in OUT.items()}, ensure_ascii=False))
+
+if __name__ == "__main__":
+    main()

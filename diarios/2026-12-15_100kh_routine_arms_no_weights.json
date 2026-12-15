@@ -1,0 +1,117 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "Strong arms without weights: 5-minute home routine 💪 #shorts",
+ "fuentes": [
+  "https://www.who.int/publications/i/item/9789240015128"
+ ],
+ "hashtags": "#arms #workout #pushups #homeworkout #shorts",
+ "descripcion": "No-weights arm routine: push-ups (wall push-ups if you're starting), close-grip push-ups and high plank, 3 rounds. The WHO recommends muscle-strengthening activities at least 2 days a week.",
+ "escenas": [
+  {
+   "texto": "Stronger arms without weights? All you need is the floor and five minutes.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "musculo",
+    "titulo": "NO WEIGHTS",
+    "sub": "5 minutes",
+    "sub_sync": "five",
+    "brillo": [
+     "brazos"
+    ],
+    "brillo_sync": "arms"
+   }
+  },
+  {
+   "texto": "One: ten push-ups. Can't yet? Do them against a wall or a table.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "titulo": "1 · PUSH-UPS × 10",
+    "sub": "or against a wall",
+    "sub_sync": "ten",
+    "colchoneta": true
+   }
+  },
+  {
+   "texto": "Two: eight close-grip push-ups, elbows tucked, to hit your triceps.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "flexion",
+    "titulo": "2 · CLOSE-GRIP × 8",
+    "sub": "elbows tucked · triceps",
+    "sub_sync": "eight",
+    "colchoneta": true,
+    "brillo": [
+     "brazos"
+    ],
+    "brillo_sync": "triceps"
+   }
+  },
+  {
+   "texto": "Three: high plank, thirty seconds, arms straight.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "plancha",
+    "titulo": "3 · HIGH PLANK",
+    "sub": "30 seconds",
+    "sub_sync": "thirty",
+    "colchoneta": true,
+    "cronometro": {
+     "hasta": 30,
+     "dur": 3,
+     "x": 820,
+     "y": 760
+    }
+   }
+  },
+  {
+   "texto": "Three rounds, one minute rest. Two or three times a week.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "YOUR ROUTINE",
+    "titulo": "3 ROUNDS",
+    "items": [
+     {
+      "texto": "Push-ups × 10",
+      "emoji": "💪",
+      "sync": "rounds"
+     },
+     {
+      "texto": "Close-grip × 8",
+      "emoji": "🔺",
+      "sync": "minute"
+     },
+     {
+      "texto": "High plank 30 s",
+      "emoji": "🧱",
+      "sync": "rest"
+     },
+     {
+      "texto": "2–3 times a week",
+      "emoji": "📅",
+      "sync": "week"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "How many push-ups can you do in a row? Comment your number, and follow for more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "HOW MANY?",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

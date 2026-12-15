@@ -1,0 +1,1058 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_alex",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "serie": "El mercado hoy",
+ "titulo": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + RSI 📊",
+ "descripcion": "Serie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no es recomendación de inversión.\n\nNiveles de la semana (pivotes clásicos de la semana anterior):\n• Bitcoin: resistencia $50.500 · soporte $45.100 · siguientes $53.500 / $42.700\n• Nvidia: resistencia $133,32 · soporte $122,81 · siguientes $139,11 / $118,09",
+ "hashtags": "#bitcoin #nvidia #trading #bolsa #analisistecnico #criptomonedas #WhiteHole #reels",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/BTC-USD/",
+  "https://finance.yahoo.com/quote/NVDA/"
+ ],
+ "escenas": [
+  {
+   "texto": "Bitcoin y Nvidia, martes quince de diciembre: ¿se está cumpliendo el plan del lunes? Y hoy te explico el RSI con el gráfico real.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59535.66
+     ],
+     [
+      "1 dic",
+      59621.58
+     ],
+     [
+      "2 dic",
+      58867.99
+     ],
+     [
+      "3 dic",
+      52760.89
+     ],
+     [
+      "4 dic",
+      45358.29
+     ],
+     [
+      "5 dic",
+      43018.34
+     ],
+     [
+      "6 dic",
+      46408.95
+     ],
+     [
+      "7 dic",
+      47403.43
+     ],
+     [
+      "8 dic",
+      47297.52
+     ],
+     [
+      "9 dic",
+      50420.13
+     ],
+     [
+      "10 dic",
+      46876.63
+     ],
+     [
+      "11 dic",
+      46930.45
+     ],
+     [
+      "12 dic",
+      47602.06
+     ],
+     [
+      "13 dic",
+      47585.77
+     ],
+     [
+      "14 dic",
+      45696.64
+     ],
+     [
+      "15 dic",
+      45452.63
+     ]
+    ],
+    "ymin": 40400.000799999994,
+    "ymax": 79020.504,
+    "estatico": false,
+    "fuente": "Cierres diarios BITCOIN · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "EL MERCADO HOY · MARTES 15 DIC",
+    "titulo": "¿SE ESTÁ CUMPLIENDO?",
+    "vel": 0.9,
+    "precio_cabeza": false
+   }
+  },
+  {
+   "texto": "Bitcoin: el lunes marcamos la resistencia en cincuenta mil quinientos dólares y el soporte en cuarenta y cinco mil cien dólares. Hoy está en cuarenta y cinco mil quinientos dólares, y perdió el soporte: bajó hasta cuarenta y tres mil setecientos dólares. Se cumplió el escenario de bajada.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59535.66
+     ],
+     [
+      "1 dic",
+      59621.58
+     ],
+     [
+      "2 dic",
+      58867.99
+     ],
+     [
+      "3 dic",
+      52760.89
+     ],
+     [
+      "4 dic",
+      45358.29
+     ],
+     [
+      "5 dic",
+      43018.34
+     ],
+     [
+      "6 dic",
+      46408.95
+     ],
+     [
+      "7 dic",
+      47403.43
+     ],
+     [
+      "8 dic",
+      47297.52
+     ],
+     [
+      "9 dic",
+      50420.13
+     ],
+     [
+      "10 dic",
+      46876.63
+     ],
+     [
+      "11 dic",
+      46930.45
+     ],
+     [
+      "12 dic",
+      47602.06
+     ],
+     [
+      "13 dic",
+      47585.77
+     ],
+     [
+      "14 dic",
+      45696.64
+     ],
+     [
+      "15 dic",
+      45452.63
+     ]
+    ],
+    "ymin": 40400.000799999994,
+    "ymax": 79020.504,
+    "estatico": true,
+    "fuente": "Cierres diarios BITCOIN · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "BITCOIN · ¿se cumplió?",
+    "titulo": "ESCENARIO BAJISTA ✓",
+    "precio_cabeza": true,
+    "niveles": [
+     {
+      "precio": 50524.14,
+      "texto": "resistencia $50.500",
+      "color": "green",
+      "sync": "resistencia"
+     },
+     {
+      "precio": 45146.71,
+      "texto": "soporte $45.100",
+      "color": "warm",
+      "sync": "soporte"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "El RSI mide qué tan rápido ha subido o bajado el precio, de cero a cien. El RSI de Bitcoin está en veintinueve, por debajo de treinta: zona de sobreventa. Cayó muy rápido y suele rebotar.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "6 nov",
+      75746.93
+     ],
+     [
+      "7 nov",
+      75747.58
+     ],
+     [
+      "8 nov",
+      74584.65
+     ],
+     [
+      "9 nov",
+      75223.15
+     ],
+     [
+      "10 nov",
+      73720.12
+     ],
+     [
+      "11 nov",
+      73964.47
+     ],
+     [
+      "12 nov",
+      71342.97
+     ],
+     [
+      "13 nov",
+      68249.27
+     ],
+     [
+      "14 nov",
+      64128.05
+     ],
+     [
+      "15 nov",
+      65305.06
+     ],
+     [
+      "16 nov",
+      64855.84
+     ],
+     [
+      "17 nov",
+      64893.95
+     ],
+     [
+      "18 nov",
+      62987.27
+     ],
+     [
+      "19 nov",
+      61901.82
+     ],
+     [
+      "20 nov",
+      58798.98
+     ],
+     [
+      "21 nov",
+      60094.09
+     ],
+     [
+      "22 nov",
+      61161.91
+     ],
+     [
+      "23 nov",
+      61210.98
+     ],
+     [
+      "24 nov",
+      59747.77
+     ],
+     [
+      "25 nov",
+      60378.2
+     ],
+     [
+      "26 nov",
+      60494.71
+     ],
+     [
+      "27 nov",
+      59866.37
+     ],
+     [
+      "28 nov",
+      59321.42
+     ],
+     [
+      "29 nov",
+      59959.48
+     ],
+     [
+      "30 nov",
+      59535.66
+     ],
+     [
+      "1 dic",
+      59621.58
+     ],
+     [
+      "2 dic",
+      58867.99
+     ],
+     [
+      "3 dic",
+      52760.89
+     ],
+     [
+      "4 dic",
+      45358.29
+     ],
+     [
+      "5 dic",
+      43018.34
+     ],
+     [
+      "6 dic",
+      46408.95
+     ],
+     [
+      "7 dic",
+      47403.43
+     ],
+     [
+      "8 dic",
+      47297.52
+     ],
+     [
+      "9 dic",
+      50420.13
+     ],
+     [
+      "10 dic",
+      46876.63
+     ],
+     [
+      "11 dic",
+      46930.45
+     ],
+     [
+      "12 dic",
+      47602.06
+     ],
+     [
+      "13 dic",
+      47585.77
+     ],
+     [
+      "14 dic",
+      45696.64
+     ],
+     [
+      "15 dic",
+      45452.63
+     ]
+    ],
+    "ymin": 40400.000799999994,
+    "ymax": 79020.504,
+    "estatico": false,
+    "fuente": "Cierres diarios BITCOIN · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "BITCOIN · RSI",
+    "titulo": "RSI 29: SOBREVENTA",
+    "vel": 0.8,
+    "precio_cabeza": false,
+    "indicador": {
+     "tipo": "rsi",
+     "valores": [
+      38.106,
+      38.1085,
+      35.3852,
+      38.0047,
+      34.4628,
+      35.515,
+      29.9581,
+      24.9889,
+      20.1856,
+      24.6408,
+      24.0882,
+      24.2434,
+      21.8373,
+      20.5848,
+      17.4957,
+      22.7094,
+      26.8159,
+      27.0078,
+      24.9101,
+      27.5221,
+      28.0205,
+      26.9445,
+      26.0116,
+      29.1066,
+      28.261,
+      28.7132,
+      27.0998,
+      18.1829,
+      12.7196,
+      11.5394,
+      22.7281,
+      25.6967,
+      25.584,
+      34.6818,
+      30.1736,
+      30.3218,
+      32.2534,
+      32.2301,
+      29.5588,
+      29.222
+     ],
+     "texto": "RSI (14)"
+    }
+   }
+  },
+  {
+   "texto": "Nvidia: el lunes marcamos la resistencia en ciento treinta y tres dólares y el soporte en ciento veintitrés dólares. Hoy está en ciento veinticuatro dólares, y sigue atrapado entre el soporte y la resistencia. Ninguno de los dos escenarios se ha activado todavía.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "19 oct",
+      217.09
+     ],
+     [
+      "20 oct",
+      216.47
+     ],
+     [
+      "21 oct",
+      221.97
+     ],
+     [
+      "22 oct",
+      212.21
+     ],
+     [
+      "23 oct",
+      210.96
+     ],
+     [
+      "26 oct",
+      216.0
+     ],
+     [
+      "27 oct",
+      217.94
+     ],
+     [
+      "28 oct",
+      215.38
+     ],
+     [
+      "29 oct",
+      213.66
+     ],
+     [
+      "30 oct",
+      204.64
+     ],
+     [
+      "2 nov",
+      202.06
+     ],
+     [
+      "3 nov",
+      206.69
+     ],
+     [
+      "4 nov",
+      200.13
+     ],
+     [
+      "5 nov",
+      181.6
+     ],
+     [
+      "6 nov",
+      186.64
+     ],
+     [
+      "9 nov",
+      178.67
+     ],
+     [
+      "10 nov",
+      168.89
+     ],
+     [
+      "11 nov",
+      173.73
+     ],
+     [
+      "12 nov",
+      166.19
+     ],
+     [
+      "13 nov",
+      162.85
+     ],
+     [
+      "16 nov",
+      156.14
+     ],
+     [
+      "17 nov",
+      155.46
+     ],
+     [
+      "18 nov",
+      150.96
+     ],
+     [
+      "19 nov",
+      145.98
+     ],
+     [
+      "20 nov",
+      125.53
+     ],
+     [
+      "23 nov",
+      165.05
+     ],
+     [
+      "24 nov",
+      155.38
+     ],
+     [
+      "25 nov",
+      149.3
+     ],
+     [
+      "27 nov",
+      150.49
+     ],
+     [
+      "30 nov",
+      152.55
+     ],
+     [
+      "1 dic",
+      156.67
+     ],
+     [
+      "2 dic",
+      151.72
+     ],
+     [
+      "3 dic",
+      150.57
+     ],
+     [
+      "4 dic",
+      138.81
+     ],
+     [
+      "7 dic",
+      130.87
+     ],
+     [
+      "8 dic",
+      129.86
+     ],
+     [
+      "9 dic",
+      132.82
+     ],
+     [
+      "10 dic",
+      125.57
+     ],
+     [
+      "11 dic",
+      127.53
+     ],
+     [
+      "14 dic",
+      123.62
+     ]
+    ],
+    "ymin": 114.87719736328125,
+    "ymax": 231.88600024414063,
+    "estatico": true,
+    "fuente": "Cierres diarios NVIDIA · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "NVIDIA · ¿se cumplió?",
+    "titulo": "EN EL RANGO",
+    "precio_cabeza": true,
+    "niveles": [
+     {
+      "precio": 133.32,
+      "texto": "resistencia $133,32",
+      "color": "green",
+      "sync": "resistencia"
+     },
+     {
+      "precio": 122.81,
+      "texto": "soporte $122,81",
+      "color": "warm",
+      "sync": "soporte"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "El RSI de Nvidia está en treinta y uno, por debajo de cincuenta: los vendedores mandan, pero sin pánico.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "19 oct",
+      217.09
+     ],
+     [
+      "20 oct",
+      216.47
+     ],
+     [
+      "21 oct",
+      221.97
+     ],
+     [
+      "22 oct",
+      212.21
+     ],
+     [
+      "23 oct",
+      210.96
+     ],
+     [
+      "26 oct",
+      216.0
+     ],
+     [
+      "27 oct",
+      217.94
+     ],
+     [
+      "28 oct",
+      215.38
+     ],
+     [
+      "29 oct",
+      213.66
+     ],
+     [
+      "30 oct",
+      204.64
+     ],
+     [
+      "2 nov",
+      202.06
+     ],
+     [
+      "3 nov",
+      206.69
+     ],
+     [
+      "4 nov",
+      200.13
+     ],
+     [
+      "5 nov",
+      181.6
+     ],
+     [
+      "6 nov",
+      186.64
+     ],
+     [
+      "9 nov",
+      178.67
+     ],
+     [
+      "10 nov",
+      168.89
+     ],
+     [
+      "11 nov",
+      173.73
+     ],
+     [
+      "12 nov",
+      166.19
+     ],
+     [
+      "13 nov",
+      162.85
+     ],
+     [
+      "16 nov",
+      156.14
+     ],
+     [
+      "17 nov",
+      155.46
+     ],
+     [
+      "18 nov",
+      150.96
+     ],
+     [
+      "19 nov",
+      145.98
+     ],
+     [
+      "20 nov",
+      125.53
+     ],
+     [
+      "23 nov",
+      165.05
+     ],
+     [
+      "24 nov",
+      155.38
+     ],
+     [
+      "25 nov",
+      149.3
+     ],
+     [
+      "27 nov",
+      150.49
+     ],
+     [
+      "30 nov",
+      152.55
+     ],
+     [
+      "1 dic",
+      156.67
+     ],
+     [
+      "2 dic",
+      151.72
+     ],
+     [
+      "3 dic",
+      150.57
+     ],
+     [
+      "4 dic",
+      138.81
+     ],
+     [
+      "7 dic",
+      130.87
+     ],
+     [
+      "8 dic",
+      129.86
+     ],
+     [
+      "9 dic",
+      132.82
+     ],
+     [
+      "10 dic",
+      125.57
+     ],
+     [
+      "11 dic",
+      127.53
+     ],
+     [
+      "14 dic",
+      123.62
+     ]
+    ],
+    "ymin": 114.87719736328125,
+    "ymax": 231.88600024414063,
+    "estatico": false,
+    "fuente": "Cierres diarios NVIDIA · Yahoo Finance",
+    "fechas": [
+     0,
+     39
+    ],
+    "pre": "NVIDIA · RSI",
+    "titulo": "RSI 31: DEBILIDAD",
+    "vel": 0.8,
+    "precio_cabeza": false,
+    "indicador": {
+     "tipo": "rsi",
+     "valores": [
+      41.4871,
+      40.903,
+      47.9096,
+      39.0596,
+      38.0891,
+      44.1178,
+      46.286,
+      43.8673,
+      42.2691,
+      35.056,
+      33.3053,
+      39.1757,
+      34.5373,
+      25.3918,
+      30.7622,
+      27.403,
+      23.9474,
+      28.7369,
+      25.9908,
+      24.8577,
+      22.7151,
+      22.5034,
+      21.1019,
+      19.6438,
+      15.0462,
+      42.8726,
+      39.4662,
+      37.4514,
+      38.1173,
+      39.3216,
+      41.7627,
+      39.6964,
+      39.211,
+      34.5575,
+      31.8124,
+      31.47,
+      33.7218,
+      31.0321,
+      32.5973,
+      31.0819
+     ],
+     "texto": "RSI (14)"
+    }
+   }
+  },
+  {
+   "texto": "Mañana seguimos. Esto es educativo, no es recomendación de inversión. ¿Qué acción quieres que analice? Comenta.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "EDUCATIVO,",
+     "NO ES",
+     "RECOMENDACIÓN"
+    ],
+    "syncs": [
+     null,
+     null,
+     null
+    ],
+    "button": "¿QUÉ ANALIZO?",
+    "button_sync": "comenta"
+   }
+  }
+ ],
+ "redes": [
+  "instagram"
+ ]
+}

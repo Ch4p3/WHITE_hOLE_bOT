@@ -32,11 +32,13 @@ jobs:
           git config user.name "white-hole-bot"
           git config user.email "bot@users.noreply.github.com"
           cp out/stats.json /tmp/stats.json
+          cp scripts/corte48.py /tmp/corte48.py
           git fetch origin previews
           git checkout previews
           mkdir -p stats
           cp /tmp/stats.json "stats/$(date -u +%Y-%m-%d_%H%M).json"
           cp /tmp/stats.json stats/ultimo.json
+          python3 /tmp/corte48.py
           python3 - <<'PY'
           import json, os
           d = json.load(open("stats/ultimo.json"))

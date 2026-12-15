@@ -5,8 +5,8 @@
   "velocidad": 1.05
  },
  "velocidad": 0.95,
- "titulo": "The 'fair price' big traders use: VWAP 🏦",
- "descripcion": "VWAP is the average price of the day, weighted by how much was traded at each price. Institutions use it to judge their trades. Educational content, not financial advice.",
+ "titulo": "Two prices, two averages. Why isn't it $11? #shorts",
+ "descripcion": "A four-hundred-share example of volume-weighted average price. The numbers are hypothetical and only illustrate the arithmetic.",
  "hashtags": "#trading #vwap #stocks #daytrading #shorts",
  "fuentes": [
   "https://www.investopedia.com/terms/v/vwap.asp"
@@ -15,111 +15,105 @@
  "turno": "19:15",
  "escenas": [
   {
-   "texto": "Big funds have a secret yardstick for a good price. It's called VWAP.",
+   "texto": "One trade at ten dollars. Another at twelve. Is the average price eleven?",
    "visual": {
-    "tipo": "bigword",
-    "pre": "the big funds' yardstick",
-    "word": "VWAP",
-    "size": 300,
-    "sync": "VWAP",
-    "color": "blue"
-   }
-  },
-  {
-   "texto": "It stands for volume weighted average price. Prices where more shares traded count more.",
-   "visual": {
-    "tipo": "title",
-    "lines": [
-     "VOLUME",
-     "WEIGHTED",
-     "AVERAGE PRICE"
+    "tipo": "pesos",
+    "pre": "TWO TRADES",
+    "titulo": "What's the average?",
+    "datos": [
+     [
+      "$10",
+      100,
+      "100 shares"
+     ],
+     [
+      "$12",
+      300,
+      "300 shares"
+     ]
     ],
-    "colors": [
-     "white",
-     "blue",
-     "white"
-    ],
-    "size": 110,
-    "sync": "volume"
+    "pie": "If each trade counts once",
+    "respuesta": "$11?",
+    "etapa": "inicio"
    }
   },
   {
-   "texto": "Imagine one hundred shares trade at ten dollars, and three hundred trade at twelve.",
+   "texto": "Look at the size of each trade. A hundred shares at ten, but three hundred at twelve.",
    "visual": {
-    "tipo": "bars",
-    "items": [
-     {
-      "label": "100 shares @ $10",
-      "value": 100,
-      "value_text": "100",
-      "color": "grey",
-      "sync": "hundred"
-     },
-     {
-      "label": "300 shares @ $12",
-      "value": 300,
-      "value_text": "300",
-      "color": "blue",
-      "sync": "three"
-     }
-    ]
+    "tipo": "pesos",
+    "pre": "COUNT THE SHARES",
+    "titulo": "400 shares",
+    "datos": [
+     [
+      "$10",
+      100,
+      "100 shares"
+     ],
+     [
+      "$12",
+      300,
+      "300 shares"
+     ]
+    ],
+    "pie": "Share of the volume",
+    "respuesta": "1 in 4 vs. 3 in 4",
+    "etapa": "cambio"
    }
   },
   {
-   "texto": "The simple average is eleven. But VWAP is eleven fifty, because most of the action happened at twelve.",
+   "texto": "Together, buyers spent forty-six hundred dollars on four hundred shares.",
    "visual": {
     "tipo": "equation",
     "lines": [
      {
-      "text": "(100×10 + 300×12) ÷ 400",
-      "color": "white",
-      "sync": "VWAP"
+      "text": "100 × $10 = $1,000",
+      "color": "warm"
+     },
+     {
+      "text": "300 × $12 = $3,600",
+      "color": "blue"
      }
     ],
     "result": {
-     "value": 11.5,
-     "decimals": 2,
+     "value": 4600,
      "prefix": "$",
-     "label": "VWAP (simple average: $11)",
-     "sync": "fifty",
-     "color": "blue"
+     "label": "total traded",
+     "sync": "hundred"
     }
    }
   },
   {
-   "texto": "Institutions use it as a scorecard. Buying below VWAP is usually seen as a better price than average.",
+   "texto": "Divide those dollars by the number of shares. Eleven fifty per share. That's the volume weighted average price, or V W A P.",
    "visual": {
-    "tipo": "versus",
-    "left": {
-     "label": "BELOW VWAP",
-     "value": "cheaper",
-     "color": "blue",
-     "sync": "below"
-    },
-    "right": {
-     "label": "ABOVE VWAP",
-     "value": "pricier",
-     "color": "warm",
-     "sync": "average"
-    }
+    "tipo": "pesos",
+    "pre": "VWAP",
+    "titulo": "$4,600 ÷ 400",
+    "datos": [
+     [
+      "$10",
+      100,
+      "100 shares"
+     ],
+     [
+      "$12",
+      300,
+      "300 shares"
+     ]
+    ],
+    "pie": "Average per share",
+    "respuesta": "$11.50",
+    "etapa": "resultado"
    }
   },
   {
-   "texto": "And it resets every morning, so it tells you the story of today only. Do you use VWAP? Comment YES or NO.",
+   "texto": "Now swap the sizes. If most shares traded at ten, which way would the average move?",
    "visual": {
-    "tipo": "outro",
-    "lines": [
-     "RESETS",
-     "EVERY",
-     "MORNING."
-    ],
-    "syncs": [
-     null,
-     "resets",
-     "morning"
-    ],
-    "button": "COMMENT",
-    "button_sync": "comment"
+    "tipo": "bigword",
+    "pre": "Swap the sizes",
+    "word": "$10.50?",
+    "size": 175,
+    "sub": "300 at $10 · 100 at $12",
+    "sync": "move"
    }
   }
  ],

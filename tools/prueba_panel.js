@@ -49,3 +49,16 @@ byId("show-followers").onclick();
 assert.equal(byId("show-followers")["aria-pressed"], "true");
 panel.renderHistory([]);
 assert.match(byId("hist").innerHTML, /faltan mediciones/);
+vm.runInNewContext(`
+  fecha48 = Date.parse("2026-12-15T00:00Z");
+  ROWS = [1,2,3,4].map(id=>({net:"ig",id,title:"<prueba>",date:"2026-12-11T00:00Z"}));
+  cortes={"ig:1":{v:100,a:5,min:2880},"ig:2":{v:200,a:1,min:2820},
+          "ig:3":{v:1000,a:10,min:4320},"ig:4":{v:500,a:null,min:2900}};
+  comparar("ig");
+`,panel);
+assert.match(byId("balance48").innerHTML, />200</);
+assert.match(byId("balance48").innerHTML, />20</);
+assert.match(byId("note48").textContent, /2 de 3/);
+assert.match(byId("rows48").innerHTML, /&lt;prueba&gt;/);
+byId("pick-fb").onclick();
+assert.match(byId("note48").textContent, /Aún no/);

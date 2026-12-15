@@ -7,8 +7,8 @@
  },
  "serie": "Routines",
  "pilar": "cuerpo",
- "titulo": "Never worked out? Start with this 10-minute routine 🟢 #shorts",
- "descripcion": "Chair squats, wall push-ups, glute bridges and a kneeling plank. 2 rounds, 2-3 days a week (the WHO recommends muscle-strengthening at least 2 days a week). Save it and comment DONE 👇",
+ "titulo": "First home workout? Four moves with a chair and a wall #shorts",
+ "descripcion": "Two rounds with a chair, a wall and some floor space. Chair squats, wall push-ups, glute bridges and a kneeling plank. The animation shows each movement at a glance.",
  "hashtags": "#beginnerworkout #homeworkout #noequipment #fitness #shorts",
  "fuentes": [
   "https://www.who.int/initiatives/behealthy/physical-activity",
@@ -16,14 +16,16 @@
  ],
  "escenas": [
   {
-   "texto": "Never worked out? This one's for you. Ten minutes, no equipment. Save it.",
+   "texto": "Got a chair and a wall? Here's what the first of four moves looks like.",
    "visual": {
     "tipo": "monito",
-    "pose": "saludo",
-    "pastilla": "BEGINNERS",
-    "titulo": "START HERE",
-    "sub": "10 min · no equipment",
-    "sub_sync": "equipment"
+    "pose": "sentadilla",
+    "silla": true,
+    "titulo": "4 MOVES AT HOME",
+    "sub": "chair + wall",
+    "escala": 0.92,
+    "ritmo": 2.8,
+    "desfase": 1.1
    }
   },
   {
@@ -31,7 +33,7 @@
    "visual": {
     "tipo": "monito",
     "pose": "sentadilla",
-    "ritmo": 1.4,
+    "ritmo": 2.8,
     "pastilla": "1 · 10 reps",
     "titulo": "CHAIR SQUAT",
     "sub": "no hands",
@@ -40,14 +42,16 @@
      "piernas",
      "gluteos"
     ],
-    "brillo_sync": "chair"
+    "brillo_sync": "chair",
+    "silla": true,
+    "escala": 0.92
    }
   },
   {
    "texto": "Two: push-ups against a wall. Ten times, body straight.",
    "visual": {
     "tipo": "monito",
-    "pose": "parado",
+    "pose": "flexion_pared",
     "pastilla": "2 · 10 reps",
     "titulo": "WALL PUSH-UP",
     "sub": "body straight",
@@ -56,7 +60,9 @@
      "pecho",
      "brazos"
     ],
-    "brillo_sync": "wall"
+    "brillo_sync": "wall",
+    "ritmo": 2.8,
+    "escala": 0.9
    }
   },
   {
@@ -78,7 +84,7 @@
    "texto": "Four: plank on your knees. Twenty seconds.",
    "visual": {
     "tipo": "monito",
-    "pose": "plancha",
+    "pose": "plancha_rodillas",
     "colchoneta": true,
     "pastilla": "4 · 20 s",
     "titulo": "KNEELING PLANK",
@@ -86,13 +92,9 @@
      "abdomen"
     ],
     "brillo_sync": "plank",
-    "cronometro": {
-     "hasta": 20,
-     "dur": 2.0,
-     "x": 820,
-     "y": 760,
-     "sync": "twenty"
-    }
+    "escala": 1.15,
+    "sub": "20 seconds",
+    "sub_sync": "twenty"
    }
   },
   {
@@ -107,14 +109,14 @@
    }
   },
   {
-   "texto": "Finished it? Comment DONE below.",
+   "texto": "Which move would you like to see in slow motion?",
    "visual": {
     "tipo": "monito",
     "pose": "saludo",
     "escala": 0.9,
-    "titulo": "DOING IT TODAY?",
-    "boton": "COMMENT DONE",
-    "boton_sync": "comment"
+    "titulo": "WHICH MOVE?",
+    "boton": "SLOW MOTION",
+    "boton_sync": "slow"
    }
   }
  ]

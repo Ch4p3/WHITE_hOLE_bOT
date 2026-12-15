@@ -1034,6 +1034,38 @@ VISUALS = {"ranking": v_ranking, "captura": v_captura, "mercado": v_mercado, "li
 import monitos  # noqa: E402  (personaje animado de la serie "¿Qué pasa si…?")
 VISUALS["monito"] = lambda img, d, t, sc, p: monitos.v_monito(img, d, t, sc, p, sys.modules[__name__])
 
+
+def v_pesos(img, d, t, sc, p):
+    """El ancho de cada bloque corresponde a su peso en el promedio."""
+    etapa = p["etapa"]
+    alto = (109, 211, 255)
+    bajo = (255, 171, 93)
+    def label(y, s, size, color=WHITE, x=540, width=895):
+        text(d, (x,y), s, fit(d,s,size,"black",width), color)
+    label(371, p["pre"], 45, GREY)
+    label(494, p["titulo"], 98)
+    datos = p["datos"]
+    a,b = [v[1] for v in datos]
+    for i, ((nombre, peso, unidad), color) in enumerate(zip(datos, (bajo,alto))):
+        x = 323+434*i
+        label(686,nombre,84,color,x,390)
+        label(778,unidad,44,WHITE,x,394)
+    paso = ease_inout(clamp(t/max(.5,sc["dur"]*.55))) if etapa=="cambio" else int(etapa=="resultado")
+    fraccion = .5+(a/(a+b)-.5)*paso
+    corte = round(110+860*fraccion)
+    pct = round(fraccion*100)
+    for x0,x1,colr,valor in ((110,corte-5,bajo,pct),(corte+5,970,alto,100-pct)):
+        d.rounded_rectangle([x0,895,x1,1015],radius=22,fill=colr)
+        label(955, f"{valor}%",53,BG,(x0+x1)//2,x1-x0-10)
+    if etapa == "cambio":
+        d.line((540,873,540,1036),fill=WHITE,width=4)
+    label(1124, p["pie"], 49, GREY)
+    if etapa != "cambio" or paso>.97:
+        label(1250,p["respuesta"],104,alto)
+
+
+VISUALS["pesos"] = v_pesos
+
 # ---------------------------------------------------------------- subtítulos
 def captions(d, t, sc):
     words, times = sc["words"], sc["times"]
@@ -1287,7 +1319,9 @@ def render(script_path, out_path, voice_path, channel="@whitehole"):
             captions(d, t, sc)
             text(d, (70, 250), channel, 34, GREY, "bold", "lm")
         ff.stdin.write(img.tobytes())
-    ff.stdin.close(); ff.wait()
+    ff.stdin.close()
+    if ff.wait() != 0 or not os.path.isfile(out_path) or os.path.getsize(out_path) == 0:
+        raise RuntimeError("FFmpeg no completó el video. Se conserva el guion.")
     if CREDITOS:
         json.dump(CREDITOS, open(out_path + ".creditos.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("3/3 Listo ->", out_path)

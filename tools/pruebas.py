@@ -21,6 +21,7 @@ sys.path[:0] = [str(ROOT / "engine"), str(ROOT / "scripts")]
 sys.modules.update({n: ModuleType(n) for n in ("instagram", "tiktok")})
 import daily
 import stats
+import corte48
 import youtube
 import monitos
 from make_short import VISUALS
@@ -77,24 +78,40 @@ class Local(unittest.TestCase):
                             self.assertIn(parte, anclas)
 
 
-    @unittest.skipUnless(len(list(Path(daily.PEND).glob("*.json"))) == 103 and len(list(Path(daily.PEND_ES).glob("*.json"))) == 62 and (Path(daily.PEND_ES)/"000q15c_ejercicio_resistencia.json").exists(), "Simulación específica de la cola del 15 de diciembre de 2026")
     def test_calendario_completo(self):
         for es, carpeta in [(True, daily.PEND_ES), (False, daily.PEND)]:
             cola = sorted(Path(carpeta).glob("*.json"))
             agenda = {f: json.loads(f.read_bytes()) for f in cola}
-            for dia in range(15, 27):
-                for h in ([7, 10, 13, 16, 19] if es else [7, 13, 16, 19]):
-                    if dia == 15 and h < 16:
-                        continue
-                    Reloj.hora = Reloj(2026, 12, dia, h, 15) + dt.timedelta(hours=5)
-                    os.environ["EXTRA_EN"] = "1" if h == 16 and not es else ""
-                    f = daily.elegir(cola, es)
-                    self.assertIsNotNone(f, (es, dia, h))
-                    if agenda[f].get("fecha"):
-                        self.assertEqual(agenda[f]["fecha"], f"2026-12-{dia}")
-                        self.assertEqual(agenda[f]["turno"], f"{h:02}:15")
-                    cola.remove(f)
-            self.assertFalse(any(agenda[f].get("turno") for f in cola))
+            reservas = sorted((g["fecha"],g["turno"],f) for f,g in agenda.items() if g.get("fecha") and g.get("turno"))
+            for fecha, turno, esperado in reservas:
+                Reloj.hora = Reloj.fromisoformat(fecha+"T"+turno) + dt.timedelta(hours=5)
+                os.environ["EXTRA_EN"] = "1" if turno=="16:15" and not es else ""
+                self.assertEqual(daily.elegir(cola, es), esperado)
+                cola.remove(esperado)
+
+    def test_cortes(self):
+        post = dict(id="1", fecha="2026-12-12T10:00:00-05:00", metricas=dict(views=0,saved=2,shares=3))
+        datos = dict(generado="2026-12-14 03:00 UTC",instagram=[post],
+                     youtube=[dict(post,estado="private",vistas=70)],
+                     facebook=[dict(post,metricas={"total_video_views":10,"post_video_followers":0})])
+        c = corte48.medir(datos,{})
+        self.assertEqual(set(c),{"ig:1","fb:1"})
+        self.assertEqual((c["ig:1"]["v"],c["ig:1"]["a"],c["fb:1"]["a"]),(0,5,0))
+        for hora,vistas in ((14,78),(17,89),(19,101)):
+            post["metricas"]["views"] = vistas
+            datos["generado"] = f"2026-12-14 {hora}:00 UTC"
+            c = corte48.medir(datos,c)
+        self.assertEqual(c["ig:1"]["v"],78)
+        datos["generado"]="2026-12-15 15:00 UTC"
+        self.assertEqual(corte48.medir(datos,{}),{})
+
+    def test_apoyos(self):
+        inicio,fin=[monitos.pose("flexion_pared",t,{"ritmo":2.8}) for t in (0,1.4)]
+        self.assertEqual(inicio["hand"],fin["hand"])
+        self.assertEqual(inicio["foot"],fin["foot"])
+        self.assertLess(inicio["head"][0],fin["head"][0])
+        self.assertLess(fin["head"][0]+90,145)
+        self.assertEqual(monitos.pose("plancha_rodillas",1,{})["knee"][1],-32)
 
     def test_eleccion(self):
         def crear(n, fecha, turno=None):

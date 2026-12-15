@@ -1,0 +1,121 @@
+{
+ "idioma": "es",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "em_santa",
+  "lang": "es",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "fecha": "2026-12-21",
+ "turno": "10:15",
+ "titulo": "Un kilómetro de ida y otro de vuelta. ¿Promedias 9 km/h?",
+ "descripcion": "Dos kilómetros en quince minutos. El reloj explica por qué el tramo lento pesa más en el promedio.",
+ "hashtags": "#correr #matemáticas #WhiteHole #reels",
+ "fuentes": [
+  "https://www.physicsclassroom.com/getattachment/curriculum/1Dkin/Kinematics-Packet/1DKinPacket.pdf?lang=en-US#page=4"
+ ],
+ "escenas": [
+  {
+   "texto": "Un kilómetro a seis por hora y otro a doce. ¿Tu promedio es nueve?",
+   "visual": {
+    "tipo": "pesos",
+    "pre": "IDA Y VUELTA",
+    "titulo": "¿Qué promedio da?",
+    "datos": [
+     [
+      "6 km/h",
+      10,
+      "1 km"
+     ],
+     [
+      "12 km/h",
+      5,
+      "1 km"
+     ]
+    ],
+    "pie": "Mitad de la distancia cada uno",
+    "respuesta": "9 km/h?",
+    "etapa": "inicio"
+   }
+  },
+  {
+   "texto": "Mira el reloj. El primero te toma diez minutos. El segundo, solo cinco.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "6 km/h",
+      "value": 10,
+      "value_text": "10 min",
+      "color": "warm"
+     },
+     {
+      "label": "12 km/h",
+      "value": 5,
+      "value_text": "5 min",
+      "color": "blue",
+      "sync": "cinco"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "La misma distancia, pero pasaste el doble de tiempo a la velocidad más baja.",
+   "visual": {
+    "tipo": "pesos",
+    "pre": "TIEMPO TOTAL",
+    "titulo": "15 min",
+    "datos": [
+     [
+      "6 km/h",
+      10,
+      "10 min"
+     ],
+     [
+      "12 km/h",
+      5,
+      "5 min"
+     ]
+    ],
+    "pie": "Parte del tiempo en cada tramo",
+    "respuesta": "10 de 15 min",
+    "etapa": "cambio"
+   }
+  },
+  {
+   "texto": "Recorriste dos kilómetros en un cuarto de hora. A ese ritmo, en una hora serían ocho kilómetros.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "2 km ÷ ¼ h",
+      "color": "white"
+     },
+     {
+      "text": "2 × 4",
+      "color": "blue",
+      "sync": "ritmo"
+     }
+    ],
+    "result": {
+     "value": 8,
+     "suffix": " km/h",
+     "label": "Rapidez media",
+     "sync": "ocho"
+    }
+   }
+  },
+  {
+   "texto": "¿Cuándo sí daría nueve? Cuando corres el mismo tiempo a cada velocidad.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Mismo tiempo",
+    "word": "9 km/h",
+    "sub": "5 minutos a cada velocidad",
+    "size": 155,
+    "sync": "tiempo"
+   }
+  }
+ ]
+}

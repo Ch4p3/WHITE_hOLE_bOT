@@ -67,6 +67,14 @@
   .muted { color: var(--text-muted); }
   .empty { color: var(--text-muted); font-size: 13px; padding: 18px 0; text-align: center; }
   footer { color: var(--text-muted); font-size: 12px; text-align: center; margin-top: 20px; }
+  #compare48 .tabs { flex-wrap: wrap; }
+  #balance48 { margin: 18px 0; display: grid; grid-template-columns: repeat(auto-fit,minmax(138px,1fr)); gap: 16px; }
+  #balance48 strong { font-size: 26px; display:block; font-variant-numeric:tabular-nums; color:var(--text-primary) }
+  #balance48 span, #rows48 small { color:var(--text-secondary); font-size:13px }
+  #rows48 td:first-child { min-width:170px; white-space:normal }
+  #rows48 .meter { height:4px; display:block; border-radius:3px; margin-top:6px }
+  #rows48 td.num { min-width:82px }
+  #compare48 .desc { line-height:1.5 }
 </style>
 </head>
 <body>
@@ -82,6 +90,19 @@
 
   <div id="warn"></div>
   <section class="kpis" id="kpis"></section>
+
+  <section class="card" id="compare48">
+    <h2>Cómo arrancó cada publicación</h2>
+    <div class="desc">Compara las publicaciones de las últimas cuatro semanas con una medición cercana a las 48 horas. Cada fila indica la edad exacta del corte.</div>
+    <div class="tabs" role="group" aria-label="Red de la comparación">
+      <button type="button" id="pick-yt">YouTube</button>
+      <button type="button" id="pick-ig">Instagram</button>
+      <button type="button" id="pick-fb">Facebook</button>
+    </div>
+    <div id="balance48"></div>
+    <div class="scroll"><table id="rows48"></table></div>
+    <div class="desc" id="note48"></div>
+  </section>
 
   <section class="card">
     <h2 id="history-title">Seguidores y suscriptores</h2>
@@ -139,18 +160,18 @@ function normalize(d) {
   const rows = [];
   for (const v of d.youtube || []) {
     if (v.estado !== "public") continue;
-    rows.push({ net: "yt", title: v.titulo, date: v.fecha, views: v.vistas, likes: v.likes, comments: v.comentarios,
+    rows.push({ net: "yt", id:v.id, title: v.titulo, date: v.fecha, views: v.vistas, likes: v.likes, comments: v.comentarios,
       url: (secs(v.duracion) <= 180 ? "https://youtube.com/shorts/" : "https://youtu.be/") + v.id });
   }
   for (const v of d.facebook || []) {
     const m = v.metricas || {};
     const views = m.fb_reels_total_plays ?? m.blue_reels_play_count ?? m.total_video_views ?? null;
-    rows.push({ net: "fb", title: (v.texto || "").split("\n")[0], date: v.fecha, views, likes: v.likes, comments: v.comentarios,
+    rows.push({ net: "fb", id:v.id, title: (v.texto || "").split("\n")[0], date: v.fecha, views, likes: v.likes, comments: v.comentarios,
       url: v.link ? (v.link.startsWith("http") ? v.link : "https://www.facebook.com" + v.link) : null });
   }
   for (const v of d.instagram || []) {
     const m = v.metricas || {};
-    rows.push({ net: "ig", title: (v.texto || "").split("\n")[0], date: v.fecha, views: m.views ?? null, likes: v.likes,
+    rows.push({ net: "ig", id:v.id, title: (v.texto || "").split("\n")[0], date: v.fecha, views: m.views ?? null, likes: v.likes,
       comments: v.comentarios, url: v.link });
   }
   return rows;
@@ -265,15 +286,47 @@ function table() {
   document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.n === TAB));
 }
 
+let red48 = "yt", cortes = {}, fecha48 = 0;
+function comparar(net) {
+  red48 = net;
+  const el = id => document.getElementById(id);
+  for (const n of Object.keys(NET)) el("pick-"+n).setAttribute("aria-pressed",String(n===net));
+  const accion = {yt:"Me gusta",ig:"Guardados + compartidos",fb:"Seguimientos atribuidos"}[net];
+  const lista = ROWS.filter(r=>r.net===net && fecha48-Date.parse(r.date)<=28*86400000)
+    .map(r=>({...r,c:cortes[net+":"+r.id]}))
+    .filter(r=>r.c && Number.isFinite(r.c.v) && r.c.min>=2160 && r.c.min<=3600)
+    .sort((a,b)=>b.c.v-a.c.v);
+  const n = lista.length, m = Math.floor(n/2);
+  const mediana = n ? (lista[m].c.v+lista[n-1-m].c.v)/2 : null;
+  const validos = lista.filter(r=>Number.isFinite(r.c.a) && r.c.v>0);
+  const suma = k => validos.reduce((s,r)=>s+r.c[k],0);
+  const tasa = (a,v) => Number.isFinite(a) && v>0 ? fmt(Math.round(a*10000/v)/10) : "—";
+  el("balance48").innerHTML = n ? [[fmt(n),"Publicaciones"],[fmt(mediana),"Mediana de vistas"],
+    [tasa(suma("a"),suma("v")),accion+" por 1.000 vistas"]].map(([v,k])=>`<span><strong>${v}</strong>${k}</span>`).join("") : "";
+  el("rows48").innerHTML = n ? `<thead><tr><th>Publicación</th><th class="num">Vistas</th><th class="num">${accion}</th><th class="num">Por 1.000</th></tr></thead><tbody>`+
+    lista.map(({title,date,c,url})=>`<tr><td>${/^https:\/\//.test(url||"") ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(title)}</a>` : esc(title)}
+    <br><small>${day(date)} · ${Math.floor(c.min/60)} h ${c.min%60} min</small></td>
+    <td class="num">${fmt(c.v)}<span class="meter" style="background:${NET[net].color};width:${100*c.v/Math.max(1,lista[0].c.v)}%"></span></td>
+    <td class="num">${fmt(c.a)}</td><td class="num">${tasa(c.a,c.v)}</td></tr>`).join("")+"</tbody>" : "";
+  el("note48").textContent = n ? `Corte más cercano entre 36 y 60 h. La tasa usa ${validos.length} de ${n} publicaciones con vistas y acciones disponibles. Solo se incluyen las que siguen en la muestra actual. `+
+    (net==="yt" ? "Consulta las altas de suscriptores y las vistas válidas en YouTube Studio." : "") :
+    "Aún no hay cortes disponibles para esta red. Se necesita una lectura entre 36 y 60 horas desde la publicación.";
+}
+for (const n of Object.keys(NET)) document.getElementById("pick-"+n).onclick=()=>comparar(n);
+
 async function load() {
   document.getElementById("upd").textContent = "Cargando…";
   try {
     const bust = "?t=" + Date.now();
-    const [d, h] = await Promise.all([
+    const [d, h, c] = await Promise.all([
       fetch(RAW + "ultimo.json" + bust).then(r => r.json()),
       fetch(RAW + "historial.json" + bust).then(r => r.ok ? r.json() : []).catch(() => []),
+      fetch(RAW + "corte48.json" + bust).then(r => r.ok ? r.json() : {}).catch(() => ({})),
     ]);
     ROWS = normalize(d);
+    cortes = c || {};
+    fecha48 = Date.parse(d.generado.replace(" UTC","Z").replace(" ","T"));
+    comparar(red48);
     document.getElementById("upd").textContent = `Actualizado ${rel(d.generado)}`;
     kpis(d, ROWS); renderTop(ROWS); renderHistory(h);
     document.getElementById("tabs").innerHTML = Object.entries(NET).map(([n, v]) =>

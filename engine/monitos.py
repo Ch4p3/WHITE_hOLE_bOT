@@ -21,7 +21,8 @@ from PIL import Image, ImageDraw, ImageFilter
 SS = 2                       # supermuestreo para bordes suaves
 VARIANTES = ("plancha_pierna", "plancha_lateral", "lateral_pierna", "perro_pajaro",
              "sentadilla_unilateral", "peso_muerto_unilateral", "puente_unilateral", "abdominal_mcgill")
-LADO = ("flexion", "abdominal", "sentadilla", "puente", "caminar", "plancha", "escalon", "zancada") + VARIANTES
+APOYOS = ("flexion_pared", "plancha_rodillas")
+LADO = ("flexion", "abdominal", "sentadilla", "puente", "caminar", "plancha", "escalon", "zancada") + VARIANTES + APOYOS
 BOX = ((255, 176, 72), (214, 132, 40))   # cajón del step-up (cara, sombra)
 HAIR = (78, 50, 44)
 SKINS = {"monito": ((88, 166, 255), (58, 120, 205), (34, 48, 92)),
@@ -134,6 +135,23 @@ def pose(kind, t, p):
     if kind in LADO:
         P["vista"] = "lado"
     per = float(p.get("ritmo", 1.15))
+    if kind == "flexion_pared":
+        k = _osc(t, per)
+        pie = (-161, -25)
+        a = math.radians(10 + 10*k)
+        eje = (math.sin(a), -math.cos(a))
+        S = _add(pie, eje, 500)
+        mano = (123, -498)
+        E = _ik(S, mano, 107, 104, 1)
+        return dict(vista="lado", S=S, hip=_add(pie,eje,300), head=_add(S,eje,110),
+                    knee=_add(pie,eje,150), foot=pie, knee2=_add(_add(pie,eje,150),(18,-4)),
+                    foot2=_add(pie,(18,-4)), E=E, hand=mano, E2=_add(E,(12,-9)),
+                    hand2=_add(mano,(0,-16)), cara_dx=(24,0), baja=k, reps=t/per)
+    if kind == "plancha_rodillas":
+        S, rodilla = (147,-154), (-198,-32)
+        return dict(vista="lado", S=S, hip=_lerp(S,rodilla,.56), head=(254,-180),
+                    knee=rodilla, foot=(-342,-27), knee2=(-182,-35), foot2=(-323,-31),
+                    E=(147,-25), hand=(257,-25), E2=(170,-27), hand2=(284,-27), cara_dx=(16,20))
     if kind in VARIANTES:
         return _variante(kind, t, per)
 
@@ -147,6 +165,8 @@ def pose(kind, t, p):
         d = (math.sin(th), -math.cos(th))
         S = _add(hip, d, 205)
         hand = _add(S, (math.cos(math.radians(8 - 20 * k)), math.sin(math.radians(8 - 20 * k))), 180)
+        if p.get("silla"):
+            hand = _add(hand, (0, 60*k))
         P.update(S=S, hip=hip, knee=knee, foot=A, hand=hand, E=_add(_lerp(S, hand, 0.5), (0, 8)),
                  head=_add(_add(S, d, 80), (14, 0)), cara_dx=(30, 0), baja=k, reps=t / per)
         return P
@@ -418,7 +438,7 @@ def _draw_front(pen, P, kind, cara, t):
 def _draw_variante(pen, P, kind, cara, t):
     hip, S = P["hip"], P["S"]
     lateral = kind in ("plancha_lateral", "lateral_pierna")
-    atras = kind in ("perro_pajaro", "plancha_pierna") or lateral
+    atras = kind in ("perro_pajaro", "plancha_pierna", "plancha_rodillas") or lateral
     _limb(pen, [P.get("S2", S), P["E2"], P["hand2"]], 39, FAR)
     for suf, color in (("2", FAR), ("", BODY)):
         pie = P["foot" + suf]
@@ -439,7 +459,10 @@ def _draw_variante(pen, P, kind, cara, t):
 
 
 def _draw_side(pen, P, kind, cara, t):
-    if kind in VARIANTES:
+    if kind == "flexion_pared":
+        pen.seg((163,-712),(163,-18),36,(75,109,169))
+        pen.seg((148,-709),(148,-4),6,(117,175,242))
+    if kind in VARIANTES + APOYOS:
         return _draw_variante(pen, P, kind, cara, t)
     if kind == "flexion":
         # brazo del fondo
@@ -623,6 +646,11 @@ def v_monito(img, d, t, sc, p, M):
         d.rounded_rectangle([xw - 34, top + gy - 690 * s, xw, top + gy], 6, fill=(40, 52, 88), outline=(70, 90, 140), width=3)
     pen = _Pen(cx, gy, s)
     pen.chica = p.get("personaje") == "monita"
+    if p.get("silla") and kind == "sentadilla":
+        for x in (-251,-68):
+            pen.seg((x,-86),(x,-12),22,(98,125,176))
+        pen.seg((-251,-90),(-251,-321),28,(98,125,176))
+        pen.seg((-257,-81),(-58,-81),34,(123,173,238))
     if p.get("colchoneta"):
         _mat(pen, P)
     (_draw_side if P["vista"] == "lado" else _draw_front)(pen, P, kind, cara, t)

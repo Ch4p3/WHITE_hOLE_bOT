@@ -1,6 +1,78 @@
 {
- "generado": "2026-12-16 11:55 UTC",
+ "generado": "2026-12-16 21:23 UTC",
  "facebook": [
+  {
+   "id": "2988345158213373",
+   "tipo": "video_reels",
+   "fecha": "2026-12-16T21:15:49+0000",
+   "duracion": 29.966,
+   "texto": "¿Pesas ligeras o pesadas para crecer músculo? 🏋️",
+   "link": "/reel/2988345158213373/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "29431658296493266",
+   "tipo": "video_reels",
+   "fecha": "2026-12-16T18:21:27+0000",
+   "duracion": 43.7,
+   "texto": "El barco que le cambió las rutas al Imperio otomano ⛵ (Cómo cayó el Imperio otomano 3/7)",
+   "link": "/reel/29431658296493266/",
+   "metricas": {
+    "post_video_avg_time_watched": 6486,
+    "post_video_view_time": 1297256,
+    "blue_reels_play_count": 201,
+    "fb_reels_total_plays": 221,
+    "fb_reels_replay_count": 20,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1539973754850224",
+   "tipo": "video_reels",
+   "fecha": "2026-12-16T15:14:37+0000",
+   "duracion": 30.433,
+   "texto": "Una sola noche sin dormir y tu músculo construye 18 % menos 😴",
+   "link": "/reel/1539973754850224/",
+   "metricas": {
+    "post_video_avg_time_watched": 4868,
+    "post_video_view_time": 1144098,
+    "blue_reels_play_count": 235,
+    "fb_reels_total_plays": 261,
+    "fb_reels_replay_count": 26,
+    "post_video_followers": 0
+   },
+   "likes": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "2478410512898116",
+   "tipo": "video_reels",
+   "fecha": "2026-12-16T12:27:42+0000",
+   "duracion": 28.633,
+   "texto": "Mil pasos cada uno. ¿Quién llega más lejos?",
+   "link": "/reel/2478410512898116/",
+   "metricas": {
+    "post_video_avg_time_watched": 6566,
+    "post_video_view_time": 1628449,
+    "blue_reels_play_count": 249,
+    "fb_reels_total_plays": 279,
+    "fb_reels_replay_count": 30,
+    "post_video_followers": 1
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1733033621723018",
    "tipo": "video_reels",
@@ -9,10 +81,10 @@
    "texto": "Un mapa de 3,7 millones de células podría explicar por qué vuelven el eccema y la psoriasis 🔬",
    "link": "/reel/1733033621723018/",
    "metricas": {
-    "post_video_avg_time_watched": 3232,
-    "post_video_view_time": 688569,
-    "blue_reels_play_count": 213,
-    "fb_reels_total_plays": 222,
+    "post_video_avg_time_watched": 3226,
+    "post_video_view_time": 690455,
+    "blue_reels_play_count": 214,
+    "fb_reels_total_plays": 223,
     "fb_reels_replay_count": 9,
     "post_video_followers": 0
    },
@@ -45,10 +117,10 @@
    "texto": "La moneda otomana perdió 44 % de su plata en un año 🪙 (Cómo cayó el Imperio otomano 2/7)",
    "link": "/reel/1987558645957407/",
    "metricas": {
-    "post_video_avg_time_watched": 9005,
-    "post_video_view_time": 2008204,
-    "blue_reels_play_count": 223,
-    "fb_reels_total_plays": 250,
+    "post_video_avg_time_watched": 8938,
+    "post_video_view_time": 2011061,
+    "blue_reels_play_count": 225,
+    "fb_reels_total_plays": 252,
     "fb_reels_replay_count": 27,
     "post_video_followers": 2
    },
@@ -63,10 +135,10 @@
    "texto": "¿Te levantas del piso sin manos? La prueba que predice cuánto vives 🪑",
    "link": "/reel/1729189508541218/",
    "metricas": {
-    "post_video_avg_time_watched": 1243,
-    "post_video_view_time": 1243,
-    "blue_reels_play_count": 1,
-    "fb_reels_total_plays": 1,
+    "post_video_avg_time_watched": 637,
+    "post_video_view_time": 1275,
+    "blue_reels_play_count": 2,
+    "fb_reels_total_plays": 2,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -81,10 +153,10 @@
    "texto": "Tu chatbot de IA nunca ha leído ni una palabra de lo que escribes 🔢",
    "link": "/reel/1169585129269704/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 1864,
+    "post_video_view_time": 1864,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -117,10 +189,10 @@
    "texto": "El glúteo que casi nadie entrena 🍑 (y 3 ejercicios para él)",
    "link": "/reel/1095571523504083/",
    "metricas": {
-    "post_video_avg_time_watched": 5153,
-    "post_video_view_time": 1200764,
-    "blue_reels_play_count": 233,
-    "fb_reels_total_plays": 265,
+    "post_video_avg_time_watched": 5151,
+    "post_video_view_time": 1205522,
+    "blue_reels_play_count": 234,
+    "fb_reels_total_plays": 266,
     "fb_reels_replay_count": 32,
     "post_video_followers": 0
    },
@@ -135,10 +207,10 @@
    "texto": "Tenía 21 años y conquistó la ciudad más rica del mundo ⚔️ (Cómo cayó el Imperio otomano 1/7)",
    "link": "/reel/1654070296471735/",
    "metricas": {
-    "post_video_avg_time_watched": 8218,
-    "post_video_view_time": 2934047,
-    "blue_reels_play_count": 357,
-    "fb_reels_total_plays": 395,
+    "post_video_avg_time_watched": 8196,
+    "post_video_view_time": 2934420,
+    "blue_reels_play_count": 358,
+    "fb_reels_total_plays": 396,
     "fb_reels_replay_count": 38,
     "post_video_followers": 0
    },
@@ -153,10 +225,10 @@
    "texto": "¿Aguantas 10 segundos en un pie? Un estudio lo ligó a 84 % más riesgo 🦩",
    "link": "/reel/1699743248269953/",
    "metricas": {
-    "post_video_avg_time_watched": 7353,
-    "post_video_view_time": 1470688,
-    "blue_reels_play_count": 200,
-    "fb_reels_total_plays": 218,
+    "post_video_avg_time_watched": 7319,
+    "post_video_view_time": 1471141,
+    "blue_reels_play_count": 201,
+    "fb_reels_total_plays": 219,
     "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
@@ -189,10 +261,10 @@
    "texto": "¿Se repite 2018? La Fed y la bolsa, punto por punto 📉",
    "link": "/reel/1538321618219158/",
    "metricas": {
-    "post_video_avg_time_watched": 8884,
-    "post_video_view_time": 1723604,
-    "blue_reels_play_count": 194,
-    "fb_reels_total_plays": 208,
+    "post_video_avg_time_watched": 8843,
+    "post_video_view_time": 1724388,
+    "blue_reels_play_count": 195,
+    "fb_reels_total_plays": 209,
     "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
@@ -603,10 +675,10 @@
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
    "metricas": {
-    "post_video_avg_time_watched": 3681,
-    "post_video_view_time": 957251,
-    "blue_reels_play_count": 260,
-    "fb_reels_total_plays": 293,
+    "post_video_avg_time_watched": 3668,
+    "post_video_view_time": 957437,
+    "blue_reels_play_count": 261,
+    "fb_reels_total_plays": 294,
     "fb_reels_replay_count": 33,
     "post_video_followers": 0
    },
@@ -621,10 +693,10 @@
    "texto": "¿Qué pasa si haces 1 minuto de plancha al día? ⏱️",
    "link": "/reel/1820393779243865/",
    "metricas": {
-    "post_video_avg_time_watched": 7189,
-    "post_video_view_time": 1941152,
-    "blue_reels_play_count": 270,
-    "fb_reels_total_plays": 299,
+    "post_video_avg_time_watched": 7288,
+    "post_video_view_time": 1975069,
+    "blue_reels_play_count": 271,
+    "fb_reels_total_plays": 300,
     "fb_reels_replay_count": 29,
     "post_video_followers": 0
    },
@@ -801,10 +873,10 @@
    "texto": "¿Te bajaron el voltaje? Esto pasa con tu factura ⚡ (parte 1)",
    "link": "/reel/3300403277015921/",
    "metricas": {
-    "post_video_avg_time_watched": 5302,
-    "post_video_view_time": 1166471,
-    "blue_reels_play_count": 220,
-    "fb_reels_total_plays": 249,
+    "post_video_avg_time_watched": 5279,
+    "post_video_view_time": 1166840,
+    "blue_reels_play_count": 221,
+    "fb_reels_total_plays": 250,
     "fb_reels_replay_count": 29,
     "post_video_followers": 0
    },
@@ -819,14 +891,14 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4226,
-    "post_video_view_time": 1014416,
-    "blue_reels_play_count": 240,
-    "fb_reels_total_plays": 261,
+    "post_video_avg_time_watched": 4322,
+    "post_video_view_time": 1041665,
+    "blue_reels_play_count": 241,
+    "fb_reels_total_plays": 262,
     "fb_reels_replay_count": 21,
     "post_video_followers": 1
    },
-   "likes": 3,
+   "likes": 4,
    "comentarios": 0
   },
   {
@@ -1728,81 +1800,94 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "1329851475933666",
-   "tipo": "video_reels",
-   "fecha": "2026-11-27T00:11:57+0000",
-   "duracion": 86.9,
-   "texto": "Nvidia onda por onda, PARTE 1: ¿la caída respetó a Elliott? 📉",
-   "link": "/reel/1329851475933666/",
-   "metricas": {
-    "post_video_avg_time_watched": 11067,
-    "post_video_view_time": 14885902,
-    "blue_reels_play_count": 1345,
-    "fb_reels_total_plays": 1460,
-    "fb_reels_replay_count": 115,
-    "post_video_followers": 1
-   },
-   "likes": 13,
-   "comentarios": 0
-  },
-  {
-   "id": "1016616884179032",
-   "tipo": "video_reels",
-   "fecha": "2026-11-26T21:14:50+0000",
-   "duracion": 50.8,
-   "texto": "Ondas de Elliott explicadas en 60 segundos 📈 (5 + 3)",
-   "link": "/reel/1016616884179032/",
-   "metricas": {
-    "post_video_avg_time_watched": 21017,
-    "post_video_view_time": 189161,
-    "blue_reels_play_count": 9,
-    "fb_reels_total_plays": 12,
-    "fb_reels_replay_count": 3,
-    "post_video_followers": 0
-   },
-   "likes": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "4690582504555771",
-   "tipo": "video_reels",
-   "fecha": "2026-11-26T18:20:09+0000",
-   "duracion": 51.4,
-   "texto": "Rutina de abdomen en casa (y la verdad sobre la barriga) 🔥",
-   "link": "/reel/4690582504555771/",
-   "metricas": {
-    "post_video_avg_time_watched": 4774,
-    "post_video_view_time": 1613776,
-    "blue_reels_play_count": 338,
-    "fb_reels_total_plays": 360,
-    "fb_reels_replay_count": 22,
-    "post_video_followers": 0
-   },
-   "likes": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "994768083711041",
-   "tipo": "video_reels",
-   "fecha": "2026-11-26T15:15:05+0000",
-   "duracion": 42,
-   "texto": "Rutina de glúteos PARTE 2: cuando la primera ya es fácil 🍑🔥",
-   "link": "/reel/994768083711041/",
-   "metricas": {
-    "post_video_avg_time_watched": 4097,
-    "post_video_view_time": 938257,
-    "blue_reels_play_count": 229,
-    "fb_reels_total_plays": 249,
-    "fb_reels_replay_count": 20,
-    "post_video_followers": 0
-   },
-   "likes": 6,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18109663784525747",
+   "fecha": "2026-12-16T21:17:25+0000",
+   "tipo": "REELS",
+   "texto": "¿Pesas ligeras o pesadas para crecer músculo? 🏋️\n\nSchoenfeld et al., Journal of Strength and Conditioning Research 2017: revisión de 21 estu",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhBjITcAK6b/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "17915716659580597",
+   "fecha": "2026-12-16T18:23:29+0000",
+   "tipo": "REELS",
+   "texto": "El barco que le cambió las rutas al Imperio otomano ⛵ (Cómo cayó el Imperio otomano 3/7)\n\nCómo cayó el Imperio otomano, capítulo 3 de 7: Las",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhBPNQvtsUH/",
+   "metricas": {
+    "views": 4,
+    "reach": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1052
+   }
+  },
+  {
+   "id": "17959758660343498",
+   "fecha": "2026-12-16T15:15:30+0000",
+   "tipo": "REELS",
+   "texto": "Una sola noche sin dormir y tu músculo construye 18 % menos 😴\n\nLamon et al., Physiological Reports 2021: 13 adultos jóvenes y sanos pasaron ",
+   "likes": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhA5ueYv-hm/",
+   "metricas": {
+    "views": 124,
+    "reach": 114,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6257
+   }
+  },
+  {
+   "id": "18014504495778676",
+   "fecha": "2026-12-16T12:28:44+0000",
+   "tipo": "REELS",
+   "texto": "Mil pasos cada uno. ¿Quién llega más lejos?\n\nDos pasos de distinta longitud cambian la distancia. Ejemplo con valores supuestos.\n\n#Movimient",
+   "likes": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhAmoqailmy/",
+   "metricas": {
+    "views": 221,
+    "reach": 180,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 12604
+   }
+  },
+  {
+   "id": "18122208491616284",
+   "fecha": "2026-12-16T12:27:03+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + MACD 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, n",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhAmZw6TTW-/",
+   "metricas": {
+    "views": 11,
+    "reach": 10,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 9159
+   }
+  },
   {
    "id": "17923160184535753",
    "fecha": "2026-12-16T00:12:27+0000",
@@ -1846,12 +1931,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg-qH2qhVcB/",
    "metricas": {
-    "views": 21,
-    "reach": 17,
+    "views": 30,
+    "reach": 27,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9868
+    "ig_reels_avg_watch_time": 9802
    }
   },
   {
@@ -1863,12 +1948,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg-VEqOOl3O/",
    "metricas": {
-    "views": 130,
-    "reach": 115,
+    "views": 131,
+    "reach": 116,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6819
+    "ig_reels_avg_watch_time": 7061
    }
   },
   {
@@ -1880,12 +1965,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg-B4EDpCGI/",
    "metricas": {
-    "views": 8,
-    "reach": 8,
+    "views": 11,
+    "reach": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9115
+    "ig_reels_avg_watch_time": 8299
    }
   },
   {
@@ -1897,12 +1982,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg-BpbEBD5w/",
    "metricas": {
-    "views": 60,
-    "reach": 52,
+    "views": 66,
+    "reach": 57,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 13931
+    "ig_reels_avg_watch_time": 14868
    }
   },
   {
@@ -1931,12 +2016,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
-    "views": 448,
-    "reach": 386,
+    "views": 450,
+    "reach": 389,
     "saved": 11,
     "shares": 5,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 13512
+    "ig_reels_avg_watch_time": 13473
    }
   },
   {
@@ -2424,12 +2509,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgu4FIzOl-g/",
    "metricas": {
-    "views": 1251,
-    "reach": 1141,
+    "views": 1252,
+    "reach": 1142,
     "saved": 20,
     "shares": 17,
     "total_interactions": 77,
-    "ig_reels_avg_watch_time": 5226
+    "ig_reels_avg_watch_time": 5230
    }
   },
   {
@@ -2934,12 +3019,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dghs4UzBCHa/",
    "metricas": {
-    "views": 184,
+    "views": 185,
     "reach": 163,
     "saved": 2,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 12282
+    "ig_reels_avg_watch_time": 12252
    }
   },
   {
@@ -3417,101 +3502,46 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 3473
    }
-  },
-  {
-   "id": "18125601296069278",
-   "fecha": "2026-11-28T21:17:48+0000",
-   "tipo": "REELS",
-   "texto": "Google por dentro (1/3): ¿de dónde sale su plata? 💵\n\nLas 7 magníficas por dentro · Google, parte 1 de 3: de dónde sale la plata. Datos del i",
-   "likes": 2,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgTM17xN5vU/",
-   "metricas": {
-    "views": 110,
-    "reach": 107,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 8438
-   }
-  },
-  {
-   "id": "17982610743160256",
-   "fecha": "2026-11-28T18:21:51+0000",
-   "tipo": "REELS",
-   "texto": "¿Sentadilla o puente de glúteo: cuál da más cola? 🍑\n\nUn estudio de 2023 midió el glúteo con resonancia magnética después de 9 semanas de ent",
-   "likes": 1,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgS4vXjob66/",
-   "metricas": {
-    "views": 119,
-    "reach": 110,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6598
-   }
-  },
-  {
-   "id": "17919444531510345",
-   "fecha": "2026-11-28T15:16:54+0000",
-   "tipo": "REELS",
-   "texto": "¿Qué pasa si caminas 30 minutos al día? 🚶\n\nLo que le pasa a tu corazón, a tu cabeza y a tu peso cuando caminas media hora al día. ¿Cuántos p",
-   "likes": 2,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgSjisqzRlK/",
-   "metricas": {
-    "views": 240,
-    "reach": 217,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 8111
-   }
-  },
-  {
-   "id": "18133535419870624",
-   "fecha": "2026-11-28T12:28:34+0000",
-   "tipo": "REELS",
-   "texto": "Las 7 magníficas: ¿cuál está más barata hoy? (Nvidia, Apple, Google…) 📊\n\nComparamos a las 7 gigantes con datos reales de Yahoo Finance (cier",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgSQO2ahm57/",
-   "metricas": {
-    "views": 17,
-    "reach": 13,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 26341
-   }
-  },
-  {
-   "id": "18165111166550506",
-   "fecha": "2026-11-28T00:16:02+0000",
-   "tipo": "REELS",
-   "texto": "Tencent hizo la IA hasta 4 veces más rápida 🚀 (y lo regaló)\n\nDFly2: un modelo pequeño escribe el borrador y el grande lo revisa de un vistaz",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgQ8cUDvcxJ/",
-   "metricas": {
-    "views": 134,
-    "reach": 116,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 11183
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "iVn_0lNRicA",
+   "titulo": "Sit all day? This break cut blood sugar spikes by ~60% 🪑 #shorts",
+   "fecha": "2026-12-16T21:19:29Z",
+   "duracion": "PT29S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "Sxr-2s5b500",
+   "titulo": "The voyage that rerouted the Ottoman Empire's money ⛵ (How the Ottoman Empire Fell 3/7) #shorts",
+   "fecha": "2026-12-16T18:20:59Z",
+   "duracion": "PT44S",
+   "estado": "public",
+   "vistas": 2,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "Qaia3ZImirI",
+   "titulo": "The cheapest fix for back pain: walking 🚶 #shorts",
+   "fecha": "2026-12-16T12:24:45Z",
+   "duracion": "PT34S",
+   "estado": "public",
+   "vistas": 8,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "Rep5yBJqwJ8",
    "titulo": "A map of 3.7 million skin cells may explain why eczema comes back 🔬 #shorts",
    "fecha": "2026-12-16T00:11:08Z",
    "duracion": "PT46S",
    "estado": "public",
-   "vistas": 2,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,7 +3551,7 @@
    "fecha": "2026-12-15T21:20:02Z",
    "duracion": "PT32S",
    "estado": "public",
-   "vistas": 29,
+   "vistas": 25,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3581,7 @@
    "fecha": "2026-12-15T00:11:23Z",
    "duracion": "PT43S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -3561,7 +3591,7 @@
    "fecha": "2026-12-14T21:19:08Z",
    "duracion": "PT22S",
    "estado": "public",
-   "vistas": 394,
+   "vistas": 389,
    "likes": 5,
    "comentarios": 0
   },
@@ -3581,8 +3611,8 @@
    "fecha": "2026-12-14T12:24:40Z",
    "duracion": "PT24S",
    "estado": "public",
-   "vistas": 552,
-   "likes": 6,
+   "vistas": 560,
+   "likes": 7,
    "comentarios": 0
   },
   {
@@ -3611,7 +3641,7 @@
    "fecha": "2026-12-13T18:19:21Z",
    "duracion": "PT30S",
    "estado": "public",
-   "vistas": 45,
+   "vistas": 46,
    "likes": 0,
    "comentarios": 0
   },
@@ -3761,7 +3791,7 @@
    "fecha": "2026-12-09T12:25:56Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 1029,
+   "vistas": 1030,
    "likes": 19,
    "comentarios": 2
   },
@@ -4151,7 +4181,7 @@
    "fecha": "2026-11-28T00:12:59Z",
    "duracion": "PT50S",
    "estado": "public",
-   "vistas": 1052,
+   "vistas": 1053,
    "likes": 17,
    "comentarios": 1
   },
@@ -4201,7 +4231,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1014,
+   "vistas": 1016,
    "likes": 17,
    "comentarios": 0
   },
@@ -4414,12 +4444,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 61,
-  "media_count": 127
+  "media_count": 132
  },
  "youtube_canal": {
-  "viewCount": "20855",
+  "viewCount": "21002",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "90"
+  "videoCount": "93"
  }
 }

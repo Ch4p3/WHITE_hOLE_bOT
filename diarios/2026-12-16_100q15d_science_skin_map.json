@@ -1,0 +1,91 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "pilar": "tech",
+ "titulo": "A map of 3.7 million skin cells may explain why eczema comes back 🔬 #shorts",
+ "descripcion": "Wellcome Sanger Institute, December 10, 2026 (Nature Medicine): an atlas of 3.7 million cells from healthy and inflamed skin, from over 100 samples. AI tools found 26 skin 'niches'; two were new, including one with memory T cells by the oil glands. The authors suggest these niches may act as 'memory banks' that explain why eczema and psoriasis return in the same spots. That idea still needs to be tested.",
+ "hashtags": "#science #health #skin #eczema #psoriasis #ai #shorts",
+ "fuentes": [
+  "https://www.sanger.ac.uk/news_item/new-skin-map-could-hold-the-key-to-curative-eczema-and-psoriasis-treatments/",
+  "https://www.nature.com/articles/s41591-026-04738-3"
+ ],
+ "fecha": "2026-12-15",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Why do eczema and psoriasis keep coming back in the exact same spot? A new map of the skin may have the answer.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "science news",
+    "word": "WHY DOES IT RETURN?",
+    "sub": "eczema and psoriasis",
+    "sub_sync": "psoriasis",
+    "sync": "back",
+    "color": "warm",
+    "size": 140
+   }
+  },
+  {
+   "texto": "Scientists at the Sanger Institute mapped three point seven million cells from healthy and inflamed skin.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "cells mapped",
+    "from": 0,
+    "to": 3.7,
+    "decimals": 1,
+    "suffix": "M",
+    "label": "healthy and inflamed skin",
+    "sync": "three"
+   }
+  },
+  {
+   "texto": "Using AI, they found twenty six niches, tiny neighborhoods of cells. Two had never been seen. One holds immune memory cells next to the oil glands.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "cell neighborhoods",
+    "word": "26 NICHES",
+    "sub": "2 never seen before",
+    "sub_sync": "seen",
+    "sync": "twenty",
+    "color": "blue",
+    "size": 200
+   }
+  },
+  {
+   "texto": "The researchers think these act like memory banks for the disease. That's still a hypothesis. If it holds, treatments could target those cells so flare ups don't return.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "still to be proven",
+    "word": "MEMORY BANKS?",
+    "sub": "a hypothesis, for now",
+    "sub_sync": "hypothesis",
+    "sync": "memory",
+    "color": "warm",
+    "size": 170
+   }
+  },
+  {
+   "texto": "Do you or someone close to you have eczema or psoriasis? Comment yes or no, and follow for more science.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "DOES IT",
+     "AFFECT",
+     "YOU?"
+    ],
+    "syncs": [
+     null,
+     "eczema",
+     "someone"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

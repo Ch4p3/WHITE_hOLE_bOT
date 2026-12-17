@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-16 21:23 UTC",
+ "generado": "2026-12-17 01:55 UTC",
  "facebook": [
+  {
+   "id": "2089158838463748",
+   "tipo": "video_reels",
+   "fecha": "2026-12-17T00:11:34+0000",
+   "duracion": 40.766,
+   "texto": "Apple por dentro (2/3): el negocio que le deja 76,2 % de margen 🍎",
+   "link": "/reel/2089158838463748/",
+   "metricas": {
+    "post_video_avg_time_watched": 4094,
+    "post_video_view_time": 98264,
+    "blue_reels_play_count": 26,
+    "fb_reels_total_plays": 27,
+    "fb_reels_replay_count": 1,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "2988345158213373",
    "tipo": "video_reels",
@@ -9,14 +27,14 @@
    "texto": "¿Pesas ligeras o pesadas para crecer músculo? 🏋️",
    "link": "/reel/2988345158213373/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
+    "post_video_avg_time_watched": 5771,
+    "post_video_view_time": 813768,
+    "blue_reels_play_count": 146,
+    "fb_reels_total_plays": 160,
+    "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
-   "likes": 0,
+   "likes": 2,
    "comentarios": 0
   },
   {
@@ -27,8 +45,8 @@
    "texto": "El barco que le cambió las rutas al Imperio otomano ⛵ (Cómo cayó el Imperio otomano 3/7)",
    "link": "/reel/29431658296493266/",
    "metricas": {
-    "post_video_avg_time_watched": 6486,
-    "post_video_view_time": 1297256,
+    "post_video_avg_time_watched": 6460,
+    "post_video_view_time": 1298463,
     "blue_reels_play_count": 201,
     "fb_reels_total_plays": 221,
     "fb_reels_replay_count": 20,
@@ -45,10 +63,10 @@
    "texto": "Una sola noche sin dormir y tu músculo construye 18 % menos 😴",
    "link": "/reel/1539973754850224/",
    "metricas": {
-    "post_video_avg_time_watched": 4868,
-    "post_video_view_time": 1144098,
-    "blue_reels_play_count": 235,
-    "fb_reels_total_plays": 261,
+    "post_video_avg_time_watched": 4851,
+    "post_video_view_time": 1144838,
+    "blue_reels_play_count": 236,
+    "fb_reels_total_plays": 262,
     "fb_reels_replay_count": 26,
     "post_video_followers": 0
    },
@@ -63,11 +81,11 @@
    "texto": "Mil pasos cada uno. ¿Quién llega más lejos?",
    "link": "/reel/2478410512898116/",
    "metricas": {
-    "post_video_avg_time_watched": 6566,
-    "post_video_view_time": 1628449,
-    "blue_reels_play_count": 249,
-    "fb_reels_total_plays": 279,
-    "fb_reels_replay_count": 30,
+    "post_video_avg_time_watched": 6455,
+    "post_video_view_time": 1671911,
+    "blue_reels_play_count": 259,
+    "fb_reels_total_plays": 290,
+    "fb_reels_replay_count": 31,
     "post_video_followers": 1
    },
    "likes": 0,
@@ -81,10 +99,10 @@
    "texto": "Un mapa de 3,7 millones de células podría explicar por qué vuelven el eccema y la psoriasis 🔬",
    "link": "/reel/1733033621723018/",
    "metricas": {
-    "post_video_avg_time_watched": 3226,
-    "post_video_view_time": 690455,
-    "blue_reels_play_count": 214,
-    "fb_reels_total_plays": 223,
+    "post_video_avg_time_watched": 3279,
+    "post_video_view_time": 727953,
+    "blue_reels_play_count": 222,
+    "fb_reels_total_plays": 231,
     "fb_reels_replay_count": 9,
     "post_video_followers": 0
    },
@@ -189,11 +207,11 @@
    "texto": "El glúteo que casi nadie entrena 🍑 (y 3 ejercicios para él)",
    "link": "/reel/1095571523504083/",
    "metricas": {
-    "post_video_avg_time_watched": 5151,
-    "post_video_view_time": 1205522,
-    "blue_reels_play_count": 234,
-    "fb_reels_total_plays": 266,
-    "fb_reels_replay_count": 32,
+    "post_video_avg_time_watched": 5112,
+    "post_video_view_time": 1206493,
+    "blue_reels_play_count": 236,
+    "fb_reels_total_plays": 269,
+    "fb_reels_replay_count": 33,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -387,10 +405,10 @@
    "texto": "1628: el año en que el dinero de España perdió la mitad 🪙 (Cómo quebró España 5/6)",
    "link": "/reel/29242133332075540/",
    "metricas": {
-    "post_video_avg_time_watched": 4975,
-    "post_video_view_time": 1089713,
-    "blue_reels_play_count": 219,
-    "fb_reels_total_plays": 229,
+    "post_video_avg_time_watched": 4958,
+    "post_video_view_time": 1095934,
+    "blue_reels_play_count": 221,
+    "fb_reels_total_plays": 231,
     "fb_reels_replay_count": 10,
     "post_video_followers": 0
    },
@@ -873,10 +891,10 @@
    "texto": "¿Te bajaron el voltaje? Esto pasa con tu factura ⚡ (parte 1)",
    "link": "/reel/3300403277015921/",
    "metricas": {
-    "post_video_avg_time_watched": 5279,
-    "post_video_view_time": 1166840,
-    "blue_reels_play_count": 221,
-    "fb_reels_total_plays": 250,
+    "post_video_avg_time_watched": 5258,
+    "post_video_view_time": 1167479,
+    "blue_reels_play_count": 222,
+    "fb_reels_total_plays": 251,
     "fb_reels_replay_count": 29,
     "post_video_followers": 0
    },
@@ -891,11 +909,11 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4322,
-    "post_video_view_time": 1041665,
-    "blue_reels_play_count": 241,
-    "fb_reels_total_plays": 262,
-    "fb_reels_replay_count": 21,
+    "post_video_avg_time_watched": 4591,
+    "post_video_view_time": 1129543,
+    "blue_reels_play_count": 246,
+    "fb_reels_total_plays": 269,
+    "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
    "likes": 4,
@@ -1071,10 +1089,10 @@
    "texto": "Google por dentro (3/3): ¿va ganando la IA? ¿Está cara su acción? 🏆",
    "link": "/reel/1832090964568903/",
    "metricas": {
-    "post_video_avg_time_watched": 5612,
-    "post_video_view_time": 1212347,
-    "blue_reels_play_count": 216,
-    "fb_reels_total_plays": 228,
+    "post_video_avg_time_watched": 5607,
+    "post_video_view_time": 1216932,
+    "blue_reels_play_count": 217,
+    "fb_reels_total_plays": 229,
     "fb_reels_replay_count": 12,
     "post_video_followers": 1
    },
@@ -1595,8 +1613,8 @@
    "metricas": {
     "post_video_avg_time_watched": 15089,
     "post_video_view_time": 3123577,
-    "blue_reels_play_count": 207,
-    "fb_reels_total_plays": 209,
+    "blue_reels_play_count": 208,
+    "fb_reels_total_plays": 210,
     "fb_reels_replay_count": 2,
     "post_video_followers": 0
    },
@@ -1755,10 +1773,10 @@
    "texto": "¿Quieres pararte de manos? Empieza con esta flexión 🤸 (parte 1)",
    "link": "/reel/1662371042032903/",
    "metricas": {
-    "post_video_avg_time_watched": 8849,
-    "post_video_view_time": 16026922,
-    "blue_reels_play_count": 1811,
-    "fb_reels_total_plays": 1984,
+    "post_video_avg_time_watched": 8841,
+    "post_video_view_time": 16028830,
+    "blue_reels_play_count": 1814,
+    "fb_reels_total_plays": 1987,
     "fb_reels_replay_count": 173,
     "post_video_followers": 3
    },
@@ -1782,35 +1800,17 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "1131734616524404",
-   "tipo": "video_reels",
-   "fecha": "2026-11-27T12:25:19+0000",
-   "duracion": 86.866,
-   "texto": "Nvidia PARTE 2: ¿hasta dónde subiría si se cumple Elliott? 🎯",
-   "link": "/reel/1131734616524404/",
-   "metricas": {
-    "post_video_avg_time_watched": 10058,
-    "post_video_view_time": 150876,
-    "blue_reels_play_count": 15,
-    "fb_reels_total_plays": 15,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
   }
  ],
  "instagram": [
   {
-   "id": "18109663784525747",
-   "fecha": "2026-12-16T21:17:25+0000",
+   "id": "18383909239213388",
+   "fecha": "2026-12-17T00:12:30+0000",
    "tipo": "REELS",
-   "texto": "¿Pesas ligeras o pesadas para crecer músculo? 🏋️\n\nSchoenfeld et al., Journal of Strength and Conditioning Research 2017: revisión de 21 estu",
+   "texto": "Apple por dentro (2/3): el negocio que le deja 76,2 % de margen 🍎\n\nLas 7 magníficas por dentro · Apple, parte 2 de 3: los servicios. Año fis",
    "likes": 0,
    "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DhBjITcAK6b/",
+   "link": "https://www.instagram.com/reel/DhB3LYuTKFX/",
    "metricas": {
     "views": 0,
     "reach": 0,
@@ -1818,6 +1818,23 @@
     "shares": 0,
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18109663784525747",
+   "fecha": "2026-12-16T21:17:25+0000",
+   "tipo": "REELS",
+   "texto": "¿Pesas ligeras o pesadas para crecer músculo? 🏋️\n\nSchoenfeld et al., Journal of Strength and Conditioning Research 2017: revisión de 21 estu",
+   "likes": 1,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhBjITcAK6b/",
+   "metricas": {
+    "views": 115,
+    "reach": 103,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 8413
    }
   },
   {
@@ -1829,12 +1846,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhBPNQvtsUH/",
    "metricas": {
-    "views": 4,
-    "reach": 3,
+    "views": 18,
+    "reach": 10,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1052
+    "ig_reels_avg_watch_time": 37232
    }
   },
   {
@@ -1846,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhA5ueYv-hm/",
    "metricas": {
-    "views": 124,
-    "reach": 114,
+    "views": 125,
+    "reach": 115,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6257
+    "ig_reels_avg_watch_time": 6218
    }
   },
   {
@@ -1880,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhAmZw6TTW-/",
    "metricas": {
-    "views": 11,
-    "reach": 10,
+    "views": 14,
+    "reach": 13,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9159
+    "ig_reels_avg_watch_time": 7289
    }
   },
   {
@@ -1966,11 +1983,11 @@
    "link": "https://www.instagram.com/reel/Dg-B4EDpCGI/",
    "metricas": {
     "views": 11,
-    "reach": 9,
+    "reach": 10,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8299
+    "ig_reels_avg_watch_time": 7856
    }
   },
   {
@@ -3485,33 +3502,26 @@
     "total_interactions": 54,
     "ig_reels_avg_watch_time": 13109
    }
-  },
-  {
-   "id": "18115907573462667",
-   "fecha": "2026-11-29T00:13:34+0000",
-   "tipo": "REELS",
-   "texto": "Medicinas que tomaste hace años todavía cambian tu intestino 🦠\n\nEstudio con 2.509 personas del Biobanco de Estonia: muchos medicamentos deja",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgTg_gcBVxY/",
-   "metricas": {
-    "views": 5,
-    "reach": 5,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3473
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "Scjhc4WhUPE",
+   "titulo": "Inside Apple (2/3): the business with a 76.2% margin 🍎 #shorts",
+   "fecha": "2026-12-17T00:11:07Z",
+   "duracion": "PT40S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "iVn_0lNRicA",
    "titulo": "Sit all day? This break cut blood sugar spikes by ~60% 🪑 #shorts",
    "fecha": "2026-12-16T21:19:29Z",
    "duracion": "PT29S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 16,
    "likes": 0,
    "comentarios": 0
   },
@@ -3531,7 +3541,7 @@
    "fecha": "2026-12-16T12:24:45Z",
    "duracion": "PT34S",
    "estado": "public",
-   "vistas": 8,
+   "vistas": 9,
    "likes": 0,
    "comentarios": 0
   },
@@ -3611,7 +3621,7 @@
    "fecha": "2026-12-14T12:24:40Z",
    "duracion": "PT24S",
    "estado": "public",
-   "vistas": 560,
+   "vistas": 563,
    "likes": 7,
    "comentarios": 0
   },
@@ -3631,7 +3641,7 @@
    "fecha": "2026-12-13T21:17:40Z",
    "duracion": "PT23S",
    "estado": "public",
-   "vistas": 1021,
+   "vistas": 1033,
    "likes": 24,
    "comentarios": 0
   },
@@ -3791,7 +3801,7 @@
    "fecha": "2026-12-09T12:25:56Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 1030,
+   "vistas": 1031,
    "likes": 19,
    "comentarios": 2
   },
@@ -4231,7 +4241,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1016,
+   "vistas": 1019,
    "likes": 17,
    "comentarios": 0
   },
@@ -4271,7 +4281,7 @@
    "fecha": "2026-11-26T14:50:21Z",
    "duracion": "PT47S",
    "estado": "public",
-   "vistas": 1064,
+   "vistas": 1065,
    "likes": 18,
    "comentarios": 0
   },
@@ -4444,12 +4454,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 61,
-  "media_count": 132
+  "media_count": 133
  },
  "youtube_canal": {
   "viewCount": "21002",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "93"
+  "videoCount": "94"
  }
 }

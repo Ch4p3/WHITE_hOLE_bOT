@@ -1,0 +1,103 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "pilar": "cuerpo",
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "What if",
+ "titulo": "You blink half as much at screens: the 20-20-20 rule 👀 #shorts",
+ "fuentes": [
+  "https://aao.org/newsroom/news-releases/detail/protect-your-eyes-from-too-much-screen-time",
+  "https://www.axios.com/2024/09/05/dry-eye-screens-20-20-20-rule"
+ ],
+ "hashtags": "#eyes #screens #office #health #shorts",
+ "descripcion": "American Academy of Ophthalmology (AAO): we normally blink about 15 times a minute, and at screens that can drop by half, drying the eyes. The AAO recommends the 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds. Formal evidence is limited, but eye doctors endorse it. Blue-light filters were no better than a neutral filter.",
+ "escenas": [
+  {
+   "texto": "Eyes burning by the end of the day? Watch this.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "👀",
+    "texto": "TIRED EYES?",
+    "tsize": 120,
+    "texto_sync": "eyes"
+   }
+  },
+  {
+   "texto": "You normally blink about fifteen times a minute. At a screen, that can drop by half, and your eyes dry out.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "pensando",
+    "titulo": "15 → ~7 BLINKS",
+    "sub": "per minute · AAO",
+    "sub_sync": "fifteen"
+   }
+  },
+  {
+   "texto": "Eye doctors recommend the twenty twenty twenty rule: every twenty minutes, look twenty feet away for twenty seconds.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "20-20-20 RULE",
+    "titulo": "AAO",
+    "items": [
+     {
+      "texto": "Every 20 minutes",
+      "emoji": "⏱️",
+      "sync": "every"
+     },
+     {
+      "texto": "Look 20 feet away",
+      "emoji": "🔭",
+      "sync": "feet"
+     },
+     {
+      "texto": "For 20 seconds",
+      "emoji": "⌛",
+      "sync": "seconds"
+     },
+     {
+      "texto": "And blink",
+      "emoji": "😌",
+      "sync": "seconds"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Evidence is limited, but eye doctors back it. Blue light filters did no better than a regular one.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "parado",
+    "titulo": "BLUE LIGHT: NO",
+    "sub": "the break: yes",
+    "sub_sync": "blue"
+   }
+  },
+  {
+   "texto": "Try it now: look out the window for twenty seconds.",
+   "visual": {
+    "tipo": "emoji",
+    "emoji": "🪟",
+    "texto": "RIGHT NOW",
+    "tsize": 120,
+    "texto_sync": "try",
+    "sub": "20 seconds",
+    "sub_sync": "twenty"
+   }
+  },
+  {
+   "texto": "How many hours a day are you on screens? Comment, and follow for more.",
+   "visual": {
+    "tipo": "monito",
+    "pose": "saludo",
+    "titulo": "HOW MANY HOURS?",
+    "escala": 0.9,
+    "boton": "COMMENT",
+    "boton_sync": "comment"
+   }
+  }
+ ]
+}

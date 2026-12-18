@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-18 05:53 UTC",
+ "generado": "2026-12-18 13:19 UTC",
  "facebook": [
+  {
+   "id": "927553253718702",
+   "tipo": "video_reels",
+   "fecha": "2026-12-18T12:27:22+0000",
+   "duracion": 36.866,
+   "texto": "Tu chatbot de IA no está aprendiendo de ti 🧊",
+   "link": "/reel/927553253718702/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "969706539412137",
    "tipo": "video_reels",
@@ -9,10 +27,10 @@
    "texto": "Dos naves acaban de separarse en Mercurio, a 200 millones de km 🚀",
    "link": "/reel/969706539412137/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 60,
+    "post_video_view_time": 60,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -27,10 +45,10 @@
    "texto": "Rutina de glúteos PARTE 4: los 3 que más los activan 🍑🔥",
    "link": "/reel/1324185600183881/",
    "metricas": {
-    "post_video_avg_time_watched": 5439,
-    "post_video_view_time": 1272944,
-    "blue_reels_play_count": 234,
-    "fb_reels_total_plays": 261,
+    "post_video_avg_time_watched": 5405,
+    "post_video_view_time": 1275607,
+    "blue_reels_play_count": 236,
+    "fb_reels_total_plays": 263,
     "fb_reels_replay_count": 27,
     "post_video_followers": 0
    },
@@ -45,10 +63,10 @@
    "texto": "Los soldados que mataron a su propio sultán 🗡️ (Cómo cayó el Imperio otomano 4/7)",
    "link": "/reel/2083286062371138/",
    "metricas": {
-    "post_video_avg_time_watched": 13206,
-    "post_video_view_time": 3301540,
-    "blue_reels_play_count": 250,
-    "fb_reels_total_plays": 272,
+    "post_video_avg_time_watched": 12999,
+    "post_video_view_time": 3314921,
+    "blue_reels_play_count": 255,
+    "fb_reels_total_plays": 277,
     "fb_reels_replay_count": 22,
     "post_video_followers": 0
    },
@@ -135,10 +153,10 @@
    "texto": "El barco que le cambió las rutas al Imperio otomano ⛵ (Cómo cayó el Imperio otomano 3/7)",
    "link": "/reel/29431658296493266/",
    "metricas": {
-    "post_video_avg_time_watched": 6428,
-    "post_video_view_time": 1298489,
-    "blue_reels_play_count": 202,
-    "fb_reels_total_plays": 222,
+    "post_video_avg_time_watched": 6609,
+    "post_video_view_time": 1341813,
+    "blue_reels_play_count": 203,
+    "fb_reels_total_plays": 223,
     "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
@@ -297,10 +315,10 @@
    "texto": "El glúteo que casi nadie entrena 🍑 (y 3 ejercicios para él)",
    "link": "/reel/1095571523504083/",
    "metricas": {
-    "post_video_avg_time_watched": 5112,
-    "post_video_view_time": 1206493,
-    "blue_reels_play_count": 236,
-    "fb_reels_total_plays": 269,
+    "post_video_avg_time_watched": 5091,
+    "post_video_view_time": 1206699,
+    "blue_reels_play_count": 237,
+    "fb_reels_total_plays": 270,
     "fb_reels_replay_count": 33,
     "post_video_followers": 0
    },
@@ -999,10 +1017,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4515,
-    "post_video_view_time": 1147048,
-    "blue_reels_play_count": 254,
-    "fb_reels_total_plays": 277,
+    "post_video_avg_time_watched": 4498,
+    "post_video_view_time": 1147198,
+    "blue_reels_play_count": 255,
+    "fb_reels_total_plays": 278,
     "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
@@ -1449,10 +1467,10 @@
    "texto": "La moneda de Roma pasó de 98 % de plata a 2 % 🏛️ (Cómo cayó Roma 1/6)",
    "link": "/reel/1146674244952907/",
    "metricas": {
-    "post_video_avg_time_watched": 7005,
-    "post_video_view_time": 1562283,
-    "blue_reels_play_count": 223,
-    "fb_reels_total_plays": 242,
+    "post_video_avg_time_watched": 6975,
+    "post_video_view_time": 1562607,
+    "blue_reels_play_count": 224,
+    "fb_reels_total_plays": 243,
     "fb_reels_replay_count": 19,
     "post_video_followers": 0
    },
@@ -1503,10 +1521,10 @@
    "texto": "Google por dentro (2/3): chips, Nobel, taxis solos y cuántica 🧬",
    "link": "/reel/2334427697480164/",
    "metricas": {
-    "post_video_avg_time_watched": 4500,
-    "post_video_view_time": 441051,
-    "blue_reels_play_count": 98,
-    "fb_reels_total_plays": 99,
+    "post_video_avg_time_watched": 4472,
+    "post_video_view_time": 442824,
+    "blue_reels_play_count": 99,
+    "fb_reels_total_plays": 100,
     "fb_reels_replay_count": 1,
     "post_video_followers": 1
    },
@@ -1782,27 +1800,43 @@
    },
    "likes": 54,
    "comentarios": 1
-  },
-  {
-   "id": "1180950808235829",
-   "tipo": "video_reels",
-   "fecha": "2026-11-28T12:26:06+0000",
-   "duracion": 82.866,
-   "texto": "Las 7 magníficas: ¿cuál está más barata hoy? (Nvidia, Apple, Google…) 📊",
-   "link": "/reel/1180950808235829/",
-   "metricas": {
-    "post_video_avg_time_watched": 3922,
-    "post_video_view_time": 19611,
-    "blue_reels_play_count": 5,
-    "fb_reels_total_plays": 5,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18117538145578559",
+   "fecha": "2026-12-18T12:28:30+0000",
+   "tipo": "REELS",
+   "texto": "Tu chatbot de IA no está aprendiendo de ti 🧊\n\nMientras chateas, los pesos del modelo nunca cambian. Te 'recuerda' porque toda la conversació",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhFwNC8R9le/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "17961151719318356",
+   "fecha": "2026-12-18T12:26:13+0000",
+   "tipo": "REELS",
+   "texto": "¿Se cumplió el plan? Bitcoin y Nvidia, resultado de la semana 🎯\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhFv7twgKMy/",
+   "metricas": {
+    "views": 8,
+    "reach": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 11528
+   }
+  },
   {
    "id": "18656843893006709",
    "fecha": "2026-12-18T00:12:35+0000",
@@ -1812,12 +1846,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhEb-5op1jA/",
    "metricas": {
-    "views": 13,
-    "reach": 17,
+    "views": 24,
+    "reach": 27,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3314
+    "ig_reels_avg_watch_time": 3272
    }
   },
   {
@@ -1829,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhEH9u4ontL/",
    "metricas": {
-    "views": 1050,
-    "reach": 1031,
+    "views": 1060,
+    "reach": 1036,
     "saved": 40,
     "shares": 20,
     "total_interactions": 84,
-    "ig_reels_avg_watch_time": 6549
+    "ig_reels_avg_watch_time": 6516
    }
   },
   {
@@ -1846,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhDzy-Xuu5r/",
    "metricas": {
-    "views": 9,
-    "reach": 10,
+    "views": 12,
+    "reach": 12,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8504
+    "ig_reels_avg_watch_time": 6870
    }
   },
   {
@@ -1863,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhDeeZ0oiW-/",
    "metricas": {
-    "views": 42,
-    "reach": 41,
+    "views": 82,
+    "reach": 74,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6886
+    "ig_reels_avg_watch_time": 7584
    }
   },
   {
@@ -1880,12 +1914,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhDLUiNgIuJ/",
    "metricas": {
-    "views": 177,
-    "reach": 140,
+    "views": 189,
+    "reach": 147,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 10572
+    "ig_reels_avg_watch_time": 11088
    }
   },
   {
@@ -1897,12 +1931,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhDLCnjgpvR/",
    "metricas": {
-    "views": 26,
-    "reach": 23,
+    "views": 27,
+    "reach": 24,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5883
+    "ig_reels_avg_watch_time": 5936
    }
   },
   {
@@ -3468,50 +3502,26 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 4109
    }
-  },
-  {
-   "id": "18131385664849587",
-   "fecha": "2026-11-30T15:15:22+0000",
-   "tipo": "REELS",
-   "texto": "¿Qué pasa si caminas 2 minutos después de comer? 🚶‍♀️\n\nUn metaanálisis de 7 estudios (Buffey y colegas, Sports Medicine, 2022) encontró que ",
-   "likes": 2,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgXs-3wASL5/",
-   "metricas": {
-    "views": 131,
-    "reach": 118,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5764
-   }
-  },
-  {
-   "id": "18649780519055439",
-   "fecha": "2026-11-30T12:28:46+0000",
-   "tipo": "REELS",
-   "texto": "Plan de la semana: Bitcoin y Nvidia, hasta dónde podrían llegar 📈 (30 nov)\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance)",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgXZ6RuxWo0/",
-   "metricas": {
-    "views": 119,
-    "reach": 101,
-    "saved": 1,
-    "shares": 1,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 9295
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "6JTQkvtfQMY",
+   "titulo": "You blink half as much at screens: the 20-20-20 rule 👀 #shorts",
+   "fecha": "2026-12-18T12:25:17Z",
+   "duracion": "PT34S",
+   "estado": "public",
+   "vistas": 27,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "PXk60dU4YH0",
    "titulo": "Two spacecraft just split up at Mercury, 200 million km away 🚀 #shorts",
    "fecha": "2026-12-18T00:11:25Z",
    "duracion": "PT44S",
    "estado": "public",
-   "vistas": 16,
+   "vistas": 27,
    "likes": 2,
    "comentarios": 0
   },
@@ -3871,7 +3881,7 @@
    "fecha": "2026-12-08T12:26:00Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1061,
+   "vistas": 1062,
    "likes": 32,
    "comentarios": 4
   },
@@ -4241,7 +4251,7 @@
    "fecha": "2026-11-27T23:00:23Z",
    "duracion": "PT32S",
    "estado": "public",
-   "vistas": 134,
+   "vistas": 135,
    "likes": 2,
    "comentarios": 0
   },
@@ -4281,7 +4291,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1020,
+   "vistas": 1021,
    "likes": 17,
    "comentarios": 0
   },
@@ -4341,7 +4351,7 @@
    "fecha": "2026-11-26T00:56:02Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1144,
+   "vistas": 1145,
    "likes": 13,
    "comentarios": 3
   },
@@ -4494,12 +4504,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 63,
-  "media_count": 139
+  "media_count": 141
  },
  "youtube_canal": {
   "viewCount": "21115",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "98"
+  "videoCount": "99"
  }
 }

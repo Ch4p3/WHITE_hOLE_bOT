@@ -1,0 +1,94 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "pilar": "tech",
+ "titulo": "Two spacecraft just split up at Mercury, 200 million km away 🚀 #shorts",
+ "descripcion": "European Space Agency, December 10, 2026: the BepiColombo mission (ESA and JAXA) separated its two orbiters on December 9 at 23:47 Central European Time, 8,847 km above Mercury's surface, with teams watching from about 200 million km away. Launched October 20, 2018. It's the first two-spacecraft mission at Mercury. Science operations start in April 2027.",
+ "hashtags": "#space #mercury #science #esa #astronomy #shorts",
+ "fuentes": [
+  "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+ ],
+ "fecha": "2026-12-17",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "This week, two spacecraft split apart around Mercury, the planet closest to the Sun.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "space news",
+    "word": "MERCURY",
+    "sub": "two spacecraft, one mission",
+    "sub_sync": "spacecraft",
+    "sync": "mercury",
+    "color": "warm",
+    "size": 200
+   }
+  },
+  {
+   "texto": "The mission is BepiColombo, from the European and Japanese space agencies. It launched in twenty eighteen and traveled for over eight years.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "EUROPE",
+     "value": "ESA",
+     "sub": "MPO orbiter",
+     "color": "blue",
+     "sync": "european"
+    },
+    "right": {
+     "label": "JAPAN",
+     "value": "JAXA",
+     "sub": "Mio orbiter",
+     "color": "warm",
+     "sync": "japanese"
+    }
+   }
+  },
+  {
+   "texto": "On December ninth, at eleven forty seven at night European time, the two orbiters let go of each other, eight thousand eight hundred forty seven kilometers above the surface.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "December 9, 2026",
+    "word": "23:47",
+    "sub": "8,847 km above Mercury",
+    "sub_sync": "kilometers",
+    "sync": "ninth",
+    "color": "blue",
+    "size": 230
+   }
+  },
+  {
+   "texto": "Mission control watched from about two hundred million kilometers away. Science begins in April twenty twenty seven.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "distance from Earth",
+    "from": 0,
+    "to": 200,
+    "suffix": "M km",
+    "label": "science starts April 2027",
+    "sync": "hundred"
+   }
+  },
+  {
+   "texto": "It's the first mission with two spacecraft at Mercury. Did you know we had ships there? Comment yes or no, and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "DID YOU",
+     "KNOW?"
+    ],
+    "syncs": [
+     null,
+     "know"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

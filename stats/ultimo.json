@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-19 09:37 UTC",
+ "generado": "2026-12-19 15:10 UTC",
  "facebook": [
+  {
+   "id": "1570957345083623",
+   "tipo": "video_reels",
+   "fecha": "2026-12-19T12:25:15+0000",
+   "duracion": 29.9,
+   "texto": "Piernas más fuertes sin gimnasio: 2 ejercicios a una pierna 🦵",
+   "link": "/reel/1570957345083623/",
+   "metricas": {
+    "post_video_avg_time_watched": 3843,
+    "post_video_view_time": 788003,
+    "blue_reels_play_count": 205,
+    "fb_reels_total_plays": 221,
+    "fb_reels_replay_count": 16,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "2353799632130296",
    "tipo": "video_reels",
@@ -27,10 +45,10 @@
    "texto": "3 ejercicios para una espalda fuerte (y lo que NO hacen) 🧍",
    "link": "/reel/1218857060469988/",
    "metricas": {
-    "post_video_avg_time_watched": 3781,
-    "post_video_view_time": 741135,
-    "blue_reels_play_count": 196,
-    "fb_reels_total_plays": 211,
+    "post_video_avg_time_watched": 3889,
+    "post_video_view_time": 781721,
+    "blue_reels_play_count": 202,
+    "fb_reels_total_plays": 217,
     "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
@@ -1089,10 +1107,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4503,
-    "post_video_view_time": 1170947,
-    "blue_reels_play_count": 260,
-    "fb_reels_total_plays": 283,
+    "post_video_avg_time_watched": 4475,
+    "post_video_view_time": 1172588,
+    "blue_reels_play_count": 262,
+    "fb_reels_total_plays": 285,
     "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
@@ -1782,27 +1800,26 @@
    },
    "likes": 2,
    "comentarios": 0
-  },
-  {
-   "id": "1842749973679550",
-   "tipo": "video_reels",
-   "fecha": "2026-11-29T06:25:01+0000",
-   "duracion": 222.666,
-   "texto": "¿Qué le pasa a tu cuerpo si haces 20 flexiones al día? (según la ciencia)",
-   "link": "/reel/1842749973679550/",
-   "metricas": {
-    "post_video_avg_time_watched": 15017,
-    "post_video_view_time": 3123612,
-    "blue_reels_play_count": 208,
-    "fb_reels_total_plays": 210,
-    "fb_reels_replay_count": 2,
-    "post_video_followers": 0
-   },
-   "likes": 2,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18583710820077726",
+   "fecha": "2026-12-19T12:26:09+0000",
+   "tipo": "REELS",
+   "texto": "Piernas más fuertes sin gimnasio: 2 ejercicios a una pierna 🦵\n\nDistefano et al., JOSPT 2009: la sentadilla a una pierna y el peso muerto a u",
+   "likes": 2,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhIUui3tCEQ/",
+   "metricas": {
+    "views": 122,
+    "reach": 109,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 6722
+   }
+  },
   {
    "id": "18585749467074862",
    "fecha": "2026-12-19T00:12:29+0000",
@@ -1846,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhGYhdJqNgJ/",
    "metricas": {
-    "views": 5,
-    "reach": 5,
+    "views": 7,
+    "reach": 7,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 850
+    "ig_reels_avg_watch_time": 978
    }
   },
   {
@@ -1863,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhGDP4kOvQJ/",
    "metricas": {
-    "views": 328,
-    "reach": 283,
+    "views": 364,
+    "reach": 312,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 8863
+    "ig_reels_avg_watch_time": 8728
    }
   },
   {
@@ -1931,12 +1948,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhEH9u4ontL/",
    "metricas": {
-    "views": 1070,
+    "views": 1071,
     "reach": 1044,
     "saved": 40,
     "shares": 20,
     "total_interactions": 84,
-    "ig_reels_avg_watch_time": 6462
+    "ig_reels_avg_watch_time": 6456
    }
   },
   {
@@ -2237,12 +2254,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
-    "views": 455,
-    "reach": 392,
+    "views": 457,
+    "reach": 393,
     "saved": 11,
     "shares": 5,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 13467
+    "ig_reels_avg_watch_time": 13447
    }
   },
   {
@@ -2305,12 +2322,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg7cqhrhFbN/",
    "metricas": {
-    "views": 123,
-    "reach": 113,
+    "views": 125,
+    "reach": 114,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 14082
+    "ig_reels_avg_watch_time": 13974
    }
   },
   {
@@ -3485,34 +3502,27 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 10099
    }
-  },
-  {
-   "id": "18103882115540848",
-   "fecha": "2026-12-01T12:37:48+0000",
-   "tipo": "REELS",
-   "texto": "¿Qué pasa si te sientas contra la pared 2 minutos? 🧱\n\nEl ejercicio que más bajó la presión arterial en un análisis de 270 ensayos (Edwards e",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgZ_tVPgn8o/",
-   "metricas": {
-    "views": 115,
-    "reach": 111,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6423
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "mcQEsVpGlBc",
+   "titulo": "One kilometer out, one back. Is your average speed 9 km/h? #shorts",
+   "fecha": "2026-12-19T12:24:20Z",
+   "duracion": "PT25S",
+   "estado": "public",
+   "vistas": 1,
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "WXTVhCFM9iE",
    "titulo": "Inside Apple (3/3): $102 billion handed back to its owners 🍎 #shorts",
    "fecha": "2026-12-19T00:11:25Z",
    "duracion": "PT42S",
    "estado": "public",
-   "vistas": 5,
-   "likes": 0,
+   "vistas": 8,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -3521,7 +3531,7 @@
    "fecha": "2026-12-18T21:19:09Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 23,
+   "vistas": 26,
    "likes": 1,
    "comentarios": 0
   },
@@ -3531,7 +3541,7 @@
    "fecha": "2026-12-18T18:19:03Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,7 +3551,7 @@
    "fecha": "2026-12-18T12:25:17Z",
    "duracion": "PT34S",
    "estado": "public",
-   "vistas": 98,
+   "vistas": 118,
    "likes": 0,
    "comentarios": 0
   },
@@ -3561,7 +3571,7 @@
    "fecha": "2026-12-17T21:19:19Z",
    "duracion": "PT41S",
    "estado": "public",
-   "vistas": 29,
+   "vistas": 33,
    "likes": 1,
    "comentarios": 0
   },
@@ -3701,7 +3711,7 @@
    "fecha": "2026-12-14T12:24:40Z",
    "duracion": "PT24S",
    "estado": "public",
-   "vistas": 575,
+   "vistas": 576,
    "likes": 7,
    "comentarios": 0
   },
@@ -4111,7 +4121,7 @@
    "fecha": "2026-12-01T12:30:05Z",
    "duracion": "PT37S",
    "estado": "public",
-   "vistas": 388,
+   "vistas": 389,
    "likes": 9,
    "comentarios": 0
   },
@@ -4321,7 +4331,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1021,
+   "vistas": 1022,
    "likes": 17,
    "comentarios": 0
   },
@@ -4534,12 +4544,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 63,
-  "media_count": 145
+  "media_count": 146
  },
  "youtube_canal": {
   "viewCount": "21272",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "102"
+  "videoCount": "103"
  }
 }

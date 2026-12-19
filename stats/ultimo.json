@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-19 15:10 UTC",
+ "generado": "2026-12-19 19:16 UTC",
  "facebook": [
+  {
+   "id": "4706233626279333",
+   "tipo": "video_reels",
+   "fecha": "2026-12-19T18:19:38+0000",
+   "duracion": 38.6,
+   "texto": "Después de 1453 duró casi 470 años más. Así terminó 🕯️ (Cómo cayó el Imperio otomano 6/7)",
+   "link": "/reel/4706233626279333/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 54,
+    "fb_reels_total_plays": 55,
+    "fb_reels_replay_count": 1,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "3442786452776201",
+   "tipo": "video_reels",
+   "fecha": "2026-12-19T15:14:42+0000",
+   "duracion": 35.766,
+   "texto": "¿10 minutos de cuerda = 30 de trotar? El mito, revisado 🪢",
+   "link": "/reel/3442786452776201/",
+   "metricas": {
+    "post_video_avg_time_watched": 8134,
+    "post_video_view_time": 1155108,
+    "blue_reels_play_count": 142,
+    "fb_reels_total_plays": 156,
+    "fb_reels_replay_count": 14,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1570957345083623",
    "tipo": "video_reels",
@@ -9,11 +45,11 @@
    "texto": "Piernas más fuertes sin gimnasio: 2 ejercicios a una pierna 🦵",
    "link": "/reel/1570957345083623/",
    "metricas": {
-    "post_video_avg_time_watched": 3843,
-    "post_video_view_time": 788003,
-    "blue_reels_play_count": 205,
-    "fb_reels_total_plays": 221,
-    "fb_reels_replay_count": 16,
+    "post_video_avg_time_watched": 4288,
+    "post_video_view_time": 943448,
+    "blue_reels_play_count": 221,
+    "fb_reels_total_plays": 243,
+    "fb_reels_replay_count": 22,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -45,10 +81,10 @@
    "texto": "3 ejercicios para una espalda fuerte (y lo que NO hacen) 🧍",
    "link": "/reel/1218857060469988/",
    "metricas": {
-    "post_video_avg_time_watched": 3889,
-    "post_video_view_time": 781721,
-    "blue_reels_play_count": 202,
-    "fb_reels_total_plays": 217,
+    "post_video_avg_time_watched": 3841,
+    "post_video_view_time": 783602,
+    "blue_reels_play_count": 204,
+    "fb_reels_total_plays": 219,
     "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
@@ -189,10 +225,10 @@
    "texto": "La milla que rompió los cuatro minutos por seis décimas",
    "link": "/reel/1508876765644671/",
    "metricas": {
-    "post_video_avg_time_watched": 4681,
-    "post_video_view_time": 908284,
-    "blue_reels_play_count": 194,
-    "fb_reels_total_plays": 214,
+    "post_video_avg_time_watched": 4659,
+    "post_video_view_time": 908626,
+    "blue_reels_play_count": 195,
+    "fb_reels_total_plays": 215,
     "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
@@ -891,10 +927,10 @@
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
    "metricas": {
-    "post_video_avg_time_watched": 3659,
-    "post_video_view_time": 958773,
-    "blue_reels_play_count": 262,
-    "fb_reels_total_plays": 297,
+    "post_video_avg_time_watched": 3647,
+    "post_video_view_time": 959411,
+    "blue_reels_play_count": 263,
+    "fb_reels_total_plays": 298,
     "fb_reels_replay_count": 35,
     "post_video_followers": 0
    },
@@ -945,10 +981,10 @@
    "texto": "¿Sentadilla o zancada: cuál trabaja más piernas y glúteos? 🦵",
    "link": "/reel/1641922894080807/",
    "metricas": {
-    "post_video_avg_time_watched": 2499,
-    "post_video_view_time": 539830,
-    "blue_reels_play_count": 216,
-    "fb_reels_total_plays": 227,
+    "post_video_avg_time_watched": 2496,
+    "post_video_view_time": 541673,
+    "blue_reels_play_count": 217,
+    "fb_reels_total_plays": 228,
     "fb_reels_replay_count": 11,
     "post_video_followers": 0
    },
@@ -1107,10 +1143,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4475,
-    "post_video_view_time": 1172588,
-    "blue_reels_play_count": 262,
-    "fb_reels_total_plays": 285,
+    "post_video_avg_time_watched": 4436,
+    "post_video_view_time": 1175677,
+    "blue_reels_play_count": 265,
+    "fb_reels_total_plays": 288,
     "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
@@ -1764,45 +1800,43 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "2679452525841948",
-   "tipo": "video_reels",
-   "fecha": "2026-11-29T15:15:01+0000",
-   "duracion": 36.2,
-   "texto": "¿Qué pasa si haces 50 puentes de glúteo al día durante un mes? 🍑",
-   "link": "/reel/2679452525841948/",
-   "metricas": {
-    "post_video_avg_time_watched": 9729,
-    "post_video_view_time": 2043234,
-    "blue_reels_play_count": 210,
-    "fb_reels_total_plays": 233,
-    "fb_reels_replay_count": 23,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "1667541428086964",
-   "tipo": "video_reels",
-   "fecha": "2026-11-29T12:27:22+0000",
-   "duracion": 39.866,
-   "texto": "¿Cuánto tiempo deberías aguantar la plancha? ⏱️",
-   "link": "/reel/1667541428086964/",
-   "metricas": {
-    "post_video_avg_time_watched": 6062,
-    "post_video_view_time": 1703577,
-    "blue_reels_play_count": 281,
-    "fb_reels_total_plays": 308,
-    "fb_reels_replay_count": 27,
-    "post_video_followers": 1
-   },
-   "likes": 2,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "17922233031496910",
+   "fecha": "2026-12-19T18:21:48+0000",
+   "tipo": "REELS",
+   "texto": "Después de 1453 duró casi 470 años más. Así terminó 🕯️ (Cómo cayó el Imperio otomano 6/7)\n\nCómo cayó el Imperio otomano, capítulo 6 de 7: El",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhI9aueBGSH/",
+   "metricas": {
+    "views": 75,
+    "reach": 46,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 11918
+   }
+  },
+  {
+   "id": "18124881914054861",
+   "fecha": "2026-12-19T15:16:38+0000",
+   "tipo": "REELS",
+   "texto": "¿10 minutos de cuerda = 30 de trotar? El mito, revisado 🪢\n\nSegún el Compendio de Actividades Físicas, saltar la cuerda gasta unos 11,8 a 12,",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhIoMGFt04E/",
+   "metricas": {
+    "views": 137,
+    "reach": 126,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 10461
+   }
+  },
   {
    "id": "18583710820077726",
    "fecha": "2026-12-19T12:26:09+0000",
@@ -1812,12 +1846,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIUui3tCEQ/",
    "metricas": {
-    "views": 122,
-    "reach": 109,
+    "views": 127,
+    "reach": 116,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6722
+    "ig_reels_avg_watch_time": 6480
    }
   },
   {
@@ -1847,7 +1881,7 @@
    "link": "https://www.instagram.com/reel/DhGsqcuBFOh/",
    "metricas": {
     "views": 119,
-    "reach": 110,
+    "reach": 111,
     "saved": 2,
     "shares": 0,
     "total_interactions": 7,
@@ -1863,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhGYhdJqNgJ/",
    "metricas": {
-    "views": 7,
-    "reach": 7,
+    "views": 9,
+    "reach": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 978
+    "ig_reels_avg_watch_time": 1656
    }
   },
   {
@@ -1880,12 +1914,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhGDP4kOvQJ/",
    "metricas": {
-    "views": 364,
-    "reach": 312,
+    "views": 368,
+    "reach": 318,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 8728
+    "ig_reels_avg_watch_time": 8697
    }
   },
   {
@@ -2255,11 +2289,11 @@
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
     "views": 457,
-    "reach": 393,
+    "reach": 395,
     "saved": 11,
     "shares": 5,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 13447
+    "ig_reels_avg_watch_time": 13419
    }
   },
   {
@@ -3468,50 +3502,26 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 7747
    }
-  },
-  {
-   "id": "17969413814980529",
-   "fecha": "2026-12-01T18:23:18+0000",
-   "tipo": "REELS",
-   "texto": "La moneda de Roma pasó de 98 % de plata a 2 % 🏛️ (Cómo cayó Roma 1/6)\n\nCómo cayó Roma, capítulo 1 de 6: La moneda que se derritió. Serie cor",
-   "likes": 2,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DganP4UO4ZR/",
-   "metricas": {
-    "views": 123,
-    "reach": 102,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 15258
-   }
-  },
-  {
-   "id": "18609021589071598",
-   "fecha": "2026-12-01T15:18:08+0000",
-   "tipo": "REELS",
-   "texto": "¿Qué pasa si corres para alcanzar el bus? 🏃 (1 minuto que cuenta)\n\nStamatakis et al., Nature Medicine 2022: 25.241 adultos del UK Biobank qu",
-   "likes": 1,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgaSEX5vV29/",
-   "metricas": {
-    "views": 180,
-    "reach": 167,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 10099
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "BfWZexaNz9s",
+   "titulo": "How the Ottoman Sultanate Ended in 1922 (6/7) #shorts",
+   "fecha": "2026-12-19T18:19:17Z",
+   "duracion": "PT39S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "mcQEsVpGlBc",
    "titulo": "One kilometer out, one back. Is your average speed 9 km/h? #shorts",
    "fecha": "2026-12-19T12:24:20Z",
    "duracion": "PT25S",
    "estado": "public",
-   "vistas": 1,
+   "vistas": 54,
    "likes": 1,
    "comentarios": 0
   },
@@ -3531,7 +3541,7 @@
    "fecha": "2026-12-18T21:19:09Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 26,
+   "vistas": 31,
    "likes": 1,
    "comentarios": 0
   },
@@ -3541,7 +3551,7 @@
    "fecha": "2026-12-18T18:19:03Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 3,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3561,7 @@
    "fecha": "2026-12-18T12:25:17Z",
    "duracion": "PT34S",
    "estado": "public",
-   "vistas": 118,
+   "vistas": 117,
    "likes": 0,
    "comentarios": 0
   },
@@ -3631,7 +3641,7 @@
    "fecha": "2026-12-16T12:24:45Z",
    "duracion": "PT34S",
    "estado": "public",
-   "vistas": 16,
+   "vistas": 18,
    "likes": 0,
    "comentarios": 0
   },
@@ -3711,7 +3721,7 @@
    "fecha": "2026-12-14T12:24:40Z",
    "duracion": "PT24S",
    "estado": "public",
-   "vistas": 576,
+   "vistas": 578,
    "likes": 7,
    "comentarios": 0
   },
@@ -3831,7 +3841,7 @@
    "fecha": "2026-12-11T12:26:32Z",
    "duracion": "PT41S",
    "estado": "public",
-   "vistas": 89,
+   "vistas": 90,
    "likes": 1,
    "comentarios": 0
   },
@@ -4181,7 +4191,7 @@
    "fecha": "2026-11-30T00:13:25Z",
    "duracion": "PT1M35S",
    "estado": "public",
-   "vistas": 55,
+   "vistas": 56,
    "likes": 1,
    "comentarios": 0
   },
@@ -4331,7 +4341,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1022,
+   "vistas": 1023,
    "likes": 17,
    "comentarios": 0
   },
@@ -4538,18 +4548,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 51,
-  "fan_count": 51
+  "followers_count": 52,
+  "fan_count": 52
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 63,
-  "media_count": 146
+  "media_count": 148
  },
  "youtube_canal": {
-  "viewCount": "21272",
+  "viewCount": "21358",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "103"
+  "videoCount": "104"
  }
 }

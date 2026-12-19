@@ -1,0 +1,121 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "af_heart",
+  "lang": "en-us",
+  "velocidad": 1.05
+ },
+ "pilar": "cuerpo",
+ "fecha": "2026-12-19",
+ "turno": "07:15",
+ "titulo": "One kilometer out, one back. Is your average speed 9 km/h? #shorts",
+ "descripcion": "Two kilometers in fifteen minutes. The clock explains why the slower leg counts more.",
+ "hashtags": "#running #math #shorts #WhiteHole",
+ "fuentes": [
+  "https://www.physicsclassroom.com/getattachment/curriculum/1Dkin/Kinematics-Packet/1DKinPacket.pdf?lang=en-US#page=4"
+ ],
+ "escenas": [
+  {
+   "texto": "One kilometer at six kilometers an hour. Another at twelve. Did you average nine?",
+   "visual": {
+    "tipo": "pesos",
+    "pre": "OUT AND BACK",
+    "titulo": "Average speed?",
+    "datos": [
+     [
+      "6 km/h",
+      10,
+      "1 km"
+     ],
+     [
+      "12 km/h",
+      5,
+      "1 km"
+     ]
+    ],
+    "pie": "Half the distance each",
+    "respuesta": "9 km/h?",
+    "etapa": "inicio"
+   }
+  },
+  {
+   "texto": "Check your watch. The first kilometer takes ten minutes. The second takes just five.",
+   "visual": {
+    "tipo": "bars",
+    "items": [
+     {
+      "label": "6 km/h",
+      "value": 10,
+      "value_text": "10 min",
+      "color": "warm"
+     },
+     {
+      "label": "12 km/h",
+      "value": 5,
+      "value_text": "5 min",
+      "color": "blue",
+      "sync": "five"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Same distance, but you spent twice as long at the slower speed.",
+   "visual": {
+    "tipo": "pesos",
+    "pre": "TOTAL TIME",
+    "titulo": "15 min",
+    "datos": [
+     [
+      "6 km/h",
+      10,
+      "10 min"
+     ],
+     [
+      "12 km/h",
+      5,
+      "5 min"
+     ]
+    ],
+    "pie": "Share of your time",
+    "respuesta": "10 of 15 min",
+    "etapa": "cambio"
+   }
+  },
+  {
+   "texto": "You covered two kilometers in a quarter of an hour. At that rate, in a full hour you would cover eight kilometers.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "2 km ÷ ¼ h",
+      "color": "white"
+     },
+     {
+      "text": "2 × 4",
+      "color": "blue",
+      "sync": "rate"
+     }
+    ],
+    "result": {
+     "value": 8,
+     "suffix": " km/h",
+     "label": "Average speed",
+     "sync": "eight"
+    }
+   }
+  },
+  {
+   "texto": "When would nine be right? When you spend the same amount of time at each speed.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Equal time",
+    "word": "9 km/h",
+    "sub": "5 minutes at each speed",
+    "size": 155,
+    "sync": "time"
+   }
+  }
+ ]
+}

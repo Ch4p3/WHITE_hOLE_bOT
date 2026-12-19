@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19 00:53 UTC",
+ "generado": "2026-12-19 09:37 UTC",
  "facebook": [
   {
    "id": "2353799632130296",
@@ -9,12 +9,12 @@
    "texto": "Apple por dentro (3/3): $102.000 millones devueltos a sus dueños 🍎",
    "link": "/reel/2353799632130296/",
    "metricas": {
-    "post_video_avg_time_watched": 1337,
-    "post_video_view_time": 1337,
-    "blue_reels_play_count": 2,
-    "fb_reels_total_plays": 2,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
+    "post_video_avg_time_watched": 6534,
+    "post_video_view_time": 235245,
+    "blue_reels_play_count": 36,
+    "fb_reels_total_plays": 39,
+    "fb_reels_replay_count": 3,
+    "post_video_followers": 1
    },
    "likes": 0,
    "comentarios": 0
@@ -27,10 +27,10 @@
    "texto": "3 ejercicios para una espalda fuerte (y lo que NO hacen) 🧍",
    "link": "/reel/1218857060469988/",
    "metricas": {
-    "post_video_avg_time_watched": 3632,
-    "post_video_view_time": 701104,
-    "blue_reels_play_count": 193,
-    "fb_reels_total_plays": 208,
+    "post_video_avg_time_watched": 3781,
+    "post_video_view_time": 741135,
+    "blue_reels_play_count": 196,
+    "fb_reels_total_plays": 211,
     "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
@@ -63,11 +63,11 @@
    "texto": "¿Descansar 1 o 3 minutos entre series? Ganó el más lento ⏱️",
    "link": "/reel/1209705575289463/",
    "metricas": {
-    "post_video_avg_time_watched": 6808,
-    "post_video_view_time": 1422880,
-    "blue_reels_play_count": 209,
-    "fb_reels_total_plays": 235,
-    "fb_reels_replay_count": 26,
+    "post_video_avg_time_watched": 6565,
+    "post_video_view_time": 1516693,
+    "blue_reels_play_count": 231,
+    "fb_reels_total_plays": 259,
+    "fb_reels_replay_count": 28,
     "post_video_followers": 0
    },
    "likes": 1,
@@ -99,10 +99,10 @@
    "texto": "Dos naves acaban de separarse en Mercurio, a 200 millones de km 🚀",
    "link": "/reel/969706539412137/",
    "metricas": {
-    "post_video_avg_time_watched": 60,
-    "post_video_view_time": 60,
-    "blue_reels_play_count": 1,
-    "fb_reels_total_plays": 1,
+    "post_video_avg_time_watched": 337,
+    "post_video_view_time": 675,
+    "blue_reels_play_count": 2,
+    "fb_reels_total_plays": 2,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -1089,10 +1089,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4516,
-    "post_video_view_time": 1165227,
-    "blue_reels_play_count": 258,
-    "fb_reels_total_plays": 281,
+    "post_video_avg_time_watched": 4503,
+    "post_video_view_time": 1170947,
+    "blue_reels_play_count": 260,
+    "fb_reels_total_plays": 283,
     "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
@@ -1701,10 +1701,10 @@
    "texto": "Haz esto y tu celular va más rápido (2 minutos) ⚡📱",
    "link": "/reel/976244798619745/",
    "metricas": {
-    "post_video_avg_time_watched": 4744,
-    "post_video_view_time": 1195686,
-    "blue_reels_play_count": 252,
-    "fb_reels_total_plays": 275,
+    "post_video_avg_time_watched": 4751,
+    "post_video_view_time": 1202197,
+    "blue_reels_play_count": 253,
+    "fb_reels_total_plays": 276,
     "fb_reels_replay_count": 23,
     "post_video_followers": 0
    },
@@ -1812,12 +1812,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhHAxYkNhd3/",
    "metricas": {
-    "views": 1,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1621
    }
   },
   {
@@ -1829,12 +1829,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhGsqcuBFOh/",
    "metricas": {
-    "views": 117,
-    "reach": 108,
+    "views": 119,
+    "reach": 110,
     "saved": 2,
     "shares": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 5555
+    "ig_reels_avg_watch_time": 5477
    }
   },
   {
@@ -1847,11 +1847,11 @@
    "link": "https://www.instagram.com/reel/DhGYhdJqNgJ/",
    "metricas": {
     "views": 5,
-    "reach": 4,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 930
+    "ig_reels_avg_watch_time": 850
    }
   },
   {
@@ -1859,16 +1859,16 @@
    "fecha": "2026-12-18T15:14:55+0000",
    "tipo": "REELS",
    "texto": "¿Descansar 1 o 3 minutos entre series? Ganó el más lento ⏱️\n\nSchoenfeld et al., Journal of Strength and Conditioning Research 2016: 21 hombr",
-   "likes": 2,
+   "likes": 4,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhGDP4kOvQJ/",
    "metricas": {
-    "views": 207,
-    "reach": 175,
+    "views": 328,
+    "reach": 283,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 9594
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 8863
    }
   },
   {
@@ -1880,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhFwNC8R9le/",
    "metricas": {
-    "views": 9,
-    "reach": 6,
+    "views": 10,
+    "reach": 7,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4840
+    "ig_reels_avg_watch_time": 4374
    }
   },
   {
@@ -1897,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhFv7twgKMy/",
    "metricas": {
-    "views": 41,
-    "reach": 33,
+    "views": 120,
+    "reach": 103,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 19350
+    "ig_reels_avg_watch_time": 11324
    }
   },
   {
@@ -1931,12 +1931,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhEH9u4ontL/",
    "metricas": {
-    "views": 1068,
-    "reach": 1043,
+    "views": 1070,
+    "reach": 1044,
     "saved": 40,
     "shares": 20,
     "total_interactions": 84,
-    "ig_reels_avg_watch_time": 6470
+    "ig_reels_avg_watch_time": 6462
    }
   },
   {
@@ -2237,12 +2237,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
-    "views": 454,
-    "reach": 391,
+    "views": 455,
+    "reach": 392,
     "saved": 11,
     "shares": 5,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 13500
+    "ig_reels_avg_watch_time": 13467
    }
   },
   {
@@ -2883,12 +2883,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgqsGdwxEyi/",
    "metricas": {
-    "views": 2,
-    "reach": 2,
+    "views": 5,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1318
+    "ig_reels_avg_watch_time": 1366
    }
   },
   {
@@ -3511,7 +3511,7 @@
    "fecha": "2026-12-19T00:11:25Z",
    "duracion": "PT42S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,8 +3521,8 @@
    "fecha": "2026-12-18T21:19:09Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 9,
-   "likes": 0,
+   "vistas": 23,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -3531,7 +3531,7 @@
    "fecha": "2026-12-18T18:19:03Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,7 +3541,7 @@
    "fecha": "2026-12-18T12:25:17Z",
    "duracion": "PT34S",
    "estado": "public",
-   "vistas": 70,
+   "vistas": 98,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3551,7 @@
    "fecha": "2026-12-18T00:11:25Z",
    "duracion": "PT44S",
    "estado": "public",
-   "vistas": 36,
+   "vistas": 37,
    "likes": 2,
    "comentarios": 0
   },
@@ -3561,7 +3561,7 @@
    "fecha": "2026-12-17T21:19:19Z",
    "duracion": "PT41S",
    "estado": "public",
-   "vistas": 26,
+   "vistas": 29,
    "likes": 1,
    "comentarios": 0
   },
@@ -3571,7 +3571,7 @@
    "fecha": "2026-12-17T18:19:28Z",
    "duracion": "PT45S",
    "estado": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0
   },
@@ -4231,7 +4231,7 @@
    "fecha": "2026-11-29T00:12:15Z",
    "duracion": "PT1M24S",
    "estado": "public",
-   "vistas": 63,
+   "vistas": 64,
    "likes": 0,
    "comentarios": 0
   },
@@ -4401,7 +4401,7 @@
    "fecha": "2026-11-25T13:45:35Z",
    "duracion": "PT43S",
    "estado": "public",
-   "vistas": 1267,
+   "vistas": 1276,
    "likes": 19,
    "comentarios": 0
   },
@@ -4528,8 +4528,8 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 50,
-  "fan_count": 50
+  "followers_count": 51,
+  "fan_count": 51
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
@@ -4537,7 +4537,7 @@
   "media_count": 145
  },
  "youtube_canal": {
-  "viewCount": "21177",
+  "viewCount": "21272",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
   "videoCount": "102"

@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-19 19:16 UTC",
+ "generado": "2026-12-19 23:59 UTC",
  "facebook": [
+  {
+   "id": "1381628470636032",
+   "tipo": "video_reels",
+   "fecha": "2026-12-19T21:15:08+0000",
+   "duracion": 19.433,
+   "texto": "Tres sentadillas cada uno. ¿Cuántos segundos los separan?",
+   "link": "/reel/1381628470636032/",
+   "metricas": {
+    "post_video_avg_time_watched": 5588,
+    "post_video_view_time": 1179145,
+    "blue_reels_play_count": 211,
+    "fb_reels_total_plays": 249,
+    "fb_reels_replay_count": 38,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "4706233626279333",
    "tipo": "video_reels",
@@ -9,11 +27,11 @@
    "texto": "Después de 1453 duró casi 470 años más. Así terminó 🕯️ (Cómo cayó el Imperio otomano 6/7)",
    "link": "/reel/4706233626279333/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 54,
-    "fb_reels_total_plays": 55,
-    "fb_reels_replay_count": 1,
+    "post_video_avg_time_watched": 6838,
+    "post_video_view_time": 1388310,
+    "blue_reels_play_count": 204,
+    "fb_reels_total_plays": 224,
+    "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -27,14 +45,14 @@
    "texto": "¿10 minutos de cuerda = 30 de trotar? El mito, revisado 🪢",
    "link": "/reel/3442786452776201/",
    "metricas": {
-    "post_video_avg_time_watched": 8134,
-    "post_video_view_time": 1155108,
-    "blue_reels_play_count": 142,
-    "fb_reels_total_plays": 156,
-    "fb_reels_replay_count": 14,
+    "post_video_avg_time_watched": 7008,
+    "post_video_view_time": 1352583,
+    "blue_reels_play_count": 193,
+    "fb_reels_total_plays": 208,
+    "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -45,12 +63,12 @@
    "texto": "Piernas más fuertes sin gimnasio: 2 ejercicios a una pierna 🦵",
    "link": "/reel/1570957345083623/",
    "metricas": {
-    "post_video_avg_time_watched": 4288,
-    "post_video_view_time": 943448,
-    "blue_reels_play_count": 221,
-    "fb_reels_total_plays": 243,
+    "post_video_avg_time_watched": 4329,
+    "post_video_view_time": 1013019,
+    "blue_reels_play_count": 236,
+    "fb_reels_total_plays": 258,
     "fb_reels_replay_count": 22,
-    "post_video_followers": 0
+    "post_video_followers": 1
    },
    "likes": 0,
    "comentarios": 0
@@ -63,10 +81,10 @@
    "texto": "Apple por dentro (3/3): $102.000 millones devueltos a sus dueños 🍎",
    "link": "/reel/2353799632130296/",
    "metricas": {
-    "post_video_avg_time_watched": 6534,
-    "post_video_view_time": 235245,
-    "blue_reels_play_count": 36,
-    "fb_reels_total_plays": 39,
+    "post_video_avg_time_watched": 6382,
+    "post_video_view_time": 236145,
+    "blue_reels_play_count": 37,
+    "fb_reels_total_plays": 40,
     "fb_reels_replay_count": 3,
     "post_video_followers": 1
    },
@@ -81,10 +99,10 @@
    "texto": "3 ejercicios para una espalda fuerte (y lo que NO hacen) 🧍",
    "link": "/reel/1218857060469988/",
    "metricas": {
-    "post_video_avg_time_watched": 3841,
-    "post_video_view_time": 783602,
-    "blue_reels_play_count": 204,
-    "fb_reels_total_plays": 219,
+    "post_video_avg_time_watched": 3895,
+    "post_video_view_time": 798553,
+    "blue_reels_play_count": 205,
+    "fb_reels_total_plays": 220,
     "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
@@ -1052,14 +1070,8 @@
    "duracion": 54.733,
    "texto": "¿Bajar el voltaje sí ahorra energía? La respuesta con números ⚡ (parte 2)",
    "link": "/reel/1042895831420842/",
-   "metricas": {
-    "post_video_avg_time_watched": 4566,
-    "post_video_view_time": 913239,
-    "blue_reels_play_count": 200,
-    "fb_reels_total_plays": 208,
-    "fb_reels_replay_count": 8,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 1,
    "comentarios": 0
   },
@@ -1070,14 +1082,8 @@
    "duracion": 44.6,
    "texto": "Roma vivió mil años más… y la lección 🏛️ (Cómo cayó Roma 6/6)",
    "link": "/reel/2424643308399053/",
-   "metricas": {
-    "post_video_avg_time_watched": 5904,
-    "post_video_view_time": 1228101,
-    "blue_reels_play_count": 209,
-    "fb_reels_total_plays": 229,
-    "fb_reels_replay_count": 20,
-    "post_video_followers": 1
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 1,
    "comentarios": 0
   },
@@ -1143,10 +1149,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4436,
-    "post_video_view_time": 1175677,
-    "blue_reels_play_count": 265,
-    "fb_reels_total_plays": 288,
+    "post_video_avg_time_watched": 4408,
+    "post_video_view_time": 1181512,
+    "blue_reels_play_count": 268,
+    "fb_reels_total_plays": 291,
     "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
@@ -1286,14 +1292,8 @@
    "duracion": 32.9,
    "texto": "Rutina de cuerpo completo en casa: 4 ejercicios, unos 15 minutos 🏠",
    "link": "/reel/1911969723550270/",
-   "metricas": {
-    "post_video_avg_time_watched": 4368,
-    "post_video_view_time": 1039814,
-    "blue_reels_play_count": 238,
-    "fb_reels_total_plays": 258,
-    "fb_reels_replay_count": 20,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -1322,14 +1322,8 @@
    "duracion": 69.9,
    "texto": "Google por dentro (3/3): ¿va ganando la IA? ¿Está cara su acción? 🏆",
    "link": "/reel/1832090964568903/",
-   "metricas": {
-    "post_video_avg_time_watched": 5582,
-    "post_video_view_time": 1216976,
-    "blue_reels_play_count": 218,
-    "fb_reels_total_plays": 230,
-    "fb_reels_replay_count": 12,
-    "post_video_followers": 1
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -1394,14 +1388,8 @@
    "duracion": 33.766,
    "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪",
    "link": "/reel/1723015222721937/",
-   "metricas": {
-    "post_video_avg_time_watched": 4962,
-    "post_video_view_time": 977617,
-    "blue_reels_play_count": 197,
-    "fb_reels_total_plays": 211,
-    "fb_reels_replay_count": 14,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -1412,14 +1400,8 @@
    "duracion": 47.466,
    "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉",
    "link": "/reel/2089750408392857/",
-   "metricas": {
-    "post_video_avg_time_watched": 7245,
-    "post_video_view_time": 1666372,
-    "blue_reels_play_count": 230,
-    "fb_reels_total_plays": 254,
-    "fb_reels_replay_count": 24,
-    "post_video_followers": 1
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 1,
    "comentarios": 0
   },
@@ -1502,14 +1484,8 @@
    "duracion": 59.233,
    "texto": "26 emperadores en 50 años 👑 (Cómo cayó Roma 2/6)",
    "link": "/reel/1511336820869861/",
-   "metricas": {
-    "post_video_avg_time_watched": 8733,
-    "post_video_view_time": 2139655,
-    "blue_reels_play_count": 245,
-    "fb_reels_total_plays": 277,
-    "fb_reels_replay_count": 32,
-    "post_video_followers": 1
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 1,
    "comentarios": 0
   },
@@ -1520,14 +1496,8 @@
    "duracion": 47.3,
    "texto": "No necesitas 10.000 pasos: la ciencia dice 7.000 👟",
    "link": "/reel/29497997433167899/",
-   "metricas": {
-    "post_video_avg_time_watched": 3515,
-    "post_video_view_time": 682044,
-    "blue_reels_play_count": 194,
-    "fb_reels_total_plays": 204,
-    "fb_reels_replay_count": 10,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -1610,14 +1580,8 @@
    "duracion": 37.7,
    "texto": "¿Qué pasa si corres para alcanzar el bus? 🏃 (1 minuto que cuenta)",
    "link": "/reel/4666377893575589/",
-   "metricas": {
-    "post_video_avg_time_watched": 7186,
-    "post_video_view_time": 1430202,
-    "blue_reels_play_count": 199,
-    "fb_reels_total_plays": 219,
-    "fb_reels_replay_count": 20,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 1,
    "comentarios": 0
   },
@@ -1664,14 +1628,8 @@
    "duracion": 77.933,
    "texto": "Samsung: ×6 y luego −53%. ¿Qué dice el gráfico? 📉 (parte 2)",
    "link": "/reel/1148049761410428/",
-   "metricas": {
-    "post_video_avg_time_watched": 4623,
-    "post_video_view_time": 517816,
-    "blue_reels_play_count": 112,
-    "fb_reels_total_plays": 116,
-    "fb_reels_replay_count": 4,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -1736,14 +1694,8 @@
    "duracion": 80,
    "texto": "Semana clave: empleo, la Fed y Nvidia en el Senado 📅 (30 nov – 4 dic)",
    "link": "/reel/1531542832149808/",
-   "metricas": {
-    "post_video_avg_time_watched": 986,
-    "post_video_view_time": 4934,
-    "blue_reels_play_count": 5,
-    "fb_reels_total_plays": 5,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -1782,27 +1734,26 @@
    },
    "likes": 4,
    "comentarios": 0
-  },
-  {
-   "id": "3559886194183616",
-   "tipo": "video_reels",
-   "fecha": "2026-11-29T18:22:31+0000",
-   "duracion": 83.333,
-   "texto": "¿Rusia prepara una bomba nuclear para el espacio? Ya pasó en 1962 ☢️🛰️",
-   "link": "/reel/3559886194183616/",
-   "metricas": {
-    "post_video_avg_time_watched": 12823,
-    "post_video_view_time": 3154541,
-    "blue_reels_play_count": 246,
-    "fb_reels_total_plays": 268,
-    "fb_reels_replay_count": 22,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18059998193610012",
+   "fecha": "2026-12-19T21:16:02+0000",
+   "tipo": "REELS",
+   "texto": "Tres sentadillas cada uno. ¿Cuántos segundos los separan?\n\nUna comparación cronometrada del tiempo por repetición.\n\n#Movimiento #Matemáticas",
+   "likes": 7,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhJRXkSOkRP/",
+   "metricas": {
+    "views": 482,
+    "reach": 336,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 9990
+   }
+  },
   {
    "id": "17922233031496910",
    "fecha": "2026-12-19T18:21:48+0000",
@@ -1812,12 +1763,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhI9aueBGSH/",
    "metricas": {
-    "views": 75,
-    "reach": 46,
+    "views": 104,
+    "reach": 92,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 11918
+    "ig_reels_avg_watch_time": 9522
    }
   },
   {
@@ -1829,12 +1780,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIoMGFt04E/",
    "metricas": {
-    "views": 137,
-    "reach": 126,
+    "views": 138,
+    "reach": 128,
     "saved": 1,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 10461
+    "ig_reels_avg_watch_time": 10357
    }
   },
   {
@@ -1846,12 +1797,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIUui3tCEQ/",
    "metricas": {
-    "views": 127,
-    "reach": 116,
+    "views": 128,
+    "reach": 117,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6480
+    "ig_reels_avg_watch_time": 6437
    }
   },
   {
@@ -1914,12 +1865,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhGDP4kOvQJ/",
    "metricas": {
-    "views": 368,
-    "reach": 318,
+    "views": 370,
+    "reach": 319,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 8697
+    "ig_reels_avg_watch_time": 8678
    }
   },
   {
@@ -1982,12 +1933,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhEH9u4ontL/",
    "metricas": {
-    "views": 1071,
+    "views": 1072,
     "reach": 1044,
     "saved": 40,
     "shares": 20,
     "total_interactions": 84,
-    "ig_reels_avg_watch_time": 6456
+    "ig_reels_avg_watch_time": 6450
    }
   },
   {
@@ -3485,34 +3436,27 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 3941
    }
-  },
-  {
-   "id": "17933257893181257",
-   "fecha": "2026-12-01T21:16:32+0000",
-   "tipo": "REELS",
-   "texto": "¿Solo puedes entrenar el fin de semana? Buenas noticias 📅\n\nKhurshid et al., JAMA 2023: 89.573 personas del UK Biobank con reloj de actividad",
-   "likes": 3,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dga7HTrojOO/",
-   "metricas": {
-    "views": 136,
-    "reach": 123,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 7747
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "JtkD16hA8Gw",
+   "titulo": "How your phone knows where you are with no internet 🛰️",
+   "fecha": "2026-12-19T21:17:19Z",
+   "duracion": "PT45S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "BfWZexaNz9s",
    "titulo": "How the Ottoman Sultanate Ended in 1922 (6/7) #shorts",
    "fecha": "2026-12-19T18:19:17Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 19,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -3521,7 +3465,7 @@
    "fecha": "2026-12-19T12:24:20Z",
    "duracion": "PT25S",
    "estado": "public",
-   "vistas": 54,
+   "vistas": 61,
    "likes": 1,
    "comentarios": 0
   },
@@ -3531,7 +3475,7 @@
    "fecha": "2026-12-19T00:11:25Z",
    "duracion": "PT42S",
    "estado": "public",
-   "vistas": 8,
+   "vistas": 9,
    "likes": 1,
    "comentarios": 0
   },
@@ -3541,7 +3485,7 @@
    "fecha": "2026-12-18T21:19:09Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 31,
+   "vistas": 37,
    "likes": 1,
    "comentarios": 0
   },
@@ -3561,7 +3505,7 @@
    "fecha": "2026-12-18T12:25:17Z",
    "duracion": "PT34S",
    "estado": "public",
-   "vistas": 117,
+   "vistas": 125,
    "likes": 0,
    "comentarios": 0
   },
@@ -4554,12 +4498,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 63,
-  "media_count": 148
+  "media_count": 149
  },
  "youtube_canal": {
   "viewCount": "21358",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "104"
+  "videoCount": "105"
  }
 }

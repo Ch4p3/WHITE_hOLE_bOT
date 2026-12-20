@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-20 05:37 UTC",
+ "generado": "2026-12-20 12:50 UTC",
  "facebook": [
+  {
+   "id": "930151503454963",
+   "tipo": "video_reels",
+   "fecha": "2026-12-20T12:26:03+0000",
+   "duracion": 32.166,
+   "texto": "Entrenar esta IA en un solo chip tardaría 3.500 años ⏳",
+   "link": "/reel/930151503454963/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "3034363316897541",
    "tipo": "video_reels",
@@ -63,10 +81,10 @@
    "texto": "¿10 minutos de cuerda = 30 de trotar? El mito, revisado 🪢",
    "link": "/reel/3442786452776201/",
    "metricas": {
-    "post_video_avg_time_watched": 7008,
-    "post_video_view_time": 1352583,
-    "blue_reels_play_count": 193,
-    "fb_reels_total_plays": 208,
+    "post_video_avg_time_watched": 6979,
+    "post_video_view_time": 1354088,
+    "blue_reels_play_count": 194,
+    "fb_reels_total_plays": 209,
     "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
@@ -81,10 +99,10 @@
    "texto": "Piernas más fuertes sin gimnasio: 2 ejercicios a una pierna 🦵",
    "link": "/reel/1570957345083623/",
    "metricas": {
-    "post_video_avg_time_watched": 4186,
-    "post_video_view_time": 1029861,
-    "blue_reels_play_count": 246,
-    "fb_reels_total_plays": 268,
+    "post_video_avg_time_watched": 4165,
+    "post_video_view_time": 1041467,
+    "blue_reels_play_count": 250,
+    "fb_reels_total_plays": 272,
     "fb_reels_replay_count": 22,
     "post_video_followers": 1
    },
@@ -153,10 +171,10 @@
    "texto": "¿Descansar 1 o 3 minutos entre series? Ganó el más lento ⏱️",
    "link": "/reel/1209705575289463/",
    "metricas": {
-    "post_video_avg_time_watched": 6565,
-    "post_video_view_time": 1516693,
-    "blue_reels_play_count": 231,
-    "fb_reels_total_plays": 259,
+    "post_video_avg_time_watched": 6547,
+    "post_video_view_time": 1519011,
+    "blue_reels_play_count": 232,
+    "fb_reels_total_plays": 260,
     "fb_reels_replay_count": 28,
     "post_video_followers": 0
    },
@@ -801,10 +819,10 @@
    "texto": "¿Caminas lento o rápido? Puede cambiar tu riesgo de morir 🚶",
    "link": "/reel/1511191587601234/",
    "metricas": {
-    "post_video_avg_time_watched": 7977,
-    "post_video_view_time": 1755144,
-    "blue_reels_play_count": 220,
-    "fb_reels_total_plays": 247,
+    "post_video_avg_time_watched": 8030,
+    "post_video_view_time": 1774649,
+    "blue_reels_play_count": 221,
+    "fb_reels_total_plays": 248,
     "fb_reels_replay_count": 27,
     "post_video_followers": 0
    },
@@ -855,10 +873,10 @@
    "texto": "El rey más poderoso del mundo no pagaba sus deudas 👑 (Cómo quebró España 3/6)",
    "link": "/reel/1833029621241773/",
    "metricas": {
-    "post_video_avg_time_watched": 9771,
-    "post_video_view_time": 2091022,
-    "blue_reels_play_count": 214,
-    "fb_reels_total_plays": 254,
+    "post_video_avg_time_watched": 9730,
+    "post_video_view_time": 2092102,
+    "blue_reels_play_count": 215,
+    "fb_reels_total_plays": 255,
     "fb_reels_replay_count": 40,
     "post_video_followers": 0
    },
@@ -1701,10 +1719,10 @@
    "texto": "Samsung: ×6 y luego −53%. ¿Qué dice el gráfico? 📉 (parte 2)",
    "link": "/reel/1148049761410428/",
    "metricas": {
-    "post_video_avg_time_watched": 4623,
-    "post_video_view_time": 517816,
-    "blue_reels_play_count": 112,
-    "fb_reels_total_plays": 116,
+    "post_video_avg_time_watched": 4656,
+    "post_video_view_time": 526176,
+    "blue_reels_play_count": 113,
+    "fb_reels_total_plays": 117,
     "fb_reels_replay_count": 4,
     "post_video_followers": 0
    },
@@ -1782,27 +1800,26 @@
    },
    "likes": 0,
    "comentarios": 0
-  },
-  {
-   "id": "976244798619745",
-   "tipo": "video_reels",
-   "fecha": "2026-11-30T00:13:27+0000",
-   "duracion": 52.466,
-   "texto": "Haz esto y tu celular va más rápido (2 minutos) ⚡📱",
-   "link": "/reel/976244798619745/",
-   "metricas": {
-    "post_video_avg_time_watched": 4751,
-    "post_video_view_time": 1202197,
-    "blue_reels_play_count": 253,
-    "fb_reels_total_plays": 276,
-    "fb_reels_replay_count": 23,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18200935873401987",
+   "fecha": "2026-12-20T12:27:52+0000",
+   "tipo": "REELS",
+   "texto": "Entrenar esta IA en un solo chip tardaría 3.500 años ⏳\n\nLlama 3.1 405B de Meta necesitó unos 31 millones de horas de GPU en más de 16.000 Nv",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhK5tHlBb3A/",
+   "metricas": {
+    "views": 2,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 878
+   }
+  },
   {
    "id": "18126698077940553",
    "fecha": "2026-12-20T00:13:00+0000",
@@ -1829,12 +1846,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhJRXkSOkRP/",
    "metricas": {
-    "views": 887,
-    "reach": 634,
+    "views": 1081,
+    "reach": 789,
     "saved": 0,
     "shares": 0,
     "total_interactions": 11,
-    "ig_reels_avg_watch_time": 9460
+    "ig_reels_avg_watch_time": 9517
    }
   },
   {
@@ -1846,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhI9aueBGSH/",
    "metricas": {
-    "views": 114,
-    "reach": 102,
+    "views": 117,
+    "reach": 105,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 8791
+    "ig_reels_avg_watch_time": 8634
    }
   },
   {
@@ -1863,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIoMGFt04E/",
    "metricas": {
-    "views": 141,
-    "reach": 131,
+    "views": 151,
+    "reach": 140,
     "saved": 1,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 10572
+    "ig_reels_avg_watch_time": 10309
    }
   },
   {
@@ -1880,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIUui3tCEQ/",
    "metricas": {
-    "views": 141,
-    "reach": 131,
+    "views": 145,
+    "reach": 136,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6139
+    "ig_reels_avg_watch_time": 6090
    }
   },
   {
@@ -2322,12 +2339,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
-    "views": 458,
-    "reach": 396,
+    "views": 460,
+    "reach": 397,
     "saved": 11,
     "shares": 5,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 13399
+    "ig_reels_avg_watch_time": 13408
    }
   },
   {
@@ -3485,26 +3502,19 @@
     "total_interactions": 5,
     "ig_reels_avg_watch_time": 6555
    }
-  },
-  {
-   "id": "18121969954794712",
-   "fecha": "2026-12-02T12:27:32+0000",
-   "tipo": "REELS",
-   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + MACD 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, n",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgcjUhQzAEx/",
-   "metricas": {
-    "views": 121,
-    "reach": 107,
-    "saved": 1,
-    "shares": 1,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 14835
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "U9B9s3ycV10",
+   "titulo": "Glute workout PART 3: one leg at a time 🍑🔥 #shorts",
+   "fecha": "2026-12-20T12:25:52Z",
+   "duracion": "PT29S",
+   "estado": "public",
+   "vistas": 6,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "QlUIH724fCE",
    "titulo": "Malaria killed 634,000 people in 2025. 73% were small children 🦟 #shorts",
@@ -3521,7 +3531,7 @@
    "fecha": "2026-12-19T21:17:19Z",
    "duracion": "PT45S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0
   },
@@ -3531,7 +3541,7 @@
    "fecha": "2026-12-19T18:19:17Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 21,
+   "vistas": 25,
    "likes": 1,
    "comentarios": 0
   },
@@ -3551,7 +3561,7 @@
    "fecha": "2026-12-19T00:11:25Z",
    "duracion": "PT42S",
    "estado": "public",
-   "vistas": 11,
+   "vistas": 12,
    "likes": 1,
    "comentarios": 0
   },
@@ -3561,7 +3571,7 @@
    "fecha": "2026-12-18T21:19:09Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 46,
+   "vistas": 55,
    "likes": 1,
    "comentarios": 0
   },
@@ -3581,7 +3591,7 @@
    "fecha": "2026-12-18T12:25:17Z",
    "duracion": "PT34S",
    "estado": "public",
-   "vistas": 138,
+   "vistas": 141,
    "likes": 0,
    "comentarios": 0
   },
@@ -3671,7 +3681,7 @@
    "fecha": "2026-12-16T00:11:08Z",
    "duracion": "PT46S",
    "estado": "public",
-   "vistas": 5,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0
   },
@@ -3871,7 +3881,7 @@
    "fecha": "2026-12-11T00:11:02Z",
    "duracion": "PT45S",
    "estado": "public",
-   "vistas": 15,
+   "vistas": 17,
    "likes": 0,
    "comentarios": 0
   },
@@ -3891,7 +3901,7 @@
    "fecha": "2026-12-10T12:25:41Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 309,
+   "vistas": 310,
    "likes": 4,
    "comentarios": 0
   },
@@ -4051,7 +4061,7 @@
    "fecha": "2026-12-05T00:11:15Z",
    "duracion": "PT47S",
    "estado": "public",
-   "vistas": 235,
+   "vistas": 237,
    "likes": 2,
    "comentarios": 0
   },
@@ -4331,7 +4341,7 @@
    "fecha": "2026-11-27T18:19:31Z",
    "duracion": "PT1M32S",
    "estado": "public",
-   "vistas": 282,
+   "vistas": 284,
    "likes": 6,
    "comentarios": 4
   },
@@ -4574,12 +4584,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 63,
-  "media_count": 150
+  "media_count": 151
  },
  "youtube_canal": {
-  "viewCount": "21358",
+  "viewCount": "21487",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "106"
+  "videoCount": "107"
  }
 }

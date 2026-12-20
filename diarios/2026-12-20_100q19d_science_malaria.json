@@ -1,0 +1,95 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "pilar": "tech",
+ "titulo": "Malaria killed 634,000 people in 2025. 73% were small children 🦟 #shorts",
+ "descripcion": "World Health Organization, World Malaria Report, December 9, 2026: about 287 million cases and 634,000 deaths in 2025; about 464,000 were children under 5 (73%). Partial resistance to artemisinin, the main treatment, is confirmed or suspected in 10 African countries, up from 8. Good news: since 2015, 13 countries have eliminated malaria, and vaccines are being rolled out in 25 countries.",
+ "hashtags": "#health #malaria #science #who #mosquitoes #shorts",
+ "fuentes": [
+  "https://www.who.int/singapore/news/detail-global/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+  "https://www.who.int/publications/i/item/9789240127111"
+ ],
+ "fecha": "2026-12-19",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "A mosquito is still one of the deadliest animals on Earth. The World Health Organization just released the malaria numbers.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "WHO World Malaria Report",
+    "word": "MALARIA",
+    "sub": "the 2025 numbers",
+    "sub_sync": "numbers",
+    "sync": "malaria",
+    "color": "warm",
+    "size": 210
+   }
+  },
+  {
+   "texto": "In twenty twenty five, about two hundred eighty seven million cases, and six hundred thirty four thousand deaths.",
+   "visual": {
+    "tipo": "counter",
+    "pre": "malaria deaths in 2025",
+    "from": 0,
+    "to": 634000,
+    "label": "287 million cases",
+    "sync": "thirty"
+   }
+  },
+  {
+   "texto": "Seventy three percent of those who died were children under five.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "of all deaths",
+    "word": "73%",
+    "sub": "children under 5",
+    "sync": "seventy",
+    "color": "warm",
+    "size": 240
+   }
+  },
+  {
+   "texto": "The bad news: in ten African countries, the parasite now partly resists the main drug. Up from eight. The good news: thirteen countries have eliminated malaria since twenty fifteen.",
+   "visual": {
+    "tipo": "versus",
+    "left": {
+     "label": "RESISTANCE",
+     "value": "10",
+     "sub": "countries (was 8)",
+     "color": "warm",
+     "sync": "ten"
+    },
+    "right": {
+     "label": "ELIMINATED",
+     "value": "13",
+     "sub": "countries since 2015",
+     "color": "green",
+     "sync": "thirteen"
+    }
+   }
+  },
+  {
+   "texto": "Is there malaria where you live? Comment your country, and follow for more science.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "WHERE",
+     "DO YOU",
+     "LIVE?"
+    ],
+    "syncs": [
+     null,
+     null,
+     "live"
+    ],
+    "button": "FOLLOW",
+    "button_sync": "follow"
+   }
+  }
+ ]
+}

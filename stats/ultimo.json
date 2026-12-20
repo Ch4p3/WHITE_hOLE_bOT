@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-20 12:50 UTC",
+ "generado": "2026-12-20 19:34 UTC",
  "facebook": [
+  {
+   "id": "2510150616454702",
+   "tipo": "video_reels",
+   "fecha": "2026-12-20T18:19:34+0000",
+   "duracion": 42.566,
+   "texto": "Roma, España y los otomanos cometieron el mismo error 🪙 (Cómo cayó el Imperio otomano 7/7)",
+   "link": "/reel/2510150616454702/",
+   "metricas": {
+    "post_video_avg_time_watched": 7481,
+    "post_video_view_time": 860328,
+    "blue_reels_play_count": 154,
+    "fb_reels_total_plays": 168,
+    "fb_reels_replay_count": 14,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "1517691166909927",
+   "tipo": "video_reels",
+   "fecha": "2026-12-20T15:13:31+0000",
+   "duracion": 32.9,
+   "texto": "¿Estirar antes de entrenar te quita fuerza? Depende del tiempo ⏳",
+   "link": "/reel/1517691166909927/",
+   "metricas": {
+    "post_video_avg_time_watched": 3501,
+    "post_video_view_time": 423658,
+    "blue_reels_play_count": 123,
+    "fb_reels_total_plays": 131,
+    "fb_reels_replay_count": 8,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "930151503454963",
    "tipo": "video_reels",
@@ -9,10 +45,10 @@
    "texto": "Entrenar esta IA en un solo chip tardaría 3.500 años ⏳",
    "link": "/reel/930151503454963/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 509,
+    "post_video_view_time": 1019,
+    "blue_reels_play_count": 2,
+    "fb_reels_total_plays": 2,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -27,10 +63,10 @@
    "texto": "La malaria mató a 634.000 personas en 2025, y 73 % eran niños pequeños 🦟",
    "link": "/reel/3034363316897541/",
    "metricas": {
-    "post_video_avg_time_watched": 4254,
-    "post_video_view_time": 855210,
-    "blue_reels_play_count": 201,
-    "fb_reels_total_plays": 212,
+    "post_video_avg_time_watched": 4219,
+    "post_video_view_time": 860827,
+    "blue_reels_play_count": 204,
+    "fb_reels_total_plays": 215,
     "fb_reels_replay_count": 11,
     "post_video_followers": 0
    },
@@ -207,11 +243,11 @@
    "texto": "Dos naves acaban de separarse en Mercurio, a 200 millones de km 🚀",
    "link": "/reel/969706539412137/",
    "metricas": {
-    "post_video_avg_time_watched": 337,
-    "post_video_view_time": 675,
-    "blue_reels_play_count": 2,
-    "fb_reels_total_plays": 2,
-    "fb_reels_replay_count": 0,
+    "post_video_avg_time_watched": 942,
+    "post_video_view_time": 3771,
+    "blue_reels_play_count": 4,
+    "fb_reels_total_plays": 5,
+    "fb_reels_replay_count": 1,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -639,10 +675,10 @@
    "texto": "El remedio más barato contra el dolor de espalda: caminar 🚶",
    "link": "/reel/1207095361877328/",
    "metricas": {
-    "post_video_avg_time_watched": 6113,
-    "post_video_view_time": 1840244,
-    "blue_reels_play_count": 302,
-    "fb_reels_total_plays": 327,
+    "post_video_avg_time_watched": 6103,
+    "post_video_view_time": 1843275,
+    "blue_reels_play_count": 303,
+    "fb_reels_total_plays": 328,
     "fb_reels_replay_count": 25,
     "post_video_followers": 0
    },
@@ -1199,8 +1235,8 @@
    "metricas": {
     "post_video_avg_time_watched": 4408,
     "post_video_view_time": 1181512,
-    "blue_reels_play_count": 268,
-    "fb_reels_total_plays": 291,
+    "blue_reels_play_count": 269,
+    "fb_reels_total_plays": 292,
     "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
@@ -1764,45 +1800,43 @@
    },
    "likes": 2,
    "comentarios": 0
-  },
-  {
-   "id": "2879093735795882",
-   "tipo": "video_reels",
-   "fecha": "2026-11-30T12:26:34+0000",
-   "duracion": 69.7,
-   "texto": "Plan de la semana: Bitcoin y Nvidia, hasta dónde podrían llegar 📈 (30 nov)",
-   "link": "/reel/2879093735795882/",
-   "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "1531542832149808",
-   "tipo": "video_reels",
-   "fecha": "2026-11-30T10:58:23+0000",
-   "duracion": 80,
-   "texto": "Semana clave: empleo, la Fed y Nvidia en el Senado 📅 (30 nov – 4 dic)",
-   "link": "/reel/1531542832149808/",
-   "metricas": {
-    "post_video_avg_time_watched": 986,
-    "post_video_view_time": 4934,
-    "blue_reels_play_count": 5,
-    "fb_reels_total_plays": 5,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18133138972651730",
+   "fecha": "2026-12-20T18:20:25+0000",
+   "tipo": "REELS",
+   "texto": "Roma, España y los otomanos cometieron el mismo error 🪙 (Cómo cayó el Imperio otomano 7/7)\n\nCómo cayó el Imperio otomano, capítulo 7 de 7: R",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhLiEfPRbw7/",
+   "metricas": {
+    "views": 16,
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 13036
+   }
+  },
+  {
+   "id": "18103024106677958",
+   "fecha": "2026-12-20T15:16:02+0000",
+   "tipo": "REELS",
+   "texto": "¿Estirar antes de entrenar te quita fuerza? Depende del tiempo ⏳\n\nBehm et al., Applied Physiology, Nutrition, and Metabolism 2016 (revisión)",
+   "likes": 4,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhLM883id0S/",
+   "metricas": {
+    "views": 134,
+    "reach": 116,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 8207
+   }
+  },
   {
    "id": "18200935873401987",
    "fecha": "2026-12-20T12:27:52+0000",
@@ -1812,12 +1846,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhK5tHlBb3A/",
    "metricas": {
-    "views": 2,
-    "reach": 1,
+    "views": 41,
+    "reach": 33,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 878
+    "ig_reels_avg_watch_time": 24088
    }
   },
   {
@@ -1842,16 +1876,16 @@
    "fecha": "2026-12-19T21:16:02+0000",
    "tipo": "REELS",
    "texto": "Tres sentadillas cada uno. ¿Cuántos segundos los separan?\n\nUna comparación cronometrada del tiempo por repetición.\n\n#Movimiento #Matemáticas",
-   "likes": 11,
+   "likes": 12,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhJRXkSOkRP/",
    "metricas": {
-    "views": 1081,
-    "reach": 789,
-    "saved": 0,
+    "views": 1210,
+    "reach": 893,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 11,
-    "ig_reels_avg_watch_time": 9517
+    "total_interactions": 13,
+    "ig_reels_avg_watch_time": 9554
    }
   },
   {
@@ -1863,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhI9aueBGSH/",
    "metricas": {
-    "views": 117,
-    "reach": 105,
+    "views": 120,
+    "reach": 107,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 8634
+    "ig_reels_avg_watch_time": 8857
    }
   },
   {
@@ -1880,12 +1914,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIoMGFt04E/",
    "metricas": {
-    "views": 151,
-    "reach": 140,
+    "views": 158,
+    "reach": 148,
     "saved": 1,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 10309
+    "ig_reels_avg_watch_time": 10526
    }
   },
   {
@@ -2305,12 +2339,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg-BpbEBD5w/",
    "metricas": {
-    "views": 66,
-    "reach": 57,
+    "views": 67,
+    "reach": 58,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 14868
+    "ig_reels_avg_watch_time": 14615
    }
   },
   {
@@ -3468,51 +3502,27 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 12726
    }
-  },
-  {
-   "id": "18099051716161137",
-   "fecha": "2026-12-02T15:15:03+0000",
-   "tipo": "REELS",
-   "texto": "No necesitas 10.000 pasos: la ciencia dice 7.000 👟\n\nUn metaanálisis de 57 estudios (Ding y colegas, The Lancet Public Health, 2025) comparó ",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dgc2hwPT0wZ/",
-   "metricas": {
-    "views": 4,
-    "reach": 4,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 10017
-   }
-  },
-  {
-   "id": "18123477461072469",
-   "fecha": "2026-12-02T12:31:21+0000",
-   "tipo": "REELS",
-   "texto": "¿Cuánta fuerza necesitas a la semana para vivir más? 💪\n\nMomma et al., British Journal of Sports Medicine 2022 (metaanálisis de estudios de c",
-   "likes": 4,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dgcjxz-vw76/",
-   "metricas": {
-    "views": 139,
-    "reach": 124,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6555
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "SeDCF50_V4E",
+   "titulo": "Rome, Spain and the Ottomans made the same mistake 🪙 (How the Ottoman Empire Fell 7/7) #shorts",
+   "fecha": "2026-12-20T18:19:01Z",
+   "duracion": "PT42S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "U9B9s3ycV10",
    "titulo": "Glute workout PART 3: one leg at a time 🍑🔥 #shorts",
    "fecha": "2026-12-20T12:25:52Z",
    "duracion": "PT29S",
    "estado": "public",
-   "vistas": 6,
-   "likes": 0,
+   "vistas": 111,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -3531,7 +3541,7 @@
    "fecha": "2026-12-19T21:17:19Z",
    "duracion": "PT45S",
    "estado": "public",
-   "vistas": 5,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,7 +3551,7 @@
    "fecha": "2026-12-19T18:19:17Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 25,
+   "vistas": 26,
    "likes": 1,
    "comentarios": 0
   },
@@ -3551,7 +3561,7 @@
    "fecha": "2026-12-19T12:24:20Z",
    "duracion": "PT25S",
    "estado": "public",
-   "vistas": 70,
+   "vistas": 72,
    "likes": 1,
    "comentarios": 0
   },
@@ -3571,7 +3581,7 @@
    "fecha": "2026-12-18T21:19:09Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 55,
+   "vistas": 65,
    "likes": 1,
    "comentarios": 0
   },
@@ -3591,7 +3601,7 @@
    "fecha": "2026-12-18T12:25:17Z",
    "duracion": "PT34S",
    "estado": "public",
-   "vistas": 141,
+   "vistas": 142,
    "likes": 0,
    "comentarios": 0
   },
@@ -3771,7 +3781,7 @@
    "fecha": "2026-12-13T21:17:40Z",
    "duracion": "PT23S",
    "estado": "public",
-   "vistas": 1050,
+   "vistas": 1051,
    "likes": 24,
    "comentarios": 0
   },
@@ -3931,7 +3941,7 @@
    "fecha": "2026-12-09T12:25:56Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 1031,
+   "vistas": 1033,
    "likes": 19,
    "comentarios": 2
   },
@@ -4578,18 +4588,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 52,
-  "fan_count": 52
+  "followers_count": 53,
+  "fan_count": 53
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 63,
-  "media_count": 151
+  "media_count": 153
  },
  "youtube_canal": {
-  "viewCount": "21487",
+  "viewCount": "21548",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "107"
+  "videoCount": "108"
  }
 }

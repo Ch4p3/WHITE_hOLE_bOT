@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-19 23:59 UTC",
+ "generado": "2026-12-20 05:37 UTC",
  "facebook": [
+  {
+   "id": "3034363316897541",
+   "tipo": "video_reels",
+   "fecha": "2026-12-20T00:11:21+0000",
+   "duracion": 39.566,
+   "texto": "La malaria mató a 634.000 personas en 2025, y 73 % eran niños pequeños 🦟",
+   "link": "/reel/3034363316897541/",
+   "metricas": {
+    "post_video_avg_time_watched": 4254,
+    "post_video_view_time": 855210,
+    "blue_reels_play_count": 201,
+    "fb_reels_total_plays": 212,
+    "fb_reels_replay_count": 11,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "1381628470636032",
    "tipo": "video_reels",
@@ -9,10 +27,10 @@
    "texto": "Tres sentadillas cada uno. ¿Cuántos segundos los separan?",
    "link": "/reel/1381628470636032/",
    "metricas": {
-    "post_video_avg_time_watched": 5588,
-    "post_video_view_time": 1179145,
-    "blue_reels_play_count": 211,
-    "fb_reels_total_plays": 249,
+    "post_video_avg_time_watched": 5455,
+    "post_video_view_time": 1189382,
+    "blue_reels_play_count": 218,
+    "fb_reels_total_plays": 256,
     "fb_reels_replay_count": 38,
     "post_video_followers": 0
    },
@@ -27,8 +45,8 @@
    "texto": "Después de 1453 duró casi 470 años más. Así terminó 🕯️ (Cómo cayó el Imperio otomano 6/7)",
    "link": "/reel/4706233626279333/",
    "metricas": {
-    "post_video_avg_time_watched": 6838,
-    "post_video_view_time": 1388310,
+    "post_video_avg_time_watched": 6808,
+    "post_video_view_time": 1389032,
     "blue_reels_play_count": 204,
     "fb_reels_total_plays": 224,
     "fb_reels_replay_count": 20,
@@ -63,10 +81,10 @@
    "texto": "Piernas más fuertes sin gimnasio: 2 ejercicios a una pierna 🦵",
    "link": "/reel/1570957345083623/",
    "metricas": {
-    "post_video_avg_time_watched": 4329,
-    "post_video_view_time": 1013019,
-    "blue_reels_play_count": 236,
-    "fb_reels_total_plays": 258,
+    "post_video_avg_time_watched": 4186,
+    "post_video_view_time": 1029861,
+    "blue_reels_play_count": 246,
+    "fb_reels_total_plays": 268,
     "fb_reels_replay_count": 22,
     "post_video_followers": 1
    },
@@ -1070,8 +1088,14 @@
    "duracion": 54.733,
    "texto": "¿Bajar el voltaje sí ahorra energía? La respuesta con números ⚡ (parte 2)",
    "link": "/reel/1042895831420842/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 4566,
+    "post_video_view_time": 913239,
+    "blue_reels_play_count": 200,
+    "fb_reels_total_plays": 208,
+    "fb_reels_replay_count": 8,
+    "post_video_followers": 0
+   },
    "likes": 1,
    "comentarios": 0
   },
@@ -1082,8 +1106,14 @@
    "duracion": 44.6,
    "texto": "Roma vivió mil años más… y la lección 🏛️ (Cómo cayó Roma 6/6)",
    "link": "/reel/2424643308399053/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 5904,
+    "post_video_view_time": 1228101,
+    "blue_reels_play_count": 209,
+    "fb_reels_total_plays": 229,
+    "fb_reels_replay_count": 20,
+    "post_video_followers": 1
+   },
    "likes": 1,
    "comentarios": 0
   },
@@ -1292,8 +1322,14 @@
    "duracion": 32.9,
    "texto": "Rutina de cuerpo completo en casa: 4 ejercicios, unos 15 minutos 🏠",
    "link": "/reel/1911969723550270/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 4368,
+    "post_video_view_time": 1039814,
+    "blue_reels_play_count": 238,
+    "fb_reels_total_plays": 258,
+    "fb_reels_replay_count": 20,
+    "post_video_followers": 0
+   },
    "likes": 0,
    "comentarios": 0
   },
@@ -1322,8 +1358,14 @@
    "duracion": 69.9,
    "texto": "Google por dentro (3/3): ¿va ganando la IA? ¿Está cara su acción? 🏆",
    "link": "/reel/1832090964568903/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 5582,
+    "post_video_view_time": 1216976,
+    "blue_reels_play_count": 218,
+    "fb_reels_total_plays": 230,
+    "fb_reels_replay_count": 12,
+    "post_video_followers": 1
+   },
    "likes": 0,
    "comentarios": 0
   },
@@ -1388,8 +1430,14 @@
    "duracion": 33.766,
    "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪",
    "link": "/reel/1723015222721937/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 4962,
+    "post_video_view_time": 977617,
+    "blue_reels_play_count": 197,
+    "fb_reels_total_plays": 211,
+    "fb_reels_replay_count": 14,
+    "post_video_followers": 0
+   },
    "likes": 0,
    "comentarios": 0
   },
@@ -1400,8 +1448,14 @@
    "duracion": 47.466,
    "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉",
    "link": "/reel/2089750408392857/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 7245,
+    "post_video_view_time": 1666372,
+    "blue_reels_play_count": 230,
+    "fb_reels_total_plays": 254,
+    "fb_reels_replay_count": 24,
+    "post_video_followers": 1
+   },
    "likes": 1,
    "comentarios": 0
   },
@@ -1484,8 +1538,14 @@
    "duracion": 59.233,
    "texto": "26 emperadores en 50 años 👑 (Cómo cayó Roma 2/6)",
    "link": "/reel/1511336820869861/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 8733,
+    "post_video_view_time": 2139655,
+    "blue_reels_play_count": 245,
+    "fb_reels_total_plays": 277,
+    "fb_reels_replay_count": 32,
+    "post_video_followers": 1
+   },
    "likes": 1,
    "comentarios": 0
   },
@@ -1496,8 +1556,14 @@
    "duracion": 47.3,
    "texto": "No necesitas 10.000 pasos: la ciencia dice 7.000 👟",
    "link": "/reel/29497997433167899/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 3515,
+    "post_video_view_time": 682044,
+    "blue_reels_play_count": 194,
+    "fb_reels_total_plays": 204,
+    "fb_reels_replay_count": 10,
+    "post_video_followers": 0
+   },
    "likes": 0,
    "comentarios": 0
   },
@@ -1580,8 +1646,14 @@
    "duracion": 37.7,
    "texto": "¿Qué pasa si corres para alcanzar el bus? 🏃 (1 minuto que cuenta)",
    "link": "/reel/4666377893575589/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 7186,
+    "post_video_view_time": 1430202,
+    "blue_reels_play_count": 199,
+    "fb_reels_total_plays": 219,
+    "fb_reels_replay_count": 20,
+    "post_video_followers": 0
+   },
    "likes": 1,
    "comentarios": 0
   },
@@ -1628,8 +1700,14 @@
    "duracion": 77.933,
    "texto": "Samsung: ×6 y luego −53%. ¿Qué dice el gráfico? 📉 (parte 2)",
    "link": "/reel/1148049761410428/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 4623,
+    "post_video_view_time": 517816,
+    "blue_reels_play_count": 112,
+    "fb_reels_total_plays": 116,
+    "fb_reels_replay_count": 4,
+    "post_video_followers": 0
+   },
    "likes": 0,
    "comentarios": 0
   },
@@ -1694,8 +1772,14 @@
    "duracion": 80,
    "texto": "Semana clave: empleo, la Fed y Nvidia en el Senado 📅 (30 nov – 4 dic)",
    "link": "/reel/1531542832149808/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 986,
+    "post_video_view_time": 4934,
+    "blue_reels_play_count": 5,
+    "fb_reels_total_plays": 5,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
    "likes": 0,
    "comentarios": 0
   },
@@ -1716,42 +1800,41 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "1422674469633852",
-   "tipo": "video_reels",
-   "fecha": "2026-11-29T21:16:02+0000",
-   "duracion": 39.4,
-   "texto": "¿Qué pasa si haces 50 sentadillas al día? 🦵",
-   "link": "/reel/1422674469633852/",
-   "metricas": {
-    "post_video_avg_time_watched": 8729,
-    "post_video_view_time": 1929307,
-    "blue_reels_play_count": 221,
-    "fb_reels_total_plays": 253,
-    "fb_reels_replay_count": 32,
-    "post_video_followers": 0
-   },
-   "likes": 4,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18126698077940553",
+   "fecha": "2026-12-20T00:13:00+0000",
+   "tipo": "REELS",
+   "texto": "La malaria mató a 634.000 personas en 2025, y 73 % eran niños pequeños 🦟\n\nOrganización Mundial de la Salud, informe mundial sobre la malaria",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhJlnD2i2S5/",
+   "metricas": {
+    "views": 2,
+    "reach": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 22069
+   }
+  },
   {
    "id": "18059998193610012",
    "fecha": "2026-12-19T21:16:02+0000",
    "tipo": "REELS",
    "texto": "Tres sentadillas cada uno. ¿Cuántos segundos los separan?\n\nUna comparación cronometrada del tiempo por repetición.\n\n#Movimiento #Matemáticas",
-   "likes": 7,
+   "likes": 11,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhJRXkSOkRP/",
    "metricas": {
-    "views": 482,
-    "reach": 336,
+    "views": 887,
+    "reach": 634,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 9990
+    "total_interactions": 11,
+    "ig_reels_avg_watch_time": 9460
    }
   },
   {
@@ -1759,16 +1842,16 @@
    "fecha": "2026-12-19T18:21:48+0000",
    "tipo": "REELS",
    "texto": "Después de 1453 duró casi 470 años más. Así terminó 🕯️ (Cómo cayó el Imperio otomano 6/7)\n\nCómo cayó el Imperio otomano, capítulo 6 de 7: El",
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhI9aueBGSH/",
    "metricas": {
-    "views": 104,
-    "reach": 92,
+    "views": 114,
+    "reach": 102,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9522
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 8791
    }
   },
   {
@@ -1780,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIoMGFt04E/",
    "metricas": {
-    "views": 138,
-    "reach": 128,
+    "views": 141,
+    "reach": 131,
     "saved": 1,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 10357
+    "ig_reels_avg_watch_time": 10572
    }
   },
   {
@@ -1797,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIUui3tCEQ/",
    "metricas": {
-    "views": 128,
-    "reach": 117,
+    "views": 141,
+    "reach": 131,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6437
+    "ig_reels_avg_watch_time": 6139
    }
   },
   {
@@ -2239,12 +2322,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
-    "views": 457,
-    "reach": 395,
+    "views": 458,
+    "reach": 396,
     "saved": 11,
     "shares": 5,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 13419
+    "ig_reels_avg_watch_time": 13399
    }
   },
   {
@@ -3419,26 +3502,19 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 14835
    }
-  },
-  {
-   "id": "18108317396372699",
-   "fecha": "2026-12-02T00:13:44+0000",
-   "tipo": "REELS",
-   "texto": "Bitcoin: su peor noviembre desde 2018 📉 (parte 1)\n\nBitcoin cierra su peor noviembre desde 2018 (−23,1 %, cierres mensuales BTC-USD de Yahoo ",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgbPYgJPXI_/",
-   "metricas": {
-    "views": 20,
-    "reach": 16,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3941
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "QlUIH724fCE",
+   "titulo": "Malaria killed 634,000 people in 2025. 73% were small children 🦟 #shorts",
+   "fecha": "2026-12-20T00:11:20Z",
+   "duracion": "PT40S",
+   "estado": "public",
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "JtkD16hA8Gw",
    "titulo": "How your phone knows where you are with no internet 🛰️",
@@ -3455,7 +3531,7 @@
    "fecha": "2026-12-19T18:19:17Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 19,
+   "vistas": 21,
    "likes": 1,
    "comentarios": 0
   },
@@ -3465,7 +3541,7 @@
    "fecha": "2026-12-19T12:24:20Z",
    "duracion": "PT25S",
    "estado": "public",
-   "vistas": 61,
+   "vistas": 70,
    "likes": 1,
    "comentarios": 0
   },
@@ -3475,7 +3551,7 @@
    "fecha": "2026-12-19T00:11:25Z",
    "duracion": "PT42S",
    "estado": "public",
-   "vistas": 9,
+   "vistas": 11,
    "likes": 1,
    "comentarios": 0
   },
@@ -3485,7 +3561,7 @@
    "fecha": "2026-12-18T21:19:09Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 37,
+   "vistas": 46,
    "likes": 1,
    "comentarios": 0
   },
@@ -3505,7 +3581,7 @@
    "fecha": "2026-12-18T12:25:17Z",
    "duracion": "PT34S",
    "estado": "public",
-   "vistas": 125,
+   "vistas": 138,
    "likes": 0,
    "comentarios": 0
   },
@@ -3625,7 +3701,7 @@
    "fecha": "2026-12-15T12:25:32Z",
    "duracion": "PT27S",
    "estado": "public",
-   "vistas": 353,
+   "vistas": 354,
    "likes": 8,
    "comentarios": 0
   },
@@ -3786,7 +3862,7 @@
    "duracion": "PT41S",
    "estado": "public",
    "vistas": 90,
-   "likes": 1,
+   "likes": 0,
    "comentarios": 0
   },
   {
@@ -4498,12 +4574,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 63,
-  "media_count": 149
+  "media_count": 150
  },
  "youtube_canal": {
   "viewCount": "21358",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "105"
+  "videoCount": "106"
  }
 }

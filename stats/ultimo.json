@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-20 19:34 UTC",
+ "generado": "2026-12-21 00:42 UTC",
  "facebook": [
+  {
+   "id": "1476822964587934",
+   "tipo": "video_reels",
+   "fecha": "2026-12-21T00:11:43+0000",
+   "duracion": 64,
+   "texto": "¿Por qué Anthropic «vale» US$1,6 billones? (1/6) 📈",
+   "link": "/reel/1476822964587934/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1842158790395535",
+   "tipo": "video_reels",
+   "fecha": "2026-12-20T21:16:37+0000",
+   "duracion": 34.733,
+   "texto": "Reto de 7 días para tus glúteos 🍑 (con descanso incluido)",
+   "link": "/reel/1842158790395535/",
+   "metricas": {
+    "post_video_avg_time_watched": 4126,
+    "post_video_view_time": 945011,
+    "blue_reels_play_count": 229,
+    "fb_reels_total_plays": 256,
+    "fb_reels_replay_count": 27,
+    "post_video_followers": 0
+   },
+   "likes": 3,
+   "comentarios": 0
+  },
   {
    "id": "2510150616454702",
    "tipo": "video_reels",
@@ -9,14 +45,14 @@
    "texto": "Roma, España y los otomanos cometieron el mismo error 🪙 (Cómo cayó el Imperio otomano 7/7)",
    "link": "/reel/2510150616454702/",
    "metricas": {
-    "post_video_avg_time_watched": 7481,
-    "post_video_view_time": 860328,
-    "blue_reels_play_count": 154,
-    "fb_reels_total_plays": 168,
-    "fb_reels_replay_count": 14,
-    "post_video_followers": 0
+    "post_video_avg_time_watched": 7261,
+    "post_video_view_time": 1524862,
+    "blue_reels_play_count": 210,
+    "fb_reels_total_plays": 230,
+    "fb_reels_replay_count": 20,
+    "post_video_followers": 1
    },
-   "likes": 1,
+   "likes": 2,
    "comentarios": 0
   },
   {
@@ -27,11 +63,11 @@
    "texto": "¿Estirar antes de entrenar te quita fuerza? Depende del tiempo ⏳",
    "link": "/reel/1517691166909927/",
    "metricas": {
-    "post_video_avg_time_watched": 3501,
-    "post_video_view_time": 423658,
-    "blue_reels_play_count": 123,
-    "fb_reels_total_plays": 131,
-    "fb_reels_replay_count": 8,
+    "post_video_avg_time_watched": 4191,
+    "post_video_view_time": 624514,
+    "blue_reels_play_count": 153,
+    "fb_reels_total_plays": 164,
+    "fb_reels_replay_count": 11,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -207,10 +243,10 @@
    "texto": "¿Descansar 1 o 3 minutos entre series? Ganó el más lento ⏱️",
    "link": "/reel/1209705575289463/",
    "metricas": {
-    "post_video_avg_time_watched": 6547,
-    "post_video_view_time": 1519011,
-    "blue_reels_play_count": 232,
-    "fb_reels_total_plays": 260,
+    "post_video_avg_time_watched": 6619,
+    "post_video_view_time": 1542333,
+    "blue_reels_play_count": 233,
+    "fb_reels_total_plays": 261,
     "fb_reels_replay_count": 28,
     "post_video_followers": 0
    },
@@ -1233,10 +1269,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4408,
-    "post_video_view_time": 1181512,
-    "blue_reels_play_count": 269,
-    "fb_reels_total_plays": 292,
+    "post_video_avg_time_watched": 4379,
+    "post_video_view_time": 1186810,
+    "blue_reels_play_count": 271,
+    "fb_reels_total_plays": 294,
     "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
@@ -1764,45 +1800,43 @@
    },
    "likes": 0,
    "comentarios": 0
-  },
-  {
-   "id": "1662827908724937",
-   "tipo": "video_reels",
-   "fecha": "2026-11-30T18:22:30+0000",
-   "duracion": 73.166,
-   "texto": "¿Samsung con PER de 3? Respondemos a un comentario 📊",
-   "link": "/reel/1662827908724937/",
-   "metricas": {
-    "post_video_avg_time_watched": 8330,
-    "post_video_view_time": 1141330,
-    "blue_reels_play_count": 137,
-    "fb_reels_total_plays": 150,
-    "fb_reels_replay_count": 13,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "1159118523536016",
-   "tipo": "video_reels",
-   "fecha": "2026-11-30T15:14:25+0000",
-   "duracion": 49.1,
-   "texto": "¿Qué pasa si caminas 2 minutos después de comer? 🚶‍♀️",
-   "link": "/reel/1159118523536016/",
-   "metricas": {
-    "post_video_avg_time_watched": 7564,
-    "post_video_view_time": 2201175,
-    "blue_reels_play_count": 291,
-    "fb_reels_total_plays": 321,
-    "fb_reels_replay_count": 30,
-    "post_video_followers": 0
-   },
-   "likes": 2,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18204010756383911",
+   "fecha": "2026-12-21T00:12:40+0000",
+   "tipo": "REELS",
+   "texto": "¿Por qué Anthropic «vale» US$1,6 billones? (1/6) 📈\n\nIA vs. la burbuja .com · Parte 1 de 6: el truco del flotante. Anthropic salió a bolsa el",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhMKXtDgigd/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18001963032054580",
+   "fecha": "2026-12-20T21:17:38+0000",
+   "tipo": "REELS",
+   "texto": "Reto de 7 días para tus glúteos 🍑 (con descanso incluido)\n\nUna semana con 3 días de fuerza y descanso entre ellos, como recomienda el Colegi",
+   "likes": 8,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhL2Vvxq9bT/",
+   "metricas": {
+    "views": 325,
+    "reach": 275,
+    "saved": 10,
+    "shares": 6,
+    "total_interactions": 24,
+    "ig_reels_avg_watch_time": 6800
+   }
+  },
   {
    "id": "18133138972651730",
    "fecha": "2026-12-20T18:20:25+0000",
@@ -1812,12 +1846,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhLiEfPRbw7/",
    "metricas": {
-    "views": 16,
-    "reach": 14,
+    "views": 124,
+    "reach": 118,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 13036
+    "ig_reels_avg_watch_time": 12067
    }
   },
   {
@@ -1829,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhLM883id0S/",
    "metricas": {
-    "views": 134,
-    "reach": 116,
+    "views": 136,
+    "reach": 118,
     "saved": 0,
     "shares": 1,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 8207
+    "ig_reels_avg_watch_time": 8120
    }
   },
   {
@@ -1846,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhK5tHlBb3A/",
    "metricas": {
-    "views": 41,
-    "reach": 33,
+    "views": 62,
+    "reach": 52,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 24088
+    "ig_reels_avg_watch_time": 18226
    }
   },
   {
@@ -1863,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhJlnD2i2S5/",
    "metricas": {
-    "views": 2,
-    "reach": 2,
+    "views": 4,
+    "reach": 4,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 22069
+    "ig_reels_avg_watch_time": 13124
    }
   },
   {
@@ -1880,12 +1914,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhJRXkSOkRP/",
    "metricas": {
-    "views": 1210,
-    "reach": 893,
+    "views": 1220,
+    "reach": 898,
     "saved": 1,
     "shares": 0,
     "total_interactions": 13,
-    "ig_reels_avg_watch_time": 9554
+    "ig_reels_avg_watch_time": 9555
    }
   },
   {
@@ -1897,12 +1931,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhI9aueBGSH/",
    "metricas": {
-    "views": 120,
-    "reach": 107,
+    "views": 122,
+    "reach": 108,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 8857
+    "ig_reels_avg_watch_time": 9041
    }
   },
   {
@@ -1914,12 +1948,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIoMGFt04E/",
    "metricas": {
-    "views": 158,
-    "reach": 148,
+    "views": 159,
+    "reach": 149,
     "saved": 1,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 10526
+    "ig_reels_avg_watch_time": 10483
    }
   },
   {
@@ -1931,12 +1965,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIUui3tCEQ/",
    "metricas": {
-    "views": 145,
-    "reach": 136,
+    "views": 146,
+    "reach": 137,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6090
+    "ig_reels_avg_watch_time": 6078
    }
   },
   {
@@ -1948,12 +1982,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhHAxYkNhd3/",
    "metricas": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1621
+    "ig_reels_avg_watch_time": 1803
    }
   },
   {
@@ -1965,12 +1999,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhGsqcuBFOh/",
    "metricas": {
-    "views": 119,
-    "reach": 111,
+    "views": 120,
+    "reach": 112,
     "saved": 2,
     "shares": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 5477
+    "ig_reels_avg_watch_time": 5471
    }
   },
   {
@@ -1982,12 +2016,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhGYhdJqNgJ/",
    "metricas": {
-    "views": 9,
-    "reach": 9,
+    "views": 10,
+    "reach": 10,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1656
+    "ig_reels_avg_watch_time": 1607
    }
   },
   {
@@ -2069,9 +2103,9 @@
    "metricas": {
     "views": 1072,
     "reach": 1044,
-    "saved": 40,
+    "saved": 39,
     "shares": 20,
-    "total_interactions": 84,
+    "total_interactions": 83,
     "ig_reels_avg_watch_time": 6450
    }
   },
@@ -3468,50 +3502,36 @@
     "total_interactions": 14,
     "ig_reels_avg_watch_time": 26873
    }
-  },
-  {
-   "id": "18134554900870015",
-   "fecha": "2026-12-02T21:18:38+0000",
-   "tipo": "REELS",
-   "texto": "¿Qué pasa si haces zancadas todos los días? 🦵\n\nQué músculos trabajas, por qué te tambaleas al principio y cómo subirle cuando ya es fácil. ¿",
-   "likes": 4,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgdgJVlzSwy/",
-   "metricas": {
-    "views": 126,
-    "reach": 115,
-    "saved": 1,
-    "shares": 1,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 11622
-   }
-  },
-  {
-   "id": "18050388020829163",
-   "fecha": "2026-12-02T18:22:31+0000",
-   "tipo": "REELS",
-   "texto": "26 emperadores en 50 años 👑 (Cómo cayó Roma 2/6)\n\nCómo cayó Roma, capítulo 2 de 6: 26 emperadores en 50 años. Serie corta: un capítulo cada ",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgdL8gsT64q/",
-   "metricas": {
-    "views": 47,
-    "reach": 40,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 12726
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "IKOurdI_uog",
+   "titulo": "Why is Anthropic 'worth' $1.6 trillion? (1/6) #shorts",
+   "fecha": "2026-12-21T00:11:12Z",
+   "duracion": "PT49S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "fwmXXZPzChA",
+   "titulo": "First home workout? Four moves with a chair and a wall #shorts",
+   "fecha": "2026-12-20T21:19:30Z",
+   "duracion": "PT27S",
+   "estado": "public",
+   "vistas": 160,
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "SeDCF50_V4E",
    "titulo": "Rome, Spain and the Ottomans made the same mistake 🪙 (How the Ottoman Empire Fell 7/7) #shorts",
    "fecha": "2026-12-20T18:19:01Z",
    "duracion": "PT42S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,7 +3541,7 @@
    "fecha": "2026-12-20T12:25:52Z",
    "duracion": "PT29S",
    "estado": "public",
-   "vistas": 111,
+   "vistas": 152,
    "likes": 1,
    "comentarios": 0
   },
@@ -3541,7 +3561,7 @@
    "fecha": "2026-12-19T21:17:19Z",
    "duracion": "PT45S",
    "estado": "public",
-   "vistas": 7,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0
   },
@@ -3581,7 +3601,7 @@
    "fecha": "2026-12-18T21:19:09Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 65,
+   "vistas": 70,
    "likes": 1,
    "comentarios": 0
   },
@@ -3761,7 +3781,7 @@
    "fecha": "2026-12-14T12:24:40Z",
    "duracion": "PT24S",
    "estado": "public",
-   "vistas": 578,
+   "vistas": 579,
    "likes": 7,
    "comentarios": 0
   },
@@ -3781,7 +3801,7 @@
    "fecha": "2026-12-13T21:17:40Z",
    "duracion": "PT23S",
    "estado": "public",
-   "vistas": 1051,
+   "vistas": 1052,
    "likes": 24,
    "comentarios": 0
   },
@@ -3941,7 +3961,7 @@
    "fecha": "2026-12-09T12:25:56Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 1033,
+   "vistas": 1035,
    "likes": 19,
    "comentarios": 2
   },
@@ -4381,7 +4401,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1023,
+   "vistas": 1024,
    "likes": 17,
    "comentarios": 0
   },
@@ -4441,7 +4461,7 @@
    "fecha": "2026-11-26T00:56:02Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1145,
+   "vistas": 1146,
    "likes": 13,
    "comentarios": 3
   },
@@ -4594,12 +4614,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 63,
-  "media_count": 153
+  "media_count": 155
  },
  "youtube_canal": {
   "viewCount": "21548",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "108"
+  "videoCount": "110"
  }
 }

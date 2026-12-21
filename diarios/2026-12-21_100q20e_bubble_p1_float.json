@@ -1,0 +1,194 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "AI vs. the Dot-Com Bubble",
+ "pilar": "dinero",
+ "titulo": "Why is Anthropic 'worth' $1.6 trillion? (1/6) #shorts",
+ "descripcion": "AI vs. the Dot-Com Bubble · Part 1 of 6: the float trick. Anthropic IPO'd Nov 19, 2026 at $83 and closed at $121.64 on Dec 11, 2026 (Yahoo Finance). About 7% of shares were sold in the IPO; ~15.5B locked shares release on 23 dates through Nov 2027 (424B4 prospectus). Educational content, not financial advice.",
+ "hashtags": "#anthropic #ai #stocks #ipo #bubble #shorts",
+ "fuentes": [
+  "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo",
+  "https://www.bit.com/knowledge-hub/anthropic-ipo-lockup-period",
+  "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
+  "https://marketchameleon.com/Overview/ANT/Summary/",
+  "https://finance.yahoo.com/quote/ANT/"
+ ],
+ "fecha": "2026-12-20",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "Anthropic, the company behind Claude, is worth over one point five trillion dollars. But almost nobody can buy its shares. Part one of six.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "AI VS. DOT-COM · PART 1 OF 6",
+    "word": "$1.6 TRILLION",
+    "sub": "market value · Dec 11, 2026",
+    "sync": "worth",
+    "color": "green",
+    "size": 130
+   }
+  },
+  {
+   "texto": "It went public at eighty three dollars, dipped below that, then closed at one twenty one on December eleventh.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "19 Nov",
+      97.17
+     ],
+     [
+      "20 Nov",
+      88.91
+     ],
+     [
+      "23 Nov",
+      87.64
+     ],
+     [
+      "24 Nov",
+      81.91
+     ],
+     [
+      "25 Nov",
+      82.79
+     ],
+     [
+      "27 Nov",
+      91.88
+     ],
+     [
+      "30 Nov",
+      106.45
+     ],
+     [
+      "1 Dec",
+      110.76
+     ],
+     [
+      "2 Dec",
+      111.78
+     ],
+     [
+      "3 Dec",
+      121.04
+     ],
+     [
+      "4 Dec",
+      126.0
+     ],
+     [
+      "7 Dec",
+      115.68
+     ],
+     [
+      "8 Dec",
+      116.8
+     ],
+     [
+      "9 Dec",
+      118.47
+     ],
+     [
+      "10 Dec",
+      116.2
+     ],
+     [
+      "11 Dec",
+      121.64
+     ]
+    ],
+    "fuente": "Source: Yahoo Finance · ANT",
+    "ymin": 70,
+    "ymax": 135,
+    "fechas": [
+     0,
+     15
+    ],
+    "niveles": [
+     {
+      "precio": 83,
+      "texto": "IPO: $83",
+      "color": "grey",
+      "abajo": true
+     }
+    ],
+    "marcas": [
+     {
+      "i": 3,
+      "texto": "▼",
+      "pos": "abajo",
+      "color": "warm",
+      "nota": "$81.91"
+     }
+    ],
+    "precio_cabeza": true,
+    "pre": "Anthropic (ANT) since IPO",
+    "titulo": "+47% OVER IPO",
+    "vel": 0.8
+   }
+  },
+  {
+   "texto": "Only about seven percent of the company was sold. The rest is locked up.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "shares trading",
+    "word": "7%",
+    "sub": "93% still locked",
+    "sync": "seven",
+    "color": "blue",
+    "size": 300,
+    "sub_sync": "locked"
+   }
+  },
+  {
+   "texto": "Here's the trick: that seven percent sets the price, but the company's value is that price times one hundred percent of the shares.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "the trick",
+    "word": "PRICE × 100%",
+    "sub": "but 7% sets the price",
+    "sync": "trick",
+    "color": "warm",
+    "size": 120,
+    "sub_sync": "times"
+   }
+  },
+  {
+   "texto": "Fifteen and a half billion locked shares unlock on twenty three dates through November twenty twenty seven.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "locked shares",
+    "word": "15.5B",
+    "sub": "23 unlock dates · through Nov 2027",
+    "sync": "fifteen",
+    "color": "warm",
+    "size": 220,
+    "sub_sync": "twenty"
+   }
+  },
+  {
+   "texto": "This happened in two thousand, and it ended badly. Part two: who sold to whom. Is Anthropic worth it? Comment yes or no, and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PART 2:",
+     "WHO SOLD",
+     "TO WHOM"
+    ],
+    "syncs": [
+     null,
+     "sold",
+     null
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

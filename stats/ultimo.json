@@ -1,6 +1,60 @@
 {
- "generado": "2026-12-21 11:10 UTC",
+ "generado": "2026-12-21 21:17 UTC",
  "facebook": [
+  {
+   "id": "1533687971907726",
+   "tipo": "video_reels",
+   "fecha": "2026-12-21T21:15:11+0000",
+   "duracion": 36.933,
+   "texto": "Una demostración de hace 2.300 años que entiendes en 40 segundos 🧠",
+   "link": "/reel/1533687971907726/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1050304014084638",
+   "tipo": "video_reels",
+   "fecha": "2026-12-21T15:13:23+0000",
+   "duracion": 23.266,
+   "texto": "Un kilómetro de ida y otro de vuelta. ¿Promedias 9 km/h?",
+   "link": "/reel/1050304014084638/",
+   "metricas": {
+    "post_video_avg_time_watched": 3746,
+    "post_video_view_time": 790553,
+    "blue_reels_play_count": 214,
+    "fb_reels_total_plays": 240,
+    "fb_reels_replay_count": 26,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1218094047456066",
+   "tipo": "video_reels",
+   "fecha": "2026-12-21T12:28:03+0000",
+   "duracion": 43.766,
+   "texto": "Una IA ayudó a resolver un reto de códigos de hace 35 años 🔐",
+   "link": "/reel/1218094047456066/",
+   "metricas": {
+    "post_video_avg_time_watched": 5986,
+    "post_video_view_time": 1197269,
+    "blue_reels_play_count": 200,
+    "fb_reels_total_plays": 215,
+    "fb_reels_replay_count": 15,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1476822964587934",
    "tipo": "video_reels",
@@ -27,10 +81,10 @@
    "texto": "Reto de 7 días para tus glúteos 🍑 (con descanso incluido)",
    "link": "/reel/1842158790395535/",
    "metricas": {
-    "post_video_avg_time_watched": 4083,
-    "post_video_view_time": 947459,
-    "blue_reels_play_count": 232,
-    "fb_reels_total_plays": 259,
+    "post_video_avg_time_watched": 4081,
+    "post_video_view_time": 951013,
+    "blue_reels_play_count": 233,
+    "fb_reels_total_plays": 260,
     "fb_reels_replay_count": 27,
     "post_video_followers": 0
    },
@@ -45,10 +99,10 @@
    "texto": "Roma, España y los otomanos cometieron el mismo error 🪙 (Cómo cayó el Imperio otomano 7/7)",
    "link": "/reel/2510150616454702/",
    "metricas": {
-    "post_video_avg_time_watched": 7261,
-    "post_video_view_time": 1524862,
-    "blue_reels_play_count": 210,
-    "fb_reels_total_plays": 230,
+    "post_video_avg_time_watched": 7234,
+    "post_video_view_time": 1526449,
+    "blue_reels_play_count": 211,
+    "fb_reels_total_plays": 231,
     "fb_reels_replay_count": 20,
     "post_video_followers": 1
    },
@@ -81,10 +135,10 @@
    "texto": "Entrenar esta IA en un solo chip tardaría 3.500 años ⏳",
    "link": "/reel/930151503454963/",
    "metricas": {
-    "post_video_avg_time_watched": 509,
-    "post_video_view_time": 1019,
-    "blue_reels_play_count": 2,
-    "fb_reels_total_plays": 2,
+    "post_video_avg_time_watched": 433,
+    "post_video_view_time": 1299,
+    "blue_reels_play_count": 3,
+    "fb_reels_total_plays": 3,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -351,10 +405,10 @@
    "texto": "La milla que rompió los cuatro minutos por seis décimas",
    "link": "/reel/1508876765644671/",
    "metricas": {
-    "post_video_avg_time_watched": 4659,
-    "post_video_view_time": 908626,
-    "blue_reels_play_count": 195,
-    "fb_reels_total_plays": 215,
+    "post_video_avg_time_watched": 4640,
+    "post_video_view_time": 909479,
+    "blue_reels_play_count": 196,
+    "fb_reels_total_plays": 216,
     "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
@@ -783,10 +837,10 @@
    "texto": "Brazos fuertes sin pesas: rutina de 5 minutos en casa 💪",
    "link": "/reel/1000532369405405/",
    "metricas": {
-    "post_video_avg_time_watched": 6182,
-    "post_video_view_time": 1279703,
-    "blue_reels_play_count": 207,
-    "fb_reels_total_plays": 236,
+    "post_video_avg_time_watched": 6153,
+    "post_video_view_time": 1279860,
+    "blue_reels_play_count": 208,
+    "fb_reels_total_plays": 237,
     "fb_reels_replay_count": 29,
     "post_video_followers": 1
    },
@@ -837,10 +891,10 @@
    "texto": "El calentamiento de 3 minutos que deberías hacer antes de entrenar ⏱️",
    "link": "/reel/1143291881832755/",
    "metricas": {
-    "post_video_avg_time_watched": 4802,
-    "post_video_view_time": 1147915,
-    "blue_reels_play_count": 239,
-    "fb_reels_total_plays": 257,
+    "post_video_avg_time_watched": 4784,
+    "post_video_view_time": 1148303,
+    "blue_reels_play_count": 240,
+    "fb_reels_total_plays": 258,
     "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
@@ -1269,10 +1323,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4379,
-    "post_video_view_time": 1186810,
-    "blue_reels_play_count": 271,
-    "fb_reels_total_plays": 294,
+    "post_video_avg_time_watched": 4368,
+    "post_video_view_time": 1188248,
+    "blue_reels_play_count": 272,
+    "fb_reels_total_plays": 295,
     "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
@@ -1746,63 +1800,77 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "29085677837727828",
-   "tipo": "video_reels",
-   "fecha": "2026-12-01T12:35:19+0000",
-   "duracion": 42.133,
-   "texto": "¿Qué pasa si te sientas contra la pared 2 minutos? 🧱",
-   "link": "/reel/29085677837727828/",
-   "metricas": {
-    "post_video_avg_time_watched": 5252,
-    "post_video_view_time": 1139881,
-    "blue_reels_play_count": 217,
-    "fb_reels_total_plays": 236,
-    "fb_reels_replay_count": 19,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "2334427697480164",
-   "tipo": "video_reels",
-   "fecha": "2026-12-01T00:11:55+0000",
-   "duracion": 79.266,
-   "texto": "Google por dentro (2/3): chips, Nobel, taxis solos y cuántica 🧬",
-   "link": "/reel/2334427697480164/",
-   "metricas": {
-    "post_video_avg_time_watched": 4472,
-    "post_video_view_time": 442824,
-    "blue_reels_play_count": 99,
-    "fb_reels_total_plays": 100,
-    "fb_reels_replay_count": 1,
-    "post_video_followers": 1
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "1148049761410428",
-   "tipo": "video_reels",
-   "fecha": "2026-11-30T21:15:59+0000",
-   "duracion": 77.933,
-   "texto": "Samsung: ×6 y luego −53%. ¿Qué dice el gráfico? 📉 (parte 2)",
-   "link": "/reel/1148049761410428/",
-   "metricas": {
-    "post_video_avg_time_watched": 4656,
-    "post_video_view_time": 526176,
-    "blue_reels_play_count": 113,
-    "fb_reels_total_plays": 117,
-    "fb_reels_replay_count": 4,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18123224999090544",
+   "fecha": "2026-12-21T21:16:05+0000",
+   "tipo": "REELS",
+   "texto": "Una demostración de hace 2.300 años que entiendes en 40 segundos 🧠\n\nEuclides demostró que los números primos nunca se acaban, con un solo tr",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhOa94-N-EY/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18086085761766144",
+   "fecha": "2026-12-21T15:14:19+0000",
+   "tipo": "REELS",
+   "texto": "Un kilómetro de ida y otro de vuelta. ¿Promedias 9 km/h?\n\nDos kilómetros en quince minutos. El reloj explica por qué el tramo lento pesa más",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhNxj62B8aT/",
+   "metricas": {
+    "views": 127,
+    "reach": 102,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8407
+   }
+  },
+  {
+   "id": "18075567353510069",
+   "fecha": "2026-12-21T12:29:52+0000",
+   "tipo": "REELS",
+   "texto": "Una IA ayudó a resolver un reto de códigos de hace 35 años 🔐\n\nEn septiembre de 2026, RSA-260 y luego RSA-896 fueron factorizados con ayuda d",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhNeuoGArQA/",
+   "metricas": {
+    "views": 7,
+    "reach": 7,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5445
+   }
+  },
+  {
+   "id": "18422811847085547",
+   "fecha": "2026-12-21T12:26:56+0000",
+   "tipo": "REELS",
+   "texto": "Plan de la semana: Bitcoin y Nvidia (21 dic) 📈\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no es",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhNeXjoBSbK/",
+   "metricas": {
+    "views": 29,
+    "reach": 27,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2912
+   }
+  },
   {
    "id": "18204010756383911",
    "fecha": "2026-12-21T00:12:40+0000",
@@ -1812,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhMKXtDgigd/",
    "metricas": {
-    "views": 3,
-    "reach": 2,
+    "views": 7,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1581
+    "ig_reels_avg_watch_time": 15438
    }
   },
   {
@@ -1825,16 +1893,16 @@
    "fecha": "2026-12-20T21:17:38+0000",
    "tipo": "REELS",
    "texto": "Reto de 7 días para tus glúteos 🍑 (con descanso incluido)\n\nUna semana con 3 días de fuerza y descanso entre ellos, como recomienda el Colegi",
-   "likes": 33,
+   "likes": 35,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhL2Vvxq9bT/",
    "metricas": {
-    "views": 1440,
-    "reach": 1284,
-    "saved": 52,
-    "shares": 26,
-    "total_interactions": 112,
-    "ig_reels_avg_watch_time": 13766
+    "views": 1496,
+    "reach": 1333,
+    "saved": 55,
+    "shares": 27,
+    "total_interactions": 118,
+    "ig_reels_avg_watch_time": 13572
    }
   },
   {
@@ -1846,12 +1914,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhLiEfPRbw7/",
    "metricas": {
-    "views": 125,
-    "reach": 119,
+    "views": 130,
+    "reach": 123,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 11970
+    "ig_reels_avg_watch_time": 11932
    }
   },
   {
@@ -1914,12 +1982,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhJRXkSOkRP/",
    "metricas": {
-    "views": 1221,
+    "views": 1223,
     "reach": 900,
     "saved": 1,
     "shares": 0,
     "total_interactions": 13,
-    "ig_reels_avg_watch_time": 9545
+    "ig_reels_avg_watch_time": 9566
    }
   },
   {
@@ -1966,11 +2034,11 @@
    "link": "https://www.instagram.com/reel/DhIUui3tCEQ/",
    "metricas": {
     "views": 147,
-    "reach": 137,
+    "reach": 138,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6078
+    "ig_reels_avg_watch_time": 6046
    }
   },
   {
@@ -2407,12 +2475,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
-    "views": 460,
-    "reach": 397,
+    "views": 461,
+    "reach": 398,
     "saved": 11,
     "shares": 5,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 13408
+    "ig_reels_avg_watch_time": 13376
    }
   },
   {
@@ -2849,12 +2917,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgv1xHQBHo1/",
    "metricas": {
-    "views": 130,
-    "reach": 113,
+    "views": 132,
+    "reach": 114,
     "saved": 1,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 17297
+    "ig_reels_avg_watch_time": 17174
    }
   },
   {
@@ -3434,77 +3502,39 @@
     "total_interactions": 8,
     "ig_reels_avg_watch_time": 16663
    }
-  },
-  {
-   "id": "18038524901670489",
-   "fecha": "2026-12-03T15:15:17+0000",
-   "tipo": "REELS",
-   "texto": "¿Cuántas flexiones puedes hacer? Un estudio de Harvard se fijó en el 40 💪\n\nEn más de 1.100 bomberos, los que hacían más de 40 flexiones tuvi",
-   "likes": 13,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgfbXnHtCWu/",
-   "metricas": {
-    "views": 537,
-    "reach": 476,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 14,
-    "ig_reels_avg_watch_time": 12724
-   }
-  },
-  {
-   "id": "18114982031232825",
-   "fecha": "2026-12-03T12:31:25+0000",
-   "tipo": "REELS",
-   "texto": "¿Qué pasa si subes escaleras todos los días? 🪜\n\nDos estudios sobre subir escaleras: uno pequeño con 'snacks' de ejercicio y uno enorme del B",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgfImuQhkis/",
-   "metricas": {
-    "views": 117,
-    "reach": 111,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7280
-   }
-  },
-  {
-   "id": "18124235692763500",
-   "fecha": "2026-12-03T12:27:40+0000",
-   "tipo": "REELS",
-   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + medias móviles 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido ed",
-   "likes": 3,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgfIJbPzSni/",
-   "metricas": {
-    "views": 240,
-    "reach": 212,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 15557
-   }
-  },
-  {
-   "id": "18131380876952709",
-   "fecha": "2026-12-03T00:14:30+0000",
-   "tipo": "REELS",
-   "texto": "Bitcoin en diciembre: los niveles que importan 📊 (parte 2)\n\nParte 2: niveles para diciembre. Doble piso de cierres en ~US$58.500 (30 jun y 2",
-   "likes": 3,
-   "comentarios": 9,
-   "link": "https://www.instagram.com/reel/Dgd0OZ2Igk4/",
-   "metricas": {
-    "views": 442,
-    "reach": 365,
-    "saved": 2,
-    "shares": 0,
-    "total_interactions": 14,
-    "ig_reels_avg_watch_time": 26873
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "BBorbGInzDA",
+   "titulo": "Where did the last 20 seconds of your workout go?",
+   "fecha": "2026-12-21T21:17:25Z",
+   "duracion": "PT28S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "2lvw_XbrYPk",
+   "titulo": "The Pentagon's UFO files: what they REALLY say #shorts",
+   "fecha": "2026-12-21T18:19:51Z",
+   "duracion": "PT51S",
+   "estado": "public",
+   "vistas": 3,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "lKbAQ-JoAzs",
+   "titulo": "Same step count. Who walked farther?",
+   "fecha": "2026-12-21T12:24:40Z",
+   "duracion": "PT30S",
+   "estado": "public",
+   "vistas": 15,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "IKOurdI_uog",
    "titulo": "Why is Anthropic 'worth' $1.6 trillion? (1/6) #shorts",
@@ -3521,8 +3551,8 @@
    "fecha": "2026-12-20T21:19:30Z",
    "duracion": "PT27S",
    "estado": "public",
-   "vistas": 276,
-   "likes": 4,
+   "vistas": 314,
+   "likes": 7,
    "comentarios": 0
   },
   {
@@ -3531,7 +3561,7 @@
    "fecha": "2026-12-20T18:19:01Z",
    "duracion": "PT42S",
    "estado": "public",
-   "vistas": 7,
+   "vistas": 9,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,8 +3571,8 @@
    "fecha": "2026-12-20T12:25:52Z",
    "duracion": "PT29S",
    "estado": "public",
-   "vistas": 170,
-   "likes": 1,
+   "vistas": 189,
+   "likes": 2,
    "comentarios": 0
   },
   {
@@ -3551,7 +3581,7 @@
    "fecha": "2026-12-20T00:11:20Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0
   },
@@ -3611,7 +3641,7 @@
    "fecha": "2026-12-18T18:19:03Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 6,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0
   },
@@ -3711,7 +3741,7 @@
    "fecha": "2026-12-16T00:11:08Z",
    "duracion": "PT46S",
    "estado": "public",
-   "vistas": 8,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0
   },
@@ -3741,7 +3771,7 @@
    "fecha": "2026-12-15T12:25:32Z",
    "duracion": "PT27S",
    "estado": "public",
-   "vistas": 354,
+   "vistas": 355,
    "likes": 8,
    "comentarios": 0
   },
@@ -3781,7 +3811,7 @@
    "fecha": "2026-12-14T12:24:40Z",
    "duracion": "PT24S",
    "estado": "public",
-   "vistas": 579,
+   "vistas": 580,
    "likes": 7,
    "comentarios": 0
   },
@@ -3991,7 +4021,7 @@
    "fecha": "2026-12-08T12:26:00Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1062,
+   "vistas": 1064,
    "likes": 32,
    "comentarios": 4
   },
@@ -4411,7 +4441,7 @@
    "fecha": "2026-11-26T23:00:31Z",
    "duracion": "PT26S",
    "estado": "public",
-   "vistas": 1071,
+   "vistas": 1073,
    "likes": 14,
    "comentarios": 0
   },
@@ -4461,7 +4491,7 @@
    "fecha": "2026-11-26T00:56:02Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1147,
+   "vistas": 1148,
    "likes": 13,
    "comentarios": 3
   },
@@ -4476,13 +4506,13 @@
    "comentarios": 0
   },
   {
-   "id": "yY1icgmNHXs",
-   "titulo": "Do 100 crunches a day burn belly fat? 🤔 #shorts",
-   "fecha": "2026-11-25T13:45:35Z",
-   "duracion": "PT43S",
+   "id": "hnCaJFf-qdc",
+   "titulo": "What Really Happens When You Tap Your Credit Card",
+   "fecha": "2026-11-27T17:00:07Z",
+   "duracion": "PT7M28S",
    "estado": "public",
-   "vistas": 1276,
-   "likes": 19,
+   "vistas": 2,
+   "likes": 0,
    "comentarios": 0
   },
   {
@@ -4608,18 +4638,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 53,
-  "fan_count": 53
+  "followers_count": 54,
+  "fan_count": 54
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 63,
-  "media_count": 155
+  "media_count": 159
  },
  "youtube_canal": {
-  "viewCount": "21735",
+  "viewCount": "22039",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "110"
+  "videoCount": "113"
  }
 }

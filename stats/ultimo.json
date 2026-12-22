@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-22 10:45 UTC",
+ "generado": "2026-12-22 19:37 UTC",
  "facebook": [
+  {
+   "id": "2006465913647945",
+   "tipo": "video_reels",
+   "fecha": "2026-12-22T15:13:35+0000",
+   "duracion": 33.033,
+   "texto": "La encriptación de tu banco tiene fecha de vencimiento ⏳",
+   "link": "/reel/2006465913647945/",
+   "metricas": {
+    "post_video_avg_time_watched": 53365,
+    "post_video_view_time": 3949013,
+    "blue_reels_play_count": 84,
+    "fb_reels_total_plays": 98,
+    "fb_reels_replay_count": 14,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "2241082353481775",
+   "tipo": "video_reels",
+   "fecha": "2026-12-22T12:27:08+0000",
+   "duracion": 29,
+   "texto": "El número primo más grande jamás encontrado tiene 41 millones de dígitos 🤯",
+   "link": "/reel/2241082353481775/",
+   "metricas": {
+    "post_video_avg_time_watched": 6033,
+    "post_video_view_time": 1188669,
+    "blue_reels_play_count": 197,
+    "fb_reels_total_plays": 211,
+    "fb_reels_replay_count": 14,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1220977277540913",
    "tipo": "video_reels",
@@ -9,10 +45,10 @@
    "texto": "Burbuja .com: quién le vendió a quién (2/6) 💸",
    "link": "/reel/1220977277540913/",
    "metricas": {
-    "post_video_avg_time_watched": 7299,
-    "post_video_view_time": 948949,
-    "blue_reels_play_count": 131,
-    "fb_reels_total_plays": 140,
+    "post_video_avg_time_watched": 7919,
+    "post_video_view_time": 1124517,
+    "blue_reels_play_count": 142,
+    "fb_reels_total_plays": 151,
     "fb_reels_replay_count": 9,
     "post_video_followers": 0
    },
@@ -27,10 +63,10 @@
    "texto": "Una demostración de hace 2.300 años que entiendes en 40 segundos 🧠",
    "link": "/reel/1533687971907726/",
    "metricas": {
-    "post_video_avg_time_watched": 6221,
-    "post_video_view_time": 1262960,
-    "blue_reels_play_count": 203,
-    "fb_reels_total_plays": 219,
+    "post_video_avg_time_watched": 6355,
+    "post_video_view_time": 1296510,
+    "blue_reels_play_count": 204,
+    "fb_reels_total_plays": 220,
     "fb_reels_replay_count": 16,
     "post_video_followers": 1
    },
@@ -45,10 +81,10 @@
    "texto": "Un kilómetro de ida y otro de vuelta. ¿Promedias 9 km/h?",
    "link": "/reel/1050304014084638/",
    "metricas": {
-    "post_video_avg_time_watched": 3362,
-    "post_video_view_time": 840524,
-    "blue_reels_play_count": 250,
-    "fb_reels_total_plays": 279,
+    "post_video_avg_time_watched": 3351,
+    "post_video_view_time": 841294,
+    "blue_reels_play_count": 251,
+    "fb_reels_total_plays": 280,
     "fb_reels_replay_count": 29,
     "post_video_followers": 0
    },
@@ -63,10 +99,10 @@
    "texto": "Una IA ayudó a resolver un reto de códigos de hace 35 años 🔐",
    "link": "/reel/1218094047456066/",
    "metricas": {
-    "post_video_avg_time_watched": 5901,
-    "post_video_view_time": 1203918,
-    "blue_reels_play_count": 204,
-    "fb_reels_total_plays": 220,
+    "post_video_avg_time_watched": 5874,
+    "post_video_view_time": 1204272,
+    "blue_reels_play_count": 205,
+    "fb_reels_total_plays": 221,
     "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
@@ -855,10 +891,10 @@
    "texto": "Brazos fuertes sin pesas: rutina de 5 minutos en casa 💪",
    "link": "/reel/1000532369405405/",
    "metricas": {
-    "post_video_avg_time_watched": 6153,
-    "post_video_view_time": 1279860,
-    "blue_reels_play_count": 208,
-    "fb_reels_total_plays": 237,
+    "post_video_avg_time_watched": 6159,
+    "post_video_view_time": 1287413,
+    "blue_reels_play_count": 209,
+    "fb_reels_total_plays": 238,
     "fb_reels_replay_count": 29,
     "post_video_followers": 1
    },
@@ -873,10 +909,10 @@
    "texto": "3 errores que arruinan tu sentadilla (y cómo corregirlos) 🦵",
    "link": "/reel/1173569238657303/",
    "metricas": {
-    "post_video_avg_time_watched": 6090,
-    "post_video_view_time": 1279086,
-    "blue_reels_play_count": 210,
-    "fb_reels_total_plays": 223,
+    "post_video_avg_time_watched": 6063,
+    "post_video_view_time": 1279299,
+    "blue_reels_play_count": 211,
+    "fb_reels_total_plays": 224,
     "fb_reels_replay_count": 13,
     "post_video_followers": 0
    },
@@ -1035,10 +1071,10 @@
    "texto": "El ejercicio que puedes hacer sentado y baja tu azúcar 🦵",
    "link": "/reel/2223050745089008/",
    "metricas": {
-    "post_video_avg_time_watched": 3299,
-    "post_video_view_time": 775309,
-    "blue_reels_play_count": 235,
-    "fb_reels_total_plays": 249,
+    "post_video_avg_time_watched": 3285,
+    "post_video_view_time": 775398,
+    "blue_reels_play_count": 236,
+    "fb_reels_total_plays": 250,
     "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
@@ -1341,11 +1377,11 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4302,
-    "post_video_view_time": 1191887,
-    "blue_reels_play_count": 277,
-    "fb_reels_total_plays": 300,
-    "fb_reels_replay_count": 23,
+    "post_video_avg_time_watched": 4605,
+    "post_video_view_time": 1298685,
+    "blue_reels_play_count": 283,
+    "fb_reels_total_plays": 308,
+    "fb_reels_replay_count": 25,
     "post_video_followers": 1
    },
    "likes": 4,
@@ -1764,45 +1800,60 @@
    },
    "likes": 0,
    "comentarios": 0
-  },
-  {
-   "id": "3649419011902974",
-   "tipo": "video_reels",
-   "fecha": "2026-12-01T21:15:31+0000",
-   "duracion": 34.3,
-   "texto": "¿Solo puedes entrenar el fin de semana? Buenas noticias 📅",
-   "link": "/reel/3649419011902974/",
-   "metricas": {
-    "post_video_avg_time_watched": 5732,
-    "post_video_view_time": 1129377,
-    "blue_reels_play_count": 197,
-    "fb_reels_total_plays": 222,
-    "fb_reels_replay_count": 25,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "1146674244952907",
-   "tipo": "video_reels",
-   "fecha": "2026-12-01T18:20:17+0000",
-   "duracion": 51.066,
-   "texto": "La moneda de Roma pasó de 98 % de plata a 2 % 🏛️ (Cómo cayó Roma 1/6)",
-   "link": "/reel/1146674244952907/",
-   "metricas": {
-    "post_video_avg_time_watched": 6975,
-    "post_video_view_time": 1562607,
-    "blue_reels_play_count": 224,
-    "fb_reels_total_plays": 243,
-    "fb_reels_replay_count": 19,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18105007424432582",
+   "fecha": "2026-12-22T15:14:30+0000",
+   "tipo": "REELS",
+   "texto": "La encriptación de tu banco tiene fecha de vencimiento ⏳\n\nPlan de transición final del NIST (27 de octubre de 2026): los algoritmos vulnerab",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhQWYYNhchS/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3947
+   }
+  },
+  {
+   "id": "18103854809682701",
+   "fecha": "2026-12-22T12:28:22+0000",
+   "tipo": "REELS",
+   "texto": "El número primo más grande jamás encontrado tiene 41 millones de dígitos 🤯\n\nM136279841 fue descubierto en octubre de 2024 por Luke Durant, u",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhQDXc7TuRd/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "17922090831259553",
+   "fecha": "2026-12-22T12:26:20+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + RSI 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhQDFQyNQwL/",
+   "metricas": {
+    "views": 25,
+    "reach": 24,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 11266
+   }
+  },
   {
    "id": "18660547048018553",
    "fecha": "2026-12-22T00:15:18+0000",
@@ -1914,12 +1965,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhL2Vvxq9bT/",
    "metricas": {
-    "views": 1501,
-    "reach": 1337,
+    "views": 1504,
+    "reach": 1341,
     "saved": 55,
     "shares": 27,
     "total_interactions": 118,
-    "ig_reels_avg_watch_time": 13524
+    "ig_reels_avg_watch_time": 13509
    }
   },
   {
@@ -3451,60 +3502,29 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 5792
    }
-  },
-  {
-   "id": "18128971214475807",
-   "fecha": "2026-12-04T15:15:59+0000",
-   "tipo": "REELS",
-   "texto": "¿Cuántas veces por semana hay que entrenar cada músculo? 📅\n\nUna revisión de estudios encontró más crecimiento entrenando cada músculo al men",
-   "likes": 4,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgiAPC-qeWx/",
-   "metricas": {
-    "views": 125,
-    "reach": 119,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 7495
-   }
-  },
-  {
-   "id": "17949187626368079",
-   "fecha": "2026-12-04T12:30:14+0000",
-   "tipo": "REELS",
-   "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪\n\nLa escalera para llegar a tu primera flexión: pared, manos en una mesa, rodillas y norm",
-   "likes": 36,
-   "comentarios": 4,
-   "link": "https://www.instagram.com/reel/DghtRSLoB8S/",
-   "metricas": {
-    "views": 1165,
-    "reach": 1039,
-    "saved": 8,
-    "shares": 3,
-    "total_interactions": 52,
-    "ig_reels_avg_watch_time": 7305
-   }
-  },
-  {
-   "id": "18132873079895192",
-   "fecha": "2026-12-04T12:26:56+0000",
-   "tipo": "REELS",
-   "texto": "¿Se cumplió el plan? Bitcoin y Nvidia, resultado de la semana 🎯\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dghs4UzBCHa/",
-   "metricas": {
-    "views": 185,
-    "reach": 163,
-    "saved": 2,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 12252
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "IJ1rFRf4RZI",
+   "titulo": "Druckenmiller's 5 thermometers, with real data #shorts",
+   "fecha": "2026-12-22T18:19:32Z",
+   "duracion": "PT53S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "mBg-zLWZlyM",
+   "titulo": "Why a torn QR code still works 🔳",
+   "fecha": "2026-12-22T12:24:24Z",
+   "duracion": "PT36S",
+   "estado": "public",
+   "vistas": 4,
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "R14s2yGLkNo",
    "titulo": "Dot-com bubble: who sold to whom (2/6) #shorts",
@@ -3521,7 +3541,7 @@
    "fecha": "2026-12-21T21:17:25Z",
    "duracion": "PT28S",
    "estado": "public",
-   "vistas": 104,
+   "vistas": 122,
    "likes": 0,
    "comentarios": 0
   },
@@ -3531,7 +3551,7 @@
    "fecha": "2026-12-21T18:19:51Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 15,
+   "vistas": 17,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,7 +3561,7 @@
    "fecha": "2026-12-21T12:24:40Z",
    "duracion": "PT30S",
    "estado": "public",
-   "vistas": 15,
+   "vistas": 18,
    "likes": 0,
    "comentarios": 0
   },
@@ -3561,8 +3581,8 @@
    "fecha": "2026-12-20T21:19:30Z",
    "duracion": "PT27S",
    "estado": "public",
-   "vistas": 365,
-   "likes": 7,
+   "vistas": 383,
+   "likes": 8,
    "comentarios": 0
   },
   {
@@ -3581,7 +3601,7 @@
    "fecha": "2026-12-20T12:25:52Z",
    "duracion": "PT29S",
    "estado": "public",
-   "vistas": 194,
+   "vistas": 196,
    "likes": 2,
    "comentarios": 0
   },
@@ -3651,7 +3671,7 @@
    "fecha": "2026-12-18T18:19:03Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 7,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0
   },
@@ -3691,7 +3711,7 @@
    "fecha": "2026-12-17T18:19:28Z",
    "duracion": "PT45S",
    "estado": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -4031,7 +4051,7 @@
    "fecha": "2026-12-08T12:26:00Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1064,
+   "vistas": 1065,
    "likes": 32,
    "comentarios": 4
   },
@@ -4061,7 +4081,7 @@
    "fecha": "2026-12-07T12:25:57Z",
    "duracion": "PT43S",
    "estado": "public",
-   "vistas": 1031,
+   "vistas": 1032,
    "likes": 19,
    "comentarios": 4
   },
@@ -4486,26 +4506,6 @@
    "comentarios": 0
   },
   {
-   "id": "wsfUYT8hl7Q",
-   "titulo": "How Rome Really Fell: The Money Behind the Collapse",
-   "fecha": "2026-11-26T01:26:09Z",
-   "duracion": "PT6M48S",
-   "estado": "public",
-   "vistas": 1,
-   "likes": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "hvTf39F3MOs",
-   "titulo": "Born with a flat butt? Can you actually grow it? 🍑 #shorts",
-   "fecha": "2026-11-26T00:56:02Z",
-   "duracion": "PT38S",
-   "estado": "public",
-   "vistas": 1152,
-   "likes": 13,
-   "comentarios": 3
-  },
-  {
    "id": "hnCaJFf-qdc",
    "titulo": "What Really Happens When You Tap Your Credit Card",
    "fecha": "2026-11-27T17:00:07Z",
@@ -4526,6 +4526,26 @@
    "comentarios": 0
   },
   {
+   "id": "YAuvIdENL-k",
+   "titulo": "Why fast Wi-Fi dies when you go to another room 📶 #shorts",
+   "fecha": "2026-11-25T15:03:05Z",
+   "duracion": "PT41S",
+   "estado": "public",
+   "vistas": 459,
+   "likes": 6,
+   "comentarios": 0
+  },
+  {
+   "id": "yY1icgmNHXs",
+   "titulo": "Do 100 crunches a day burn belly fat? 🤔 #shorts",
+   "fecha": "2026-11-25T13:45:35Z",
+   "duracion": "PT43S",
+   "estado": "public",
+   "vistas": 1276,
+   "likes": 19,
+   "comentarios": 0
+  },
+  {
    "id": "u4wg6d4vvDQ",
    "titulo": "The History of Prime Numbers: From Euclid to AI",
    "fecha": "2026-11-25T13:12:12Z",
@@ -4541,7 +4561,7 @@
    "fecha": "2026-11-25T13:03:59Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1326,
+   "vistas": 1327,
    "likes": 18,
    "comentarios": 2
   },
@@ -4601,7 +4621,7 @@
    "fecha": "2026-11-24T18:29:02Z",
    "duracion": "PT2M30S",
    "estado": "public",
-   "vistas": 9,
+   "vistas": 10,
    "likes": 1,
    "comentarios": 0
   },
@@ -4654,12 +4674,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 64,
-  "media_count": 160
+  "media_count": 163
  },
  "youtube_canal": {
-  "viewCount": "22163",
+  "viewCount": "22323",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "114"
+  "videoCount": "116"
  }
 }

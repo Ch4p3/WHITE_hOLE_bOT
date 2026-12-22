@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-21 21:17 UTC",
+ "generado": "2026-12-22 02:52 UTC",
  "facebook": [
+  {
+   "id": "1220977277540913",
+   "tipo": "video_reels",
+   "fecha": "2026-12-22T00:12:17+0000",
+   "duracion": 72.933,
+   "texto": "Burbuja .com: quién le vendió a quién (2/6) 💸",
+   "link": "/reel/1220977277540913/",
+   "metricas": {
+    "post_video_avg_time_watched": 8714,
+    "post_video_view_time": 348578,
+    "blue_reels_play_count": 61,
+    "fb_reels_total_plays": 67,
+    "fb_reels_replay_count": 6,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1533687971907726",
    "tipo": "video_reels",
@@ -9,12 +27,12 @@
    "texto": "Una demostración de hace 2.300 años que entiendes en 40 segundos 🧠",
    "link": "/reel/1533687971907726/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
+    "post_video_avg_time_watched": 6249,
+    "post_video_view_time": 1262435,
+    "blue_reels_play_count": 202,
+    "fb_reels_total_plays": 218,
+    "fb_reels_replay_count": 16,
+    "post_video_followers": 1
    },
    "likes": 0,
    "comentarios": 0
@@ -27,11 +45,11 @@
    "texto": "Un kilómetro de ida y otro de vuelta. ¿Promedias 9 km/h?",
    "link": "/reel/1050304014084638/",
    "metricas": {
-    "post_video_avg_time_watched": 3746,
-    "post_video_view_time": 790553,
-    "blue_reels_play_count": 214,
-    "fb_reels_total_plays": 240,
-    "fb_reels_replay_count": 26,
+    "post_video_avg_time_watched": 3471,
+    "post_video_view_time": 833216,
+    "blue_reels_play_count": 240,
+    "fb_reels_total_plays": 268,
+    "fb_reels_replay_count": 28,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -45,11 +63,11 @@
    "texto": "Una IA ayudó a resolver un reto de códigos de hace 35 años 🔐",
    "link": "/reel/1218094047456066/",
    "metricas": {
-    "post_video_avg_time_watched": 5986,
-    "post_video_view_time": 1197269,
-    "blue_reels_play_count": 200,
-    "fb_reels_total_plays": 215,
-    "fb_reels_replay_count": 15,
+    "post_video_avg_time_watched": 5949,
+    "post_video_view_time": 1201758,
+    "blue_reels_play_count": 202,
+    "fb_reels_total_plays": 218,
+    "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -117,10 +135,10 @@
    "texto": "¿Estirar antes de entrenar te quita fuerza? Depende del tiempo ⏳",
    "link": "/reel/1517691166909927/",
    "metricas": {
-    "post_video_avg_time_watched": 4596,
-    "post_video_view_time": 859541,
-    "blue_reels_play_count": 187,
-    "fb_reels_total_plays": 204,
+    "post_video_avg_time_watched": 4573,
+    "post_video_view_time": 859782,
+    "blue_reels_play_count": 188,
+    "fb_reels_total_plays": 205,
     "fb_reels_replay_count": 17,
     "post_video_followers": 0
    },
@@ -153,10 +171,10 @@
    "texto": "La malaria mató a 634.000 personas en 2025, y 73 % eran niños pequeños 🦟",
    "link": "/reel/3034363316897541/",
    "metricas": {
-    "post_video_avg_time_watched": 4219,
-    "post_video_view_time": 860827,
-    "blue_reels_play_count": 204,
-    "fb_reels_total_plays": 215,
+    "post_video_avg_time_watched": 4201,
+    "post_video_view_time": 861337,
+    "blue_reels_play_count": 205,
+    "fb_reels_total_plays": 216,
     "fb_reels_replay_count": 11,
     "post_video_followers": 0
    },
@@ -171,10 +189,10 @@
    "texto": "Tres sentadillas cada uno. ¿Cuántos segundos los separan?",
    "link": "/reel/1381628470636032/",
    "metricas": {
-    "post_video_avg_time_watched": 5455,
-    "post_video_view_time": 1189382,
-    "blue_reels_play_count": 218,
-    "fb_reels_total_plays": 256,
+    "post_video_avg_time_watched": 5459,
+    "post_video_view_time": 1195677,
+    "blue_reels_play_count": 219,
+    "fb_reels_total_plays": 257,
     "fb_reels_replay_count": 38,
     "post_video_followers": 0
    },
@@ -279,10 +297,10 @@
    "texto": "El imperio que dejó que sus acreedores cobraran sus impuestos 💸 (Cómo cayó el Imperio otomano 5/7)",
    "link": "/reel/2067043237301853/",
    "metricas": {
-    "post_video_avg_time_watched": 5122,
-    "post_video_view_time": 1091182,
-    "blue_reels_play_count": 213,
-    "fb_reels_total_plays": 225,
+    "post_video_avg_time_watched": 5103,
+    "post_video_view_time": 1092163,
+    "blue_reels_play_count": 214,
+    "fb_reels_total_plays": 226,
     "fb_reels_replay_count": 12,
     "post_video_followers": 1
    },
@@ -477,10 +495,10 @@
    "texto": "Una sola noche sin dormir y tu músculo construye 18 % menos 😴",
    "link": "/reel/1539973754850224/",
    "metricas": {
-    "post_video_avg_time_watched": 4851,
-    "post_video_view_time": 1154617,
-    "blue_reels_play_count": 238,
-    "fb_reels_total_plays": 266,
+    "post_video_avg_time_watched": 4832,
+    "post_video_view_time": 1154986,
+    "blue_reels_play_count": 239,
+    "fb_reels_total_plays": 267,
     "fb_reels_replay_count": 28,
     "post_video_followers": 0
    },
@@ -1323,10 +1341,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4368,
-    "post_video_view_time": 1188248,
-    "blue_reels_play_count": 272,
-    "fb_reels_total_plays": 295,
+    "post_video_avg_time_watched": 4338,
+    "post_video_view_time": 1188657,
+    "blue_reels_play_count": 274,
+    "fb_reels_total_plays": 297,
     "fb_reels_replay_count": 23,
     "post_video_followers": 1
    },
@@ -1782,42 +1800,41 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "4666377893575589",
-   "tipo": "video_reels",
-   "fecha": "2026-12-01T15:16:11+0000",
-   "duracion": 37.7,
-   "texto": "¿Qué pasa si corres para alcanzar el bus? 🏃 (1 minuto que cuenta)",
-   "link": "/reel/4666377893575589/",
-   "metricas": {
-    "post_video_avg_time_watched": 7186,
-    "post_video_view_time": 1430202,
-    "blue_reels_play_count": 199,
-    "fb_reels_total_plays": 219,
-    "fb_reels_replay_count": 20,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18660547048018553",
+   "fecha": "2026-12-22T00:15:18+0000",
+   "tipo": "REELS",
+   "texto": "Burbuja .com: quién le vendió a quién (2/6) 💸\n\nIA vs. la burbuja .com · Parte 2 de 6. Nasdaq: 750 (6 ene 1995) → 5.048,62 (10 mar 2000) → 1.",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhOvbACzUha/",
+   "metricas": {
+    "views": 7,
+    "reach": 7,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2586
+   }
+  },
   {
    "id": "18123224999090544",
    "fecha": "2026-12-21T21:16:05+0000",
    "tipo": "REELS",
    "texto": "Una demostración de hace 2.300 años que entiendes en 40 segundos 🧠\n\nEuclides demostró que los números primos nunca se acaban, con un solo tr",
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhOa94-N-EY/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 109,
+    "reach": 93,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 13188
    }
   },
   {
@@ -1846,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhNeuoGArQA/",
    "metricas": {
-    "views": 7,
-    "reach": 7,
+    "views": 10,
+    "reach": 10,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5445
+    "ig_reels_avg_watch_time": 4376
    }
   },
   {
@@ -1859,16 +1876,16 @@
    "fecha": "2026-12-21T12:26:56+0000",
    "tipo": "REELS",
    "texto": "Plan de la semana: Bitcoin y Nvidia (21 dic) 📈\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no es",
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhNeXjoBSbK/",
    "metricas": {
-    "views": 29,
-    "reach": 27,
+    "views": 37,
+    "reach": 34,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2912
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6255
    }
   },
   {
@@ -1880,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhMKXtDgigd/",
    "metricas": {
-    "views": 7,
+    "views": 8,
     "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 15438
+    "ig_reels_avg_watch_time": 12774
    }
   },
   {
@@ -1897,12 +1914,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhL2Vvxq9bT/",
    "metricas": {
-    "views": 1496,
-    "reach": 1333,
+    "views": 1501,
+    "reach": 1335,
     "saved": 55,
     "shares": 27,
     "total_interactions": 118,
-    "ig_reels_avg_watch_time": 13572
+    "ig_reels_avg_watch_time": 13533
    }
   },
   {
@@ -2475,12 +2492,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
-    "views": 461,
+    "views": 462,
     "reach": 398,
     "saved": 11,
     "shares": 5,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 13376
+    "ig_reels_avg_watch_time": 13351
    }
   },
   {
@@ -3485,33 +3502,26 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 12252
    }
-  },
-  {
-   "id": "18224842093357667",
-   "fecha": "2026-12-04T00:12:03+0000",
-   "tipo": "REELS",
-   "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉\n\nBTC vs ETH vs SOL en la caída. Idea de @zonlab_478 🙌 Hoy 3 dic 2026 (datos a las 13:15 Bogo",
-   "likes": 3,
-   "comentarios": 4,
-   "link": "https://www.instagram.com/reel/DggYysFAh4h/",
-   "metricas": {
-    "views": 167,
-    "reach": 142,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 8,
-    "ig_reels_avg_watch_time": 16663
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "R14s2yGLkNo",
+   "titulo": "Dot-com bubble: who sold to whom (2/6) #shorts",
+   "fecha": "2026-12-22T00:11:28Z",
+   "duracion": "PT40S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "BBorbGInzDA",
    "titulo": "Where did the last 20 seconds of your workout go?",
    "fecha": "2026-12-21T21:17:25Z",
    "duracion": "PT28S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 56,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,7 +3531,7 @@
    "fecha": "2026-12-21T18:19:51Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 3,
+   "vistas": 10,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3561,7 @@
    "fecha": "2026-12-20T21:19:30Z",
    "duracion": "PT27S",
    "estado": "public",
-   "vistas": 314,
+   "vistas": 346,
    "likes": 7,
    "comentarios": 0
   },
@@ -3631,7 +3641,7 @@
    "fecha": "2026-12-18T21:19:09Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 70,
+   "vistas": 71,
    "likes": 1,
    "comentarios": 0
   },
@@ -4431,7 +4441,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1026,
+   "vistas": 1029,
    "likes": 17,
    "comentarios": 0
   },
@@ -4491,19 +4501,9 @@
    "fecha": "2026-11-26T00:56:02Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1148,
+   "vistas": 1152,
    "likes": 13,
    "comentarios": 3
-  },
-  {
-   "id": "YAuvIdENL-k",
-   "titulo": "Why fast Wi-Fi dies when you go to another room 📶 #shorts",
-   "fecha": "2026-11-25T15:03:05Z",
-   "duracion": "PT41S",
-   "estado": "public",
-   "vistas": 459,
-   "likes": 6,
-   "comentarios": 0
   },
   {
    "id": "hnCaJFf-qdc",
@@ -4513,6 +4513,16 @@
    "estado": "public",
    "vistas": 2,
    "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "X8aLzdZkVfo",
+   "titulo": "Your AI chatbot isn't learning from you 🧊 #shorts",
+   "fecha": "2026-11-26T17:00:15Z",
+   "duracion": "PT38S",
+   "estado": "public",
+   "vistas": 60,
+   "likes": 4,
    "comentarios": 0
   },
   {
@@ -4638,18 +4648,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 54,
-  "fan_count": 54
+  "followers_count": 55,
+  "fan_count": 55
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
-  "followers_count": 63,
-  "media_count": 159
+  "followers_count": 64,
+  "media_count": 160
  },
  "youtube_canal": {
   "viewCount": "22039",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "113"
+  "videoCount": "114"
  }
 }

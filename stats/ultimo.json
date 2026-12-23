@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-22 19:37 UTC",
+ "generado": "2026-12-23 01:43 UTC",
  "facebook": [
+  {
+   "id": "1923756585316022",
+   "tipo": "video_reels",
+   "fecha": "2026-12-23T00:13:59+0000",
+   "duracion": 71.233,
+   "texto": "Lo que gritaban el RSI, el MACD y el Cipher en el 2000 (3/6) 📉",
+   "link": "/reel/1923756585316022/",
+   "metricas": {
+    "post_video_avg_time_watched": 2413,
+    "post_video_view_time": 4827,
+    "blue_reels_play_count": 21,
+    "fb_reels_total_plays": 22,
+    "fb_reels_replay_count": 1,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1219773377068206",
+   "tipo": "video_reels",
+   "fecha": "2026-12-22T21:15:01+0000",
+   "duracion": 27.466,
+   "texto": "El último dígito de tu tarjeta es un truco matemático 💳",
+   "link": "/reel/1219773377068206/",
+   "metricas": {
+    "post_video_avg_time_watched": 6163,
+    "post_video_view_time": 696489,
+    "blue_reels_play_count": 120,
+    "fb_reels_total_plays": 139,
+    "fb_reels_replay_count": 19,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "2006465913647945",
    "tipo": "video_reels",
@@ -9,11 +45,11 @@
    "texto": "La encriptación de tu banco tiene fecha de vencimiento ⏳",
    "link": "/reel/2006465913647945/",
    "metricas": {
-    "post_video_avg_time_watched": 53365,
-    "post_video_view_time": 3949013,
-    "blue_reels_play_count": 84,
-    "fb_reels_total_plays": 98,
-    "fb_reels_replay_count": 14,
+    "post_video_avg_time_watched": 35284,
+    "post_video_view_time": 4234163,
+    "blue_reels_play_count": 121,
+    "fb_reels_total_plays": 138,
+    "fb_reels_replay_count": 17,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -27,11 +63,11 @@
    "texto": "El número primo más grande jamás encontrado tiene 41 millones de dígitos 🤯",
    "link": "/reel/2241082353481775/",
    "metricas": {
-    "post_video_avg_time_watched": 6033,
-    "post_video_view_time": 1188669,
-    "blue_reels_play_count": 197,
-    "fb_reels_total_plays": 211,
-    "fb_reels_replay_count": 14,
+    "post_video_avg_time_watched": 6149,
+    "post_video_view_time": 1223685,
+    "blue_reels_play_count": 199,
+    "fb_reels_total_plays": 215,
+    "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -45,11 +81,11 @@
    "texto": "Burbuja .com: quién le vendió a quién (2/6) 💸",
    "link": "/reel/1220977277540913/",
    "metricas": {
-    "post_video_avg_time_watched": 7919,
-    "post_video_view_time": 1124517,
-    "blue_reels_play_count": 142,
-    "fb_reels_total_plays": 151,
-    "fb_reels_replay_count": 9,
+    "post_video_avg_time_watched": 7941,
+    "post_video_view_time": 1135580,
+    "blue_reels_play_count": 143,
+    "fb_reels_total_plays": 153,
+    "fb_reels_replay_count": 10,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -1377,10 +1413,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4605,
-    "post_video_view_time": 1298685,
-    "blue_reels_play_count": 283,
-    "fb_reels_total_plays": 308,
+    "post_video_avg_time_watched": 4562,
+    "post_video_view_time": 1327812,
+    "blue_reels_play_count": 291,
+    "fb_reels_total_plays": 316,
     "fb_reels_replay_count": 25,
     "post_video_followers": 1
    },
@@ -1719,10 +1755,10 @@
    "texto": "¿Qué pasa si haces zancadas todos los días? 🦵",
    "link": "/reel/1181443361129219/",
    "metricas": {
-    "post_video_avg_time_watched": 4718,
-    "post_video_view_time": 910625,
-    "blue_reels_play_count": 193,
-    "fb_reels_total_plays": 201,
+    "post_video_avg_time_watched": 4701,
+    "post_video_view_time": 911997,
+    "blue_reels_play_count": 194,
+    "fb_reels_total_plays": 202,
     "fb_reels_replay_count": 8,
     "post_video_followers": 0
    },
@@ -1764,45 +1800,43 @@
    },
    "likes": 0,
    "comentarios": 0
-  },
-  {
-   "id": "1670451434469952",
-   "tipo": "video_reels",
-   "fecha": "2026-12-02T12:29:33+0000",
-   "duracion": 41.633,
-   "texto": "¿Cuánta fuerza necesitas a la semana para vivir más? 💪",
-   "link": "/reel/1670451434469952/",
-   "metricas": {
-    "post_video_avg_time_watched": 5525,
-    "post_video_view_time": 16575,
-    "blue_reels_play_count": 3,
-    "fb_reels_total_plays": 5,
-    "fb_reels_replay_count": 2,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "1154311824112828",
-   "tipo": "video_reels",
-   "fecha": "2026-12-02T00:11:59+0000",
-   "duracion": 52.5,
-   "texto": "Bitcoin: su peor noviembre desde 2018 📉 (parte 1)",
-   "link": "/reel/1154311824112828/",
-   "metricas": {
-    "post_video_avg_time_watched": 2209,
-    "post_video_view_time": 8837,
-    "blue_reels_play_count": 4,
-    "fb_reels_total_plays": 4,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18196423270416349",
+   "fecha": "2026-12-23T00:15:58+0000",
+   "tipo": "REELS",
+   "texto": "Lo que gritaban el RSI, el MACD y el Cipher en el 2000 (3/6) 📉\n\nIA vs. la burbuja .com · Parte 3 de 6. Cálculo propio con cierres semanales ",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhRUT3HBIwU/",
+   "metricas": {
+    "views": 9,
+    "reach": 9,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3921
+   }
+  },
+  {
+   "id": "18362379229268349",
+   "fecha": "2026-12-22T21:15:58+0000",
+   "tipo": "REELS",
+   "texto": "El último dígito de tu tarjeta es un truco matemático 💳\n\nLos números de tarjeta terminan en un dígito de control calculado con el algoritmo ",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhQ_vw8sHgu/",
+   "metricas": {
+    "views": 2,
+    "reach": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1398
+   }
+  },
   {
    "id": "18105007424432582",
    "fecha": "2026-12-22T15:14:30+0000",
@@ -1846,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhQDFQyNQwL/",
    "metricas": {
-    "views": 25,
-    "reach": 24,
+    "views": 31,
+    "reach": 29,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 11266
+    "ig_reels_avg_watch_time": 10106
    }
   },
   {
@@ -1863,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhOvbACzUha/",
    "metricas": {
-    "views": 13,
-    "reach": 12,
+    "views": 14,
+    "reach": 13,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1932
+    "ig_reels_avg_watch_time": 1844
    }
   },
   {
@@ -1914,12 +1948,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhNeuoGArQA/",
    "metricas": {
-    "views": 14,
-    "reach": 14,
+    "views": 15,
+    "reach": 15,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3372
+    "ig_reels_avg_watch_time": 3147
    }
   },
   {
@@ -2237,12 +2271,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhEH9u4ontL/",
    "metricas": {
-    "views": 1072,
+    "views": 1073,
     "reach": 1044,
     "saved": 39,
     "shares": 20,
     "total_interactions": 83,
-    "ig_reels_avg_watch_time": 6450
+    "ig_reels_avg_watch_time": 6445
    }
   },
   {
@@ -3468,50 +3502,36 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 68008
    }
-  },
-  {
-   "id": "17915311674665858",
-   "fecha": "2026-12-04T21:16:10+0000",
-   "tipo": "REELS",
-   "texto": "Bitcoin no para: tocó US$50.100, lo más bajo desde 2024 📉\n\nBitcoin llegó a US$50.785 el 3 de diciembre de 2026 (−13,7 % desde la apertura, c",
-   "likes": 1,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgipdnssWVZ/",
-   "metricas": {
-    "views": 149,
-    "reach": 117,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 13094
-   }
-  },
-  {
-   "id": "18000202578012749",
-   "fecha": "2026-12-04T18:21:59+0000",
-   "tipo": "REELS",
-   "texto": "Pena de muerte por cobrar caro 🏛️ (Cómo cayó Roma 3/6)\n\nCómo cayó Roma, capítulo 3 de 6: El remedio que salió mal. Serie corta: un capítulo ",
-   "likes": 1,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgiVgqdMYgE/",
-   "metricas": {
-    "views": 42,
-    "reach": 40,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5792
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "Ct0muTObiSo",
+   "titulo": "What RSI, MACD and Cipher said in 2000 (3/6) #shorts",
+   "fecha": "2026-12-23T00:12:06Z",
+   "duracion": "PT49S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "fhlZC1azzzc",
+   "titulo": "The first spam email was sent in 1978 📧",
+   "fecha": "2026-12-22T21:16:43Z",
+   "duracion": "PT26S",
+   "estado": "public",
+   "vistas": 3,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "IJ1rFRf4RZI",
    "titulo": "Druckenmiller's 5 thermometers, with real data #shorts",
    "fecha": "2026-12-22T18:19:32Z",
    "duracion": "PT53S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,7 +3541,7 @@
    "fecha": "2026-12-22T12:24:24Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 1,
    "comentarios": 0
   },
@@ -3541,7 +3561,7 @@
    "fecha": "2026-12-21T21:17:25Z",
    "duracion": "PT28S",
    "estado": "public",
-   "vistas": 122,
+   "vistas": 133,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3571,7 @@
    "fecha": "2026-12-21T18:19:51Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 17,
+   "vistas": 20,
    "likes": 0,
    "comentarios": 0
   },
@@ -3581,7 +3601,7 @@
    "fecha": "2026-12-20T21:19:30Z",
    "duracion": "PT27S",
    "estado": "public",
-   "vistas": 383,
+   "vistas": 399,
    "likes": 8,
    "comentarios": 0
   },
@@ -3591,7 +3611,7 @@
    "fecha": "2026-12-20T18:19:01Z",
    "duracion": "PT42S",
    "estado": "public",
-   "vistas": 10,
+   "vistas": 11,
    "likes": 0,
    "comentarios": 0
   },
@@ -3601,7 +3621,7 @@
    "fecha": "2026-12-20T12:25:52Z",
    "duracion": "PT29S",
    "estado": "public",
-   "vistas": 196,
+   "vistas": 197,
    "likes": 2,
    "comentarios": 0
   },
@@ -3811,7 +3831,7 @@
    "fecha": "2026-12-15T00:11:23Z",
    "duracion": "PT43S",
    "estado": "public",
-   "vistas": 3,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0
   },
@@ -4021,8 +4041,8 @@
    "fecha": "2026-12-09T12:25:56Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 1035,
-   "likes": 19,
+   "vistas": 1036,
+   "likes": 20,
    "comentarios": 2
   },
   {
@@ -4486,23 +4506,13 @@
    "comentarios": 0
   },
   {
-   "id": "X8aLzdZkVfo",
-   "titulo": "Your AI chatbot isn't learning from you 🧊 #shorts",
-   "fecha": "2026-11-26T17:00:15Z",
-   "duracion": "PT38S",
+   "id": "Q4RPVJsxMDA",
+   "titulo": "Training this AI on one chip would take 3,500 years ⏳ #shorts",
+   "fecha": "2026-11-27T23:00:23Z",
+   "duracion": "PT32S",
    "estado": "public",
-   "vistas": 60,
-   "likes": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "bL83sBcxJ54",
-   "titulo": "At-home glute workout, no weights 🍑 (save it)",
-   "fecha": "2026-11-26T14:50:21Z",
-   "duracion": "PT47S",
-   "estado": "public",
-   "vistas": 1065,
-   "likes": 18,
+   "vistas": 135,
+   "likes": 2,
    "comentarios": 0
   },
   {
@@ -4524,6 +4534,16 @@
    "vistas": 60,
    "likes": 4,
    "comentarios": 0
+  },
+  {
+   "id": "hvTf39F3MOs",
+   "titulo": "Born with a flat butt? Can you actually grow it? 🍑 #shorts",
+   "fecha": "2026-11-26T00:56:02Z",
+   "duracion": "PT38S",
+   "estado": "public",
+   "vistas": 1154,
+   "likes": 13,
+   "comentarios": 3
   },
   {
    "id": "YAuvIdENL-k",
@@ -4674,12 +4694,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 64,
-  "media_count": 163
+  "media_count": 165
  },
  "youtube_canal": {
   "viewCount": "22323",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "116"
+  "videoCount": "118"
  }
 }

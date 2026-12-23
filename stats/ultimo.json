@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-23 10:52 UTC",
+ "generado": "2026-12-23 19:17 UTC",
  "facebook": [
+  {
+   "id": "1164643013037347",
+   "tipo": "video_reels",
+   "fecha": "2026-12-23T15:13:44+0000",
+   "duracion": 35,
+   "texto": "Los astronautas ven 16 amaneceres cada día 🌅",
+   "link": "/reel/1164643013037347/",
+   "metricas": {
+    "post_video_avg_time_watched": 8063,
+    "post_video_view_time": 1677298,
+    "blue_reels_play_count": 208,
+    "fb_reels_total_plays": 236,
+    "fb_reels_replay_count": 28,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "1901790407841279",
+   "tipo": "video_reels",
+   "fecha": "2026-12-23T12:27:00+0000",
+   "duracion": 45.733,
+   "texto": "Muchas computadoras creen que el tiempo se acaba en 2038 ⏳",
+   "link": "/reel/1901790407841279/",
+   "metricas": {
+    "post_video_avg_time_watched": 9986,
+    "post_video_view_time": 928759,
+    "blue_reels_play_count": 97,
+    "fb_reels_total_plays": 110,
+    "fb_reels_replay_count": 13,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "1923756585316022",
    "tipo": "video_reels",
@@ -9,10 +45,10 @@
    "texto": "Lo que gritaban el RSI, el MACD y el Cipher en el 2000 (3/6) 📉",
    "link": "/reel/1923756585316022/",
    "metricas": {
-    "post_video_avg_time_watched": 4997,
-    "post_video_view_time": 759634,
-    "blue_reels_play_count": 153,
-    "fb_reels_total_plays": 156,
+    "post_video_avg_time_watched": 5051,
+    "post_video_view_time": 788029,
+    "blue_reels_play_count": 156,
+    "fb_reels_total_plays": 159,
     "fb_reels_replay_count": 3,
     "post_video_followers": 0
    },
@@ -45,11 +81,11 @@
    "texto": "La encriptación de tu banco tiene fecha de vencimiento ⏳",
    "link": "/reel/2006465913647945/",
    "metricas": {
-    "post_video_avg_time_watched": 32162,
-    "post_video_view_time": 4341994,
-    "blue_reels_play_count": 135,
-    "fb_reels_total_plays": 153,
-    "fb_reels_replay_count": 18,
+    "post_video_avg_time_watched": 31961,
+    "post_video_view_time": 4378784,
+    "blue_reels_play_count": 137,
+    "fb_reels_total_plays": 157,
+    "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -351,8 +387,8 @@
    "texto": "3 ejercicios para una espalda fuerte (y lo que NO hacen) 🧍",
    "link": "/reel/1218857060469988/",
    "metricas": {
-    "post_video_avg_time_watched": 3874,
-    "post_video_view_time": 802029,
+    "post_video_avg_time_watched": 3864,
+    "post_video_view_time": 803891,
     "blue_reels_play_count": 208,
     "fb_reels_total_plays": 223,
     "fb_reels_replay_count": 15,
@@ -369,10 +405,10 @@
    "texto": "El imperio que dejó que sus acreedores cobraran sus impuestos 💸 (Cómo cayó el Imperio otomano 5/7)",
    "link": "/reel/2067043237301853/",
    "metricas": {
-    "post_video_avg_time_watched": 5103,
-    "post_video_view_time": 1092163,
-    "blue_reels_play_count": 214,
-    "fb_reels_total_plays": 226,
+    "post_video_avg_time_watched": 5080,
+    "post_video_view_time": 1092281,
+    "blue_reels_play_count": 215,
+    "fb_reels_total_plays": 227,
     "fb_reels_replay_count": 12,
     "post_video_followers": 1
    },
@@ -1413,10 +1449,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4704,
-    "post_video_view_time": 1387711,
-    "blue_reels_play_count": 295,
-    "fb_reels_total_plays": 323,
+    "post_video_avg_time_watched": 4765,
+    "post_video_view_time": 1415307,
+    "blue_reels_play_count": 297,
+    "fb_reels_total_plays": 325,
     "fb_reels_replay_count": 28,
     "post_video_followers": 1
    },
@@ -1647,11 +1683,11 @@
    "texto": "¿Cuántas veces por semana hay que entrenar cada músculo? 📅",
    "link": "/reel/1583288757167433/",
    "metricas": {
-    "post_video_avg_time_watched": 5613,
-    "post_video_view_time": 50521,
-    "blue_reels_play_count": 9,
-    "fb_reels_total_plays": 10,
-    "fb_reels_replay_count": 1,
+    "post_video_avg_time_watched": 5347,
+    "post_video_view_time": 53478,
+    "blue_reels_play_count": 10,
+    "fb_reels_total_plays": 13,
+    "fb_reels_replay_count": 3,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -1764,45 +1800,60 @@
    },
    "likes": 0,
    "comentarios": 0
-  },
-  {
-   "id": "1511336820869861",
-   "tipo": "video_reels",
-   "fecha": "2026-12-02T18:20:15+0000",
-   "duracion": 59.233,
-   "texto": "26 emperadores en 50 años 👑 (Cómo cayó Roma 2/6)",
-   "link": "/reel/1511336820869861/",
-   "metricas": {
-    "post_video_avg_time_watched": 8733,
-    "post_video_view_time": 2139655,
-    "blue_reels_play_count": 245,
-    "fb_reels_total_plays": 277,
-    "fb_reels_replay_count": 32,
-    "post_video_followers": 1
-   },
-   "likes": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "29497997433167899",
-   "tipo": "video_reels",
-   "fecha": "2026-12-02T15:13:58+0000",
-   "duracion": 47.3,
-   "texto": "No necesitas 10.000 pasos: la ciencia dice 7.000 👟",
-   "link": "/reel/29497997433167899/",
-   "metricas": {
-    "post_video_avg_time_watched": 3515,
-    "post_video_view_time": 682044,
-    "blue_reels_play_count": 194,
-    "fb_reels_total_plays": 204,
-    "fb_reels_replay_count": 10,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18130099595318285",
+   "fecha": "2026-12-23T15:14:47+0000",
+   "tipo": "REELS",
+   "texto": "Los astronautas ven 16 amaneceres cada día 🌅\n\nLa Estación Espacial Internacional da una vuelta a la Tierra cada 90 minutos, así que en 24 ho",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhS7NYZghm6/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18090589361329642",
+   "fecha": "2026-12-23T12:29:10+0000",
+   "tipo": "REELS",
+   "texto": "Muchas computadoras creen que el tiempo se acaba en 2038 ⏳\n\nLos sistemas que guardan el tiempo Unix en un número de 32 bits con signo llegan",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhSoNChIuGk/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18195662032408181",
+   "fecha": "2026-12-23T12:26:02+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + MACD 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, n",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhSn2zkB_4c/",
+   "metricas": {
+    "views": 9,
+    "reach": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2263
+   }
+  },
   {
    "id": "18196423270416349",
    "fecha": "2026-12-23T00:15:58+0000",
@@ -1829,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhQ_vw8sHgu/",
    "metricas": {
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1935
+    "ig_reels_avg_watch_time": 1567
    }
   },
   {
@@ -1863,12 +1914,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhQDXc7TuRd/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1724
    }
   },
   {
@@ -1880,12 +1931,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhQDFQyNQwL/",
    "metricas": {
-    "views": 39,
-    "reach": 36,
+    "views": 40,
+    "reach": 37,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8437
+    "ig_reels_avg_watch_time": 8234
    }
   },
   {
@@ -1948,12 +1999,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhNeuoGArQA/",
    "metricas": {
-    "views": 15,
-    "reach": 15,
+    "views": 16,
+    "reach": 16,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3147
+    "ig_reels_avg_watch_time": 3065
    }
   },
   {
@@ -3451,60 +3502,29 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 10643
    }
-  },
-  {
-   "id": "17916622005571768",
-   "fecha": "2026-12-05T12:26:47+0000",
-   "tipo": "REELS",
-   "texto": "Rutina de cuerpo completo en casa: 4 ejercicios, unos 15 minutos 🏠\n\nSentadilla, flexiones, puente y plancha. 3 series, 1 minuto de descanso,",
-   "likes": 3,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgkRrBgN43X/",
-   "metricas": {
-    "views": 113,
-    "reach": 109,
-    "saved": 2,
-    "shares": 1,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 5638
-   }
-  },
-  {
-   "id": "18124033481079980",
-   "fecha": "2026-12-05T06:20:09+0000",
-   "tipo": "REELS",
-   "texto": "Bitcoin cayó a US$44.500: qué rompió, por qué cayó y los 3 niveles clave 📉\n\nAnálisis completo de la caída de Bitcoin a US$44.541 (mínimo del",
-   "likes": 2,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgjnrbBMWfa/",
-   "metricas": {
-    "views": 165,
-    "reach": 134,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 21425
-   }
-  },
-  {
-   "id": "18145044094615641",
-   "fecha": "2026-12-05T00:14:01+0000",
-   "tipo": "REELS",
-   "texto": "Google por dentro (3/3): ¿va ganando la IA? ¿Está cara su acción? 🏆\n\nLas 7 magníficas por dentro · Google, parte 3 de 3: ¿va ganando la carr",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dgi9yGfIM5r/",
-   "metricas": {
-    "views": 44,
-    "reach": 35,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 68008
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "OoRPY5AZQWY",
+   "titulo": "Who is the most profitable investor ever? 📈 (1/4) #shorts",
+   "fecha": "2026-12-23T18:19:22Z",
+   "duracion": "PT51S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "usNk6FbN2zk",
+   "titulo": "Three squats each. How many seconds apart?",
+   "fecha": "2026-12-23T12:24:16Z",
+   "duracion": "PT19S",
+   "estado": "public",
+   "vistas": 51,
+   "likes": 0,
+   "comentarios": 1
+  },
   {
    "id": "Ct0muTObiSo",
    "titulo": "What RSI, MACD and Cipher said in 2000 (3/6) #shorts",
@@ -3541,7 +3561,7 @@
    "fecha": "2026-12-22T12:24:24Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 6,
+   "vistas": 7,
    "likes": 1,
    "comentarios": 0
   },
@@ -3561,7 +3581,7 @@
    "fecha": "2026-12-21T21:17:25Z",
    "duracion": "PT28S",
    "estado": "public",
-   "vistas": 138,
+   "vistas": 144,
    "likes": 0,
    "comentarios": 0
   },
@@ -3581,7 +3601,7 @@
    "fecha": "2026-12-21T12:24:40Z",
    "duracion": "PT30S",
    "estado": "public",
-   "vistas": 18,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0
   },
@@ -4041,7 +4061,7 @@
    "fecha": "2026-12-09T12:25:56Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 1036,
+   "vistas": 1035,
    "likes": 20,
    "comentarios": 2
   },
@@ -4071,7 +4091,7 @@
    "fecha": "2026-12-08T12:26:00Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1065,
+   "vistas": 1066,
    "likes": 32,
    "comentarios": 4
   },
@@ -4101,7 +4121,7 @@
    "fecha": "2026-12-07T12:25:57Z",
    "duracion": "PT43S",
    "estado": "public",
-   "vistas": 1032,
+   "vistas": 1033,
    "likes": 19,
    "comentarios": 4
   },
@@ -4486,26 +4506,6 @@
    "comentarios": 0
   },
   {
-   "id": "X6AbT7c095U",
-   "titulo": "The #1 exercise for your glutes is NOT the squat 🍑 #shorts",
-   "fecha": "2026-11-26T23:00:31Z",
-   "duracion": "PT26S",
-   "estado": "public",
-   "vistas": 1073,
-   "likes": 14,
-   "comentarios": 0
-  },
-  {
-   "id": "wzNfBQaBEUo",
-   "titulo": "Glute workout PART 2: when part 1 gets easy 🍑🔥",
-   "fecha": "2026-11-26T18:19:23Z",
-   "duracion": "PT44S",
-   "estado": "public",
-   "vistas": 268,
-   "likes": 4,
-   "comentarios": 0
-  },
-  {
    "id": "Q4RPVJsxMDA",
    "titulo": "Training this AI on one chip would take 3,500 years ⏳ #shorts",
    "fecha": "2026-11-27T23:00:23Z",
@@ -4526,6 +4526,16 @@
    "comentarios": 0
   },
   {
+   "id": "X6AbT7c095U",
+   "titulo": "The #1 exercise for your glutes is NOT the squat 🍑 #shorts",
+   "fecha": "2026-11-26T23:00:31Z",
+   "duracion": "PT26S",
+   "estado": "public",
+   "vistas": 1073,
+   "likes": 14,
+   "comentarios": 0
+  },
+  {
    "id": "X8aLzdZkVfo",
    "titulo": "Your AI chatbot isn't learning from you 🧊 #shorts",
    "fecha": "2026-11-26T17:00:15Z",
@@ -4533,6 +4543,16 @@
    "estado": "public",
    "vistas": 60,
    "likes": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "wsfUYT8hl7Q",
+   "titulo": "How Rome Really Fell: The Money Behind the Collapse",
+   "fecha": "2026-11-26T01:26:09Z",
+   "duracion": "PT6M48S",
+   "estado": "public",
+   "vistas": 1,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -4694,12 +4714,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 64,
-  "media_count": 165
+  "media_count": 168
  },
  "youtube_canal": {
-  "viewCount": "22410",
+  "viewCount": "22431",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "118"
+  "videoCount": "120"
  }
 }

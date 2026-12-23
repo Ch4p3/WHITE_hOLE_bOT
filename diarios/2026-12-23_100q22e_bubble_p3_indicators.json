@@ -1,0 +1,661 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "AI vs. the Dot-Com Bubble",
+ "pilar": "dinero",
+ "titulo": "What RSI, MACD and Cipher said in 2000 (3/6) #shorts",
+ "descripcion": "AI vs. the Dot-Com Bubble · Part 3 of 6. Own calculation on weekly Nasdaq closes (Yahoo Finance): RSI(14) peaked at 84.8 on Dec 31, 1999 vs. 80.5 at the Mar 10, 2000 peak (bearish divergence). RSI stayed above 70 from mid-Nov 1999 while the index rose another 57%. Cipher B wave (WaveTrend 10/21): bearish crosses Jan 7 (false, +30% more) and Mar 17, 2000. MACD crossed down Apr 7, 2000, already −12%. Hindsight analysis. Educational content, not financial advice.",
+ "hashtags": "#rsi #macd #trading #technicalanalysis #nasdaq #shorts",
+ "fuentes": [
+  "https://finance.yahoo.com/quote/%5EIXIC/history/"
+ ],
+ "fecha": "2026-12-22",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "The Nasdaq peaked on March tenth, two thousand. Its indicators warned ten weeks earlier. Part three of six.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "2 Jul 99",
+      2741.0
+     ],
+     [
+      "9 Jul 99",
+      2793.0
+     ],
+     [
+      "16 Jul 99",
+      2864.0
+     ],
+     [
+      "23 Jul 99",
+      2692.0
+     ],
+     [
+      "30 Jul 99",
+      2638.0
+     ],
+     [
+      "6 Aug 99",
+      2548.0
+     ],
+     [
+      "13 Aug 99",
+      2638.0
+     ],
+     [
+      "20 Aug 99",
+      2648.0
+     ],
+     [
+      "27 Aug 99",
+      2759.0
+     ],
+     [
+      "3 Sep 99",
+      2843.0
+     ],
+     [
+      "10 Sep 99",
+      2887.0
+     ],
+     [
+      "17 Sep 99",
+      2870.0
+     ],
+     [
+      "24 Sep 99",
+      2740.0
+     ],
+     [
+      "1 Oct 99",
+      2737.0
+     ],
+     [
+      "8 Oct 99",
+      2887.0
+     ],
+     [
+      "15 Oct 99",
+      2732.0
+     ],
+     [
+      "22 Oct 99",
+      2817.0
+     ],
+     [
+      "29 Oct 99",
+      2966.0
+     ],
+     [
+      "5 Nov 99",
+      3102.0
+     ],
+     [
+      "12 Nov 99",
+      3221.0
+     ],
+     [
+      "19 Nov 99",
+      3369.0
+     ],
+     [
+      "26 Nov 99",
+      3448.0
+     ],
+     [
+      "3 Dec 99",
+      3521.0
+     ],
+     [
+      "10 Dec 99",
+      3620.0
+     ],
+     [
+      "17 Dec 99",
+      3753.0
+     ],
+     [
+      "24 Dec 99",
+      3969.0
+     ],
+     [
+      "31 Dec 99",
+      4069.0
+     ],
+     [
+      "7 Jan 00",
+      3883.0
+     ],
+     [
+      "14 Jan 00",
+      4064.0
+     ],
+     [
+      "21 Jan 00",
+      4235.0
+     ],
+     [
+      "28 Jan 00",
+      3887.0
+     ],
+     [
+      "4 Feb 00",
+      4244.0
+     ],
+     [
+      "11 Feb 00",
+      4395.0
+     ],
+     [
+      "18 Feb 00",
+      4412.0
+     ],
+     [
+      "25 Feb 00",
+      4590.0
+     ],
+     [
+      "3 Mar 00",
+      4915.0
+     ],
+     [
+      "10 Mar 00",
+      5049.0
+     ],
+     [
+      "17 Mar 00",
+      4798.0
+     ],
+     [
+      "24 Mar 00",
+      4963.0
+     ],
+     [
+      "31 Mar 00",
+      4573.0
+     ],
+     [
+      "7 Apr 00",
+      4446.0
+     ],
+     [
+      "14 Apr 00",
+      3321.0
+     ],
+     [
+      "21 Apr 00",
+      3644.0
+     ],
+     [
+      "28 Apr 00",
+      3861.0
+     ],
+     [
+      "5 May 00",
+      3817.0
+     ],
+     [
+      "12 May 00",
+      3529.0
+     ],
+     [
+      "19 May 00",
+      3390.0
+     ],
+     [
+      "26 May 00",
+      3205.0
+     ],
+     [
+      "2 Jun 00",
+      3813.0
+     ],
+     [
+      "9 Jun 00",
+      3875.0
+     ],
+     [
+      "16 Jun 00",
+      3861.0
+     ],
+     [
+      "23 Jun 00",
+      3845.0
+     ],
+     [
+      "30 Jun 00",
+      3966.0
+     ],
+     [
+      "7 Jul 00",
+      4023.0
+     ],
+     [
+      "14 Jul 00",
+      4246.0
+     ],
+     [
+      "21 Jul 00",
+      4094.0
+     ],
+     [
+      "28 Jul 00",
+      3663.0
+     ]
+    ],
+    "fuente": "Source: Yahoo Finance · Nasdaq (weekly)",
+    "moneda": "",
+    "ymin": 2400,
+    "ymax": 5400,
+    "fechas": [
+     0,
+     36,
+     56
+    ],
+    "pre": "AI VS. DOT-COM · PART 3 OF 6",
+    "titulo": "THE PEAK: MAR 10, 2000",
+    "marcas": [
+     {
+      "i": 36,
+      "texto": "▲",
+      "pos": "arriba",
+      "color": "green",
+      "nota": "5,048"
+     }
+    ],
+    "vel": 0.8
+   }
+  },
+  {
+   "texto": "Weekly RSI hit eighty four point eight on December thirty first. At the March peak, with price twenty four percent higher, it was lower: eighty point five. Bearish divergence.",
+   "visual": {
+    "tipo": "mercado",
+    "serie": [
+     [
+      "2 Jul 99",
+      2741.0
+     ],
+     [
+      "9 Jul 99",
+      2793.0
+     ],
+     [
+      "16 Jul 99",
+      2864.0
+     ],
+     [
+      "23 Jul 99",
+      2692.0
+     ],
+     [
+      "30 Jul 99",
+      2638.0
+     ],
+     [
+      "6 Aug 99",
+      2548.0
+     ],
+     [
+      "13 Aug 99",
+      2638.0
+     ],
+     [
+      "20 Aug 99",
+      2648.0
+     ],
+     [
+      "27 Aug 99",
+      2759.0
+     ],
+     [
+      "3 Sep 99",
+      2843.0
+     ],
+     [
+      "10 Sep 99",
+      2887.0
+     ],
+     [
+      "17 Sep 99",
+      2870.0
+     ],
+     [
+      "24 Sep 99",
+      2740.0
+     ],
+     [
+      "1 Oct 99",
+      2737.0
+     ],
+     [
+      "8 Oct 99",
+      2887.0
+     ],
+     [
+      "15 Oct 99",
+      2732.0
+     ],
+     [
+      "22 Oct 99",
+      2817.0
+     ],
+     [
+      "29 Oct 99",
+      2966.0
+     ],
+     [
+      "5 Nov 99",
+      3102.0
+     ],
+     [
+      "12 Nov 99",
+      3221.0
+     ],
+     [
+      "19 Nov 99",
+      3369.0
+     ],
+     [
+      "26 Nov 99",
+      3448.0
+     ],
+     [
+      "3 Dec 99",
+      3521.0
+     ],
+     [
+      "10 Dec 99",
+      3620.0
+     ],
+     [
+      "17 Dec 99",
+      3753.0
+     ],
+     [
+      "24 Dec 99",
+      3969.0
+     ],
+     [
+      "31 Dec 99",
+      4069.0
+     ],
+     [
+      "7 Jan 00",
+      3883.0
+     ],
+     [
+      "14 Jan 00",
+      4064.0
+     ],
+     [
+      "21 Jan 00",
+      4235.0
+     ],
+     [
+      "28 Jan 00",
+      3887.0
+     ],
+     [
+      "4 Feb 00",
+      4244.0
+     ],
+     [
+      "11 Feb 00",
+      4395.0
+     ],
+     [
+      "18 Feb 00",
+      4412.0
+     ],
+     [
+      "25 Feb 00",
+      4590.0
+     ],
+     [
+      "3 Mar 00",
+      4915.0
+     ],
+     [
+      "10 Mar 00",
+      5049.0
+     ],
+     [
+      "17 Mar 00",
+      4798.0
+     ],
+     [
+      "24 Mar 00",
+      4963.0
+     ],
+     [
+      "31 Mar 00",
+      4573.0
+     ],
+     [
+      "7 Apr 00",
+      4446.0
+     ],
+     [
+      "14 Apr 00",
+      3321.0
+     ],
+     [
+      "21 Apr 00",
+      3644.0
+     ],
+     [
+      "28 Apr 00",
+      3861.0
+     ],
+     [
+      "5 May 00",
+      3817.0
+     ],
+     [
+      "12 May 00",
+      3529.0
+     ],
+     [
+      "19 May 00",
+      3390.0
+     ],
+     [
+      "26 May 00",
+      3205.0
+     ],
+     [
+      "2 Jun 00",
+      3813.0
+     ],
+     [
+      "9 Jun 00",
+      3875.0
+     ],
+     [
+      "16 Jun 00",
+      3861.0
+     ],
+     [
+      "23 Jun 00",
+      3845.0
+     ],
+     [
+      "30 Jun 00",
+      3966.0
+     ],
+     [
+      "7 Jul 00",
+      4023.0
+     ],
+     [
+      "14 Jul 00",
+      4246.0
+     ],
+     [
+      "21 Jul 00",
+      4094.0
+     ],
+     [
+      "28 Jul 00",
+      3663.0
+     ]
+    ],
+    "fuente": "Source: Yahoo Finance · Nasdaq (weekly)",
+    "moneda": "",
+    "ymin": 2400,
+    "ymax": 5400,
+    "fechas": [
+     0,
+     36,
+     56
+    ],
+    "estatico": true,
+    "indicador": {
+     "tipo": "rsi",
+     "valores": [
+      70.6,
+      72.4,
+      74.7,
+      61.5,
+      58.1,
+      52.7,
+      57.0,
+      57.4,
+      62.2,
+      65.4,
+      67.0,
+      65.7,
+      57.1,
+      56.8,
+      63.3,
+      54.3,
+      57.8,
+      63.2,
+      67.4,
+      70.5,
+      73.8,
+      75.4,
+      76.8,
+      78.6,
+      80.8,
+      83.6,
+      84.8,
+      74.4,
+      77.3,
+      79.7,
+      64.9,
+      70.9,
+      73.0,
+      73.2,
+      75.6,
+      79.2,
+      80.5,
+      71.6,
+      73.6,
+      62.1,
+      58.9,
+      39.4,
+      45.0,
+      48.5,
+      47.8,
+      43.6,
+      41.8,
+      39.3,
+      49.7,
+      50.7,
+      50.4,
+      50.2,
+      52.3,
+      53.3,
+      57.1,
+      53.9,
+      45.9
+     ],
+     "texto": "Weekly RSI (14)"
+    },
+    "marcas": [
+     {
+      "i": 26,
+      "texto": "1",
+      "pos": "abajo",
+      "color": "warm",
+      "nota": "RSI 84.8"
+     },
+     {
+      "i": 36,
+      "texto": "2",
+      "pos": "abajo",
+      "color": "warm",
+      "nota": "RSI 80.5"
+     }
+    ],
+    "pre": "higher price, lower RSI",
+    "titulo": "BEARISH DIVERGENCE"
+   }
+  },
+  {
+   "texto": "But it stayed overbought for months, and the Nasdaq still rose fifty seven percent. Shorting overbought got people liquidated.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "while overbought",
+    "word": "+57%",
+    "sub": "Nov 1999 → Mar 2000",
+    "sync": "fifty",
+    "color": "green",
+    "size": 280,
+    "sub_sync": "liquidated"
+   }
+  },
+  {
+   "texto": "The Cipher wave crossed down twice: January seventh was false. March seventeenth, one week after the peak, was real. MACD only confirmed in April, twelve percent down.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "Cipher B wave · MACD",
+    "titulo": "TWO SIGNALS",
+    "items": [
+     {
+      "texto": "Jan 7: false (+30% more)",
+      "emoji": "❌",
+      "sync": "january"
+     },
+     {
+      "texto": "Mar 17: the real one",
+      "emoji": "✅",
+      "sync": "march"
+     },
+     {
+      "texto": "MACD: Apr 7, −12%",
+      "emoji": "🐢",
+      "sync": "macd"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Part four: who survived. Which do you use: RSI, MACD or Cipher? Comment, and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PART 4:",
+     "WHO",
+     "SURVIVED?"
+    ],
+    "syncs": [
+     null,
+     "survived",
+     null
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

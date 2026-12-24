@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-23 19:17 UTC",
+ "generado": "2026-12-24 01:52 UTC",
  "facebook": [
+  {
+   "id": "1824148826383414",
+   "tipo": "video_reels",
+   "fecha": "2026-12-24T00:11:45+0000",
+   "duracion": 56.966,
+   "texto": "¿Quién sobrevivió a la burbuja .com? (4/6) 🏚️",
+   "link": "/reel/1824148826383414/",
+   "metricas": {
+    "post_video_avg_time_watched": 3256,
+    "post_video_view_time": 817312,
+    "blue_reels_play_count": 263,
+    "fb_reels_total_plays": 279,
+    "fb_reels_replay_count": 16,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "2065618107448433",
+   "tipo": "video_reels",
+   "fecha": "2026-12-23T21:15:31+0000",
+   "duracion": 39.4,
+   "texto": "El primer disco duro pesaba más de una tonelada 💾",
+   "link": "/reel/2065618107448433/",
+   "metricas": {
+    "post_video_avg_time_watched": 9444,
+    "post_video_view_time": 1322223,
+    "blue_reels_play_count": 155,
+    "fb_reels_total_plays": 174,
+    "fb_reels_replay_count": 19,
+    "post_video_followers": 1
+   },
+   "likes": 2,
+   "comentarios": 0
+  },
   {
    "id": "1164643013037347",
    "tipo": "video_reels",
@@ -9,10 +45,10 @@
    "texto": "Los astronautas ven 16 amaneceres cada día 🌅",
    "link": "/reel/1164643013037347/",
    "metricas": {
-    "post_video_avg_time_watched": 8063,
-    "post_video_view_time": 1677298,
-    "blue_reels_play_count": 208,
-    "fb_reels_total_plays": 236,
+    "post_video_avg_time_watched": 8016,
+    "post_video_view_time": 1683440,
+    "blue_reels_play_count": 210,
+    "fb_reels_total_plays": 238,
     "fb_reels_replay_count": 28,
     "post_video_followers": 0
    },
@@ -27,11 +63,11 @@
    "texto": "Muchas computadoras creen que el tiempo se acaba en 2038 ⏳",
    "link": "/reel/1901790407841279/",
    "metricas": {
-    "post_video_avg_time_watched": 9986,
-    "post_video_view_time": 928759,
-    "blue_reels_play_count": 97,
-    "fb_reels_total_plays": 110,
-    "fb_reels_replay_count": 13,
+    "post_video_avg_time_watched": 8705,
+    "post_video_view_time": 1149125,
+    "blue_reels_play_count": 132,
+    "fb_reels_total_plays": 148,
+    "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
    "likes": 1,
@@ -81,10 +117,10 @@
    "texto": "La encriptación de tu banco tiene fecha de vencimiento ⏳",
    "link": "/reel/2006465913647945/",
    "metricas": {
-    "post_video_avg_time_watched": 31961,
-    "post_video_view_time": 4378784,
-    "blue_reels_play_count": 137,
-    "fb_reels_total_plays": 157,
+    "post_video_avg_time_watched": 30944,
+    "post_video_view_time": 4394097,
+    "blue_reels_play_count": 142,
+    "fb_reels_total_plays": 162,
     "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
@@ -99,10 +135,10 @@
    "texto": "El número primo más grande jamás encontrado tiene 41 millones de dígitos 🤯",
    "link": "/reel/2241082353481775/",
    "metricas": {
-    "post_video_avg_time_watched": 6149,
-    "post_video_view_time": 1223685,
-    "blue_reels_play_count": 199,
-    "fb_reels_total_plays": 215,
+    "post_video_avg_time_watched": 6144,
+    "post_video_view_time": 1228889,
+    "blue_reels_play_count": 200,
+    "fb_reels_total_plays": 216,
     "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
@@ -225,10 +261,10 @@
    "texto": "Roma, España y los otomanos cometieron el mismo error 🪙 (Cómo cayó el Imperio otomano 7/7)",
    "link": "/reel/2510150616454702/",
    "metricas": {
-    "post_video_avg_time_watched": 7200,
-    "post_video_view_time": 1526554,
-    "blue_reels_play_count": 212,
-    "fb_reels_total_plays": 232,
+    "post_video_avg_time_watched": 7170,
+    "post_video_view_time": 1527346,
+    "blue_reels_play_count": 213,
+    "fb_reels_total_plays": 233,
     "fb_reels_replay_count": 20,
     "post_video_followers": 1
    },
@@ -963,10 +999,10 @@
    "texto": "Brazos fuertes sin pesas: rutina de 5 minutos en casa 💪",
    "link": "/reel/1000532369405405/",
    "metricas": {
-    "post_video_avg_time_watched": 6159,
-    "post_video_view_time": 1287413,
-    "blue_reels_play_count": 209,
-    "fb_reels_total_plays": 238,
+    "post_video_avg_time_watched": 6132,
+    "post_video_view_time": 1287740,
+    "blue_reels_play_count": 210,
+    "fb_reels_total_plays": 239,
     "fb_reels_replay_count": 29,
     "post_video_followers": 1
    },
@@ -1449,10 +1485,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4765,
-    "post_video_view_time": 1415307,
-    "blue_reels_play_count": 297,
-    "fb_reels_total_plays": 325,
+    "post_video_avg_time_watched": 4755,
+    "post_video_view_time": 1426625,
+    "blue_reels_play_count": 301,
+    "fb_reels_total_plays": 329,
     "fb_reels_replay_count": 28,
     "post_video_followers": 1
    },
@@ -1503,10 +1539,10 @@
    "texto": "¿En cuánto tiempo empieza a crecer el músculo? ⏳",
    "link": "/reel/2503173683548341/",
    "metricas": {
-    "post_video_avg_time_watched": 1250,
-    "post_video_view_time": 2500,
-    "blue_reels_play_count": 2,
-    "fb_reels_total_plays": 4,
+    "post_video_avg_time_watched": 923,
+    "post_video_view_time": 3694,
+    "blue_reels_play_count": 4,
+    "fb_reels_total_plays": 6,
     "fb_reels_replay_count": 2,
     "post_video_followers": 0
    },
@@ -1703,8 +1739,8 @@
    "metricas": {
     "post_video_avg_time_watched": 4962,
     "post_video_view_time": 977617,
-    "blue_reels_play_count": 197,
-    "fb_reels_total_plays": 211,
+    "blue_reels_play_count": 198,
+    "fb_reels_total_plays": 212,
     "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
@@ -1764,45 +1800,43 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "2334204197425837",
-   "tipo": "video_reels",
-   "fecha": "2026-12-03T00:12:20+0000",
-   "duracion": 75.766,
-   "texto": "Bitcoin en diciembre: los niveles que importan 📊 (parte 2)",
-   "link": "/reel/2334204197425837/",
-   "metricas": {
-    "post_video_avg_time_watched": 6168,
-    "post_video_view_time": 1276890,
-    "blue_reels_play_count": 207,
-    "fb_reels_total_plays": 213,
-    "fb_reels_replay_count": 6,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "1181443361129219",
-   "tipo": "video_reels",
-   "fecha": "2026-12-02T21:16:17+0000",
-   "duracion": 37.933,
-   "texto": "¿Qué pasa si haces zancadas todos los días? 🦵",
-   "link": "/reel/1181443361129219/",
-   "metricas": {
-    "post_video_avg_time_watched": 4701,
-    "post_video_view_time": 911997,
-    "blue_reels_play_count": 194,
-    "fb_reels_total_plays": 202,
-    "fb_reels_replay_count": 8,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18120609557521542",
+   "fecha": "2026-12-24T00:13:45+0000",
+   "tipo": "REELS",
+   "texto": "¿Quién sobrevivió a la burbuja .com? (4/6) 🏚️\n\nIA vs. la burbuja .com · Parte 4 de 6. Cálculo propio con precios ajustados por splits (Yahoo",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhT42hzzMlb/",
+   "metricas": {
+    "views": 3,
+    "reach": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 41655
+   }
+  },
+  {
+   "id": "18106792109383891",
+   "fecha": "2026-12-23T21:16:44+0000",
+   "tipo": "REELS",
+   "texto": "El primer disco duro pesaba más de una tonelada 💾\n\nEl IBM 350 RAMAC (1956) tenía cincuenta discos de 24 pulgadas, pesaba más de una tonelada",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhTkoPoPqzf/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
   {
    "id": "18130099595318285",
    "fecha": "2026-12-23T15:14:47+0000",
@@ -1829,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhSoNChIuGk/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1194
    }
   },
   {
@@ -1846,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhSn2zkB_4c/",
    "metricas": {
-    "views": 9,
-    "reach": 5,
+    "views": 14,
+    "reach": 10,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2263
+    "ig_reels_avg_watch_time": 2833
    }
   },
   {
@@ -1863,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhRUT3HBIwU/",
    "metricas": {
-    "views": 22,
-    "reach": 22,
+    "views": 24,
+    "reach": 24,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7978
+    "ig_reels_avg_watch_time": 7390
    }
   },
   {
@@ -1948,12 +1982,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhOvbACzUha/",
    "metricas": {
-    "views": 14,
-    "reach": 13,
+    "views": 17,
+    "reach": 14,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1844
+    "ig_reels_avg_watch_time": 2640
    }
   },
   {
@@ -2050,12 +2084,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhL2Vvxq9bT/",
    "metricas": {
-    "views": 1504,
+    "views": 1505,
     "reach": 1341,
     "saved": 55,
     "shares": 27,
     "total_interactions": 118,
-    "ig_reels_avg_watch_time": 13509
+    "ig_reels_avg_watch_time": 13500
    }
   },
   {
@@ -2628,12 +2662,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
-    "views": 463,
-    "reach": 400,
+    "views": 464,
+    "reach": 401,
     "saved": 11,
     "shares": 5,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 13342
+    "ig_reels_avg_watch_time": 13310
    }
   },
   {
@@ -3468,50 +3502,36 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 8220
    }
-  },
-  {
-   "id": "18103052519653812",
-   "fecha": "2026-12-05T18:20:22+0000",
-   "tipo": "REELS",
-   "texto": "La moneda que duró 700 años 🪙 (Cómo cayó Roma 4/6)\n\nCómo cayó Roma, capítulo 4 de 6: La moneda que duró 700 años. Serie corta: un capítulo c",
-   "likes": 3,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dgk6I0HxMsP/",
-   "metricas": {
-    "views": 114,
-    "reach": 101,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 19161
-   }
-  },
-  {
-   "id": "18158517358533241",
-   "fecha": "2026-12-05T15:16:07+0000",
-   "tipo": "REELS",
-   "texto": "¿Cuántas series por semana para que crezca el músculo? 📊\n\nUna revisión de estudios: cada serie semanal extra sumó un poco de crecimiento (≈0",
-   "likes": 2,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgklARECyiX/",
-   "metricas": {
-    "views": 157,
-    "reach": 134,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 10643
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "2COUqoYzbwo",
+   "titulo": "Who survived the dot-com crash? (4/6) #shorts",
+   "fecha": "2026-12-24T00:11:12Z",
+   "duracion": "PT38S",
+   "estado": "public",
+   "vistas": 3,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "bOIxxAchga4",
+   "titulo": "The first webcam watched a coffee pot ☕",
+   "fecha": "2026-12-23T21:18:07Z",
+   "duracion": "PT30S",
+   "estado": "public",
+   "vistas": 3,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "OoRPY5AZQWY",
    "titulo": "Who is the most profitable investor ever? 📈 (1/4) #shorts",
    "fecha": "2026-12-23T18:19:22Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,7 +3541,7 @@
    "fecha": "2026-12-23T12:24:16Z",
    "duracion": "PT19S",
    "estado": "public",
-   "vistas": 51,
+   "vistas": 54,
    "likes": 0,
    "comentarios": 1
   },
@@ -3561,7 +3581,7 @@
    "fecha": "2026-12-22T12:24:24Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 7,
+   "vistas": 8,
    "likes": 1,
    "comentarios": 0
   },
@@ -3641,7 +3661,7 @@
    "fecha": "2026-12-20T12:25:52Z",
    "duracion": "PT29S",
    "estado": "public",
-   "vistas": 197,
+   "vistas": 196,
    "likes": 2,
    "comentarios": 0
   },
@@ -4486,23 +4506,13 @@
    "comentarios": 0
   },
   {
-   "id": "1RVzlAlsxxU",
-   "titulo": "Nvidia wave by wave, PART 1: did the crash follow Elliott? 📉",
-   "fecha": "2026-11-27T12:24:42Z",
-   "duracion": "PT1M40S",
+   "id": "_3J3itASuVA",
+   "titulo": "AI helped design a new key for a broken insulin receptor 🧬",
+   "fecha": "2026-11-28T17:00:36Z",
+   "duracion": "PT59S",
    "estado": "public",
-   "vistas": 152,
-   "likes": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "nWwx9ncmpEk",
-   "titulo": "Elliott Wave Theory explained in 60 seconds 📈 (5 + 3)",
-   "fecha": "2026-11-27T00:11:20Z",
-   "duracion": "PT58S",
-   "estado": "public",
-   "vistas": 1029,
-   "likes": 17,
+   "vistas": 22,
+   "likes": 2,
    "comentarios": 0
   },
   {
@@ -4543,6 +4553,16 @@
    "estado": "public",
    "vistas": 60,
    "likes": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "bL83sBcxJ54",
+   "titulo": "At-home glute workout, no weights 🍑 (save it)",
+   "fecha": "2026-11-26T14:50:21Z",
+   "duracion": "PT47S",
+   "estado": "public",
+   "vistas": 1065,
+   "likes": 18,
    "comentarios": 0
   },
   {
@@ -4601,7 +4621,7 @@
    "fecha": "2026-11-25T13:03:59Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1327,
+   "vistas": 1328,
    "likes": 18,
    "comentarios": 2
   },
@@ -4708,18 +4728,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 55,
-  "fan_count": 55
+  "followers_count": 56,
+  "fan_count": 56
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 64,
-  "media_count": 168
+  "media_count": 170
  },
  "youtube_canal": {
   "viewCount": "22431",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "120"
+  "videoCount": "122"
  }
 }

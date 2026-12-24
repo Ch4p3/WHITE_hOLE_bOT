@@ -1,6 +1,60 @@
 {
- "generado": "2026-12-24 10:54 UTC",
+ "generado": "2026-12-24 19:14 UTC",
  "facebook": [
+  {
+   "id": "1549565923706081",
+   "tipo": "video_reels",
+   "fecha": "2026-12-24T18:20:10+0000",
+   "duracion": 54.566,
+   "texto": "Jim Simons: el matemático que le ganó a todos 🧮 (2/4)",
+   "link": "/reel/1549565923706081/",
+   "metricas": {
+    "post_video_avg_time_watched": 1762,
+    "post_video_view_time": 3525,
+    "blue_reels_play_count": 6,
+    "fb_reels_total_plays": 6,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "2135020587154374",
+   "tipo": "video_reels",
+   "fecha": "2026-12-24T15:14:14+0000",
+   "duracion": 34.333,
+   "texto": "El primer mensaje de texto fueron solo 2 palabras 📱",
+   "link": "/reel/2135020587154374/",
+   "metricas": {
+    "post_video_avg_time_watched": 3615,
+    "post_video_view_time": 781044,
+    "blue_reels_play_count": 217,
+    "fb_reels_total_plays": 234,
+    "fb_reels_replay_count": 17,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1181526197818293",
+   "tipo": "video_reels",
+   "fecha": "2026-12-24T12:27:42+0000",
+   "duracion": 39.266,
+   "texto": "La NASA solo necesita 15 decimales de pi 🥧",
+   "link": "/reel/1181526197818293/",
+   "metricas": {
+    "post_video_avg_time_watched": 8647,
+    "post_video_view_time": 2326070,
+    "blue_reels_play_count": 269,
+    "fb_reels_total_plays": 299,
+    "fb_reels_replay_count": 30,
+    "post_video_followers": 0
+   },
+   "likes": 2,
+   "comentarios": 0
+  },
   {
    "id": "1824148826383414",
    "tipo": "video_reels",
@@ -9,10 +63,10 @@
    "texto": "¿Quién sobrevivió a la burbuja .com? (4/6) 🏚️",
    "link": "/reel/1824148826383414/",
    "metricas": {
-    "post_video_avg_time_watched": 3208,
-    "post_video_view_time": 850191,
-    "blue_reels_play_count": 265,
-    "fb_reels_total_plays": 281,
+    "post_video_avg_time_watched": 3217,
+    "post_video_view_time": 855734,
+    "blue_reels_play_count": 266,
+    "fb_reels_total_plays": 282,
     "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
@@ -27,10 +81,10 @@
    "texto": "El primer disco duro pesaba más de una tonelada 💾",
    "link": "/reel/2065618107448433/",
    "metricas": {
-    "post_video_avg_time_watched": 9201,
-    "post_video_view_time": 1785091,
-    "blue_reels_play_count": 195,
-    "fb_reels_total_plays": 220,
+    "post_video_avg_time_watched": 9314,
+    "post_video_view_time": 1825643,
+    "blue_reels_play_count": 196,
+    "fb_reels_total_plays": 221,
     "fb_reels_replay_count": 25,
     "post_video_followers": 1
    },
@@ -225,10 +279,10 @@
    "texto": "¿Por qué Anthropic «vale» US$1,6 billones? (1/6) 📈",
    "link": "/reel/1476822964587934/",
    "metricas": {
-    "post_video_avg_time_watched": 205,
-    "post_video_view_time": 205,
-    "blue_reels_play_count": 1,
-    "fb_reels_total_plays": 1,
+    "post_video_avg_time_watched": 198,
+    "post_video_view_time": 397,
+    "blue_reels_play_count": 2,
+    "fb_reels_total_plays": 2,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -1269,10 +1323,10 @@
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
    "metricas": {
-    "post_video_avg_time_watched": 3641,
-    "post_video_view_time": 961356,
-    "blue_reels_play_count": 264,
-    "fb_reels_total_plays": 299,
+    "post_video_avg_time_watched": 3628,
+    "post_video_view_time": 961427,
+    "blue_reels_play_count": 265,
+    "fb_reels_total_plays": 300,
     "fb_reels_replay_count": 35,
     "post_video_followers": 0
    },
@@ -1485,11 +1539,11 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4767,
-    "post_video_view_time": 1463557,
-    "blue_reels_play_count": 307,
-    "fb_reels_total_plays": 335,
-    "fb_reels_replay_count": 28,
+    "post_video_avg_time_watched": 4973,
+    "post_video_view_time": 1551639,
+    "blue_reels_play_count": 312,
+    "fb_reels_total_plays": 342,
+    "fb_reels_replay_count": 30,
     "post_video_followers": 1
    },
    "likes": 4,
@@ -1629,10 +1683,10 @@
    "texto": "Rutina de cuerpo completo en casa: 4 ejercicios, unos 15 minutos 🏠",
    "link": "/reel/1911969723550270/",
    "metricas": {
-    "post_video_avg_time_watched": 4351,
-    "post_video_view_time": 1040030,
-    "blue_reels_play_count": 239,
-    "fb_reels_total_plays": 259,
+    "post_video_avg_time_watched": 4336,
+    "post_video_view_time": 1040828,
+    "blue_reels_play_count": 240,
+    "fb_reels_total_plays": 260,
     "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
@@ -1746,63 +1800,60 @@
    },
    "likes": 0,
    "comentarios": 0
-  },
-  {
-   "id": "2089750408392857",
-   "tipo": "video_reels",
-   "fecha": "2026-12-04T00:10:57+0000",
-   "duracion": 47.466,
-   "texto": "BTC, ETH o SOL: ¿cuál aguantó mejor la caída? 📉",
-   "link": "/reel/2089750408392857/",
-   "metricas": {
-    "post_video_avg_time_watched": 7245,
-    "post_video_view_time": 1666372,
-    "blue_reels_play_count": 230,
-    "fb_reels_total_plays": 254,
-    "fb_reels_replay_count": 24,
-    "post_video_followers": 1
-   },
-   "likes": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "1698150721654387",
-   "tipo": "video_reels",
-   "fecha": "2026-12-03T15:14:24+0000",
-   "duracion": 35.333,
-   "texto": "¿Cuántas flexiones puedes hacer? Un estudio de Harvard se fijó en el 40 💪",
-   "link": "/reel/1698150721654387/",
-   "metricas": {
-    "post_video_avg_time_watched": 6650,
-    "post_video_view_time": 1409981,
-    "blue_reels_play_count": 212,
-    "fb_reels_total_plays": 235,
-    "fb_reels_replay_count": 23,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "2348445445992977",
-   "tipo": "video_reels",
-   "fecha": "2026-12-03T12:30:16+0000",
-   "duracion": 42.566,
-   "texto": "¿Qué pasa si subes escaleras todos los días? 🪜",
-   "link": "/reel/2348445445992977/",
-   "metricas": {
-    "post_video_avg_time_watched": 7395,
-    "post_video_view_time": 1745351,
-    "blue_reels_play_count": 236,
-    "fb_reels_total_plays": 256,
-    "fb_reels_replay_count": 20,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18085882013455458",
+   "fecha": "2026-12-24T15:15:24+0000",
+   "tipo": "REELS",
+   "texto": "El primer mensaje de texto fueron solo 2 palabras 📱\n\nEl 3 de diciembre de 1992, el ingeniero Neil Papworth, de 22 años, envió el primer SMS,",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhVgD9vzH3h/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "17931186198200538",
+   "fecha": "2026-12-24T12:28:40+0000",
+   "tipo": "REELS",
+   "texto": "La NASA solo necesita 15 decimales de pi 🥧\n\nPara su navegación interplanetaria más precisa, el JPL de la NASA usa pi con 15 decimales. Inclu",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhVM_R5KFcE/",
+   "metricas": {
+    "views": 16,
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6410
+   }
+  },
+  {
+   "id": "18147143755624056",
+   "fecha": "2026-12-24T12:26:33+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + medias móviles 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido ed",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhVMu_6OY92/",
+   "metricas": {
+    "views": 7,
+    "reach": 7,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 12182
+   }
+  },
   {
    "id": "18120609557521542",
    "fecha": "2026-12-24T00:13:45+0000",
@@ -1812,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhT42hzzMlb/",
    "metricas": {
-    "views": 7,
-    "reach": 6,
+    "views": 8,
+    "reach": 7,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 14433
+    "ig_reels_avg_watch_time": 12471
    }
   },
   {
@@ -1829,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhTkoPoPqzf/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2170
    }
   },
   {
@@ -1863,12 +1914,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhSoNChIuGk/",
    "metricas": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1194
+    "ig_reels_avg_watch_time": 1688
    }
   },
   {
@@ -1880,12 +1931,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhSn2zkB_4c/",
    "metricas": {
-    "views": 20,
-    "reach": 16,
+    "views": 21,
+    "reach": 17,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2819
+    "ig_reels_avg_watch_time": 3518
    }
   },
   {
@@ -3451,67 +3502,36 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 6098
    }
-  },
-  {
-   "id": "18116930990147454",
-   "fecha": "2026-12-06T12:28:00+0000",
-   "tipo": "REELS",
-   "texto": "¿En cuánto tiempo empieza a crecer el músculo? ⏳\n\nLas primeras semanas la fuerza sube sobre todo porque tu sistema nervioso aprende. En un e",
-   "likes": 2,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dgm2nN0SGEs/",
-   "metricas": {
-    "views": 129,
-    "reach": 114,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 9523
-   }
-  },
-  {
-   "id": "18119522210332436",
-   "fecha": "2026-12-06T00:13:43+0000",
-   "tipo": "REELS",
-   "texto": "¿Congelar los Bitcoin de Satoshi? El plan contra la computación cuántica 🔐\n\nCerca de un tercio de todos los Bitcoin —incluidos ~1,1 millones",
-   "likes": 2,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DglijrWKcQr/",
-   "metricas": {
-    "views": 125,
-    "reach": 112,
-    "saved": 2,
-    "shares": 1,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 15887
-   }
-  },
-  {
-   "id": "17960643870294174",
-   "fecha": "2026-12-05T21:16:54+0000",
-   "tipo": "REELS",
-   "texto": "A los 90 años ganaron 174 % de fuerza en 8 semanas 💪\n\nEn 1990, diez residentes de un hogar de cuidado en Boston, de unos 90 años, entrenaron",
-   "likes": 1,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DglOT4tBMQt/",
-   "metricas": {
-    "views": 47,
-    "reach": 41,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 8220
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "RfUN7ez6ngU",
+   "titulo": "Jim Simons: the mathematician who beat everyone 🧮 (2/4) #shorts",
+   "fecha": "2026-12-24T18:19:33Z",
+   "duracion": "PT44S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "PcJ9jpC4Tkc",
+   "titulo": "You always see the Sun 8 minutes late ☀️",
+   "fecha": "2026-12-24T12:24:45Z",
+   "duracion": "PT26S",
+   "estado": "public",
+   "vistas": 17,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "2COUqoYzbwo",
    "titulo": "Who survived the dot-com crash? (4/6) #shorts",
    "fecha": "2026-12-24T00:11:12Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 13,
+   "vistas": 18,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,7 +3541,7 @@
    "fecha": "2026-12-23T21:18:07Z",
    "duracion": "PT30S",
    "estado": "public",
-   "vistas": 3,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0
   },
@@ -3531,7 +3551,7 @@
    "fecha": "2026-12-23T18:19:22Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 3,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,8 +3561,8 @@
    "fecha": "2026-12-23T12:24:16Z",
    "duracion": "PT19S",
    "estado": "public",
-   "vistas": 59,
-   "likes": 0,
+   "vistas": 65,
+   "likes": 2,
    "comentarios": 1
   },
   {
@@ -3561,7 +3581,7 @@
    "fecha": "2026-12-22T21:16:43Z",
    "duracion": "PT26S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0
   },
@@ -3581,7 +3601,7 @@
    "fecha": "2026-12-22T12:24:24Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 8,
+   "vistas": 10,
    "likes": 1,
    "comentarios": 0
   },
@@ -3641,7 +3661,7 @@
    "fecha": "2026-12-20T21:19:30Z",
    "duracion": "PT27S",
    "estado": "public",
-   "vistas": 401,
+   "vistas": 402,
    "likes": 8,
    "comentarios": 0
   },
@@ -4061,7 +4081,7 @@
    "fecha": "2026-12-10T00:11:05Z",
    "duracion": "PT44S",
    "estado": "public",
-   "vistas": 34,
+   "vistas": 35,
    "likes": 0,
    "comentarios": 0
   },
@@ -4486,26 +4506,6 @@
    "comentarios": 0
   },
   {
-   "id": "youJhd2WYaQ",
-   "titulo": "Nvidia PART 2: how high could it go if Elliott plays out? 🎯",
-   "fecha": "2026-11-27T18:19:31Z",
-   "duracion": "PT1M32S",
-   "estado": "public",
-   "vistas": 284,
-   "likes": 6,
-   "comentarios": 4
-  },
-  {
-   "id": "hnCaJFf-qdc",
-   "titulo": "What Really Happens When You Tap Your Credit Card",
-   "fecha": "2026-11-27T17:00:07Z",
-   "duracion": "PT7M28S",
-   "estado": "public",
-   "vistas": 2,
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
    "id": "_3J3itASuVA",
    "titulo": "AI helped design a new key for a broken insulin receptor 🧬",
    "fecha": "2026-11-28T17:00:36Z",
@@ -4536,6 +4536,16 @@
    "comentarios": 0
   },
   {
+   "id": "nWwx9ncmpEk",
+   "titulo": "Elliott Wave Theory explained in 60 seconds 📈 (5 + 3)",
+   "fecha": "2026-11-27T00:11:20Z",
+   "duracion": "PT58S",
+   "estado": "public",
+   "vistas": 1030,
+   "likes": 17,
+   "comentarios": 0
+  },
+  {
    "id": "X6AbT7c095U",
    "titulo": "The #1 exercise for your glutes is NOT the squat 🍑 #shorts",
    "fecha": "2026-11-26T23:00:31Z",
@@ -4543,6 +4553,16 @@
    "estado": "public",
    "vistas": 1074,
    "likes": 14,
+   "comentarios": 0
+  },
+  {
+   "id": "wzNfBQaBEUo",
+   "titulo": "Glute workout PART 2: when part 1 gets easy 🍑🔥",
+   "fecha": "2026-11-26T18:19:23Z",
+   "duracion": "PT44S",
+   "estado": "public",
+   "vistas": 268,
+   "likes": 4,
    "comentarios": 0
   },
   {
@@ -4734,12 +4754,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 64,
-  "media_count": 170
+  "media_count": 173
  },
  "youtube_canal": {
-  "viewCount": "22494",
+  "viewCount": "22527",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "122"
+  "videoCount": "124"
  }
 }

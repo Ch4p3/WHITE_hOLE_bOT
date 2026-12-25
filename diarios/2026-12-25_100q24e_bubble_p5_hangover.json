@@ -1,0 +1,114 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "serie": "AI vs. the Dot-Com Bubble",
+ "pilar": "dinero",
+ "titulo": "The bubble hangover: debt, inflation, next bubble (5/6) #shorts",
+ "descripcion": "AI vs. the Dot-Com Bubble · Part 5 of 6. US federal budget: $236B surplus in FY2000, the largest ever, to a $158B deficit in FY2002 (CBO). Gross debt ~$5.6T (2000) → $10.3T (end of FY2008, TreasuryDirect). Fed funds 6.5% (Dec 2000) → 1% (Jun 2003). CPI inflation 3.4% (2000) → 1.1% (Jan 2002, BLS). A 2009 Fed study found monetary policy partly contributed to the housing bubble. Dollar index −41% (Jul 2001–Apr 2008); gold $255 → $1,889 (2001–2011). Educational content, not financial advice.",
+ "hashtags": "#debt #inflation #fed #gold #dollar #bubble #shorts",
+ "fuentes": [
+  "https://sfa.senate.michigan.gov/Publications/Notes/2003Notes/NotesMarApr03gso.pdf",
+  "https://www.brookings.edu/articles/the-deficit-that-didnt-just-happen-a-sober-perspective-on-the-budget/",
+  "https://www.treasurydirect.gov/government/historical-debt-outstanding",
+  "https://www.federalreserve.gov/PUBS/FEDS/2009/200949/",
+  "https://www.bls.gov/opub/ted/2003/dec/wk3/art03.txt",
+  "https://www.federalreserve.gov/boarddocs/Speeches/2002/20021121/",
+  "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
+  "https://finance.yahoo.com/quote/GC%3DF/history/"
+ ],
+ "fecha": "2026-12-24",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "In two thousand, the US had its biggest budget surplus ever: two hundred thirty six billion. Two years later, a deficit of one fifty eight. Part five of six.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "AI VS. DOT-COM · PART 5 OF 6",
+    "titulo": "SURPLUS TO DEFICIT",
+    "items": [
+     {
+      "label": "2000",
+      "value": 236,
+      "value_text": "+$236B",
+      "color": "green",
+      "sync": "surplus"
+     },
+     {
+      "label": "2002",
+      "value": 158,
+      "value_text": "−$158B",
+      "color": "warm",
+      "sync": "deficit",
+      "resaltar": true
+     }
+    ],
+    "nota": "Source: Congressional Budget Office",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "Debt nearly doubled, from five point six trillion to ten point three by two thousand eight.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "US national debt",
+    "word": "×1.8",
+    "sub": "$5.6T → $10.3T · 2000–2008",
+    "sync": "doubled",
+    "color": "warm",
+    "size": 290,
+    "sub_sync": "ten"
+   }
+  },
+  {
+   "texto": "The Fed cut rates from six and a half percent to one percent. Inflation fell so low the Fed talked about deflation.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Fed funds rate",
+    "word": "6.5% → 1%",
+    "sub": "Dec 2000 → Jun 2003",
+    "sync": "cut",
+    "color": "blue",
+    "size": 170,
+    "sub_sync": "deflation"
+   }
+  },
+  {
+   "texto": "That cheap money inflated the next bubble: housing, which burst in two thousand eight. Meanwhile the dollar fell forty one percent and gold rose over seven times.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "next bubble: housing",
+    "word": "2008",
+    "sub": "dollar −41% · gold ×7.4",
+    "sync": "housing",
+    "color": "warm",
+    "size": 210,
+    "sub_sync": "gold"
+   }
+  },
+  {
+   "texto": "The pattern: every bubble is cured with cheap money that inflates the next. See it happening again? Comment yes or no, and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "PART 6:",
+     "2027: THE BIG",
+     "SUPPLY?"
+    ],
+    "syncs": [
+     null,
+     "pattern",
+     null
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

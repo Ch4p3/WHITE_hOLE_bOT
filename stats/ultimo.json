@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-24 19:14 UTC",
+ "generado": "2026-12-25 01:45 UTC",
  "facebook": [
+  {
+   "id": "1500234808200065",
+   "tipo": "video_reels",
+   "fecha": "2026-12-25T00:12:01+0000",
+   "duracion": 74.433,
+   "texto": "La resaca de la burbuja: deuda, inflación y la siguiente burbuja (5/6) 🏦",
+   "link": "/reel/1500234808200065/",
+   "metricas": {
+    "post_video_avg_time_watched": 3053,
+    "post_video_view_time": 464075,
+    "blue_reels_play_count": 155,
+    "fb_reels_total_plays": 159,
+    "fb_reels_replay_count": 4,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "4481382192127597",
+   "tipo": "video_reels",
+   "fecha": "2026-12-24T21:15:05+0000",
+   "duracion": 29.266,
+   "texto": "En Venus, un día dura más que un año 🪐",
+   "link": "/reel/4481382192127597/",
+   "metricas": {
+    "post_video_avg_time_watched": 7487,
+    "post_video_view_time": 1999116,
+    "blue_reels_play_count": 271,
+    "fb_reels_total_plays": 318,
+    "fb_reels_replay_count": 47,
+    "post_video_followers": 0
+   },
+   "likes": 3,
+   "comentarios": 0
+  },
   {
    "id": "1549565923706081",
    "tipo": "video_reels",
@@ -9,14 +45,14 @@
    "texto": "Jim Simons: el matemático que le ganó a todos 🧮 (2/4)",
    "link": "/reel/1549565923706081/",
    "metricas": {
-    "post_video_avg_time_watched": 1762,
-    "post_video_view_time": 3525,
-    "blue_reels_play_count": 6,
-    "fb_reels_total_plays": 6,
-    "fb_reels_replay_count": 0,
+    "post_video_avg_time_watched": 3652,
+    "post_video_view_time": 708605,
+    "blue_reels_play_count": 195,
+    "fb_reels_total_plays": 207,
+    "fb_reels_replay_count": 12,
     "post_video_followers": 0
    },
-   "likes": 0,
+   "likes": 2,
    "comentarios": 0
   },
   {
@@ -27,11 +63,11 @@
    "texto": "El primer mensaje de texto fueron solo 2 palabras 📱",
    "link": "/reel/2135020587154374/",
    "metricas": {
-    "post_video_avg_time_watched": 3615,
-    "post_video_view_time": 781044,
-    "blue_reels_play_count": 217,
-    "fb_reels_total_plays": 234,
-    "fb_reels_replay_count": 17,
+    "post_video_avg_time_watched": 3541,
+    "post_video_view_time": 860599,
+    "blue_reels_play_count": 243,
+    "fb_reels_total_plays": 264,
+    "fb_reels_replay_count": 21,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -45,11 +81,11 @@
    "texto": "La NASA solo necesita 15 decimales de pi 🥧",
    "link": "/reel/1181526197818293/",
    "metricas": {
-    "post_video_avg_time_watched": 8647,
-    "post_video_view_time": 2326070,
-    "blue_reels_play_count": 269,
-    "fb_reels_total_plays": 299,
-    "fb_reels_replay_count": 30,
+    "post_video_avg_time_watched": 8177,
+    "post_video_view_time": 2853870,
+    "blue_reels_play_count": 351,
+    "fb_reels_total_plays": 387,
+    "fb_reels_replay_count": 36,
     "post_video_followers": 0
    },
    "likes": 2,
@@ -63,10 +99,10 @@
    "texto": "¿Quién sobrevivió a la burbuja .com? (4/6) 🏚️",
    "link": "/reel/1824148826383414/",
    "metricas": {
-    "post_video_avg_time_watched": 3217,
-    "post_video_view_time": 855734,
-    "blue_reels_play_count": 266,
-    "fb_reels_total_plays": 282,
+    "post_video_avg_time_watched": 3205,
+    "post_video_view_time": 855836,
+    "blue_reels_play_count": 267,
+    "fb_reels_total_plays": 283,
     "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
@@ -117,10 +153,10 @@
    "texto": "Muchas computadoras creen que el tiempo se acaba en 2038 ⏳",
    "link": "/reel/1901790407841279/",
    "metricas": {
-    "post_video_avg_time_watched": 8666,
-    "post_video_view_time": 1152627,
-    "blue_reels_play_count": 133,
-    "fb_reels_total_plays": 149,
+    "post_video_avg_time_watched": 8614,
+    "post_video_view_time": 1154315,
+    "blue_reels_play_count": 134,
+    "fb_reels_total_plays": 150,
     "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
@@ -351,10 +387,10 @@
    "texto": "Entrenar esta IA en un solo chip tardaría 3.500 años ⏳",
    "link": "/reel/930151503454963/",
    "metricas": {
-    "post_video_avg_time_watched": 433,
-    "post_video_view_time": 1299,
-    "blue_reels_play_count": 3,
-    "fb_reels_total_plays": 3,
+    "post_video_avg_time_watched": 574,
+    "post_video_view_time": 2296,
+    "blue_reels_play_count": 4,
+    "fb_reels_total_plays": 4,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -369,10 +405,10 @@
    "texto": "La malaria mató a 634.000 personas en 2025, y 73 % eran niños pequeños 🦟",
    "link": "/reel/3034363316897541/",
    "metricas": {
-    "post_video_avg_time_watched": 4201,
-    "post_video_view_time": 861337,
-    "blue_reels_play_count": 205,
-    "fb_reels_total_plays": 216,
+    "post_video_avg_time_watched": 4185,
+    "post_video_view_time": 862258,
+    "blue_reels_play_count": 206,
+    "fb_reels_total_plays": 217,
     "fb_reels_replay_count": 11,
     "post_video_followers": 0
    },
@@ -477,10 +513,10 @@
    "texto": "3 ejercicios para una espalda fuerte (y lo que NO hacen) 🧍",
    "link": "/reel/1218857060469988/",
    "metricas": {
-    "post_video_avg_time_watched": 3846,
-    "post_video_view_time": 803902,
-    "blue_reels_play_count": 209,
-    "fb_reels_total_plays": 224,
+    "post_video_avg_time_watched": 3828,
+    "post_video_view_time": 803994,
+    "blue_reels_play_count": 210,
+    "fb_reels_total_plays": 225,
     "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
@@ -1539,10 +1575,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4973,
-    "post_video_view_time": 1551639,
-    "blue_reels_play_count": 312,
-    "fb_reels_total_plays": 342,
+    "post_video_avg_time_watched": 4958,
+    "post_video_view_time": 1551867,
+    "blue_reels_play_count": 313,
+    "fb_reels_total_plays": 343,
     "fb_reels_replay_count": 30,
     "post_video_followers": 1
    },
@@ -1764,45 +1800,43 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "1583288757167433",
-   "tipo": "video_reels",
-   "fecha": "2026-12-04T15:14:47+0000",
-   "duracion": 32.866,
-   "texto": "¿Cuántas veces por semana hay que entrenar cada músculo? 📅",
-   "link": "/reel/1583288757167433/",
-   "metricas": {
-    "post_video_avg_time_watched": 5347,
-    "post_video_view_time": 53478,
-    "blue_reels_play_count": 10,
-    "fb_reels_total_plays": 13,
-    "fb_reels_replay_count": 3,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "1723015222721937",
-   "tipo": "video_reels",
-   "fecha": "2026-12-04T12:29:06+0000",
-   "duracion": 33.766,
-   "texto": "¿No puedes hacer ni una flexión? Empieza por aquí 💪",
-   "link": "/reel/1723015222721937/",
-   "metricas": {
-    "post_video_avg_time_watched": 4961,
-    "post_video_view_time": 982360,
-    "blue_reels_play_count": 198,
-    "fb_reels_total_plays": 212,
-    "fb_reels_replay_count": 14,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18114464212925509",
+   "fecha": "2026-12-25T00:14:02+0000",
+   "tipo": "REELS",
+   "texto": "La resaca de la burbuja: deuda, inflación y la siguiente burbuja (5/6) 🏦\n\nIA vs. la burbuja .com · Parte 5 de 6. Presupuesto federal de EE. ",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhWdreKNbSU/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18018551057764302",
+   "fecha": "2026-12-24T21:15:57+0000",
+   "tipo": "REELS",
+   "texto": "En Venus, un día dura más que un año 🪐\n\nVenus tarda unos 243 días terrestres en girar una vez sobre sí mismo, pero solo 225 en darle la vuel",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhWJVhzgK-u/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
   {
    "id": "18085882013455458",
    "fecha": "2026-12-24T15:15:24+0000",
@@ -1829,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVM_R5KFcE/",
    "metricas": {
-    "views": 16,
-    "reach": 14,
+    "views": 23,
+    "reach": 21,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6410
+    "ig_reels_avg_watch_time": 7629
    }
   },
   {
@@ -1846,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVMu_6OY92/",
    "metricas": {
-    "views": 7,
-    "reach": 7,
+    "views": 21,
+    "reach": 19,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 12182
+    "ig_reels_avg_watch_time": 14925
    }
   },
   {
@@ -1863,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhT42hzzMlb/",
    "metricas": {
-    "views": 8,
-    "reach": 7,
+    "views": 11,
+    "reach": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 12471
+    "ig_reels_avg_watch_time": 10076
    }
   },
   {
@@ -3468,51 +3502,37 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 5860
    }
-  },
-  {
-   "id": "18104222939436951",
-   "fecha": "2026-12-06T18:22:39+0000",
-   "tipo": "REELS",
-   "texto": "El final de Occidente: del 378 al 476 ⚔️ (Cómo cayó Roma 5/6)\n\nCómo cayó Roma, capítulo 5 de 6: El final de Occidente. Serie corta: un capít",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgnfJ7mhYZ-/",
-   "metricas": {
-    "views": 34,
-    "reach": 31,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8474
-   }
-  },
-  {
-   "id": "18182588959436468",
-   "fecha": "2026-12-06T15:15:05+0000",
-   "tipo": "REELS",
-   "texto": "Rutina para principiantes: 10 minutos, sin pesas 🟢\n\nSi nunca has entrenado, empieza aquí: sentadilla a una silla, flexión en la pared, puent",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgnJup-BWtH/",
-   "metricas": {
-    "views": 117,
-    "reach": 105,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6098
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "010vVRuHbpQ",
+   "titulo": "The bubble hangover: debt, inflation, next bubble (5/6) #shorts",
+   "fecha": "2026-12-25T00:11:08Z",
+   "duracion": "PT46S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "ECqiDqtXoYw",
+   "titulo": "A sugar cube of neutron star weighs a billion tons 🌌",
+   "fecha": "2026-12-24T21:16:54Z",
+   "duracion": "PT26S",
+   "estado": "public",
+   "vistas": 3,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "RfUN7ez6ngU",
    "titulo": "Jim Simons: the mathematician who beat everyone 🧮 (2/4) #shorts",
    "fecha": "2026-12-24T18:19:33Z",
    "duracion": "PT44S",
    "estado": "public",
-   "vistas": 0,
-   "likes": 1,
+   "vistas": 3,
+   "likes": 0,
    "comentarios": 0
   },
   {
@@ -3521,7 +3541,7 @@
    "fecha": "2026-12-24T12:24:45Z",
    "duracion": "PT26S",
    "estado": "public",
-   "vistas": 17,
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0
   },
@@ -3561,8 +3581,8 @@
    "fecha": "2026-12-23T12:24:16Z",
    "duracion": "PT19S",
    "estado": "public",
-   "vistas": 65,
-   "likes": 2,
+   "vistas": 71,
+   "likes": 1,
    "comentarios": 1
   },
   {
@@ -3681,7 +3701,7 @@
    "fecha": "2026-12-20T12:25:52Z",
    "duracion": "PT29S",
    "estado": "public",
-   "vistas": 196,
+   "vistas": 197,
    "likes": 2,
    "comentarios": 0
   },
@@ -4486,26 +4506,6 @@
    "comentarios": 0
   },
   {
-   "id": "GCx1KNoMAZM",
-   "titulo": "Want to do a handstand? Start with this push-up 🤸 (part 1)",
-   "fecha": "2026-11-28T00:12:59Z",
-   "duracion": "PT50S",
-   "estado": "public",
-   "vistas": 1053,
-   "likes": 17,
-   "comentarios": 1
-  },
-  {
-   "id": "Q4RPVJsxMDA",
-   "titulo": "Training this AI on one chip would take 3,500 years ⏳ #shorts",
-   "fecha": "2026-11-27T23:00:23Z",
-   "duracion": "PT32S",
-   "estado": "public",
-   "vistas": 135,
-   "likes": 2,
-   "comentarios": 0
-  },
-  {
    "id": "_3J3itASuVA",
    "titulo": "AI helped design a new key for a broken insulin receptor 🧬",
    "fecha": "2026-11-28T17:00:36Z",
@@ -4526,6 +4526,16 @@
    "comentarios": 0
   },
   {
+   "id": "youJhd2WYaQ",
+   "titulo": "Nvidia PART 2: how high could it go if Elliott plays out? 🎯",
+   "fecha": "2026-11-27T18:19:31Z",
+   "duracion": "PT1M32S",
+   "estado": "public",
+   "vistas": 284,
+   "likes": 6,
+   "comentarios": 4
+  },
+  {
    "id": "hnCaJFf-qdc",
    "titulo": "What Really Happens When You Tap Your Credit Card",
    "fecha": "2026-11-27T17:00:07Z",
@@ -4533,6 +4543,16 @@
    "estado": "public",
    "vistas": 2,
    "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1RVzlAlsxxU",
+   "titulo": "Nvidia wave by wave, PART 1: did the crash follow Elliott? 📉",
+   "fecha": "2026-11-27T12:24:42Z",
+   "duracion": "PT1M40S",
+   "estado": "public",
+   "vistas": 152,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -4753,13 +4773,13 @@
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
-  "followers_count": 64,
-  "media_count": 173
+  "followers_count": 63,
+  "media_count": 175
  },
  "youtube_canal": {
   "viewCount": "22527",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "124"
+  "videoCount": "126"
  }
 }

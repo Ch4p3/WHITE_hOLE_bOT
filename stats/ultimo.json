@@ -1,6 +1,60 @@
 {
- "generado": "2026-12-25 11:03 UTC",
+ "generado": "2026-12-25 18:58 UTC",
  "facebook": [
+  {
+   "id": "2702852633487805",
+   "tipo": "video_reels",
+   "fecha": "2026-12-25T18:19:55+0000",
+   "duracion": 57.333,
+   "texto": "Soros y Druckenmiller: dos formas de ganar 🇬🇧 (3/4)",
+   "link": "/reel/2702852633487805/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1745244647117036",
+   "tipo": "video_reels",
+   "fecha": "2026-12-25T15:17:05+0000",
+   "duracion": 33.066,
+   "texto": "Más o menos 1 de cada 10 claves es 1234 🔢",
+   "link": "/reel/1745244647117036/",
+   "metricas": {
+    "post_video_avg_time_watched": 8694,
+    "post_video_view_time": 1825855,
+    "blue_reels_play_count": 216,
+    "fb_reels_total_plays": 243,
+    "fb_reels_replay_count": 27,
+    "post_video_followers": 0
+   },
+   "likes": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "2381655962616508",
+   "tipo": "video_reels",
+   "fecha": "2026-12-25T12:26:51+0000",
+   "duracion": 32.299,
+   "texto": "Cualquier cubo de Rubik se resuelve en 20 movimientos 🧩",
+   "link": "/reel/2381655962616508/",
+   "metricas": {
+    "post_video_avg_time_watched": 4628,
+    "post_video_view_time": 1022968,
+    "blue_reels_play_count": 221,
+    "fb_reels_total_plays": 243,
+    "fb_reels_replay_count": 22,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1500234808200065",
    "tipo": "video_reels",
@@ -27,11 +81,11 @@
    "texto": "En Venus, un día dura más que un año 🪐",
    "link": "/reel/4481382192127597/",
    "metricas": {
-    "post_video_avg_time_watched": 7206,
-    "post_video_view_time": 2313424,
-    "blue_reels_play_count": 323,
-    "fb_reels_total_plays": 376,
-    "fb_reels_replay_count": 53,
+    "post_video_avg_time_watched": 7403,
+    "post_video_view_time": 2768848,
+    "blue_reels_play_count": 374,
+    "fb_reels_total_plays": 435,
+    "fb_reels_replay_count": 61,
     "post_video_followers": 0
    },
    "likes": 3,
@@ -45,10 +99,10 @@
    "texto": "Jim Simons: el matemático que le ganó a todos 🧮 (2/4)",
    "link": "/reel/1549565923706081/",
    "metricas": {
-    "post_video_avg_time_watched": 3609,
-    "post_video_view_time": 711138,
-    "blue_reels_play_count": 197,
-    "fb_reels_total_plays": 209,
+    "post_video_avg_time_watched": 3627,
+    "post_video_view_time": 721852,
+    "blue_reels_play_count": 199,
+    "fb_reels_total_plays": 211,
     "fb_reels_replay_count": 12,
     "post_video_followers": 0
    },
@@ -63,10 +117,10 @@
    "texto": "El primer mensaje de texto fueron solo 2 palabras 📱",
    "link": "/reel/2135020587154374/",
    "metricas": {
-    "post_video_avg_time_watched": 3522,
-    "post_video_view_time": 873498,
-    "blue_reels_play_count": 248,
-    "fb_reels_total_plays": 269,
+    "post_video_avg_time_watched": 3509,
+    "post_video_view_time": 873986,
+    "blue_reels_play_count": 249,
+    "fb_reels_total_plays": 270,
     "fb_reels_replay_count": 21,
     "post_video_followers": 0
    },
@@ -171,10 +225,10 @@
    "texto": "Lo que gritaban el RSI, el MACD y el Cipher en el 2000 (3/6) 📉",
    "link": "/reel/1923756585316022/",
    "metricas": {
-    "post_video_avg_time_watched": 5051,
-    "post_video_view_time": 788029,
-    "blue_reels_play_count": 156,
-    "fb_reels_total_plays": 159,
+    "post_video_avg_time_watched": 5024,
+    "post_video_view_time": 788860,
+    "blue_reels_play_count": 157,
+    "fb_reels_total_plays": 160,
     "fb_reels_replay_count": 3,
     "post_video_followers": 0
    },
@@ -803,8 +857,8 @@
    "metricas": {
     "post_video_avg_time_watched": 8938,
     "post_video_view_time": 2011061,
-    "blue_reels_play_count": 225,
-    "fb_reels_total_plays": 252,
+    "blue_reels_play_count": 226,
+    "fb_reels_total_plays": 253,
     "fb_reels_replay_count": 27,
     "post_video_followers": 2
    },
@@ -1575,10 +1629,10 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 5024,
-    "post_video_view_time": 1582573,
-    "blue_reels_play_count": 315,
-    "fb_reels_total_plays": 346,
+    "post_video_avg_time_watched": 5108,
+    "post_video_view_time": 1619493,
+    "blue_reels_play_count": 317,
+    "fb_reels_total_plays": 348,
     "fb_reels_replay_count": 31,
     "post_video_followers": 1
    },
@@ -1746,63 +1800,60 @@
    },
    "likes": 0,
    "comentarios": 0
-  },
-  {
-   "id": "1832090964568903",
-   "tipo": "video_reels",
-   "fecha": "2026-12-05T00:12:00+0000",
-   "duracion": 69.9,
-   "texto": "Google por dentro (3/3): ¿va ganando la IA? ¿Está cara su acción? 🏆",
-   "link": "/reel/1832090964568903/",
-   "metricas": {
-    "post_video_avg_time_watched": 5582,
-    "post_video_view_time": 1216976,
-    "blue_reels_play_count": 218,
-    "fb_reels_total_plays": 230,
-    "fb_reels_replay_count": 12,
-    "post_video_followers": 1
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "1003838626132114",
-   "tipo": "video_reels",
-   "fecha": "2026-12-04T21:15:09+0000",
-   "duracion": 42.3,
-   "texto": "Bitcoin no para: tocó US$50.100, lo más bajo desde 2024 📉",
-   "link": "/reel/1003838626132114/",
-   "metricas": {
-    "post_video_avg_time_watched": 29178,
-    "post_video_view_time": 262608,
-    "blue_reels_play_count": 9,
-    "fb_reels_total_plays": 14,
-    "fb_reels_replay_count": 5,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "1710685763924851",
-   "tipo": "video_reels",
-   "fecha": "2026-12-04T18:20:18+0000",
-   "duracion": 50.033,
-   "texto": "Pena de muerte por cobrar caro 🏛️ (Cómo cayó Roma 3/6)",
-   "link": "/reel/1710685763924851/",
-   "metricas": {
-    "post_video_avg_time_watched": 6648,
-    "post_video_view_time": 1495847,
-    "blue_reels_play_count": 225,
-    "fb_reels_total_plays": 245,
-    "fb_reels_replay_count": 20,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18122296547089070",
+   "fecha": "2026-12-25T15:18:00+0000",
+   "tipo": "REELS",
+   "texto": "Más o menos 1 de cada 10 claves es 1234 🔢\n\nUn análisis de DataGenetics de 2012 sobre 3,4 millones de claves de 4 dígitos encontró que 1234 e",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhYFKmLyWlu/",
+   "metricas": {
+    "views": 1,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 21660
+   }
+  },
+  {
+   "id": "18114289466353551",
+   "fecha": "2026-12-25T12:27:44+0000",
+   "tipo": "REELS",
+   "texto": "Cualquier cubo de Rubik se resuelve en 20 movimientos 🧩\n\nEl cubo tiene 43.252.003.274.489.856.000 posiciones, y en 2010 un equipo demostró q",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhXxrniMfs6/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18124158971007070",
+   "fecha": "2026-12-25T12:26:13+0000",
+   "tipo": "REELS",
+   "texto": "¿Se cumplió el plan? Bitcoin y Nvidia, resultado de la semana 🎯\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhXxfhjTUGz/",
+   "metricas": {
+    "views": 37,
+    "reach": 35,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7887
+   }
+  },
   {
    "id": "18114464212925509",
    "fecha": "2026-12-25T00:14:02+0000",
@@ -1812,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhWdreKNbSU/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 71177
    }
   },
   {
@@ -1863,12 +1914,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVM_R5KFcE/",
    "metricas": {
-    "views": 134,
-    "reach": 111,
+    "views": 135,
+    "reach": 112,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 11237
+    "ig_reels_avg_watch_time": 11148
    }
   },
   {
@@ -1880,12 +1931,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVMu_6OY92/",
    "metricas": {
-    "views": 143,
-    "reach": 134,
+    "views": 145,
+    "reach": 136,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 15271
+    "ig_reels_avg_watch_time": 15251
    }
   },
   {
@@ -1982,12 +2033,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhRUT3HBIwU/",
    "metricas": {
-    "views": 24,
-    "reach": 24,
+    "views": 26,
+    "reach": 25,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7390
+    "ig_reels_avg_watch_time": 7155
    }
   },
   {
@@ -3451,60 +3502,29 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 5922
    }
-  },
-  {
-   "id": "17965932266998309",
-   "fecha": "2026-12-07T12:28:43+0000",
-   "tipo": "REELS",
-   "texto": "Plan de la semana: Bitcoin y Nvidia (7 dic) 📈\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no es ",
-   "likes": 1,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgpbbxoBVIg/",
-   "metricas": {
-    "views": 127,
-    "reach": 116,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 15158
-   }
-  },
-  {
-   "id": "17929534440446820",
-   "fecha": "2026-12-07T00:13:28+0000",
-   "tipo": "REELS",
-   "texto": "¿Te bajaron el voltaje? Esto pasa con tu factura ⚡ (parte 1)\n\nDesde el 3 de diciembre de 2026, los operadores de red bajan la tensión hacia ",
-   "likes": 1,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgoHTdENQjw/",
-   "metricas": {
-    "views": 51,
-    "reach": 42,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7565
-   }
-  },
-  {
-   "id": "17887610223526339",
-   "fecha": "2026-12-06T21:16:35+0000",
-   "tipo": "REELS",
-   "texto": "Rutina de brazos y pecho en casa, sin pesas 💪\n\nFlexión inclinada, flexión de rodillas, flexión normal y plancha alta. 3 series, 1 minuto de ",
-   "likes": 1,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgnzGOjPNlO/",
-   "metricas": {
-    "views": 114,
-    "reach": 105,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5860
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "0wlpRDeaBag",
+   "titulo": "Soros and Druckenmiller: two ways to win 🇬🇧 (3/4) #shorts",
+   "fecha": "2026-12-25T18:19:02Z",
+   "duracion": "PT44S",
+   "estado": "public",
+   "vistas": 4,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "pD7GmirrGr0",
+   "titulo": "Voyager 1 is so far its messages take almost a day 🛰️",
+   "fecha": "2026-12-25T12:24:29Z",
+   "duracion": "PT28S",
+   "estado": "public",
+   "vistas": 4,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "010vVRuHbpQ",
    "titulo": "The bubble hangover: debt, inflation, next bubble (5/6) #shorts",
@@ -3521,7 +3541,7 @@
    "fecha": "2026-12-24T21:16:54Z",
    "duracion": "PT26S",
    "estado": "public",
-   "vistas": 25,
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0
   },
@@ -3531,7 +3551,7 @@
    "fecha": "2026-12-24T18:19:33Z",
    "duracion": "PT44S",
    "estado": "public",
-   "vistas": 10,
+   "vistas": 16,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,7 +3561,7 @@
    "fecha": "2026-12-24T12:24:45Z",
    "duracion": "PT26S",
    "estado": "public",
-   "vistas": 24,
+   "vistas": 23,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3571,7 @@
    "fecha": "2026-12-24T00:11:12Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 19,
+   "vistas": 20,
    "likes": 0,
    "comentarios": 0
   },
@@ -3581,7 +3601,7 @@
    "fecha": "2026-12-23T12:24:16Z",
    "duracion": "PT19S",
    "estado": "public",
-   "vistas": 85,
+   "vistas": 88,
    "likes": 1,
    "comentarios": 1
   },
@@ -3711,7 +3731,7 @@
    "fecha": "2026-12-20T00:11:20Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -3961,7 +3981,7 @@
    "fecha": "2026-12-13T21:17:40Z",
    "duracion": "PT23S",
    "estado": "public",
-   "vistas": 1056,
+   "vistas": 1057,
    "likes": 24,
    "comentarios": 0
   },
@@ -4486,23 +4506,13 @@
    "comentarios": 4
   },
   {
-   "id": "_3J3itASuVA",
-   "titulo": "AI helped design a new key for a broken insulin receptor 🧬",
-   "fecha": "2026-11-28T17:00:36Z",
-   "duracion": "PT59S",
+   "id": "otZlLi4HQ24",
+   "titulo": "How the Spanish Empire Went Broke: The Silver That Wasn't Enough",
+   "fecha": "2026-11-30T00:00:06Z",
+   "duracion": "PT6M55S",
    "estado": "public",
-   "vistas": 22,
-   "likes": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "ayn7tDOAUpw",
-   "titulo": "Tencent just made AI up to 4x faster 🚀 (and gave it away) #shorts",
-   "fecha": "2026-11-28T12:25:32Z",
-   "duracion": "PT1M14S",
-   "estado": "public",
-   "vistas": 72,
-   "likes": 1,
+   "vistas": 0,
+   "likes": 0,
    "comentarios": 0
   },
   {
@@ -4514,6 +4524,16 @@
    "vistas": 22,
    "likes": 2,
    "comentarios": 0
+  },
+  {
+   "id": "GCx1KNoMAZM",
+   "titulo": "Want to do a handstand? Start with this push-up 🤸 (part 1)",
+   "fecha": "2026-11-28T00:12:59Z",
+   "duracion": "PT50S",
+   "estado": "public",
+   "vistas": 1053,
+   "likes": 17,
+   "comentarios": 1
   },
   {
    "id": "Q4RPVJsxMDA",
@@ -4774,12 +4794,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 63,
-  "media_count": 175
+  "media_count": 178
  },
  "youtube_canal": {
-  "viewCount": "22577",
+  "viewCount": "22626",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "126"
+  "videoCount": "128"
  }
 }

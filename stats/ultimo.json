@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25 01:45 UTC",
+ "generado": "2026-12-25 11:03 UTC",
  "facebook": [
   {
    "id": "1500234808200065",
@@ -9,11 +9,11 @@
    "texto": "La resaca de la burbuja: deuda, inflación y la siguiente burbuja (5/6) 🏦",
    "link": "/reel/1500234808200065/",
    "metricas": {
-    "post_video_avg_time_watched": 3053,
-    "post_video_view_time": 464075,
-    "blue_reels_play_count": 155,
-    "fb_reels_total_plays": 159,
-    "fb_reels_replay_count": 4,
+    "post_video_avg_time_watched": 3075,
+    "post_video_view_time": 615023,
+    "blue_reels_play_count": 200,
+    "fb_reels_total_plays": 206,
+    "fb_reels_replay_count": 6,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -27,11 +27,11 @@
    "texto": "En Venus, un día dura más que un año 🪐",
    "link": "/reel/4481382192127597/",
    "metricas": {
-    "post_video_avg_time_watched": 7487,
-    "post_video_view_time": 1999116,
-    "blue_reels_play_count": 271,
-    "fb_reels_total_plays": 318,
-    "fb_reels_replay_count": 47,
+    "post_video_avg_time_watched": 7206,
+    "post_video_view_time": 2313424,
+    "blue_reels_play_count": 323,
+    "fb_reels_total_plays": 376,
+    "fb_reels_replay_count": 53,
     "post_video_followers": 0
    },
    "likes": 3,
@@ -45,10 +45,10 @@
    "texto": "Jim Simons: el matemático que le ganó a todos 🧮 (2/4)",
    "link": "/reel/1549565923706081/",
    "metricas": {
-    "post_video_avg_time_watched": 3652,
-    "post_video_view_time": 708605,
-    "blue_reels_play_count": 195,
-    "fb_reels_total_plays": 207,
+    "post_video_avg_time_watched": 3609,
+    "post_video_view_time": 711138,
+    "blue_reels_play_count": 197,
+    "fb_reels_total_plays": 209,
     "fb_reels_replay_count": 12,
     "post_video_followers": 0
    },
@@ -63,10 +63,10 @@
    "texto": "El primer mensaje de texto fueron solo 2 palabras 📱",
    "link": "/reel/2135020587154374/",
    "metricas": {
-    "post_video_avg_time_watched": 3541,
-    "post_video_view_time": 860599,
-    "blue_reels_play_count": 243,
-    "fb_reels_total_plays": 264,
+    "post_video_avg_time_watched": 3522,
+    "post_video_view_time": 873498,
+    "blue_reels_play_count": 248,
+    "fb_reels_total_plays": 269,
     "fb_reels_replay_count": 21,
     "post_video_followers": 0
    },
@@ -81,11 +81,11 @@
    "texto": "La NASA solo necesita 15 decimales de pi 🥧",
    "link": "/reel/1181526197818293/",
    "metricas": {
-    "post_video_avg_time_watched": 8177,
-    "post_video_view_time": 2853870,
-    "blue_reels_play_count": 351,
-    "fb_reels_total_plays": 387,
-    "fb_reels_replay_count": 36,
+    "post_video_avg_time_watched": 7895,
+    "post_video_view_time": 2953020,
+    "blue_reels_play_count": 374,
+    "fb_reels_total_plays": 414,
+    "fb_reels_replay_count": 40,
     "post_video_followers": 0
    },
    "likes": 2,
@@ -405,10 +405,10 @@
    "texto": "La malaria mató a 634.000 personas en 2025, y 73 % eran niños pequeños 🦟",
    "link": "/reel/3034363316897541/",
    "metricas": {
-    "post_video_avg_time_watched": 4185,
-    "post_video_view_time": 862258,
-    "blue_reels_play_count": 206,
-    "fb_reels_total_plays": 217,
+    "post_video_avg_time_watched": 4172,
+    "post_video_view_time": 863773,
+    "blue_reels_play_count": 207,
+    "fb_reels_total_plays": 218,
     "fb_reels_replay_count": 11,
     "post_video_followers": 0
    },
@@ -1575,11 +1575,11 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 4958,
-    "post_video_view_time": 1551867,
-    "blue_reels_play_count": 313,
-    "fb_reels_total_plays": 343,
-    "fb_reels_replay_count": 30,
+    "post_video_avg_time_watched": 5024,
+    "post_video_view_time": 1582573,
+    "blue_reels_play_count": 315,
+    "fb_reels_total_plays": 346,
+    "fb_reels_replay_count": 31,
     "post_video_followers": 1
    },
    "likes": 4,
@@ -1846,12 +1846,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVgD9vzH3h/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 594
    }
   },
   {
@@ -1859,16 +1859,16 @@
    "fecha": "2026-12-24T12:28:40+0000",
    "tipo": "REELS",
    "texto": "La NASA solo necesita 15 decimales de pi 🥧\n\nPara su navegación interplanetaria más precisa, el JPL de la NASA usa pi con 15 decimales. Inclu",
-   "likes": 0,
+   "likes": 2,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVM_R5KFcE/",
    "metricas": {
-    "views": 23,
-    "reach": 21,
+    "views": 134,
+    "reach": 111,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7629
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 11237
    }
   },
   {
@@ -1880,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVMu_6OY92/",
    "metricas": {
-    "views": 21,
-    "reach": 19,
+    "views": 143,
+    "reach": 134,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 14925
+    "ig_reels_avg_watch_time": 15271
    }
   },
   {
@@ -1948,12 +1948,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhSoNChIuGk/",
    "metricas": {
-    "views": 2,
-    "reach": 2,
+    "views": 5,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1688
+    "ig_reels_avg_watch_time": 1490
    }
   },
   {
@@ -3172,12 +3172,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DgxJuJJvxGp/",
    "metricas": {
-    "views": 150,
+    "views": 151,
     "reach": 129,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 18037
+    "ig_reels_avg_watch_time": 17907
    }
   },
   {
@@ -3189,12 +3189,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dgv1xHQBHo1/",
    "metricas": {
-    "views": 132,
+    "views": 133,
     "reach": 114,
     "saved": 1,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 17174
+    "ig_reels_avg_watch_time": 17039
    }
   },
   {
@@ -3511,8 +3511,8 @@
    "fecha": "2026-12-25T00:11:08Z",
    "duracion": "PT46S",
    "estado": "public",
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 1,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -3521,7 +3521,7 @@
    "fecha": "2026-12-24T21:16:54Z",
    "duracion": "PT26S",
    "estado": "public",
-   "vistas": 3,
+   "vistas": 25,
    "likes": 0,
    "comentarios": 0
   },
@@ -3531,7 +3531,7 @@
    "fecha": "2026-12-24T18:19:33Z",
    "duracion": "PT44S",
    "estado": "public",
-   "vistas": 3,
+   "vistas": 10,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3551,7 @@
    "fecha": "2026-12-24T00:11:12Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 18,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0
   },
@@ -3581,7 +3581,7 @@
    "fecha": "2026-12-23T12:24:16Z",
    "duracion": "PT19S",
    "estado": "public",
-   "vistas": 71,
+   "vistas": 85,
    "likes": 1,
    "comentarios": 1
   },
@@ -3771,7 +3771,7 @@
    "fecha": "2026-12-18T18:19:03Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 8,
+   "vistas": 9,
    "likes": 0,
    "comentarios": 0
   },
@@ -4777,7 +4777,7 @@
   "media_count": 175
  },
  "youtube_canal": {
-  "viewCount": "22527",
+  "viewCount": "22577",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
   "videoCount": "126"

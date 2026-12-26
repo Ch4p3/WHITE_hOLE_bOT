@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-25 18:58 UTC",
+ "generado": "2026-12-26 01:43 UTC",
  "facebook": [
+  {
+   "id": "1457727746389765",
+   "tipo": "video_reels",
+   "fecha": "2026-12-26T00:12:11+0000",
+   "duracion": 70.933,
+   "texto": "¿2027, el año de la gran oferta? (6/6) ⚠️",
+   "link": "/reel/1457727746389765/",
+   "metricas": {
+    "post_video_avg_time_watched": 7613,
+    "post_video_view_time": 167500,
+    "blue_reels_play_count": 23,
+    "fb_reels_total_plays": 23,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "2332622950999261",
+   "tipo": "video_reels",
+   "fecha": "2026-12-25T21:15:14+0000",
+   "duracion": 30.933,
+   "texto": "Saturno flotaría en el agua 🪐",
+   "link": "/reel/2332622950999261/",
+   "metricas": {
+    "post_video_avg_time_watched": 3848,
+    "post_video_view_time": 846773,
+    "blue_reels_play_count": 220,
+    "fb_reels_total_plays": 243,
+    "fb_reels_replay_count": 23,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "2702852633487805",
    "tipo": "video_reels",
@@ -27,11 +63,11 @@
    "texto": "Más o menos 1 de cada 10 claves es 1234 🔢",
    "link": "/reel/1745244647117036/",
    "metricas": {
-    "post_video_avg_time_watched": 8694,
-    "post_video_view_time": 1825855,
-    "blue_reels_play_count": 216,
-    "fb_reels_total_plays": 243,
-    "fb_reels_replay_count": 27,
+    "post_video_avg_time_watched": 8288,
+    "post_video_view_time": 2047254,
+    "blue_reels_play_count": 249,
+    "fb_reels_total_plays": 280,
+    "fb_reels_replay_count": 31,
     "post_video_followers": 0
    },
    "likes": 2,
@@ -45,10 +81,10 @@
    "texto": "Cualquier cubo de Rubik se resuelve en 20 movimientos 🧩",
    "link": "/reel/2381655962616508/",
    "metricas": {
-    "post_video_avg_time_watched": 4628,
-    "post_video_view_time": 1022968,
-    "blue_reels_play_count": 221,
-    "fb_reels_total_plays": 243,
+    "post_video_avg_time_watched": 4611,
+    "post_video_view_time": 1028452,
+    "blue_reels_play_count": 223,
+    "fb_reels_total_plays": 245,
     "fb_reels_replay_count": 22,
     "post_video_followers": 0
    },
@@ -99,10 +135,10 @@
    "texto": "Jim Simons: el matemático que le ganó a todos 🧮 (2/4)",
    "link": "/reel/1549565923706081/",
    "metricas": {
-    "post_video_avg_time_watched": 3627,
-    "post_video_view_time": 721852,
-    "blue_reels_play_count": 199,
-    "fb_reels_total_plays": 211,
+    "post_video_avg_time_watched": 3609,
+    "post_video_view_time": 721862,
+    "blue_reels_play_count": 200,
+    "fb_reels_total_plays": 212,
     "fb_reels_replay_count": 12,
     "post_video_followers": 0
    },
@@ -117,10 +153,10 @@
    "texto": "El primer mensaje de texto fueron solo 2 palabras 📱",
    "link": "/reel/2135020587154374/",
    "metricas": {
-    "post_video_avg_time_watched": 3509,
-    "post_video_view_time": 873986,
-    "blue_reels_play_count": 249,
-    "fb_reels_total_plays": 270,
+    "post_video_avg_time_watched": 3486,
+    "post_video_view_time": 875102,
+    "blue_reels_play_count": 251,
+    "fb_reels_total_plays": 272,
     "fb_reels_replay_count": 21,
     "post_video_followers": 0
    },
@@ -135,10 +171,10 @@
    "texto": "La NASA solo necesita 15 decimales de pi 🥧",
    "link": "/reel/1181526197818293/",
    "metricas": {
-    "post_video_avg_time_watched": 7895,
-    "post_video_view_time": 2953020,
-    "blue_reels_play_count": 374,
-    "fb_reels_total_plays": 414,
+    "post_video_avg_time_watched": 7959,
+    "post_video_view_time": 2992731,
+    "blue_reels_play_count": 376,
+    "fb_reels_total_plays": 416,
     "fb_reels_replay_count": 40,
     "post_video_followers": 0
    },
@@ -279,10 +315,10 @@
    "texto": "El número primo más grande jamás encontrado tiene 41 millones de dígitos 🤯",
    "link": "/reel/2241082353481775/",
    "metricas": {
-    "post_video_avg_time_watched": 6144,
-    "post_video_view_time": 1228889,
-    "blue_reels_play_count": 200,
-    "fb_reels_total_plays": 216,
+    "post_video_avg_time_watched": 6122,
+    "post_video_view_time": 1230698,
+    "blue_reels_play_count": 201,
+    "fb_reels_total_plays": 217,
     "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
@@ -567,10 +603,10 @@
    "texto": "3 ejercicios para una espalda fuerte (y lo que NO hacen) 🧍",
    "link": "/reel/1218857060469988/",
    "metricas": {
-    "post_video_avg_time_watched": 3828,
-    "post_video_view_time": 803994,
-    "blue_reels_play_count": 210,
-    "fb_reels_total_plays": 225,
+    "post_video_avg_time_watched": 3836,
+    "post_video_view_time": 817262,
+    "blue_reels_play_count": 213,
+    "fb_reels_total_plays": 228,
     "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
@@ -855,8 +891,8 @@
    "texto": "La moneda otomana perdió 44 % de su plata en un año 🪙 (Cómo cayó el Imperio otomano 2/7)",
    "link": "/reel/1987558645957407/",
    "metricas": {
-    "post_video_avg_time_watched": 8938,
-    "post_video_view_time": 2011061,
+    "post_video_avg_time_watched": 8951,
+    "post_video_view_time": 2022954,
     "blue_reels_play_count": 226,
     "fb_reels_total_plays": 253,
     "fb_reels_replay_count": 27,
@@ -1629,11 +1665,11 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 5108,
-    "post_video_view_time": 1619493,
-    "blue_reels_play_count": 317,
-    "fb_reels_total_plays": 348,
-    "fb_reels_replay_count": 31,
+    "post_video_avg_time_watched": 5095,
+    "post_video_view_time": 1630404,
+    "blue_reels_play_count": 320,
+    "fb_reels_total_plays": 352,
+    "fb_reels_replay_count": 32,
     "post_video_followers": 1
    },
    "likes": 4,
@@ -1764,45 +1800,43 @@
    },
    "likes": 0,
    "comentarios": 0
-  },
-  {
-   "id": "1911969723550270",
-   "tipo": "video_reels",
-   "fecha": "2026-12-05T12:25:41+0000",
-   "duracion": 32.9,
-   "texto": "Rutina de cuerpo completo en casa: 4 ejercicios, unos 15 minutos 🏠",
-   "link": "/reel/1911969723550270/",
-   "metricas": {
-    "post_video_avg_time_watched": 4336,
-    "post_video_view_time": 1040828,
-    "blue_reels_play_count": 240,
-    "fb_reels_total_plays": 260,
-    "fb_reels_replay_count": 20,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "2268474467420381",
-   "tipo": "video_reels",
-   "fecha": "2026-12-05T06:18:10+0000",
-   "duracion": 80.5,
-   "texto": "Bitcoin cayó a US$44.500: qué rompió, por qué cayó y los 3 niveles clave 📉",
-   "link": "/reel/2268474467420381/",
-   "metricas": {
-    "post_video_avg_time_watched": 1449,
-    "post_video_view_time": 13041,
-    "blue_reels_play_count": 9,
-    "fb_reels_total_plays": 10,
-    "fb_reels_replay_count": 1,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18184537954450772",
+   "fecha": "2026-12-26T00:14:18+0000",
+   "tipo": "REELS",
+   "texto": "¿2027, el año de la gran oferta? (6/6) ⚠️\n\nIA vs. la burbuja .com · Parte 6 de 6. SpaceX salió el 12 jun 2026 a $135 con ~5 % de sus accione",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhZCgQIMAv-/",
+   "metricas": {
+    "views": 3,
+    "reach": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 58003
+   }
+  },
+  {
+   "id": "17955926337056079",
+   "fecha": "2026-12-25T21:16:08+0000",
+   "tipo": "REELS",
+   "texto": "Saturno flotaría en el agua 🪐\n\nSaturno es unas 9 veces más ancho que la Tierra, pero es el único planeta del sistema solar con una densidad ",
+   "likes": 2,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhYuJzBtC7C/",
+   "metricas": {
+    "views": 87,
+    "reach": 72,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 4617
+   }
+  },
   {
    "id": "18122296547089070",
    "fecha": "2026-12-25T15:18:00+0000",
@@ -1842,16 +1876,16 @@
    "fecha": "2026-12-25T12:26:13+0000",
    "tipo": "REELS",
    "texto": "¿Se cumplió el plan? Bitcoin y Nvidia, resultado de la semana 🎯\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido",
-   "likes": 0,
+   "likes": 2,
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhXxfhjTUGz/",
    "metricas": {
-    "views": 37,
-    "reach": 35,
+    "views": 123,
+    "reach": 116,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7887
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 8117
    }
   },
   {
@@ -1897,12 +1931,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhVgD9vzH3h/",
    "metricas": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 594
+    "ig_reels_avg_watch_time": 897
    }
   },
   {
@@ -2339,12 +2373,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIoMGFt04E/",
    "metricas": {
-    "views": 159,
-    "reach": 149,
+    "views": 160,
+    "reach": 150,
     "saved": 1,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 10483
+    "ig_reels_avg_watch_time": 10440
    }
   },
   {
@@ -2798,7 +2832,7 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
-    "views": 464,
+    "views": 465,
     "reach": 401,
     "saved": 11,
     "shares": 5,
@@ -2832,12 +2866,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg7wIvdoe1T/",
    "metricas": {
-    "views": 5,
+    "views": 8,
     "reach": 6,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2561
+    "ig_reels_avg_watch_time": 2571
    }
   },
   {
@@ -2951,12 +2985,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg3j98dBtsZ/",
    "metricas": {
-    "views": 58,
-    "reach": 56,
+    "views": 61,
+    "reach": 57,
     "saved": 0,
     "shares": 1,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 2648
+    "ig_reels_avg_watch_time": 2694
    }
   },
   {
@@ -3468,50 +3502,36 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 7026
    }
-  },
-  {
-   "id": "17909610951355940",
-   "fecha": "2026-12-07T15:29:43+0000",
-   "tipo": "REELS",
-   "texto": "5 minutos antes de salir: rutina express sin sudar mucho ⏰\n\nPara los días sin tiempo: sentadillas, flexiones en la pared, zancadas y plancha",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgpwM4yBDzS/",
-   "metricas": {
-    "views": 107,
-    "reach": 97,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4402
-   }
-  },
-  {
-   "id": "18106457726342441",
-   "fecha": "2026-12-07T12:33:21+0000",
-   "tipo": "REELS",
-   "texto": "Rutina de glúteos PARTE 3: a una pierna 🍑🔥\n\nCuando las partes 1 y 2 ya son fáciles: zancada atrás, subida al escalón, puente a una pierna y ",
-   "likes": 3,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgpcALgCf1k/",
-   "metricas": {
-    "views": 124,
-    "reach": 116,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5922
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "LJ71gNk0GK8",
+   "titulo": "2027: the year of the big supply? (6/6) #shorts",
+   "fecha": "2026-12-26T00:11:20Z",
+   "duracion": "PT46S",
+   "estado": "public",
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "N4aVsMK81OI",
+   "titulo": "Where the quadratic formula actually comes from 🧮",
+   "fecha": "2026-12-25T21:17:58Z",
+   "duracion": "PT46S",
+   "estado": "public",
+   "vistas": 68,
+   "likes": 2,
+   "comentarios": 0
+  },
   {
    "id": "0wlpRDeaBag",
    "titulo": "Soros and Druckenmiller: two ways to win 🇬🇧 (3/4) #shorts",
    "fecha": "2026-12-25T18:19:02Z",
    "duracion": "PT44S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,7 +3561,7 @@
    "fecha": "2026-12-24T21:16:54Z",
    "duracion": "PT26S",
    "estado": "public",
-   "vistas": 24,
+   "vistas": 25,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3571,7 @@
    "fecha": "2026-12-24T18:19:33Z",
    "duracion": "PT44S",
    "estado": "public",
-   "vistas": 16,
+   "vistas": 21,
    "likes": 0,
    "comentarios": 0
   },
@@ -3571,7 +3591,7 @@
    "fecha": "2026-12-24T00:11:12Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 20,
+   "vistas": 21,
    "likes": 0,
    "comentarios": 0
   },
@@ -3701,7 +3721,7 @@
    "fecha": "2026-12-20T21:19:30Z",
    "duracion": "PT27S",
    "estado": "public",
-   "vistas": 402,
+   "vistas": 403,
    "likes": 8,
    "comentarios": 0
   },
@@ -4141,7 +4161,7 @@
    "fecha": "2026-12-09T12:25:56Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 1035,
+   "vistas": 1036,
    "likes": 20,
    "comentarios": 2
   },
@@ -4486,12 +4506,12 @@
    "comentarios": 0
   },
   {
-   "id": "Y5LmrLGiNIg",
-   "titulo": "Inside Google (1/3): where the money comes from 💵 #shorts",
-   "fecha": "2026-11-29T00:12:15Z",
-   "duracion": "PT1M24S",
+   "id": "otZlLi4HQ24",
+   "titulo": "How the Spanish Empire Went Broke: The Silver That Wasn't Enough",
+   "fecha": "2026-11-30T00:00:06Z",
+   "duracion": "PT6M55S",
    "estado": "public",
-   "vistas": 64,
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0
   },
@@ -4506,16 +4526,6 @@
    "comentarios": 4
   },
   {
-   "id": "otZlLi4HQ24",
-   "titulo": "How the Spanish Empire Went Broke: The Silver That Wasn't Enough",
-   "fecha": "2026-11-30T00:00:06Z",
-   "duracion": "PT6M55S",
-   "estado": "public",
-   "vistas": 0,
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
    "id": "_3J3itASuVA",
    "titulo": "AI helped design a new key for a broken insulin receptor 🧬",
    "fecha": "2026-11-28T17:00:36Z",
@@ -4523,6 +4533,16 @@
    "estado": "public",
    "vistas": 22,
    "likes": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "ayn7tDOAUpw",
+   "titulo": "Tencent just made AI up to 4x faster 🚀 (and gave it away) #shorts",
+   "fecha": "2026-11-28T12:25:32Z",
+   "duracion": "PT1M14S",
+   "estado": "public",
+   "vistas": 72,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -4681,7 +4701,7 @@
    "fecha": "2026-11-25T13:03:59Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1328,
+   "vistas": 1329,
    "likes": 18,
    "comentarios": 2
   },
@@ -4794,12 +4814,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 63,
-  "media_count": 178
+  "media_count": 180
  },
  "youtube_canal": {
   "viewCount": "22626",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "128"
+  "videoCount": "130"
  }
 }

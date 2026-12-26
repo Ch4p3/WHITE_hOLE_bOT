@@ -1,0 +1,148 @@
+{
+ "idioma": "en",
+ "velocidad": 0.95,
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.0
+ },
+ "pilar": "dinero",
+ "estilo": "v2",
+ "fecha": "2026-12-26",
+ "turno": "13:15",
+ "titulo": "Buffett: 61 years of patience ⏳ (4/4) #shorts",
+ "descripcion": "Buffett died Dec 1, 2026 at 96. Berkshire per-share market value: +19.7%/yr 1965–2025 vs 10.5% for the S&P 500 with dividends (Abel letter, Feb 28, 2026). $1,000 at end of 1964 → ~$61M vs $461,610 in the S&P. In 2025 Berkshire rose ~10.9% vs 17.9% for the S&P. Last quarter: added to Chevron. Historical figures for private funds are estimates, not audited. Educational content, not financial advice.",
+ "hashtags": "#investing #buffett #berkshire #shorts",
+ "fuentes": [
+  "https://www.institutionalinvestor.com/index%2ephp/article/chris-hohns-tci-tops-hedge-fund-gains-2025",
+  "https://hedgefundalpha.com/news/top-20-hedge-funds-earn-115b-in-2025/",
+  "https://www.wealthmanagement.com/alternative-investments/jim-simons-built-the-best-hedge-fund-ever",
+  "https://www.quantt.co.uk/resources/medallion-fund-history",
+  "https://www.bloombergquint.com/markets/how-renaissance-s-medallion-fund-became-finance-s-blackest-box",
+  "https://www.pressreader.com/thailand/bangkok-post/20161122/281994672084794",
+  "https://en.wikipedia.org/wiki/Fidelity_Magellan_Fund",
+  "https://www.aol.com/articles/investor-beat-market-3-decades-173801883.html",
+  "https://www.fool.com/investing/how-to-invest/famous-investors/stanley-druckenmiller",
+  "https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc",
+  "https://citywire.com/wealth-manager/news/soros-highlights-of-an-illustrious-career/a511507",
+  "https://benzinga.com/z/433825",
+  "https://www.webull.com/news/16024321455383552",
+  "https://www.ibtimes.com/berkshire-hathaway-1000-investment-buffett-returns-3810398",
+  "https://www.itiger.com/news/1176086449",
+  "https://www.nasdaq.com/articles/how-berkshire-hathaway-performed-during-buffetts-final-quarter"
+ ],
+ "escenas": [
+  {
+   "texto": "Warren Buffett died on December first, at ninety six. His number: nineteen point seven percent a year from nineteen sixty five to twenty twenty five.",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Berkshire · 1965–2025",
+    "word": "19.7%",
+    "sub": "a year · S&P 500: 10.5%",
+    "sync": "nineteen",
+    "color": "blue",
+    "size": 230,
+    "sub_sync": "year"
+   }
+  },
+  {
+   "texto": "A thousand dollars in Berkshire in nineteen sixty four would be about sixty one million. In the S&P 500, four hundred sixty one thousand.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "$1,000 invested at end of 1964",
+    "titulo": "61 YEARS LATER",
+    "items": [
+     {
+      "label": "Berkshire",
+      "value": 61.0,
+      "value_text": "$61 million",
+      "color": "green",
+      "sync": "Berkshire",
+      "resaltar": true
+     },
+     {
+      "label": "S&P 500",
+      "value": 0.46,
+      "value_text": "$461 thousand",
+      "color": "grey",
+      "sync": "S&P"
+     }
+    ],
+    "nota": "Berkshire 2025 letter",
+    "ancho_etiqueta": 220,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "His method: few big bets and decades of patience. Berkshire keeps few positions on purpose.",
+   "visual": {
+    "tipo": "lista",
+    "pastilla": "his method",
+    "titulo": "PATIENCE AND CONCENTRATION",
+    "items": [
+     {
+      "texto": "Few big bets",
+      "emoji": "🎯",
+      "sync": "bets"
+     },
+     {
+      "texto": "Decades, not months",
+      "emoji": "⏳",
+      "sync": "decades"
+     },
+     {
+      "texto": "Last quarter: more Chevron",
+      "emoji": "🛢️",
+      "sync": "positions"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But in twenty twenty five, Berkshire rose ten point nine percent and the S&P seventeen point nine. Even Buffett has off years.",
+   "visual": {
+    "tipo": "ranking",
+    "pre": "2025 · per-share value",
+    "titulo": "EVEN BUFFETT HAS OFF YEARS",
+    "items": [
+     {
+      "label": "Berkshire",
+      "value": 10.9,
+      "value_text": "+10.9%",
+      "color": "warm",
+      "sync": "Berkshire"
+     },
+     {
+      "label": "S&P 500",
+      "value": 17.9,
+      "value_text": "+17.9%",
+      "color": "green",
+      "sync": "S&P",
+      "resaltar": true
+     }
+    ],
+    "nota": "Berkshire 2026 letter",
+    "ancho_etiqueta": 200,
+    "y": 640,
+    "alto_fila": 160
+   }
+  },
+  {
+   "texto": "Not financial advice. Which of the four did you like most? Comment and follow.",
+   "visual": {
+    "tipo": "outro",
+    "lines": [
+     "WHICH ONE",
+     "DID YOU LIKE?"
+    ],
+    "syncs": [
+     "like",
+     null
+    ],
+    "button": "COMMENT",
+    "button_sync": "comment"
+   }
+  }
+ ]
+}

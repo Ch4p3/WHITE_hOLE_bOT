@@ -1,0 +1,121 @@
+{
+ "kokoro": {
+  "voz": "am_michael",
+  "lang": "en-us",
+  "velocidad": 1.05
+ },
+ "velocidad": 0.95,
+ "titulo": "Two prices, two averages. Why isn't it $11? #shorts",
+ "descripcion": "A four-hundred-share example of volume-weighted average price. The numbers are hypothetical and only illustrate the arithmetic.",
+ "hashtags": "#trading #vwap #stocks #daytrading #shorts",
+ "fuentes": [
+  "https://www.investopedia.com/terms/v/vwap.asp"
+ ],
+ "fecha": "2026-12-26",
+ "turno": "19:15",
+ "escenas": [
+  {
+   "texto": "One trade at ten dollars. Another at twelve. Is the average price eleven?",
+   "visual": {
+    "tipo": "pesos",
+    "pre": "TWO TRADES",
+    "titulo": "What's the average?",
+    "datos": [
+     [
+      "$10",
+      100,
+      "100 shares"
+     ],
+     [
+      "$12",
+      300,
+      "300 shares"
+     ]
+    ],
+    "pie": "If each trade counts once",
+    "respuesta": "$11?",
+    "etapa": "inicio"
+   }
+  },
+  {
+   "texto": "Look at the size of each trade. A hundred shares at ten, but three hundred at twelve.",
+   "visual": {
+    "tipo": "pesos",
+    "pre": "COUNT THE SHARES",
+    "titulo": "400 shares",
+    "datos": [
+     [
+      "$10",
+      100,
+      "100 shares"
+     ],
+     [
+      "$12",
+      300,
+      "300 shares"
+     ]
+    ],
+    "pie": "Share of the volume",
+    "respuesta": "1 in 4 vs. 3 in 4",
+    "etapa": "cambio"
+   }
+  },
+  {
+   "texto": "Together, buyers spent forty-six hundred dollars on four hundred shares.",
+   "visual": {
+    "tipo": "equation",
+    "lines": [
+     {
+      "text": "100 × $10 = $1,000",
+      "color": "warm"
+     },
+     {
+      "text": "300 × $12 = $3,600",
+      "color": "blue"
+     }
+    ],
+    "result": {
+     "value": 4600,
+     "prefix": "$",
+     "label": "total traded",
+     "sync": "hundred"
+    }
+   }
+  },
+  {
+   "texto": "Divide those dollars by the number of shares. Eleven fifty per share. That's the volume weighted average price, or V W A P.",
+   "visual": {
+    "tipo": "pesos",
+    "pre": "VWAP",
+    "titulo": "$4,600 ÷ 400",
+    "datos": [
+     [
+      "$10",
+      100,
+      "100 shares"
+     ],
+     [
+      "$12",
+      300,
+      "300 shares"
+     ]
+    ],
+    "pie": "Average per share",
+    "respuesta": "$11.50",
+    "etapa": "resultado"
+   }
+  },
+  {
+   "texto": "Now swap the sizes. If most shares traded at ten, which way would the average move?",
+   "visual": {
+    "tipo": "bigword",
+    "pre": "Swap the sizes",
+    "word": "$10.50?",
+    "size": 175,
+    "sub": "300 at $10 · 100 at $12",
+    "sync": "move"
+   }
+  }
+ ],
+ "pilar": "dinero"
+}

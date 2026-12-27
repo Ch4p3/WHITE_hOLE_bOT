@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-27 13:56 UTC",
+ "generado": "2026-12-27 19:59 UTC",
  "facebook": [
+  {
+   "id": "1911150953242713",
+   "tipo": "video_reels",
+   "fecha": "2026-12-27T15:13:30+0000",
+   "duracion": 33.6,
+   "texto": "El primer .com de la historia se registró en 1985 🌐",
+   "link": "/reel/1911150953242713/",
+   "metricas": {
+    "post_video_avg_time_watched": 4046,
+    "post_video_view_time": 805334,
+    "blue_reels_play_count": 199,
+    "fb_reels_total_plays": 217,
+    "fb_reels_replay_count": 18,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1110268602026051",
    "tipo": "video_reels",
@@ -9,14 +27,14 @@
    "texto": "Cuando barajas, probablemente haces historia 🃏",
    "link": "/reel/1110268602026051/",
    "metricas": {
-    "post_video_avg_time_watched": 4514,
-    "post_video_view_time": 604916,
-    "blue_reels_play_count": 144,
-    "fb_reels_total_plays": 153,
-    "fb_reels_replay_count": 9,
+    "post_video_avg_time_watched": 4393,
+    "post_video_view_time": 874233,
+    "blue_reels_play_count": 199,
+    "fb_reels_total_plays": 213,
+    "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -27,11 +45,11 @@
    "texto": "Las recompensas de tu tarjeta las pagan en parte quienes usan efectivo 💸",
    "link": "/reel/3380070818856413/",
    "metricas": {
-    "post_video_avg_time_watched": 5952,
-    "post_video_view_time": 1779797,
-    "blue_reels_play_count": 299,
-    "fb_reels_total_plays": 316,
-    "fb_reels_replay_count": 17,
+    "post_video_avg_time_watched": 5498,
+    "post_video_view_time": 1896884,
+    "blue_reels_play_count": 345,
+    "fb_reels_total_plays": 364,
+    "fb_reels_replay_count": 19,
     "post_video_followers": 0
    },
    "likes": 1,
@@ -81,10 +99,10 @@
    "texto": "Por qué nadie maneja un robot en Marte con control 🔴",
    "link": "/reel/29801917316095212/",
    "metricas": {
-    "post_video_avg_time_watched": 13489,
-    "post_video_view_time": 3736718,
-    "blue_reels_play_count": 277,
-    "fb_reels_total_plays": 317,
+    "post_video_avg_time_watched": 13443,
+    "post_video_view_time": 3737308,
+    "blue_reels_play_count": 278,
+    "fb_reels_total_plays": 318,
     "fb_reels_replay_count": 40,
     "post_video_followers": 0
    },
@@ -117,14 +135,14 @@
    "texto": "¿2027, el año de la gran oferta? (6/6) ⚠️",
    "link": "/reel/1457727746389765/",
    "metricas": {
-    "post_video_avg_time_watched": 9561,
-    "post_video_view_time": 4120845,
-    "blue_reels_play_count": 432,
-    "fb_reels_total_plays": 470,
+    "post_video_avg_time_watched": 9664,
+    "post_video_view_time": 4194246,
+    "blue_reels_play_count": 434,
+    "fb_reels_total_plays": 472,
     "fb_reels_replay_count": 38,
     "post_video_followers": 0
    },
-   "likes": 3,
+   "likes": 4,
    "comentarios": 0
   },
   {
@@ -243,10 +261,10 @@
    "texto": "Jim Simons: el matemático que le ganó a todos 🧮 (2/4)",
    "link": "/reel/1549565923706081/",
    "metricas": {
-    "post_video_avg_time_watched": 3609,
-    "post_video_view_time": 721862,
-    "blue_reels_play_count": 200,
-    "fb_reels_total_plays": 212,
+    "post_video_avg_time_watched": 3619,
+    "post_video_view_time": 727574,
+    "blue_reels_play_count": 201,
+    "fb_reels_total_plays": 213,
     "fb_reels_replay_count": 12,
     "post_video_followers": 0
    },
@@ -1557,10 +1575,10 @@
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
    "metricas": {
-    "post_video_avg_time_watched": 3628,
-    "post_video_view_time": 961427,
-    "blue_reels_play_count": 265,
-    "fb_reels_total_plays": 300,
+    "post_video_avg_time_watched": 3638,
+    "post_video_view_time": 967799,
+    "blue_reels_play_count": 266,
+    "fb_reels_total_plays": 301,
     "fb_reels_replay_count": 35,
     "post_video_followers": 0
    },
@@ -1773,36 +1791,35 @@
    "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
    "link": "/reel/1883446596167963/",
    "metricas": {
-    "post_video_avg_time_watched": 5135,
-    "post_video_view_time": 1715214,
-    "blue_reels_play_count": 334,
-    "fb_reels_total_plays": 370,
+    "post_video_avg_time_watched": 5092,
+    "post_video_view_time": 1716319,
+    "blue_reels_play_count": 337,
+    "fb_reels_total_plays": 373,
     "fb_reels_replay_count": 36,
     "post_video_followers": 1
    },
    "likes": 4,
    "comentarios": 0
-  },
-  {
-   "id": "30033701652985441",
-   "tipo": "video_reels",
-   "fecha": "2026-12-06T18:20:31+0000",
-   "duracion": 54.166,
-   "texto": "El final de Occidente: del 378 al 476 ⚔️ (Cómo cayó Roma 5/6)",
-   "link": "/reel/30033701652985441/",
-   "metricas": {
-    "post_video_avg_time_watched": 5325,
-    "post_video_view_time": 1139652,
-    "blue_reels_play_count": 214,
-    "fb_reels_total_plays": 231,
-    "fb_reels_replay_count": 17,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18112649654635738",
+   "fecha": "2026-12-27T15:14:24+0000",
+   "tipo": "REELS",
+   "texto": "El primer .com de la historia se registró en 1985 🌐\n\nsymbolics.com fue el primer dominio .com registrado, el 15 de marzo de 1985. Ese año so",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhdOV_Yh99T/",
+   "metricas": {
+    "views": 1,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 570
+   }
+  },
   {
    "id": "18037411943684028",
    "fecha": "2026-12-27T12:25:27+0000",
@@ -1812,12 +1829,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhc7AXCTBnD/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 6060
    }
   },
   {
@@ -1880,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhaWRGioglt/",
    "metricas": {
-    "views": 1,
-    "reach": 1,
+    "views": 4,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 721
+    "ig_reels_avg_watch_time": 3759
    }
   },
   {
@@ -3485,33 +3502,26 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 6108
    }
-  },
-  {
-   "id": "18138880927590946",
-   "fecha": "2026-12-08T18:22:24+0000",
-   "tipo": "REELS",
-   "texto": "La montaña de plata que hizo rica a España ⛰️ (Cómo quebró España 1/6)\n\nCómo quebró España, capítulo 1 de 6: La montaña de plata. Un capítul",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dgsot3OTco_/",
-   "metricas": {
-    "views": 149,
-    "reach": 127,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 14318
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "tWswwwRTHVg",
+   "titulo": "The Pentagon's UFO files: what they REALLY say #shorts",
+   "fecha": "2026-12-27T18:19:19Z",
+   "duracion": "PT51S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "R5pX7AlZrjQ",
    "titulo": "The first hard drive weighed over a ton 💾",
    "fecha": "2026-12-27T12:24:25Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,7 +3531,7 @@
    "fecha": "2026-12-27T00:14:59Z",
    "duracion": "PT32S",
    "estado": "public",
-   "vistas": 48,
+   "vistas": 51,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,7 +3551,7 @@
    "fecha": "2026-12-26T18:19:38Z",
    "duracion": "PT43S",
    "estado": "public",
-   "vistas": 10,
+   "vistas": 9,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3561,7 @@
    "fecha": "2026-12-26T12:24:58Z",
    "duracion": "PT47S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0
   },
@@ -3561,7 +3571,7 @@
    "fecha": "2026-12-26T00:11:20Z",
    "duracion": "PT46S",
    "estado": "public",
-   "vistas": 13,
+   "vistas": 12,
    "likes": 1,
    "comentarios": 0
   },
@@ -3571,7 +3581,7 @@
    "fecha": "2026-12-25T21:17:58Z",
    "duracion": "PT46S",
    "estado": "public",
-   "vistas": 326,
+   "vistas": 330,
    "likes": 8,
    "comentarios": 0
   },
@@ -3801,7 +3811,7 @@
    "fecha": "2026-12-20T00:11:20Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -4496,16 +4506,6 @@
    "comentarios": 0
   },
   {
-   "id": "Gt-9zR_Q1eI",
-   "titulo": "Is Russia building a nuclear bomb for space? It already happened in 1962 ☢️🛰️ #shorts",
-   "fecha": "2026-11-30T00:13:25Z",
-   "duracion": "PT1M35S",
-   "estado": "public",
-   "vistas": 56,
-   "likes": 1,
-   "comentarios": 0
-  },
-  {
    "id": "VAygFBm-HMA",
    "titulo": "What happens to your body if you do 20 push-ups a day? (backed by science)",
    "fecha": "2026-11-30T23:00:04Z",
@@ -4522,6 +4522,16 @@
    "duracion": "PT6M55S",
    "estado": "public",
    "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "tJrGP_1iaAw",
+   "titulo": "Inside Google (2/3): chips, Nobels, robotaxis & quantum 🧬 #shorts",
+   "fecha": "2026-11-29T18:20:32Z",
+   "duracion": "PT1M30S",
+   "estado": "public",
+   "vistas": 13,
    "likes": 0,
    "comentarios": 0
   },
@@ -4591,7 +4601,7 @@
    "fecha": "2026-11-28T12:25:32Z",
    "duracion": "PT1M14S",
    "estado": "public",
-   "vistas": 75,
+   "vistas": 76,
    "likes": 1,
    "comentarios": 0
   },
@@ -4731,7 +4741,7 @@
    "fecha": "2026-11-25T13:45:35Z",
    "duracion": "PT43S",
    "estado": "public",
-   "vistas": 1276,
+   "vistas": 1279,
    "likes": 19,
    "comentarios": 0
   },
@@ -4863,13 +4873,13 @@
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
-  "followers_count": 63,
-  "media_count": 185
+  "followers_count": 62,
+  "media_count": 186
  },
  "youtube_canal": {
-  "viewCount": "22991",
+  "viewCount": "23047",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "135"
+  "videoCount": "136"
  }
 }

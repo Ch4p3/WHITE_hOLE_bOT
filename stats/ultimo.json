@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-27 19:59 UTC",
+ "generado": "2026-12-28 01:41 UTC",
  "facebook": [
+  {
+   "id": "1710262870722125",
+   "tipo": "video_reels",
+   "fecha": "2026-12-28T00:11:07+0000",
+   "duracion": 37.633,
+   "texto": "Sin la relatividad, tu GPS fallaría 10 km por día 🛰️",
+   "link": "/reel/1710262870722125/",
+   "metricas": {
+    "post_video_avg_time_watched": 4232,
+    "post_video_view_time": 981831,
+    "blue_reels_play_count": 234,
+    "fb_reels_total_plays": 252,
+    "fb_reels_replay_count": 18,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1518584647045873",
+   "tipo": "video_reels",
+   "fecha": "2026-12-27T21:15:15+0000",
+   "duracion": 33.4,
+   "texto": "De 2.300 transistores a 208 mil millones 🔬",
+   "link": "/reel/1518584647045873/",
+   "metricas": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1911150953242713",
    "tipo": "video_reels",
@@ -9,10 +45,10 @@
    "texto": "El primer .com de la historia se registró en 1985 🌐",
    "link": "/reel/1911150953242713/",
    "metricas": {
-    "post_video_avg_time_watched": 4046,
-    "post_video_view_time": 805334,
-    "blue_reels_play_count": 199,
-    "fb_reels_total_plays": 217,
+    "post_video_avg_time_watched": 4029,
+    "post_video_view_time": 805951,
+    "blue_reels_play_count": 200,
+    "fb_reels_total_plays": 218,
     "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
@@ -27,10 +63,10 @@
    "texto": "Cuando barajas, probablemente haces historia 🃏",
    "link": "/reel/1110268602026051/",
    "metricas": {
-    "post_video_avg_time_watched": 4393,
-    "post_video_view_time": 874233,
-    "blue_reels_play_count": 199,
-    "fb_reels_total_plays": 213,
+    "post_video_avg_time_watched": 4345,
+    "post_video_view_time": 877728,
+    "blue_reels_play_count": 202,
+    "fb_reels_total_plays": 216,
     "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
@@ -135,10 +171,10 @@
    "texto": "¿2027, el año de la gran oferta? (6/6) ⚠️",
    "link": "/reel/1457727746389765/",
    "metricas": {
-    "post_video_avg_time_watched": 9664,
-    "post_video_view_time": 4194246,
-    "blue_reels_play_count": 434,
-    "fb_reels_total_plays": 472,
+    "post_video_avg_time_watched": 9604,
+    "post_video_view_time": 4197043,
+    "blue_reels_play_count": 437,
+    "fb_reels_total_plays": 475,
     "fb_reels_replay_count": 38,
     "post_video_followers": 0
    },
@@ -171,10 +207,10 @@
    "texto": "Soros y Druckenmiller: dos formas de ganar 🇬🇧 (3/4)",
    "link": "/reel/2702852633487805/",
    "metricas": {
-    "post_video_avg_time_watched": 280,
-    "post_video_view_time": 842,
-    "blue_reels_play_count": 3,
-    "fb_reels_total_plays": 3,
+    "post_video_avg_time_watched": 650,
+    "post_video_view_time": 2600,
+    "blue_reels_play_count": 4,
+    "fb_reels_total_plays": 4,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -279,11 +315,11 @@
    "texto": "El primer mensaje de texto fueron solo 2 palabras 📱",
    "link": "/reel/2135020587154374/",
    "metricas": {
-    "post_video_avg_time_watched": 3473,
-    "post_video_view_time": 875312,
-    "blue_reels_play_count": 252,
-    "fb_reels_total_plays": 273,
-    "fb_reels_replay_count": 21,
+    "post_video_avg_time_watched": 3463,
+    "post_video_view_time": 876312,
+    "blue_reels_play_count": 253,
+    "fb_reels_total_plays": 275,
+    "fb_reels_replay_count": 22,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -1377,10 +1413,10 @@
    "texto": "La Gran Armada y la expulsión de los moriscos ⚓ (Cómo quebró España 4/6)",
    "link": "/reel/2973309963062174/",
    "metricas": {
-    "post_video_avg_time_watched": 5137,
-    "post_video_view_time": 1803117,
-    "blue_reels_play_count": 351,
-    "fb_reels_total_plays": 371,
+    "post_video_avg_time_watched": 5126,
+    "post_video_view_time": 1804613,
+    "blue_reels_play_count": 352,
+    "fb_reels_total_plays": 372,
     "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
@@ -1485,10 +1521,10 @@
    "texto": "El ejercicio que puedes hacer sentado y baja tu azúcar 🦵",
    "link": "/reel/2223050745089008/",
    "metricas": {
-    "post_video_avg_time_watched": 3285,
-    "post_video_view_time": 775398,
-    "blue_reels_play_count": 236,
-    "fb_reels_total_plays": 250,
+    "post_video_avg_time_watched": 3283,
+    "post_video_view_time": 778171,
+    "blue_reels_play_count": 237,
+    "fb_reels_total_plays": 251,
     "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
@@ -1764,45 +1800,43 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "3300403277015921",
-   "tipo": "video_reels",
-   "fecha": "2026-12-07T00:11:36+0000",
-   "duracion": 51.7,
-   "texto": "¿Te bajaron el voltaje? Esto pasa con tu factura ⚡ (parte 1)",
-   "link": "/reel/3300403277015921/",
-   "metricas": {
-    "post_video_avg_time_watched": 5258,
-    "post_video_view_time": 1167479,
-    "blue_reels_play_count": 222,
-    "fb_reels_total_plays": 251,
-    "fb_reels_replay_count": 29,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "1883446596167963",
-   "tipo": "video_reels",
-   "fecha": "2026-12-06T21:15:40+0000",
-   "duracion": 29.566,
-   "texto": "Rutina de brazos y pecho en casa, sin pesas 💪",
-   "link": "/reel/1883446596167963/",
-   "metricas": {
-    "post_video_avg_time_watched": 5092,
-    "post_video_view_time": 1716319,
-    "blue_reels_play_count": 337,
-    "fb_reels_total_plays": 373,
-    "fb_reels_replay_count": 36,
-    "post_video_followers": 1
-   },
-   "likes": 4,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "17982780438173365",
+   "fecha": "2026-12-28T00:12:05+0000",
+   "tipo": "REELS",
+   "texto": "Sin la relatividad, tu GPS fallaría 10 km por día 🛰️\n\nLos relojes de los satélites GPS se adelantan 45 microsegundos al día por la menor gra",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DheL33Gqm_-/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18084138656416163",
+   "fecha": "2026-12-27T21:16:14+0000",
+   "tipo": "REELS",
+   "texto": "De 2.300 transistores a 208 mil millones 🔬\n\nEl microprocesador Intel 4004 (1971) tenía 2.300 transistores. Los chips Blackwell de NVIDIA tie",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhd3v5qR9-r/",
+   "metricas": {
+    "views": 48,
+    "reach": 41,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 9281
+   }
+  },
   {
    "id": "18112649654635738",
    "fecha": "2026-12-27T15:14:24+0000",
@@ -1812,12 +1846,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhdOV_Yh99T/",
    "metricas": {
-    "views": 1,
-    "reach": 1,
+    "views": 3,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 570
+    "ig_reels_avg_watch_time": 757
    }
   },
   {
@@ -1829,7 +1863,7 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhc7AXCTBnD/",
    "metricas": {
-    "views": 3,
+    "views": 6,
     "reach": 3,
     "saved": 0,
     "shares": 0,
@@ -3468,50 +3502,36 @@
     "total_interactions": 9,
     "ig_reels_avg_watch_time": 17112
    }
-  },
-  {
-   "id": "18380157586246220",
-   "fecha": "2026-12-09T00:12:18+0000",
-   "tipo": "REELS",
-   "texto": "Miedo en 4 de 100: por qué cayó Bitcoin esta semana 📉\n\nBitcoin rompió los US$50.000 y el índice Fear & Greed de CoinMarketCap tocó 4/100 (mí",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgtQzHRpQ_e/",
-   "metricas": {
-    "views": 55,
-    "reach": 47,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6925
-   }
-  },
-  {
-   "id": "18148782736517592",
-   "fecha": "2026-12-08T21:18:04+0000",
-   "tipo": "REELS",
-   "texto": "¿Sentadilla o zancada: cuál trabaja más piernas y glúteos? 🦵\n\nSegún estudios de electromiografía (Sports Medicine 2020 y PLoS One 2020), tan",
-   "likes": 1,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dgs804fBz89/",
-   "metricas": {
-    "views": 82,
-    "reach": 75,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6108
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "1zndFI_DAJ0",
+   "titulo": "The first text message ever was just 2 words 📱",
+   "fecha": "2026-12-28T00:10:57Z",
+   "duracion": "PT33S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "dn6RoRKi1O0",
+   "titulo": "NASA only needs 15 digits of pi 🥧",
+   "fecha": "2026-12-27T21:17:55Z",
+   "duracion": "PT43S",
+   "estado": "public",
+   "vistas": 5,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "tWswwwRTHVg",
    "titulo": "The Pentagon's UFO files: what they REALLY say #shorts",
    "fecha": "2026-12-27T18:19:19Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,7 +3541,7 @@
    "fecha": "2026-12-27T12:24:25Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 7,
+   "vistas": 9,
    "likes": 0,
    "comentarios": 0
   },
@@ -3531,7 +3551,7 @@
    "fecha": "2026-12-27T00:14:59Z",
    "duracion": "PT32S",
    "estado": "public",
-   "vistas": 51,
+   "vistas": 53,
    "likes": 0,
    "comentarios": 0
   },
@@ -3561,7 +3581,7 @@
    "fecha": "2026-12-26T12:24:58Z",
    "duracion": "PT47S",
    "estado": "public",
-   "vistas": 5,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0
   },
@@ -3581,7 +3601,7 @@
    "fecha": "2026-12-25T21:17:58Z",
    "duracion": "PT46S",
    "estado": "public",
-   "vistas": 330,
+   "vistas": 333,
    "likes": 8,
    "comentarios": 0
   },
@@ -4486,12 +4506,12 @@
    "comentarios": 0
   },
   {
-   "id": "AoVFb2kqUkk",
-   "titulo": "Meds you took years ago still change your gut 🦠 #shorts",
-   "fecha": "2026-11-30T12:25:40Z",
-   "duracion": "PT1M6S",
+   "id": "VAygFBm-HMA",
+   "titulo": "What happens to your body if you do 20 push-ups a day? (backed by science)",
+   "fecha": "2026-11-30T23:00:04Z",
+   "duracion": "PT3M56S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0
   },
@@ -4506,13 +4526,13 @@
    "comentarios": 0
   },
   {
-   "id": "VAygFBm-HMA",
-   "titulo": "What happens to your body if you do 20 push-ups a day? (backed by science)",
-   "fecha": "2026-11-30T23:00:04Z",
-   "duracion": "PT3M56S",
+   "id": "Gt-9zR_Q1eI",
+   "titulo": "Is Russia building a nuclear bomb for space? It already happened in 1962 ☢️🛰️ #shorts",
+   "fecha": "2026-11-30T00:13:25Z",
+   "duracion": "PT1M35S",
    "estado": "public",
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 56,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -4874,12 +4894,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 62,
-  "media_count": 186
+  "media_count": 188
  },
  "youtube_canal": {
   "viewCount": "23047",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "136"
+  "videoCount": "138"
  }
 }

@@ -1,6 +1,60 @@
 {
- "generado": "2026-12-28 12:23 UTC",
+ "generado": "2026-12-28 22:57 UTC",
  "facebook": [
+  {
+   "id": "1240442821833496",
+   "tipo": "video_reels",
+   "fecha": "2026-12-28T21:15:22+0000",
+   "duracion": 33.533,
+   "texto": "La primera cámara digital tardaba 23 segundos por foto 📷",
+   "link": "/reel/1240442821833496/",
+   "metricas": {
+    "post_video_avg_time_watched": 5322,
+    "post_video_view_time": 255497,
+    "blue_reels_play_count": 71,
+    "fb_reels_total_plays": 76,
+    "fb_reels_replay_count": 5,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "1490806485878823",
+   "tipo": "video_reels",
+   "fecha": "2026-12-28T15:13:27+0000",
+   "duracion": 34.833,
+   "texto": "El espejo dorado del Webb usa solo 50 gramos de oro ✨",
+   "link": "/reel/1490806485878823/",
+   "metricas": {
+    "post_video_avg_time_watched": 8370,
+    "post_video_view_time": 1657353,
+    "blue_reels_play_count": 198,
+    "fb_reels_total_plays": 228,
+    "fb_reels_replay_count": 30,
+    "post_video_followers": 0
+   },
+   "likes": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "2564083967416156",
+   "tipo": "video_reels",
+   "fecha": "2026-12-28T12:28:07+0000",
+   "duracion": 36.933,
+   "texto": "Una chocolatina derretida llevó al horno microondas 🍫",
+   "link": "/reel/2564083967416156/",
+   "metricas": {
+    "post_video_avg_time_watched": 4972,
+    "post_video_view_time": 1049264,
+    "blue_reels_play_count": 211,
+    "fb_reels_total_plays": 229,
+    "fb_reels_replay_count": 18,
+    "post_video_followers": 1
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1710262870722125",
    "tipo": "video_reels",
@@ -9,10 +63,10 @@
    "texto": "Sin la relatividad, tu GPS fallaría 10 km por día 🛰️",
    "link": "/reel/1710262870722125/",
    "metricas": {
-    "post_video_avg_time_watched": 4503,
-    "post_video_view_time": 1089786,
-    "blue_reels_play_count": 242,
-    "fb_reels_total_plays": 260,
+    "post_video_avg_time_watched": 4485,
+    "post_video_view_time": 1089920,
+    "blue_reels_play_count": 243,
+    "fb_reels_total_plays": 261,
     "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
@@ -27,11 +81,11 @@
    "texto": "De 2.300 transistores a 208 mil millones 🔬",
    "link": "/reel/1518584647045873/",
    "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
+    "post_video_avg_time_watched": 1822,
+    "post_video_view_time": 1822,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 2,
+    "fb_reels_replay_count": 1,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -45,11 +99,11 @@
    "texto": "El primer .com de la historia se registró en 1985 🌐",
    "link": "/reel/1911150953242713/",
    "metricas": {
-    "post_video_avg_time_watched": 4029,
-    "post_video_view_time": 810023,
-    "blue_reels_play_count": 201,
-    "fb_reels_total_plays": 219,
-    "fb_reels_replay_count": 18,
+    "post_video_avg_time_watched": 4172,
+    "post_video_view_time": 842747,
+    "blue_reels_play_count": 202,
+    "fb_reels_total_plays": 221,
+    "fb_reels_replay_count": 19,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -63,10 +117,10 @@
    "texto": "Cuando barajas, probablemente haces historia 🃏",
    "link": "/reel/1110268602026051/",
    "metricas": {
-    "post_video_avg_time_watched": 4306,
-    "post_video_view_time": 887176,
-    "blue_reels_play_count": 206,
-    "fb_reels_total_plays": 220,
+    "post_video_avg_time_watched": 4258,
+    "post_video_view_time": 890026,
+    "blue_reels_play_count": 209,
+    "fb_reels_total_plays": 223,
     "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
@@ -81,10 +135,10 @@
    "texto": "Las recompensas de tu tarjeta las pagan en parte quienes usan efectivo 💸",
    "link": "/reel/3380070818856413/",
    "metricas": {
-    "post_video_avg_time_watched": 5487,
-    "post_video_view_time": 1898779,
-    "blue_reels_play_count": 346,
-    "fb_reels_total_plays": 365,
+    "post_video_avg_time_watched": 5485,
+    "post_video_view_time": 1903305,
+    "blue_reels_play_count": 347,
+    "fb_reels_total_plays": 366,
     "fb_reels_replay_count": 19,
     "post_video_followers": 0
    },
@@ -117,10 +171,10 @@
    "texto": "Buffett: 61 años de paciencia ⏳ (4/4)",
    "link": "/reel/1957234241928125/",
    "metricas": {
-    "post_video_avg_time_watched": 4807,
-    "post_video_view_time": 937444,
-    "blue_reels_play_count": 195,
-    "fb_reels_total_plays": 213,
+    "post_video_avg_time_watched": 4763,
+    "post_video_view_time": 938424,
+    "blue_reels_play_count": 197,
+    "fb_reels_total_plays": 215,
     "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
@@ -207,10 +261,10 @@
    "texto": "Soros y Druckenmiller: dos formas de ganar 🇬🇧 (3/4)",
    "link": "/reel/2702852633487805/",
    "metricas": {
-    "post_video_avg_time_watched": 650,
-    "post_video_view_time": 2600,
-    "blue_reels_play_count": 4,
-    "fb_reels_total_plays": 4,
+    "post_video_avg_time_watched": 575,
+    "post_video_view_time": 2878,
+    "blue_reels_play_count": 5,
+    "fb_reels_total_plays": 5,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -711,10 +765,10 @@
    "texto": "¿10 minutos de cuerda = 30 de trotar? El mito, revisado 🪢",
    "link": "/reel/3442786452776201/",
    "metricas": {
-    "post_video_avg_time_watched": 6949,
-    "post_video_view_time": 1355056,
-    "blue_reels_play_count": 195,
-    "fb_reels_total_plays": 210,
+    "post_video_avg_time_watched": 6915,
+    "post_video_view_time": 1355406,
+    "blue_reels_play_count": 196,
+    "fb_reels_total_plays": 211,
     "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
@@ -837,10 +891,10 @@
    "texto": "Dos naves acaban de separarse en Mercurio, a 200 millones de km 🚀",
    "link": "/reel/969706539412137/",
    "metricas": {
-    "post_video_avg_time_watched": 942,
-    "post_video_view_time": 3771,
-    "blue_reels_play_count": 4,
-    "fb_reels_total_plays": 5,
+    "post_video_avg_time_watched": 814,
+    "post_video_view_time": 4070,
+    "blue_reels_play_count": 5,
+    "fb_reels_total_plays": 6,
     "fb_reels_replay_count": 1,
     "post_video_followers": 0
    },
@@ -855,10 +909,10 @@
    "texto": "Rutina de glúteos PARTE 4: los 3 que más los activan 🍑🔥",
    "link": "/reel/1324185600183881/",
    "metricas": {
-    "post_video_avg_time_watched": 5405,
-    "post_video_view_time": 1275607,
-    "blue_reels_play_count": 236,
-    "fb_reels_total_plays": 263,
+    "post_video_avg_time_watched": 5386,
+    "post_video_view_time": 1276502,
+    "blue_reels_play_count": 237,
+    "fb_reels_total_plays": 264,
     "fb_reels_replay_count": 27,
     "post_video_followers": 0
    },
@@ -1485,10 +1539,10 @@
    "texto": "El ejercicio que más bajó la depresión no fue correr 💃",
    "link": "/reel/2061417484818167/",
    "metricas": {
-    "post_video_avg_time_watched": 4087,
-    "post_video_view_time": 817526,
-    "blue_reels_play_count": 200,
-    "fb_reels_total_plays": 220,
+    "post_video_avg_time_watched": 4068,
+    "post_video_view_time": 817846,
+    "blue_reels_play_count": 201,
+    "fb_reels_total_plays": 221,
     "fb_reels_replay_count": 20,
     "post_video_followers": 1
    },
@@ -1611,10 +1665,10 @@
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
    "metricas": {
-    "post_video_avg_time_watched": 3638,
-    "post_video_view_time": 967799,
-    "blue_reels_play_count": 266,
-    "fb_reels_total_plays": 301,
+    "post_video_avg_time_watched": 3626,
+    "post_video_view_time": 968388,
+    "blue_reels_play_count": 267,
+    "fb_reels_total_plays": 302,
     "fb_reels_replay_count": 35,
     "post_video_followers": 0
    },
@@ -1746,63 +1800,77 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "2424643308399053",
-   "tipo": "video_reels",
-   "fecha": "2026-12-07T18:19:48+0000",
-   "duracion": 44.6,
-   "texto": "Roma vivió mil años más… y la lección 🏛️ (Cómo cayó Roma 6/6)",
-   "link": "/reel/2424643308399053/",
-   "metricas": {
-    "post_video_avg_time_watched": 5904,
-    "post_video_view_time": 1228101,
-    "blue_reels_play_count": 209,
-    "fb_reels_total_plays": 229,
-    "fb_reels_replay_count": 20,
-    "post_video_followers": 1
-   },
-   "likes": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "2410718219737591",
-   "tipo": "video_reels",
-   "fecha": "2026-12-07T15:28:50+0000",
-   "duracion": 29.066,
-   "texto": "5 minutos antes de salir: rutina express sin sudar mucho ⏰",
-   "link": "/reel/2410718219737591/",
-   "metricas": {
-    "post_video_avg_time_watched": 3946,
-    "post_video_view_time": 954934,
-    "blue_reels_play_count": 242,
-    "fb_reels_total_plays": 261,
-    "fb_reels_replay_count": 19,
-    "post_video_followers": 1
-   },
-   "likes": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "1570900054846317",
-   "tipo": "video_reels",
-   "fecha": "2026-12-07T12:31:17+0000",
-   "duracion": 29.966,
-   "texto": "Rutina de glúteos PARTE 3: a una pierna 🍑🔥",
-   "link": "/reel/1570900054846317/",
-   "metricas": {
-    "post_video_avg_time_watched": 5021,
-    "post_video_view_time": 1195219,
-    "blue_reels_play_count": 238,
-    "fb_reels_total_plays": 270,
-    "fb_reels_replay_count": 32,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18664497142063803",
+   "fecha": "2026-12-28T21:16:15+0000",
+   "tipo": "REELS",
+   "texto": "La primera cámara digital tardaba 23 segundos por foto 📷\n\nSteven Sasson construyó la primera cámara digital en Kodak en 1975: 100 × 100 píxe",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhgcjQ8SDOW/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18663166015046030",
+   "fecha": "2026-12-28T15:14:18+0000",
+   "tipo": "REELS",
+   "texto": "El espejo dorado del Webb usa solo 50 gramos de oro ✨\n\nEl espejo de 6,6 metros del telescopio espacial James Webb tiene 18 segmentos cubiert",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhfzIVUhHn9/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18108452294036824",
+   "fecha": "2026-12-28T12:29:02+0000",
+   "tipo": "REELS",
+   "texto": "Una chocolatina derretida llevó al horno microondas 🍫\n\nEn 1946, el ingeniero Percy Spencer notó que una chocolatina en su bolsillo se derrit",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhfgNsmsYGn/",
+   "metricas": {
+    "views": 1,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7256
+   }
+  },
+  {
+   "id": "18085305212399346",
+   "fecha": "2026-12-28T12:26:51+0000",
+   "tipo": "REELS",
+   "texto": "Plan de la semana: Bitcoin y Nvidia (28 dic) 📈\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no es",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/Dhff7Z8M0ZG/",
+   "metricas": {
+    "views": 21,
+    "reach": 18,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5962
+   }
+  },
   {
    "id": "17982780438173365",
    "fecha": "2026-12-28T00:12:05+0000",
@@ -1829,12 +1897,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhd3v5qR9-r/",
    "metricas": {
-    "views": 64,
-    "reach": 54,
+    "views": 68,
+    "reach": 58,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 10160
+    "ig_reels_avg_watch_time": 10167
    }
   },
   {
@@ -2526,12 +2594,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhIUui3tCEQ/",
    "metricas": {
-    "views": 147,
+    "views": 148,
     "reach": 138,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6046
+    "ig_reels_avg_watch_time": 6010
    }
   },
   {
@@ -3434,84 +3502,36 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 4142
    }
-  },
-  {
-   "id": "18101622392408239",
-   "fecha": "2026-12-09T18:21:30+0000",
-   "tipo": "REELS",
-   "texto": "Más plata, más precios 💸 (Cómo quebró España 2/6)\n\nCómo quebró España, capítulo 2 de 6: Más plata, más precios. Un capítulo cada día a la 1:",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgvNcZ3O4e1/",
-   "metricas": {
-    "views": 11,
-    "reach": 10,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7977
-   }
-  },
-  {
-   "id": "17978555772176652",
-   "fecha": "2026-12-09T15:14:48+0000",
-   "tipo": "REELS",
-   "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪\n\nPasar horas sentado apaga glúteos y sobrecarga la zona lumbar. Revisiones clíni",
-   "likes": 40,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dgu4FIzOl-g/",
-   "metricas": {
-    "views": 1252,
-    "reach": 1142,
-    "saved": 20,
-    "shares": 17,
-    "total_interactions": 77,
-    "ig_reels_avg_watch_time": 5230
-   }
-  },
-  {
-   "id": "17903314215397378",
-   "fecha": "2026-12-09T12:30:30+0000",
-   "tipo": "REELS",
-   "texto": "¿Qué pasa si haces 1 minuto de plancha al día? ⏱️\n\nRevisiones sistemáticas (Smrcina et al., 2022) muestran que los ejercicios de estabilidad",
-   "likes": 3,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgulR06S4su/",
-   "metricas": {
-    "views": 115,
-    "reach": 100,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6276
-   }
-  },
-  {
-   "id": "18118893773035648",
-   "fecha": "2026-12-09T12:28:10+0000",
-   "tipo": "REELS",
-   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + MACD 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, n",
-   "likes": 6,
-   "comentarios": 2,
-   "link": "https://www.instagram.com/reel/Dguk-chPxu2/",
-   "metricas": {
-    "views": 342,
-    "reach": 302,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 9,
-    "ig_reels_avg_watch_time": 17112
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "_-SaIv8y5UM",
+   "titulo": "Any Rubik's Cube can be solved in 20 moves 🧩",
+   "fecha": "2026-12-28T21:17:18Z",
+   "duracion": "PT33S",
+   "estado": "public",
+   "vistas": 4,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "JCP6WZeaLYQ",
+   "titulo": "The Pentagon's UFO files: what they REALLY say #shorts",
+   "fecha": "2026-12-28T18:19:40Z",
+   "duracion": "PT51S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "O3u9mpj9wdU",
    "titulo": "On Venus, a day is longer than a year 🪐",
    "fecha": "2026-12-28T12:24:35Z",
    "duracion": "PT32S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -3531,7 +3551,7 @@
    "fecha": "2026-12-27T21:17:55Z",
    "duracion": "PT43S",
    "estado": "public",
-   "vistas": 5,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,7 +3561,7 @@
    "fecha": "2026-12-27T18:19:19Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 16,
+   "vistas": 18,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3571,7 @@
    "fecha": "2026-12-27T12:24:25Z",
    "duracion": "PT40S",
    "estado": "public",
-   "vistas": 14,
+   "vistas": 16,
    "likes": 0,
    "comentarios": 0
   },
@@ -3771,7 +3791,7 @@
    "fecha": "2026-12-21T21:17:25Z",
    "duracion": "PT28S",
    "estado": "public",
-   "vistas": 145,
+   "vistas": 144,
    "likes": 0,
    "comentarios": 0
   },
@@ -4091,8 +4111,8 @@
    "fecha": "2026-12-13T21:17:40Z",
    "duracion": "PT23S",
    "estado": "public",
-   "vistas": 1060,
-   "likes": 24,
+   "vistas": 1063,
+   "likes": 23,
    "comentarios": 0
   },
   {
@@ -4506,12 +4526,12 @@
    "comentarios": 0
   },
   {
-   "id": "VAygFBm-HMA",
-   "titulo": "What happens to your body if you do 20 push-ups a day? (backed by science)",
-   "fecha": "2026-11-30T23:00:04Z",
-   "duracion": "PT3M56S",
+   "id": "1pZEGBq7T3M",
+   "titulo": "Inside Google (3/3): is it winning AI? Is the stock cheap? 🏆 #shorts",
+   "fecha": "2026-11-30T18:19:58Z",
+   "duracion": "PT1M19S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 32,
    "likes": 0,
    "comentarios": 0
   },
@@ -4691,7 +4711,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1031,
+   "vistas": 1033,
    "likes": 17,
    "comentarios": 0
   },
@@ -4751,7 +4771,7 @@
    "fecha": "2026-11-26T00:56:02Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1156,
+   "vistas": 1157,
    "likes": 13,
    "comentarios": 3
   },
@@ -4771,7 +4791,7 @@
    "fecha": "2026-11-25T13:45:35Z",
    "duracion": "PT43S",
    "estado": "public",
-   "vistas": 1279,
+   "vistas": 1280,
    "likes": 19,
    "comentarios": 0
   },
@@ -4898,18 +4918,18 @@
  ],
  "errores": [],
  "facebook_pagina": {
-  "followers_count": 56,
-  "fan_count": 56
+  "followers_count": 57,
+  "fan_count": 57
  },
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 62,
-  "media_count": 188
+  "media_count": 192
  },
  "youtube_canal": {
-  "viewCount": "23127",
+  "viewCount": "23151",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "139"
+  "videoCount": "141"
  }
 }

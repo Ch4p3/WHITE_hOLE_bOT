@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-28 22:57 UTC",
+ "generado": "2026-12-29 07:39 UTC",
  "facebook": [
+  {
+   "id": "1815823416800565",
+   "tipo": "video_reels",
+   "fecha": "2026-12-29T00:10:50+0000",
+   "duracion": 31.7,
+   "texto": "Internet cruza los océanos por cables, no por satélites 🌊",
+   "link": "/reel/1815823416800565/",
+   "metricas": {
+    "post_video_avg_time_watched": 4802,
+    "post_video_view_time": 1142890,
+    "blue_reels_play_count": 238,
+    "fb_reels_total_plays": 260,
+    "fb_reels_replay_count": 22,
+    "post_video_followers": 0
+   },
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "1240442821833496",
    "tipo": "video_reels",
@@ -9,11 +27,11 @@
    "texto": "La primera cámara digital tardaba 23 segundos por foto 📷",
    "link": "/reel/1240442821833496/",
    "metricas": {
-    "post_video_avg_time_watched": 5322,
-    "post_video_view_time": 255497,
-    "blue_reels_play_count": 71,
-    "fb_reels_total_plays": 76,
-    "fb_reels_replay_count": 5,
+    "post_video_avg_time_watched": 6029,
+    "post_video_view_time": 1230032,
+    "blue_reels_play_count": 204,
+    "fb_reels_total_plays": 219,
+    "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -27,10 +45,10 @@
    "texto": "El espejo dorado del Webb usa solo 50 gramos de oro ✨",
    "link": "/reel/1490806485878823/",
    "metricas": {
-    "post_video_avg_time_watched": 8370,
-    "post_video_view_time": 1657353,
-    "blue_reels_play_count": 198,
-    "fb_reels_total_plays": 228,
+    "post_video_avg_time_watched": 8361,
+    "post_video_view_time": 1663912,
+    "blue_reels_play_count": 199,
+    "fb_reels_total_plays": 229,
     "fb_reels_replay_count": 30,
     "post_video_followers": 0
    },
@@ -171,10 +189,10 @@
    "texto": "Buffett: 61 años de paciencia ⏳ (4/4)",
    "link": "/reel/1957234241928125/",
    "metricas": {
-    "post_video_avg_time_watched": 4763,
-    "post_video_view_time": 938424,
-    "blue_reels_play_count": 197,
-    "fb_reels_total_plays": 215,
+    "post_video_avg_time_watched": 4747,
+    "post_video_view_time": 939989,
+    "blue_reels_play_count": 198,
+    "fb_reels_total_plays": 216,
     "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
@@ -261,10 +279,10 @@
    "texto": "Soros y Druckenmiller: dos formas de ganar 🇬🇧 (3/4)",
    "link": "/reel/2702852633487805/",
    "metricas": {
-    "post_video_avg_time_watched": 575,
-    "post_video_view_time": 2878,
-    "blue_reels_play_count": 5,
-    "fb_reels_total_plays": 5,
+    "post_video_avg_time_watched": 1164,
+    "post_video_view_time": 6989,
+    "blue_reels_play_count": 6,
+    "fb_reels_total_plays": 6,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -333,10 +351,10 @@
    "texto": "En Venus, un día dura más que un año 🪐",
    "link": "/reel/4481382192127597/",
    "metricas": {
-    "post_video_avg_time_watched": 7385,
-    "post_video_view_time": 2769452,
-    "blue_reels_play_count": 375,
-    "fb_reels_total_plays": 436,
+    "post_video_avg_time_watched": 7366,
+    "post_video_view_time": 2769943,
+    "blue_reels_play_count": 376,
+    "fb_reels_total_plays": 437,
     "fb_reels_replay_count": 61,
     "post_video_followers": 0
    },
@@ -370,9 +388,9 @@
    "link": "/reel/2135020587154374/",
    "metricas": {
     "post_video_avg_time_watched": 3452,
-    "post_video_view_time": 876849,
-    "blue_reels_play_count": 254,
-    "fb_reels_total_plays": 276,
+    "post_video_view_time": 880471,
+    "blue_reels_play_count": 255,
+    "fb_reels_total_plays": 277,
     "fb_reels_replay_count": 22,
     "post_video_followers": 0
    },
@@ -729,10 +747,10 @@
    "texto": "Tres sentadillas cada uno. ¿Cuántos segundos los separan?",
    "link": "/reel/1381628470636032/",
    "metricas": {
-    "post_video_avg_time_watched": 5459,
-    "post_video_view_time": 1195677,
-    "blue_reels_play_count": 219,
-    "fb_reels_total_plays": 257,
+    "post_video_avg_time_watched": 5438,
+    "post_video_view_time": 1196399,
+    "blue_reels_play_count": 220,
+    "fb_reels_total_plays": 258,
     "fb_reels_replay_count": 38,
     "post_video_followers": 0
    },
@@ -855,10 +873,10 @@
    "texto": "¿Descansar 1 o 3 minutos entre series? Ganó el más lento ⏱️",
    "link": "/reel/1209705575289463/",
    "metricas": {
-    "post_video_avg_time_watched": 6619,
-    "post_video_view_time": 1542333,
-    "blue_reels_play_count": 233,
-    "fb_reels_total_plays": 261,
+    "post_video_avg_time_watched": 6594,
+    "post_video_view_time": 1543039,
+    "blue_reels_play_count": 234,
+    "fb_reels_total_plays": 262,
     "fb_reels_replay_count": 28,
     "post_video_followers": 0
    },
@@ -1782,27 +1800,26 @@
    },
    "likes": 0,
    "comentarios": 0
-  },
-  {
-   "id": "1042895831420842",
-   "tipo": "video_reels",
-   "fecha": "2026-12-08T00:11:26+0000",
-   "duracion": 54.733,
-   "texto": "¿Bajar el voltaje sí ahorra energía? La respuesta con números ⚡ (parte 2)",
-   "link": "/reel/1042895831420842/",
-   "metricas": {
-    "post_video_avg_time_watched": 4566,
-    "post_video_view_time": 913239,
-    "blue_reels_play_count": 200,
-    "fb_reels_total_plays": 208,
-    "fb_reels_replay_count": 8,
-    "post_video_followers": 0
-   },
-   "likes": 1,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18665219752014932",
+   "fecha": "2026-12-29T00:11:45+0000",
+   "tipo": "REELS",
+   "texto": "Internet cruza los océanos por cables, no por satélites 🌊\n\nLos cables submarinos llevan más del 99 % de los datos entre continentes. TeleGeo",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhgwogeBFus/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
   {
    "id": "18664497142063803",
    "fecha": "2026-12-28T21:16:15+0000",
@@ -1863,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhff7Z8M0ZG/",
    "metricas": {
-    "views": 21,
-    "reach": 18,
+    "views": 27,
+    "reach": 24,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5962
+    "ig_reels_avg_watch_time": 4745
    }
   },
   {
@@ -3485,33 +3502,26 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 17039
    }
-  },
-  {
-   "id": "17970823815240074",
-   "fecha": "2026-12-09T21:17:10+0000",
-   "tipo": "REELS",
-   "texto": "El país donde los precios se duplicaban cada 15 horas 💸\n\nHungría, julio de 1946: la inflación mensual llegó a 41.900.000.000.000.000% (récor",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgvhiUcBy_9/",
-   "metricas": {
-    "views": 7,
-    "reach": 8,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4142
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "dKgEZWpCjgQ",
+   "titulo": "About 1 in 10 PINs is 1234 🔢",
+   "fecha": "2026-12-29T00:10:51Z",
+   "duracion": "PT36S",
+   "estado": "public",
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "_-SaIv8y5UM",
    "titulo": "Any Rubik's Cube can be solved in 20 moves 🧩",
    "fecha": "2026-12-28T21:17:18Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 13,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,7 +3531,7 @@
    "fecha": "2026-12-28T18:19:40Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3561,7 @@
    "fecha": "2026-12-27T21:17:55Z",
    "duracion": "PT43S",
    "estado": "public",
-   "vistas": 7,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0
   },
@@ -3561,7 +3571,7 @@
    "fecha": "2026-12-27T18:19:19Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 18,
+   "vistas": 21,
    "likes": 0,
    "comentarios": 0
   },
@@ -3681,7 +3691,7 @@
    "fecha": "2026-12-24T18:19:33Z",
    "duracion": "PT44S",
    "estado": "public",
-   "vistas": 25,
+   "vistas": 26,
    "likes": 0,
    "comentarios": 0
   },
@@ -3841,7 +3851,7 @@
    "fecha": "2026-12-20T18:19:01Z",
    "duracion": "PT42S",
    "estado": "public",
-   "vistas": 14,
+   "vistas": 15,
    "likes": 0,
    "comentarios": 0
   },
@@ -4091,7 +4101,7 @@
    "fecha": "2026-12-14T12:24:40Z",
    "duracion": "PT24S",
    "estado": "public",
-   "vistas": 582,
+   "vistas": 584,
    "likes": 7,
    "comentarios": 0
   },
@@ -4111,7 +4121,7 @@
    "fecha": "2026-12-13T21:17:40Z",
    "duracion": "PT23S",
    "estado": "public",
-   "vistas": 1063,
+   "vistas": 1065,
    "likes": 23,
    "comentarios": 0
   },
@@ -4621,7 +4631,7 @@
    "fecha": "2026-11-29T00:12:15Z",
    "duracion": "PT1M24S",
    "estado": "public",
-   "vistas": 64,
+   "vistas": 65,
    "likes": 0,
    "comentarios": 0
   },
@@ -4924,12 +4934,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 62,
-  "media_count": 192
+  "media_count": 193
  },
  "youtube_canal": {
-  "viewCount": "23151",
+  "viewCount": "23175",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "141"
+  "videoCount": "142"
  }
 }

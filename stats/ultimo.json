@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29 17:31 UTC",
+ "generado": "2026-12-29 23:55 UTC",
  "facebook": [
   {
    "id": "2017961175886612",
@@ -9,11 +9,11 @@
    "texto": "Los emoji originales medían solo 12×12 píxeles 😀",
    "link": "/reel/2017961175886612/",
    "metricas": {
-    "post_video_avg_time_watched": 4451,
-    "post_video_view_time": 516353,
-    "blue_reels_play_count": 118,
-    "fb_reels_total_plays": 121,
-    "fb_reels_replay_count": 3,
+    "post_video_avg_time_watched": 4543,
+    "post_video_view_time": 967804,
+    "blue_reels_play_count": 213,
+    "fb_reels_total_plays": 220,
+    "fb_reels_replay_count": 7,
     "post_video_followers": 0
    },
    "likes": 0,
@@ -27,10 +27,10 @@
    "texto": "Internet cruza los océanos por cables, no por satélites 🌊",
    "link": "/reel/1815823416800565/",
    "metricas": {
-    "post_video_avg_time_watched": 4802,
-    "post_video_view_time": 1142890,
-    "blue_reels_play_count": 238,
-    "fb_reels_total_plays": 260,
+    "post_video_avg_time_watched": 4796,
+    "post_video_view_time": 1151222,
+    "blue_reels_play_count": 240,
+    "fb_reels_total_plays": 262,
     "fb_reels_replay_count": 22,
     "post_video_followers": 0
    },
@@ -81,10 +81,10 @@
    "texto": "Una chocolatina derretida llevó al horno microondas 🍫",
    "link": "/reel/2564083967416156/",
    "metricas": {
-    "post_video_avg_time_watched": 4972,
-    "post_video_view_time": 1049264,
-    "blue_reels_play_count": 211,
-    "fb_reels_total_plays": 229,
+    "post_video_avg_time_watched": 4956,
+    "post_video_view_time": 1050861,
+    "blue_reels_play_count": 212,
+    "fb_reels_total_plays": 230,
     "fb_reels_replay_count": 18,
     "post_video_followers": 1
    },
@@ -1701,10 +1701,10 @@
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
    "metricas": {
-    "post_video_avg_time_watched": 3626,
-    "post_video_view_time": 968388,
-    "blue_reels_play_count": 267,
-    "fb_reels_total_plays": 302,
+    "post_video_avg_time_watched": 3620,
+    "post_video_view_time": 970198,
+    "blue_reels_play_count": 268,
+    "fb_reels_total_plays": 303,
     "fb_reels_replay_count": 35,
     "post_video_followers": 0
    },
@@ -1829,12 +1829,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhiEtQ1hkOA/",
    "metricas": {
-    "views": 6,
-    "reach": 6,
+    "views": 12,
+    "reach": 12,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 13168
+    "ig_reels_avg_watch_time": 11830
    }
   },
   {
@@ -1846,12 +1846,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgwogeBFus/",
    "metricas": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 894
+    "ig_reels_avg_watch_time": 676
    }
   },
   {
@@ -3506,6 +3506,26 @@
  ],
  "youtube": [
   {
+   "id": "tbtk17QOm5k",
+   "titulo": "The first website ever went live in 1990 🌐",
+   "fecha": "2026-12-29T21:15:23Z",
+   "duracion": "PT36S",
+   "estado": "public",
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "c9_SrAPFddg",
+   "titulo": "The Pentagon's UFO files: what they REALLY say #shorts",
+   "fecha": "2026-12-29T18:19:35Z",
+   "duracion": "PT51S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "lE0qq90HKRg",
    "titulo": "Saturn could float in water 🪐",
    "fecha": "2026-12-29T12:24:41Z",
@@ -3531,7 +3551,7 @@
    "fecha": "2026-12-28T21:17:18Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 45,
+   "vistas": 61,
    "likes": 2,
    "comentarios": 0
   },
@@ -3541,7 +3561,7 @@
    "fecha": "2026-12-28T18:19:40Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 3,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0
   },
@@ -3651,7 +3671,7 @@
    "fecha": "2026-12-25T21:17:58Z",
    "duracion": "PT46S",
    "estado": "public",
-   "vistas": 334,
+   "vistas": 333,
    "likes": 8,
    "comentarios": 0
   },
@@ -3661,7 +3681,7 @@
    "fecha": "2026-12-25T18:19:02Z",
    "duracion": "PT44S",
    "estado": "public",
-   "vistas": 14,
+   "vistas": 15,
    "likes": 0,
    "comentarios": 0
   },
@@ -4861,7 +4881,7 @@
    "fecha": "2026-11-24T20:52:02Z",
    "duracion": "PT8M8S",
    "estado": "public",
-   "vistas": 14,
+   "vistas": 15,
    "likes": 1,
    "comentarios": 1
   },
@@ -4950,6 +4970,6 @@
   "viewCount": "23202",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "143"
+  "videoCount": "145"
  }
 }

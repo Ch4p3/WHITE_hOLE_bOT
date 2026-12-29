@@ -1,6 +1,24 @@
 {
- "generado": "2026-12-29 07:39 UTC",
+ "generado": "2026-12-29 17:31 UTC",
  "facebook": [
+  {
+   "id": "2017961175886612",
+   "tipo": "video_reels",
+   "fecha": "2026-12-29T12:27:54+0000",
+   "duracion": 32.133,
+   "texto": "Los emoji originales medían solo 12×12 píxeles 😀",
+   "link": "/reel/2017961175886612/",
+   "metricas": {
+    "post_video_avg_time_watched": 4451,
+    "post_video_view_time": 516353,
+    "blue_reels_play_count": 118,
+    "fb_reels_total_plays": 121,
+    "fb_reels_replay_count": 3,
+    "post_video_followers": 0
+   },
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1815823416800565",
    "tipo": "video_reels",
@@ -27,10 +45,10 @@
    "texto": "La primera cámara digital tardaba 23 segundos por foto 📷",
    "link": "/reel/1240442821833496/",
    "metricas": {
-    "post_video_avg_time_watched": 6029,
-    "post_video_view_time": 1230032,
-    "blue_reels_play_count": 204,
-    "fb_reels_total_plays": 219,
+    "post_video_avg_time_watched": 6162,
+    "post_video_view_time": 1263235,
+    "blue_reels_play_count": 205,
+    "fb_reels_total_plays": 220,
     "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
@@ -81,10 +99,10 @@
    "texto": "Sin la relatividad, tu GPS fallaría 10 km por día 🛰️",
    "link": "/reel/1710262870722125/",
    "metricas": {
-    "post_video_avg_time_watched": 4485,
-    "post_video_view_time": 1089920,
-    "blue_reels_play_count": 243,
-    "fb_reels_total_plays": 261,
+    "post_video_avg_time_watched": 4467,
+    "post_video_view_time": 1094453,
+    "blue_reels_play_count": 245,
+    "fb_reels_total_plays": 263,
     "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
@@ -243,10 +261,10 @@
    "texto": "¿2027, el año de la gran oferta? (6/6) ⚠️",
    "link": "/reel/1457727746389765/",
    "metricas": {
-    "post_video_avg_time_watched": 9572,
-    "post_video_view_time": 4202353,
-    "blue_reels_play_count": 439,
-    "fb_reels_total_plays": 477,
+    "post_video_avg_time_watched": 9551,
+    "post_video_view_time": 4202484,
+    "blue_reels_play_count": 440,
+    "fb_reels_total_plays": 478,
     "fb_reels_replay_count": 38,
     "post_video_followers": 0
    },
@@ -531,10 +549,10 @@
    "texto": "La encriptación de tu banco tiene fecha de vencimiento ⏳",
    "link": "/reel/2006465913647945/",
    "metricas": {
-    "post_video_avg_time_watched": 30944,
-    "post_video_view_time": 4394097,
-    "blue_reels_play_count": 142,
-    "fb_reels_total_plays": 162,
+    "post_video_avg_time_watched": 30738,
+    "post_video_view_time": 4395674,
+    "blue_reels_play_count": 143,
+    "fb_reels_total_plays": 163,
     "fb_reels_replay_count": 20,
     "post_video_followers": 0
    },
@@ -1782,27 +1800,43 @@
    },
    "likes": 1,
    "comentarios": 0
-  },
-  {
-   "id": "1122547257446089",
-   "tipo": "video_reels",
-   "fecha": "2026-12-08T12:29:36+0000",
-   "duracion": 30.033,
-   "texto": "¿Qué pasa si caminas 10 minutos después de comer? 🚶",
-   "link": "/reel/1122547257446089/",
-   "metricas": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
-   "likes": 0,
-   "comentarios": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18095131601701001",
+   "fecha": "2026-12-29T12:28:57+0000",
+   "tipo": "REELS",
+   "texto": "Los emoji originales medían solo 12×12 píxeles 😀\n\nEn 1999, NTT DOCOMO lanzó el set de 176 emoji de Shigetaka Kurita, cada uno diseñado en un",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhiE_-gp3e_/",
+   "metricas": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "id": "18135683776890784",
+   "fecha": "2026-12-29T12:26:52+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + RSI 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, no",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhiEtQ1hkOA/",
+   "metricas": {
+    "views": 6,
+    "reach": 6,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 13168
+   }
+  },
   {
    "id": "18665219752014932",
    "fecha": "2026-12-29T00:11:45+0000",
@@ -1812,12 +1846,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgwogeBFus/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 894
    }
   },
   {
@@ -1829,12 +1863,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhgcjQ8SDOW/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 653
    }
   },
   {
@@ -1846,12 +1880,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhfzIVUhHn9/",
    "metricas": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1094
    }
   },
   {
@@ -1880,12 +1914,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dhff7Z8M0ZG/",
    "metricas": {
-    "views": 27,
-    "reach": 24,
+    "views": 28,
+    "reach": 25,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4745
+    "ig_reels_avg_watch_time": 4750
    }
   },
   {
@@ -3468,50 +3502,26 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 5535
    }
-  },
-  {
-   "id": "18348493228257204",
-   "fecha": "2026-12-10T12:27:44+0000",
-   "tipo": "REELS",
-   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + medias móviles 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido ed",
-   "likes": 2,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgxJuJJvxGp/",
-   "metricas": {
-    "views": 151,
-    "reach": 129,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 17907
-   }
-  },
-  {
-   "id": "18103518875389136",
-   "fecha": "2026-12-10T00:14:17+0000",
-   "tipo": "REELS",
-   "texto": "¿Ya tocó piso Bitcoin en US$40.800? Por qué NO rebota en V 📉\n\nTras 9 semanas rojas seguidas desde US$86.480 hasta un mínimo de US$40.864 el ",
-   "likes": 1,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dgv1xHQBHo1/",
-   "metricas": {
-    "views": 133,
-    "reach": 114,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 17039
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "lE0qq90HKRg",
+   "titulo": "Saturn could float in water 🪐",
+   "fecha": "2026-12-29T12:24:41Z",
+   "duracion": "PT33S",
+   "estado": "public",
+   "vistas": 4,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "dKgEZWpCjgQ",
    "titulo": "About 1 in 10 PINs is 1234 🔢",
    "fecha": "2026-12-29T00:10:51Z",
    "duracion": "PT36S",
    "estado": "public",
-   "vistas": 1,
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,8 +3531,8 @@
    "fecha": "2026-12-28T21:17:18Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 13,
-   "likes": 0,
+   "vistas": 45,
+   "likes": 2,
    "comentarios": 0
   },
   {
@@ -3531,7 +3541,7 @@
    "fecha": "2026-12-28T18:19:40Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 1,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -4721,7 +4731,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1033,
+   "vistas": 1035,
    "likes": 17,
    "comentarios": 0
   },
@@ -4781,7 +4791,7 @@
    "fecha": "2026-11-26T00:56:02Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1157,
+   "vistas": 1158,
    "likes": 13,
    "comentarios": 3
   },
@@ -4934,12 +4944,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 62,
-  "media_count": 193
+  "media_count": 195
  },
  "youtube_canal": {
-  "viewCount": "23175",
+  "viewCount": "23202",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "142"
+  "videoCount": "143"
  }
 }

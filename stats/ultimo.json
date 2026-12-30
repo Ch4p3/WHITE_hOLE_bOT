@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30 07:13 UTC",
+ "generado": "2026-12-30 17:16 UTC",
  "facebook": [
   {
    "id": "2017961175886612",
@@ -153,10 +153,10 @@
    "texto": "Cuando barajas, probablemente haces historia 🃏",
    "link": "/reel/1110268602026051/",
    "metricas": {
-    "post_video_avg_time_watched": 4258,
-    "post_video_view_time": 890026,
-    "blue_reels_play_count": 209,
-    "fb_reels_total_plays": 223,
+    "post_video_avg_time_watched": 4296,
+    "post_video_view_time": 902212,
+    "blue_reels_play_count": 210,
+    "fb_reels_total_plays": 224,
     "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
@@ -855,10 +855,10 @@
    "texto": "3 ejercicios para una espalda fuerte (y lo que NO hacen) 🧍",
    "link": "/reel/1218857060469988/",
    "metricas": {
-    "post_video_avg_time_watched": 3825,
-    "post_video_view_time": 818698,
-    "blue_reels_play_count": 214,
-    "fb_reels_total_plays": 229,
+    "post_video_avg_time_watched": 3794,
+    "post_video_view_time": 819559,
+    "blue_reels_play_count": 216,
+    "fb_reels_total_plays": 231,
     "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
@@ -1803,6 +1803,23 @@
   }
  ],
  "instagram": [
+  {
+   "id": "18021915863750564",
+   "fecha": "2026-12-30T12:26:24+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + MACD 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido educativo, n",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhkpctmKv8V/",
+   "metricas": {
+    "views": 2,
+    "reach": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6230
+   }
+  },
   {
    "id": "18095131601701001",
    "fecha": "2026-12-29T12:28:57+0000",
@@ -3485,26 +3502,19 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 6555
    }
-  },
-  {
-   "id": "18106821386345901",
-   "fecha": "2026-12-10T12:30:11+0000",
-   "tipo": "REELS",
-   "texto": "Tu apretón de mano dice cuánto podrías vivir ✊\n\nEstudio PURE (Leong et al., The Lancet, 2015): 139.691 adultos de 35 a 70 años en 17 países,",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgxKCSqRolA/",
-   "metricas": {
-    "views": 47,
-    "reach": 41,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5535
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "bQmbDgC-kZI",
+   "titulo": "Your watch counts to 32,768 every second ⌚",
+   "fecha": "2026-12-30T12:24:21Z",
+   "duracion": "PT34S",
+   "estado": "public",
+   "vistas": 4,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "3Wk7q2qpzOc",
    "titulo": "Why nobody drives a Mars rover with a joystick 🔴",
@@ -3541,8 +3551,8 @@
    "fecha": "2026-12-29T12:24:41Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 6,
-   "likes": 0,
+   "vistas": 8,
+   "likes": 1,
    "comentarios": 0
   },
   {
@@ -3561,8 +3571,8 @@
    "fecha": "2026-12-28T21:17:18Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 81,
-   "likes": 2,
+   "vistas": 105,
+   "likes": 3,
    "comentarios": 0
   },
   {
@@ -4711,7 +4721,7 @@
    "fecha": "2026-11-28T00:12:59Z",
    "duracion": "PT50S",
    "estado": "public",
-   "vistas": 1053,
+   "vistas": 1054,
    "likes": 17,
    "comentarios": 1
   },
@@ -4761,7 +4771,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1035,
+   "vistas": 1041,
    "likes": 17,
    "comentarios": 0
   },
@@ -4821,7 +4831,7 @@
    "fecha": "2026-11-26T00:56:02Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1158,
+   "vistas": 1161,
    "likes": 13,
    "comentarios": 3
   },
@@ -4841,7 +4851,7 @@
    "fecha": "2026-11-25T13:45:35Z",
    "duracion": "PT43S",
    "estado": "public",
-   "vistas": 1280,
+   "vistas": 1282,
    "likes": 19,
    "comentarios": 0
   },
@@ -4974,12 +4984,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 62,
-  "media_count": 195
+  "media_count": 196
  },
  "youtube_canal": {
-  "viewCount": "23258",
+  "viewCount": "23306",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "146"
+  "videoCount": "147"
  }
 }

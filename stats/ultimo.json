@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31 07:17 UTC",
+ "generado": "2026-12-31 17:30 UTC",
  "facebook": [
   {
    "id": "2017961175886612",
@@ -297,10 +297,10 @@
    "texto": "Soros y Druckenmiller: dos formas de ganar 🇬🇧 (3/4)",
    "link": "/reel/2702852633487805/",
    "metricas": {
-    "post_video_avg_time_watched": 1164,
-    "post_video_view_time": 6989,
-    "blue_reels_play_count": 6,
-    "fb_reels_total_plays": 6,
+    "post_video_avg_time_watched": 1104,
+    "post_video_view_time": 7730,
+    "blue_reels_play_count": 7,
+    "fb_reels_total_plays": 7,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -423,10 +423,10 @@
    "texto": "La NASA solo necesita 15 decimales de pi 🥧",
    "link": "/reel/1181526197818293/",
    "metricas": {
-    "post_video_avg_time_watched": 7890,
-    "post_video_view_time": 2998206,
-    "blue_reels_play_count": 380,
-    "fb_reels_total_plays": 420,
+    "post_video_avg_time_watched": 7869,
+    "post_video_view_time": 2998392,
+    "blue_reels_play_count": 381,
+    "fb_reels_total_plays": 421,
     "fb_reels_replay_count": 40,
     "post_video_followers": 0
    },
@@ -441,10 +441,10 @@
    "texto": "¿Quién sobrevivió a la burbuja .com? (4/6) 🏚️",
    "link": "/reel/1824148826383414/",
    "metricas": {
-    "post_video_avg_time_watched": 3198,
-    "post_video_view_time": 857257,
-    "blue_reels_play_count": 268,
-    "fb_reels_total_plays": 284,
+    "post_video_avg_time_watched": 3187,
+    "post_video_view_time": 857544,
+    "blue_reels_play_count": 269,
+    "fb_reels_total_plays": 285,
     "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
@@ -477,10 +477,10 @@
    "texto": "Los astronautas ven 16 amaneceres cada día 🌅",
    "link": "/reel/1164643013037347/",
    "metricas": {
-    "post_video_avg_time_watched": 8016,
-    "post_video_view_time": 1683440,
-    "blue_reels_play_count": 210,
-    "fb_reels_total_plays": 238,
+    "post_video_avg_time_watched": 7979,
+    "post_video_view_time": 1683633,
+    "blue_reels_play_count": 211,
+    "fb_reels_total_plays": 239,
     "fb_reels_replay_count": 28,
     "post_video_followers": 0
    },
@@ -639,10 +639,10 @@
    "texto": "Una IA ayudó a resolver un reto de códigos de hace 35 años 🔐",
    "link": "/reel/1218094047456066/",
    "metricas": {
-    "post_video_avg_time_watched": 5847,
-    "post_video_view_time": 1210345,
-    "blue_reels_play_count": 207,
-    "fb_reels_total_plays": 223,
+    "post_video_avg_time_watched": 5840,
+    "post_video_view_time": 1214751,
+    "blue_reels_play_count": 208,
+    "fb_reels_total_plays": 224,
     "fb_reels_replay_count": 16,
     "post_video_followers": 0
    },
@@ -998,8 +998,14 @@
    "duracion": 34.033,
    "texto": "La milla que rompió los cuatro minutos por seis décimas",
    "link": "/reel/1508876765644671/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 4768,
+    "post_video_view_time": 944165,
+    "blue_reels_play_count": 198,
+    "fb_reels_total_plays": 218,
+    "fb_reels_replay_count": 20,
+    "post_video_followers": 0
+   },
    "likes": 0,
    "comentarios": 0
   },
@@ -1695,10 +1701,10 @@
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
    "metricas": {
-    "post_video_avg_time_watched": 3620,
-    "post_video_view_time": 970198,
-    "blue_reels_play_count": 268,
-    "fb_reels_total_plays": 303,
+    "post_video_avg_time_watched": 3606,
+    "post_video_view_time": 970263,
+    "blue_reels_play_count": 269,
+    "fb_reels_total_plays": 304,
     "fb_reels_replay_count": 35,
     "post_video_followers": 0
    },
@@ -1798,6 +1804,23 @@
  ],
  "instagram": [
   {
+   "id": "18129171229991164",
+   "fecha": "2026-12-31T12:27:21+0000",
+   "tipo": "REELS",
+   "texto": "Bitcoin y Nvidia hoy: ¿se cumple el plan? + medias móviles 📊\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido ed",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhnOXtzNHMC/",
+   "metricas": {
+    "views": 4,
+    "reach": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1184
+   }
+  },
+  {
    "id": "18021915863750564",
    "fecha": "2026-12-30T12:26:24+0000",
    "tipo": "REELS",
@@ -1806,12 +1829,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhkpctmKv8V/",
    "metricas": {
-    "views": 8,
-    "reach": 9,
+    "views": 9,
+    "reach": 10,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6320
+    "ig_reels_avg_watch_time": 5689
    }
   },
   {
@@ -3098,12 +3121,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/Dg8ZiY4ApkL/",
    "metricas": {
-    "views": 465,
+    "views": 466,
     "reach": 402,
     "saved": 11,
     "shares": 5,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 13279
+    "ig_reels_avg_watch_time": 13246
    }
   },
   {
@@ -3479,26 +3502,19 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 4606
    }
-  },
-  {
-   "id": "17974232064207112",
-   "fecha": "2026-12-10T15:15:08+0000",
-   "tipo": "REELS",
-   "texto": "El ejercicio que puedes hacer sentado y baja tu azúcar 🦵\n\nHamilton et al., iScience 2022 (Universidad de Houston): la 'flexión del sóleo' (l",
-   "likes": 1,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/Dgxc6pOBR7D/",
-   "metricas": {
-    "views": 130,
-    "reach": 113,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6555
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "CwLqnJOVlhM",
+   "titulo": "From 2,300 transistors to 208 billion 🔬",
+   "fecha": "2026-12-31T12:25:39Z",
+   "duracion": "PT35S",
+   "estado": "public",
+   "vistas": 2,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "CFMcyCECKew",
    "titulo": "The first .com ever was registered in 1985 🌐",
@@ -3515,7 +3531,7 @@
    "fecha": "2026-12-30T21:15:47Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 12,
+   "vistas": 14,
    "likes": 0,
    "comentarios": 0
   },
@@ -3525,7 +3541,7 @@
    "fecha": "2026-12-30T18:20:25Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0
   },
@@ -3575,7 +3591,7 @@
    "fecha": "2026-12-29T12:24:41Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 10,
+   "vistas": 11,
    "likes": 1,
    "comentarios": 0
   },
@@ -5008,12 +5024,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 62,
-  "media_count": 196
+  "media_count": 197
  },
  "youtube_canal": {
-  "viewCount": "23306",
+  "viewCount": "23360",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "150"
+  "videoCount": "151"
  }
 }

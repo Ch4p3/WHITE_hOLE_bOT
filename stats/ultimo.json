@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31 17:30 UTC",
+ "generado": "2026-12-31 23:53 UTC",
  "facebook": [
   {
    "id": "2017961175886612",
@@ -99,10 +99,10 @@
    "texto": "Sin la relatividad, tu GPS fallaría 10 km por día 🛰️",
    "link": "/reel/1710262870722125/",
    "metricas": {
-    "post_video_avg_time_watched": 4467,
-    "post_video_view_time": 1094453,
-    "blue_reels_play_count": 245,
-    "fb_reels_total_plays": 263,
+    "post_video_avg_time_watched": 4453,
+    "post_video_view_time": 1095484,
+    "blue_reels_play_count": 246,
+    "fb_reels_total_plays": 264,
     "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
@@ -747,11 +747,11 @@
    "texto": "La malaria mató a 634.000 personas en 2025, y 73 % eran niños pequeños 🦟",
    "link": "/reel/3034363316897541/",
    "metricas": {
-    "post_video_avg_time_watched": 4172,
-    "post_video_view_time": 863773,
-    "blue_reels_play_count": 207,
-    "fb_reels_total_plays": 218,
-    "fb_reels_replay_count": 11,
+    "post_video_avg_time_watched": 4155,
+    "post_video_view_time": 864365,
+    "blue_reels_play_count": 208,
+    "fb_reels_total_plays": 220,
+    "fb_reels_replay_count": 12,
     "post_video_followers": 0
    },
    "likes": 1,
@@ -1143,10 +1143,10 @@
    "texto": "La moneda otomana perdió 44 % de su plata en un año 🪙 (Cómo cayó el Imperio otomano 2/7)",
    "link": "/reel/1987558645957407/",
    "metricas": {
-    "post_video_avg_time_watched": 8951,
-    "post_video_view_time": 2022954,
-    "blue_reels_play_count": 226,
-    "fb_reels_total_plays": 253,
+    "post_video_avg_time_watched": 8912,
+    "post_video_view_time": 2023099,
+    "blue_reels_play_count": 227,
+    "fb_reels_total_plays": 254,
     "fb_reels_replay_count": 27,
     "post_video_followers": 2
    },
@@ -1197,10 +1197,10 @@
    "texto": "Apple por dentro (1/3): ¿de dónde sale su plata? 🍎",
    "link": "/reel/2292461971331834/",
    "metricas": {
-    "post_video_avg_time_watched": 722,
-    "post_video_view_time": 2891,
-    "blue_reels_play_count": 4,
-    "fb_reels_total_plays": 4,
+    "post_video_avg_time_watched": 623,
+    "post_video_view_time": 3117,
+    "blue_reels_play_count": 5,
+    "fb_reels_total_plays": 5,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -1683,11 +1683,11 @@
    "texto": "Más plata, más precios 💸 (Cómo quebró España 2/6)",
    "link": "/reel/2675477586232864/",
    "metricas": {
-    "post_video_avg_time_watched": 2770,
-    "post_video_view_time": 720320,
-    "blue_reels_play_count": 260,
-    "fb_reels_total_plays": 277,
-    "fb_reels_replay_count": 17,
+    "post_video_avg_time_watched": 2782,
+    "post_video_view_time": 726172,
+    "blue_reels_play_count": 261,
+    "fb_reels_total_plays": 279,
+    "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
    "likes": 1,
@@ -1701,10 +1701,10 @@
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
    "metricas": {
-    "post_video_avg_time_watched": 3606,
-    "post_video_view_time": 970263,
-    "blue_reels_play_count": 269,
-    "fb_reels_total_plays": 304,
+    "post_video_avg_time_watched": 3599,
+    "post_video_view_time": 971818,
+    "blue_reels_play_count": 270,
+    "fb_reels_total_plays": 305,
     "fb_reels_replay_count": 35,
     "post_video_followers": 0
    },
@@ -1812,12 +1812,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhnOXtzNHMC/",
    "metricas": {
-    "views": 4,
-    "reach": 3,
+    "views": 6,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1184
+    "ig_reels_avg_watch_time": 13106
    }
   },
   {
@@ -3506,6 +3506,26 @@
  ],
  "youtube": [
   {
+   "id": "5Fk0gSaoeuE",
+   "titulo": "Without relativity, GPS would drift 10 km a day 🛰️",
+   "fecha": "2026-12-31T21:15:18Z",
+   "duracion": "PT41S",
+   "estado": "public",
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "tCcmJfTUr_Q",
+   "titulo": "The Pentagon's UFO files: what they REALLY say #shorts",
+   "fecha": "2026-12-31T18:20:03Z",
+   "duracion": "PT51S",
+   "estado": "public",
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "CwLqnJOVlhM",
    "titulo": "From 2,300 transistors to 208 billion 🔬",
    "fecha": "2026-12-31T12:25:39Z",
@@ -3531,7 +3551,7 @@
    "fecha": "2026-12-30T21:15:47Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 14,
+   "vistas": 18,
    "likes": 0,
    "comentarios": 0
   },
@@ -3591,7 +3611,7 @@
    "fecha": "2026-12-29T12:24:41Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 11,
+   "vistas": 12,
    "likes": 1,
    "comentarios": 0
   },
@@ -3611,7 +3631,7 @@
    "fecha": "2026-12-28T21:17:18Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 110,
+   "vistas": 111,
    "likes": 3,
    "comentarios": 0
   },
@@ -4211,7 +4231,7 @@
    "fecha": "2026-12-13T21:17:40Z",
    "duracion": "PT23S",
    "estado": "public",
-   "vistas": 1068,
+   "vistas": 1070,
    "likes": 23,
    "comentarios": 0
   },
@@ -5030,6 +5050,6 @@
   "viewCount": "23360",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "151"
+  "videoCount": "153"
  }
 }

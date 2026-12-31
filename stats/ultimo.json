@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30 17:16 UTC",
+ "generado": "2026-12-31 00:00 UTC",
  "facebook": [
   {
    "id": "2017961175886612",
@@ -9,10 +9,10 @@
    "texto": "Los emoji originales medían solo 12×12 píxeles 😀",
    "link": "/reel/2017961175886612/",
    "metricas": {
-    "post_video_avg_time_watched": 4543,
-    "post_video_view_time": 967804,
-    "blue_reels_play_count": 213,
-    "fb_reels_total_plays": 220,
+    "post_video_avg_time_watched": 4522,
+    "post_video_view_time": 967850,
+    "blue_reels_play_count": 214,
+    "fb_reels_total_plays": 221,
     "fb_reels_replay_count": 7,
     "post_video_followers": 0
    },
@@ -45,10 +45,10 @@
    "texto": "La primera cámara digital tardaba 23 segundos por foto 📷",
    "link": "/reel/1240442821833496/",
    "metricas": {
-    "post_video_avg_time_watched": 6210,
-    "post_video_view_time": 1285577,
-    "blue_reels_play_count": 207,
-    "fb_reels_total_plays": 222,
+    "post_video_avg_time_watched": 6187,
+    "post_video_view_time": 1286914,
+    "blue_reels_play_count": 208,
+    "fb_reels_total_plays": 223,
     "fb_reels_replay_count": 15,
     "post_video_followers": 0
    },
@@ -296,14 +296,8 @@
    "duracion": 57.333,
    "texto": "Soros y Druckenmiller: dos formas de ganar 🇬🇧 (3/4)",
    "link": "/reel/2702852633487805/",
-   "metricas": {
-    "post_video_avg_time_watched": 1164,
-    "post_video_view_time": 6989,
-    "blue_reels_play_count": 6,
-    "fb_reels_total_plays": 6,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -332,14 +326,8 @@
    "duracion": 32.299,
    "texto": "Cualquier cubo de Rubik se resuelve en 20 movimientos 🧩",
    "link": "/reel/2381655962616508/",
-   "metricas": {
-    "post_video_avg_time_watched": 4682,
-    "post_video_view_time": 1072246,
-    "blue_reels_play_count": 229,
-    "fb_reels_total_plays": 252,
-    "fb_reels_replay_count": 23,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -440,14 +428,8 @@
    "duracion": 56.966,
    "texto": "¿Quién sobrevivió a la burbuja .com? (4/6) 🏚️",
    "link": "/reel/1824148826383414/",
-   "metricas": {
-    "post_video_avg_time_watched": 3198,
-    "post_video_view_time": 857257,
-    "blue_reels_play_count": 268,
-    "fb_reels_total_plays": 284,
-    "fb_reels_replay_count": 16,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 1,
    "comentarios": 0
   },
@@ -566,14 +548,8 @@
    "duracion": 29,
    "texto": "El número primo más grande jamás encontrado tiene 41 millones de dígitos 🤯",
    "link": "/reel/2241082353481775/",
-   "metricas": {
-    "post_video_avg_time_watched": 6122,
-    "post_video_view_time": 1230698,
-    "blue_reels_play_count": 201,
-    "fb_reels_total_plays": 217,
-    "fb_reels_replay_count": 16,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -674,14 +650,8 @@
    "duracion": 34.733,
    "texto": "Reto de 7 días para tus glúteos 🍑 (con descanso incluido)",
    "link": "/reel/1842158790395535/",
-   "metricas": {
-    "post_video_avg_time_watched": 4054,
-    "post_video_view_time": 952808,
-    "blue_reels_play_count": 235,
-    "fb_reels_total_plays": 262,
-    "fb_reels_replay_count": 27,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 3,
    "comentarios": 0
   },
@@ -710,14 +680,8 @@
    "duracion": 32.9,
    "texto": "¿Estirar antes de entrenar te quita fuerza? Depende del tiempo ⏳",
    "link": "/reel/1517691166909927/",
-   "metricas": {
-    "post_video_avg_time_watched": 4549,
-    "post_video_view_time": 859818,
-    "blue_reels_play_count": 189,
-    "fb_reels_total_plays": 206,
-    "fb_reels_replay_count": 17,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -890,14 +854,8 @@
    "duracion": 29.966,
    "texto": "¿Descansar 1 o 3 minutos entre series? Ganó el más lento ⏱️",
    "link": "/reel/1209705575289463/",
-   "metricas": {
-    "post_video_avg_time_watched": 6594,
-    "post_video_view_time": 1543039,
-    "blue_reels_play_count": 234,
-    "fb_reels_total_plays": 262,
-    "fb_reels_replay_count": 28,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 1,
    "comentarios": 0
   },
@@ -1142,14 +1100,8 @@
    "duracion": 40.2,
    "texto": "La moneda otomana perdió 44 % de su plata en un año 🪙 (Cómo cayó el Imperio otomano 2/7)",
    "link": "/reel/1987558645957407/",
-   "metricas": {
-    "post_video_avg_time_watched": 8951,
-    "post_video_view_time": 2022954,
-    "blue_reels_play_count": 226,
-    "fb_reels_total_plays": 253,
-    "fb_reels_replay_count": 27,
-    "post_video_followers": 2
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 4,
    "comentarios": 0
   },
@@ -1161,10 +1113,10 @@
    "texto": "¿Te levantas del piso sin manos? La prueba que predice cuánto vives 🪑",
    "link": "/reel/1729189508541218/",
    "metricas": {
-    "post_video_avg_time_watched": 637,
-    "post_video_view_time": 1275,
-    "blue_reels_play_count": 2,
-    "fb_reels_total_plays": 2,
+    "post_video_avg_time_watched": 425,
+    "post_video_view_time": 1277,
+    "blue_reels_play_count": 3,
+    "fb_reels_total_plays": 3,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -1196,14 +1148,8 @@
    "duracion": 48.466,
    "texto": "Apple por dentro (1/3): ¿de dónde sale su plata? 🍎",
    "link": "/reel/2292461971331834/",
-   "metricas": {
-    "post_video_avg_time_watched": 722,
-    "post_video_view_time": 2891,
-    "blue_reels_play_count": 4,
-    "fb_reels_total_plays": 4,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -1322,14 +1268,8 @@
    "duracion": 53.466,
    "texto": "Tener plata no es ser rico 🏛️ (Cómo quebró España 6/6)",
    "link": "/reel/1149644964493689/",
-   "metricas": {
-    "post_video_avg_time_watched": 7357,
-    "post_video_view_time": 2707719,
-    "blue_reels_play_count": 368,
-    "fb_reels_total_plays": 400,
-    "fb_reels_replay_count": 32,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 1,
    "comentarios": 0
   },
@@ -1340,14 +1280,8 @@
    "duracion": 31.466,
    "texto": "¿Trabajas sentado? Esta pausa bajó el azúcar casi 60 % 🪑",
    "link": "/reel/1195152026536506/",
-   "metricas": {
-    "post_video_avg_time_watched": 5346,
-    "post_video_view_time": 1042601,
-    "blue_reels_play_count": 195,
-    "fb_reels_total_plays": 215,
-    "fb_reels_replay_count": 20,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -1592,14 +1526,8 @@
    "duracion": 49.6,
    "texto": "El rey más poderoso del mundo no pagaba sus deudas 👑 (Cómo quebró España 3/6)",
    "link": "/reel/1833029621241773/",
-   "metricas": {
-    "post_video_avg_time_watched": 9730,
-    "post_video_view_time": 2092102,
-    "blue_reels_play_count": 215,
-    "fb_reels_total_plays": 255,
-    "fb_reels_replay_count": 40,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -1664,14 +1592,8 @@
    "duracion": 48.966,
    "texto": "El país donde los precios se duplicaban cada 15 horas 💸",
    "link": "/reel/2974747736239814/",
-   "metricas": {
-    "post_video_avg_time_watched": 5669,
-    "post_video_view_time": 1156518,
-    "blue_reels_play_count": 204,
-    "fb_reels_total_plays": 221,
-    "fb_reels_replay_count": 17,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 1,
    "comentarios": 0
   },
@@ -1754,14 +1676,8 @@
    "duracion": 36.233,
    "texto": "¿Sentadilla o zancada: cuál trabaja más piernas y glúteos? 🦵",
    "link": "/reel/1641922894080807/",
-   "metricas": {
-    "post_video_avg_time_watched": 2496,
-    "post_video_view_time": 541673,
-    "blue_reels_play_count": 217,
-    "fb_reels_total_plays": 228,
-    "fb_reels_replay_count": 11,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -1772,14 +1688,8 @@
    "duracion": 42.433,
    "texto": "La montaña de plata que hizo rica a España ⛰️ (Cómo quebró España 1/6)",
    "link": "/reel/2297981207413320/",
-   "metricas": {
-    "post_video_avg_time_watched": 9633,
-    "post_video_view_time": 2061617,
-    "blue_reels_play_count": 214,
-    "fb_reels_total_plays": 242,
-    "fb_reels_replay_count": 28,
-    "post_video_followers": 1
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 1,
    "comentarios": 0
   },
@@ -1812,12 +1722,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhkpctmKv8V/",
    "metricas": {
-    "views": 2,
-    "reach": 2,
+    "views": 6,
+    "reach": 6,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6230
+    "ig_reels_avg_watch_time": 7440
    }
   },
   {
@@ -3506,6 +3416,26 @@
  ],
  "youtube": [
   {
+   "id": "GCtD3Uyvqko",
+   "titulo": "Your card shuffle is probably a first in history 🃏",
+   "fecha": "2026-12-30T21:15:47Z",
+   "duracion": "PT33S",
+   "estado": "public",
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "9539R71lbdw",
+   "titulo": "The Pentagon's UFO files: what they REALLY say #shorts",
+   "fecha": "2026-12-30T18:20:25Z",
+   "duracion": "PT51S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "bQmbDgC-kZI",
    "titulo": "Your watch counts to 32,768 every second ⌚",
    "fecha": "2026-12-30T12:24:21Z",
@@ -3541,7 +3471,7 @@
    "fecha": "2026-12-29T18:19:35Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 1,
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3481,7 @@
    "fecha": "2026-12-29T12:24:41Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 8,
+   "vistas": 10,
    "likes": 1,
    "comentarios": 0
   },
@@ -3571,7 +3501,7 @@
    "fecha": "2026-12-28T21:17:18Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 105,
+   "vistas": 109,
    "likes": 3,
    "comentarios": 0
   },
@@ -4171,7 +4101,7 @@
    "fecha": "2026-12-13T21:17:40Z",
    "duracion": "PT23S",
    "estado": "public",
-   "vistas": 1065,
+   "vistas": 1067,
    "likes": 23,
    "comentarios": 0
   },
@@ -4361,7 +4291,7 @@
    "fecha": "2026-12-08T12:26:00Z",
    "duracion": "PT38S",
    "estado": "public",
-   "vistas": 1069,
+   "vistas": 1070,
    "likes": 32,
    "comentarios": 4
   },
@@ -4771,7 +4701,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1041,
+   "vistas": 1042,
    "likes": 17,
    "comentarios": 0
   },
@@ -4990,6 +4920,6 @@
   "viewCount": "23306",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "147"
+  "videoCount": "148"
  }
 }

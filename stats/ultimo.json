@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31 23:53 UTC",
+ "generado": "2027-01-01 07:37 UTC",
  "facebook": [
   {
    "id": "2017961175886612",
@@ -243,10 +243,10 @@
    "texto": "La primera página web se encendió en 1990 🌐",
    "link": "/reel/3679763025506724/",
    "metricas": {
-    "post_video_avg_time_watched": 1249,
-    "post_video_view_time": 6248,
-    "blue_reels_play_count": 5,
-    "fb_reels_total_plays": 6,
+    "post_video_avg_time_watched": 1395,
+    "post_video_view_time": 8375,
+    "blue_reels_play_count": 6,
+    "fb_reels_total_plays": 7,
     "fb_reels_replay_count": 1,
     "post_video_followers": 0
    },
@@ -1812,12 +1812,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhnOXtzNHMC/",
    "metricas": {
-    "views": 6,
-    "reach": 5,
+    "views": 7,
+    "reach": 6,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 13106
+    "ig_reels_avg_watch_time": 11111
    }
   },
   {
@@ -1829,12 +1829,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhkpctmKv8V/",
    "metricas": {
-    "views": 9,
-    "reach": 10,
+    "views": 10,
+    "reach": 11,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5689
+    "ig_reels_avg_watch_time": 5506
    }
   },
   {
@@ -3506,12 +3506,22 @@
  ],
  "youtube": [
   {
+   "id": "Z6F8dtaps7o",
+   "titulo": "A melted candy bar led to the microwave oven 🍫",
+   "fecha": "2027-01-01T00:11:10Z",
+   "duracion": "PT39S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "5Fk0gSaoeuE",
    "titulo": "Without relativity, GPS would drift 10 km a day 🛰️",
    "fecha": "2026-12-31T21:15:18Z",
    "duracion": "PT41S",
    "estado": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0
   },
@@ -3531,7 +3541,7 @@
    "fecha": "2026-12-31T12:25:39Z",
    "duracion": "PT35S",
    "estado": "public",
-   "vistas": 2,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3561,7 @@
    "fecha": "2026-12-30T21:15:47Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 18,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0
   },
@@ -4171,7 +4181,7 @@
    "fecha": "2026-12-15T12:25:32Z",
    "duracion": "PT27S",
    "estado": "public",
-   "vistas": 355,
+   "vistas": 356,
    "likes": 8,
    "comentarios": 0
   },
@@ -4231,7 +4241,7 @@
    "fecha": "2026-12-13T21:17:40Z",
    "duracion": "PT23S",
    "estado": "public",
-   "vistas": 1070,
+   "vistas": 1072,
    "likes": 23,
    "comentarios": 0
   },
@@ -4831,7 +4841,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1042,
+   "vistas": 1044,
    "likes": 17,
    "comentarios": 0
   },
@@ -5047,9 +5057,9 @@
   "media_count": 197
  },
  "youtube_canal": {
-  "viewCount": "23360",
+  "viewCount": "23370",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "153"
+  "videoCount": "154"
  }
 }

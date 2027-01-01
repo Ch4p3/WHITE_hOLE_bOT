@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 07:37 UTC",
+ "generado": "2027-01-01 17:42 UTC",
  "facebook": [
   {
    "id": "2017961175886612",
@@ -387,10 +387,10 @@
    "texto": "Jim Simons: el matemático que le ganó a todos 🧮 (2/4)",
    "link": "/reel/1549565923706081/",
    "metricas": {
-    "post_video_avg_time_watched": 3619,
-    "post_video_view_time": 727574,
-    "blue_reels_play_count": 201,
-    "fb_reels_total_plays": 213,
+    "post_video_avg_time_watched": 3605,
+    "post_video_view_time": 728281,
+    "blue_reels_play_count": 202,
+    "fb_reels_total_plays": 214,
     "fb_reels_replay_count": 12,
     "post_video_followers": 0
    },
@@ -1215,10 +1215,10 @@
    "texto": "El glúteo que casi nadie entrena 🍑 (y 3 ejercicios para él)",
    "link": "/reel/1095571523504083/",
    "metricas": {
-    "post_video_avg_time_watched": 5052,
-    "post_video_view_time": 1207485,
-    "blue_reels_play_count": 239,
-    "fb_reels_total_plays": 272,
+    "post_video_avg_time_watched": 5031,
+    "post_video_view_time": 1207664,
+    "blue_reels_play_count": 240,
+    "fb_reels_total_plays": 273,
     "fb_reels_replay_count": 33,
     "post_video_followers": 0
    },
@@ -1803,6 +1803,23 @@
   }
  ],
  "instagram": [
+  {
+   "id": "17995174779120901",
+   "fecha": "2027-01-01T12:26:36+0000",
+   "tipo": "REELS",
+   "texto": "¿Se cumplió el plan? Bitcoin y Nvidia, resultado de la semana 🎯\n\nSerie diaria «El mercado hoy» con precios reales (Yahoo Finance). Contenido",
+   "likes": 0,
+   "comentarios": 0,
+   "link": "https://www.instagram.com/reel/DhpzE9rBlWW/",
+   "metricas": {
+    "views": 13,
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5372
+   }
+  },
   {
    "id": "18129171229991164",
    "fecha": "2026-12-31T12:27:21+0000",
@@ -3485,26 +3502,19 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 4796
    }
-  },
-  {
-   "id": "17895562680456713",
-   "fecha": "2026-12-10T18:21:44+0000",
-   "tipo": "REELS",
-   "texto": "El rey más poderoso del mundo no pagaba sus deudas 👑 (Cómo quebró España 3/6)\n\nCómo quebró España, capítulo 3 de 6: El rey que no pagaba. Un",
-   "likes": 0,
-   "comentarios": 0,
-   "link": "https://www.instagram.com/reel/DgxyPDQzAX-/",
-   "metricas": {
-    "views": 36,
-    "reach": 34,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4606
-   }
   }
  ],
  "youtube": [
+  {
+   "id": "LN-jUW7RyNo",
+   "titulo": "Webb's golden mirror uses only 50 grams of gold ✨",
+   "fecha": "2027-01-01T12:24:49Z",
+   "duracion": "PT37S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "Z6F8dtaps7o",
    "titulo": "A melted candy bar led to the microwave oven 🍫",
@@ -3531,7 +3541,7 @@
    "fecha": "2026-12-31T18:20:03Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 1,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,7 +3551,7 @@
    "fecha": "2026-12-31T12:25:39Z",
    "duracion": "PT35S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0
   },
@@ -3561,7 +3571,7 @@
    "fecha": "2026-12-30T21:15:47Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 19,
+   "vistas": 21,
    "likes": 0,
    "comentarios": 0
   },
@@ -3671,7 +3681,7 @@
    "fecha": "2026-12-28T00:10:57Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 3,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0
   },
@@ -3961,7 +3971,7 @@
    "fecha": "2026-12-20T21:19:30Z",
    "duracion": "PT27S",
    "estado": "public",
-   "vistas": 403,
+   "vistas": 404,
    "likes": 8,
    "comentarios": 0
   },
@@ -4631,7 +4641,7 @@
    "fecha": "2026-12-01T12:30:05Z",
    "duracion": "PT37S",
    "estado": "public",
-   "vistas": 391,
+   "vistas": 392,
    "likes": 9,
    "comentarios": 0
   },
@@ -4841,7 +4851,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1044,
+   "vistas": 1046,
    "likes": 17,
    "comentarios": 0
   },
@@ -5054,12 +5064,12 @@
  "instagram_cuenta": {
   "username": "whi.tehole1",
   "followers_count": 62,
-  "media_count": 197
+  "media_count": 198
  },
  "youtube_canal": {
   "viewCount": "23370",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "154"
+  "videoCount": "155"
  }
 }

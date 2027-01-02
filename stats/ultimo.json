@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02 00:06 UTC",
+ "generado": "2027-01-02 07:03 UTC",
  "facebook": [
   {
    "id": "2017961175886612",
@@ -99,10 +99,10 @@
    "texto": "Sin la relatividad, tu GPS fallaría 10 km por día 🛰️",
    "link": "/reel/1710262870722125/",
    "metricas": {
-    "post_video_avg_time_watched": 4453,
-    "post_video_view_time": 1095484,
-    "blue_reels_play_count": 246,
-    "fb_reels_total_plays": 264,
+    "post_video_avg_time_watched": 4439,
+    "post_video_view_time": 1096605,
+    "blue_reels_play_count": 247,
+    "fb_reels_total_plays": 265,
     "fb_reels_replay_count": 18,
     "post_video_followers": 0
    },
@@ -1700,8 +1700,14 @@
    "duracion": 31.133,
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
-   "insights_error": true,
-   "metricas": {},
+   "metricas": {
+    "post_video_avg_time_watched": 3599,
+    "post_video_view_time": 971818,
+    "blue_reels_play_count": 270,
+    "fb_reels_total_plays": 305,
+    "fb_reels_replay_count": 35,
+    "post_video_followers": 0
+   },
    "likes": 0,
    "comentarios": 0
   },
@@ -1806,12 +1812,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhpzE9rBlWW/",
    "metricas": {
-    "views": 17,
-    "reach": 15,
+    "views": 18,
+    "reach": 16,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4119
+    "ig_reels_avg_watch_time": 4067
    }
   },
   {
@@ -1823,12 +1829,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhnOXtzNHMC/",
    "metricas": {
-    "views": 7,
-    "reach": 6,
+    "views": 8,
+    "reach": 7,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 11111
+    "ig_reels_avg_watch_time": 9554
    }
   },
   {
@@ -2826,12 +2832,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhEH9u4ontL/",
    "metricas": {
-    "views": 1075,
+    "views": 1077,
     "reach": 1044,
     "saved": 39,
     "shares": 20,
     "total_interactions": 83,
-    "ig_reels_avg_watch_time": 6433
+    "ig_reels_avg_watch_time": 6427
    }
   },
   {
@@ -3500,12 +3506,22 @@
  ],
  "youtube": [
   {
+   "id": "KeHpIZmOJjY",
+   "titulo": "The internet crosses oceans on cables, not satellites 🌊",
+   "fecha": "2027-01-02T00:10:55Z",
+   "duracion": "PT35S",
+   "estado": "public",
+   "vistas": 4,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "qdHgrQTcEnA",
    "titulo": "The first digital camera took 23 seconds per photo 📷",
    "fecha": "2027-01-01T21:15:34Z",
    "duracion": "PT35S",
    "estado": "public",
-   "vistas": 3,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0
   },
@@ -3535,7 +3551,7 @@
    "fecha": "2027-01-01T00:11:10Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -3565,7 +3581,7 @@
    "fecha": "2026-12-31T12:25:39Z",
    "duracion": "PT35S",
    "estado": "public",
-   "vistas": 11,
+   "vistas": 13,
    "likes": 0,
    "comentarios": 0
   },
@@ -3605,7 +3621,7 @@
    "fecha": "2026-12-30T12:24:21Z",
    "duracion": "PT34S",
    "estado": "public",
-   "vistas": 5,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0
   },
@@ -5081,9 +5097,9 @@
   "media_count": 198
  },
  "youtube_canal": {
-  "viewCount": "23385",
+  "viewCount": "23406",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "157"
+  "videoCount": "158"
  }
 }

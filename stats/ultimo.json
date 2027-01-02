@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 17:42 UTC",
+ "generado": "2027-01-02 00:06 UTC",
  "facebook": [
   {
    "id": "2017961175886612",
@@ -153,10 +153,10 @@
    "texto": "Cuando barajas, probablemente haces historia 🃏",
    "link": "/reel/1110268602026051/",
    "metricas": {
-    "post_video_avg_time_watched": 4296,
-    "post_video_view_time": 902212,
-    "blue_reels_play_count": 210,
-    "fb_reels_total_plays": 224,
+    "post_video_avg_time_watched": 4279,
+    "post_video_view_time": 902960,
+    "blue_reels_play_count": 211,
+    "fb_reels_total_plays": 225,
     "fb_reels_replay_count": 14,
     "post_video_followers": 0
    },
@@ -1700,14 +1700,8 @@
    "duracion": 31.133,
    "texto": "¿Dolor de espalda por estar sentado? 3 ejercicios en casa 💪",
    "link": "/reel/2176198623006407/",
-   "metricas": {
-    "post_video_avg_time_watched": 3599,
-    "post_video_view_time": 971818,
-    "blue_reels_play_count": 270,
-    "fb_reels_total_plays": 305,
-    "fb_reels_replay_count": 35,
-    "post_video_followers": 0
-   },
+   "insights_error": true,
+   "metricas": {},
    "likes": 0,
    "comentarios": 0
   },
@@ -1812,12 +1806,12 @@
    "comentarios": 0,
    "link": "https://www.instagram.com/reel/DhpzE9rBlWW/",
    "metricas": {
-    "views": 13,
-    "reach": 11,
+    "views": 17,
+    "reach": 15,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5372
+    "ig_reels_avg_watch_time": 4119
    }
   },
   {
@@ -1868,7 +1862,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1635
    }
   },
   {
@@ -1919,7 +1913,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 653
+    "ig_reels_avg_watch_time": 2381
    }
   },
   {
@@ -2055,7 +2049,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2294
    }
   },
   {
@@ -3506,12 +3500,32 @@
  ],
  "youtube": [
   {
+   "id": "qdHgrQTcEnA",
+   "titulo": "The first digital camera took 23 seconds per photo 📷",
+   "fecha": "2027-01-01T21:15:34Z",
+   "duracion": "PT35S",
+   "estado": "public",
+   "vistas": 3,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "Patded9T8fo",
+   "titulo": "The Pentagon's UFO files: what they REALLY say #shorts",
+   "fecha": "2027-01-01T18:19:16Z",
+   "duracion": "PT51S",
+   "estado": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "LN-jUW7RyNo",
    "titulo": "Webb's golden mirror uses only 50 grams of gold ✨",
    "fecha": "2027-01-01T12:24:49Z",
    "duracion": "PT37S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0
   },
@@ -3521,7 +3535,7 @@
    "fecha": "2027-01-01T00:11:10Z",
    "duracion": "PT39S",
    "estado": "public",
-   "vistas": 0,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0
   },
@@ -3531,7 +3545,7 @@
    "fecha": "2026-12-31T21:15:18Z",
    "duracion": "PT41S",
    "estado": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -3541,7 +3555,7 @@
    "fecha": "2026-12-31T18:20:03Z",
    "duracion": "PT51S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0
   },
@@ -3551,7 +3565,7 @@
    "fecha": "2026-12-31T12:25:39Z",
    "duracion": "PT35S",
    "estado": "public",
-   "vistas": 6,
+   "vistas": 11,
    "likes": 0,
    "comentarios": 0
   },
@@ -3571,7 +3585,7 @@
    "fecha": "2026-12-30T21:15:47Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 21,
+   "vistas": 22,
    "likes": 0,
    "comentarios": 0
   },
@@ -3591,7 +3605,7 @@
    "fecha": "2026-12-30T12:24:21Z",
    "duracion": "PT34S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0
   },
@@ -3681,7 +3695,7 @@
    "fecha": "2026-12-28T00:10:57Z",
    "duracion": "PT33S",
    "estado": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0
   },
@@ -4231,7 +4245,7 @@
    "fecha": "2026-12-14T12:24:40Z",
    "duracion": "PT24S",
    "estado": "public",
-   "vistas": 584,
+   "vistas": 585,
    "likes": 7,
    "comentarios": 0
   },
@@ -4851,7 +4865,7 @@
    "fecha": "2026-11-27T00:11:20Z",
    "duracion": "PT58S",
    "estado": "public",
-   "vistas": 1046,
+   "vistas": 1047,
    "likes": 17,
    "comentarios": 0
   },
@@ -5067,9 +5081,9 @@
   "media_count": 198
  },
  "youtube_canal": {
-  "viewCount": "23370",
+  "viewCount": "23385",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "155"
+  "videoCount": "157"
  }
 }
